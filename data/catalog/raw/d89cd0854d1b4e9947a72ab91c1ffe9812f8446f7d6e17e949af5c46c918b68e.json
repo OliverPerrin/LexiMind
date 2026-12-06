@@ -1,0 +1,106 @@
+{
+  "url": "https://openlibrary.org/works/OL18766691W.json",
+  "retrievedAt": "2026-12-06T00:10:04.494697+00:00",
+  "sha256": "9f0cf96fd95373443f6f9d73aa4a0f912b179d97f81b1409b3b5cdef5dd6416f",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "For years, rumors of the “Marsh Girl” have haunted Barkley Cove, a quiet town on the North Carolina coast. So in late 1969, when handsome Chase Andrews is found dead, the locals immediately suspect Kya Clark, the so-called Marsh Girl. But Kya is not what they say. Sensitive and intelligent, she has survived for years alone in the marsh that she calls home, finding friends in the gulls and lessons in the sand. Then the time comes when she yearns to be touched and loved. When two young men from town become intrigued by her wild beauty, Kya opens herself to a new life–until the unthinkable happens.\r\n\r\nPerfect for fans of Barbara Kingsolver and Karen Russell, Where the Crawdads Sing is at once an exquisite ode to the natural world, a heartbreaking coming-of-age story, and a surprising tale of possible murder. Owens reminds us that we are forever shaped by the children we once were, and that we are all subject to the beautiful and violent secrets that nature keeps."
+    },
+    "title": "Where the Crawdads Sing",
+    "covers": [
+      8362947,
+      10671923,
+      11985691,
+      10462622,
+      11420980,
+      11420981,
+      8743774,
+      8595579,
+      8781860,
+      10151083,
+      12243428,
+      11415612,
+      11442182,
+      14179237,
+      13887393,
+      14052608,
+      14192129,
+      14192130,
+      14192131
+    ],
+    "subject_places": [
+      "North Carolina",
+      "Louisiana"
+    ],
+    "subjects": [
+      "Solitude",
+      "Fiction",
+      "Fiction, coming of age",
+      "Fiction, mystery & detective, historical",
+      "North carolina, fiction",
+      "nyt:hardcover-fiction=2018-09-23",
+      "New York Times bestseller",
+      "Abandoned children",
+      "Man-woman relationships",
+      "Investigation",
+      "Young women",
+      "Murder",
+      "nyt:combined-print-and-e-book-fiction=2018-09-30",
+      "nyt:trade-fiction-paperback=2021-04-18",
+      "Women hermits",
+      "FICTION / Literary",
+      "FICTION / Coming of Age",
+      "FICTION / Contemporary Women",
+      "Coming of age",
+      "collectionid:nyt2020s"
+    ],
+    "key": "/works/OL18766691W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL832711A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1952-1970"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_people": [
+      "Young woman",
+      "Catherine Danielle 'Kya' Clark"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL170T"
+      },
+      {
+        "key": "/tags/OL175T"
+      },
+      {
+        "key": "/tags/OL174T"
+      }
+    ],
+    "latest_revision": 24,
+    "revision": 24,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-02-13T00:51:43.688511"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-20T03:59:29.711692"
+    }
+  }
+}

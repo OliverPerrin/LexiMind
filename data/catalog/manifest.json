@@ -5,16 +5,17 @@
   "build": "python3 scripts/build_book_catalog.py --offline --per-subject 10",
   "buildOptions": {
     "perSubject": 10,
-    "extraQueryLimit": 6
+    "extraQueryLimit": 6,
+    "popularLimit": 20
   },
-  "selection": "Bounded English-language subject search results; not a representative or exhaustive catalogue.",
-  "count": 120,
-  "withDescription": 113,
-  "withCover": 120,
+  "selection": "Bounded English-language subject search results, plus each listed subject's most-shelved works; not a representative or exhaustive catalogue.",
+  "count": 501,
+  "withDescription": 486,
+  "withCover": 501,
   "validatedMoods": 0,
-  "catalogueSha256": "108bfb5ae3be9510b7669a36968261aa5a037f3f2119d6dc5e5fce1982bf2eb3",
-  "catalogueFileSha256": "2adb8d4bdeb13cf367b76ea1fcbd8a4cccacad72699eb356b168974db221d777",
-  "selectionReviewSha256": "35f563e7f3c0c2495feeeccc5a047567a584785a72eda303339e442392548a58",
+  "catalogueSha256": "0638f8e7f72b1b9b36e335dd6d431abafc9f7bd8ebf3b954327eac419c0665a5",
+  "catalogueFileSha256": "bce8489db711b214ba094a338f69ea9248d55183fe116eacdf4c5370627a7a4c",
+  "selectionReviewSha256": "222da91e26d7933261faf9c43a36b6a505000e5615a212bca93b7f3dfdab7b38",
   "queries": [
     {
       "url": "https://openlibrary.org/search.json?q=subject%3Ascience_fiction+language%3Aeng&limit=10&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
@@ -93,12 +94,125 @@
     {
       "work": "/works/OL23746568W",
       "reason": "Description credits Brianna Wiest but work also lists Andrea Hernández González without a contributor role. Excluded pending role verification."
+    },
+    {
+      "work": "/works/OL17797857W",
+      "reason": "Popularity selection (reviewed 2026-12-05): Karen M. McManus is credited, but the work also lists Moisés Barcia Rodríguez and Yaʻel Akhmon; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL16444438W",
+      "reason": "Popularity selection (reviewed 2026-12-05): John Green is credited, but the work also lists Laia Font Mateu; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL2897798W",
+      "reason": "Popularity selection (reviewed 2026-12-05): the work lists DC Comics as an author beside Alan Moore, Dave Gibbons and John Higgins; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL1812933W",
+      "reason": "Popularity selection (reviewed 2026-12-05): Bret Easton Ellis is credited, but the work also lists Mariano Antolín Rato; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL5819456W",
+      "reason": "Popularity selection (reviewed 2026-12-05): Markus Zusak is credited, but the work also lists Alexandra Ernst; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL20150260W",
+      "reason": "Popularity selection (reviewed 2026-12-05): Sally Rooney is credited, but the work also lists Katia Benovich; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL11999891W",
+      "reason": "Popularity selection (reviewed 2026-12-05): Kathryn Stockett is credited, but the work also lists Álvaro Abella Villar and Alvaro Abella; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL1898309W",
+      "reason": "Popularity selection (reviewed 2026-12-05): Dr. Seuss is credited, but the work also lists Simon Mugford; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL20019347W",
+      "reason": "Popularity selection (reviewed 2026-12-05): the work lists one author twice, as 川口俊和 and as Toshikazu Kawaguchi; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL3368231W",
+      "reason": "Popularity selection (reviewed 2026-12-05): Shel Silverstein is credited, but the work also lists Kjell Hill Silverstein; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL1527356W",
+      "reason": "Popularity selection (reviewed 2026-12-05): the work lists 110 author names for a book by Carlo Collodi; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL1067314W",
+      "reason": "Editorial exclusion from the popularity selection (reviewed 2026-12-05): Mein Kampf is not a title this reading-discovery site surfaces on its shelves."
+    },
+    {
+      "work": "/works/OL695408W",
+      "reason": "Popularity selection (reviewed 2026-12-05): the work lists Kunster, Erfinder and Wissenschaftler as authors beside Leonardo da Vinci and two others; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL3792044W",
+      "reason": "Popularity selection (reviewed 2026-12-05): Wallace D. Wattles is credited, but the work also lists Ruth L Miller, Patricia J. Crane and Rick Nichols; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL8479867W",
+      "reason": "Popularity selection (reviewed 2026-12-05): Patrick Rothfuss is credited, but the work also lists Marc Simonetti; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL20768475W",
+      "reason": "Popularity selection (reviewed 2026-12-05): Barbara O'Neill is credited, but the work also lists Shane Winfield and Andrew Genn; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL2347897W",
+      "reason": "Editorial exclusion from the popularity selection (reviewed 2026-12-05): The Anarchist Cookbook matched the cooking subject but is a weapons manual, and its record repeats one author three times."
+    },
+    {
+      "work": "/works/OL3296483W",
+      "reason": "Popularity selection (reviewed 2026-12-05): Michael Pollan is credited, but the work also lists Richie Chevat and Raul Nagore; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL17778665W",
+      "reason": "Popularity selection (reviewed 2026-12-05): David Grann is credited, but the work also lists Luis Murillo Fort; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL4325274W",
+      "reason": "Popularity selection (reviewed 2026-12-05): the work lists Pee Wee Gaskins and Donald H. Gaskins as separate authors beside Wilton Earle; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL15211798W",
+      "reason": "Popularity selection (reviewed 2026-12-05): the work lists John E. Douglas and John Douglas as separate authors beside Mark Olshaker; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL20153382W",
+      "reason": "Popularity selection (reviewed 2026-12-05): Patrick Radden Keefe is credited, but the work also lists Ariel Font Prades; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL24218388W",
+      "reason": "Popularity selection (reviewed 2026-12-05): Patrick Radden Keefe is credited, but the work also lists Ricard Gil; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL2099016W",
+      "reason": "Popularity selection (reviewed 2026-12-05): the work lists one author twice, as \"Williams, Stephen\" and as Stephen Williams; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL20029303W",
+      "reason": "Popularity selection (reviewed 2026-12-05): Mark Wolynn is credited, but the work also lists Ludivine Bouton-Kelly; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL15187506W",
+      "reason": "Popularity selection (reviewed 2026-12-05): the work lists Carlton Books Staff as an author beside Michelle Obama; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL15683431W",
+      "reason": "Popularity selection (reviewed 2026-12-05): Joshua Foer is credited, but the work also lists a narrator credit as a second author; unresolved contributor attribution requires review."
+    },
+    {
+      "work": "/works/OL2718328W",
+      "reason": "Popularity selection (reviewed 2026-12-05): S. E. Hinton is credited, but the work also lists Jim Fyfe and Jodi Picoult; unresolved contributor attribution requires review."
     }
   ],
   "provenance": {
     "title_description_subjects": "Open Library work record (search subjects only if work subjects absent)",
     "authors": "Open Library search document for the same verified work and author IDs",
     "firstPublished": "Open Library search year (nonpositive values become null); modern additions use explicitly reviewed primary publication evidence and firstPublishedSource",
+    "readers": "Open Library reading-log count (want to read, currently reading, already read) from the cached lookups in readerCounts; absent when the lookup returned none",
     "genres": "Deterministic exact-subject mapping in src/catalog/openlibrary.py",
     "moods": "Empty: no validated editorial mood source",
     "isbns": "Empty: edition-level ISBNs are intentionally not flattened into a work identifier"
@@ -180,5 +294,651 @@
       2025
     ],
     "preservedCount": 102
+  },
+  "popularSelection": {
+    "sort": "readinglog",
+    "limit": 20,
+    "queries": [
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22thriller%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "e8e4d25474f175df0ec3392d6538d5dfe51c7b5776cf661a2d17f20220e66dad"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22suspense%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "0b7187baa673471653360268e3f011d2d9c720f1af49e8525a35223589c41480"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22romance%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "6d3180fde0ca051bce79c7d02a81e2f940b36443399062145877371c131fb0ed"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22young+adult+fiction%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "662aceba72b95f865597ebe378b810c3f3e3809cd7f248461a5a4bbbdadeab2f"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22fantasy%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "ff5a0a6c5ee6cf5adcf333b19560e28486e631f2bba394ca06e91aef43eae356"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22science+fiction%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "b79da5c35c2079a680cece134e5461ae453b675496fa3b841deb01f61b082944"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22dystopias%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "8556747ca0746f86260662ae250a606b27635b7663db56ee13669fc1c606c52c"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22horror%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "4a145b1692a7102bbe1b8a4a3ff47edfc18c5f0420e2a4ca53b76251da621d85"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22mystery%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "79caf6e8bd4eef226fe85d73de57654d7063afe70468988d573e2b87435392e1"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22crime%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "d11e1914e2666198b74b647c0ec525ee9410b2cca773fe2f2b28fd9fac68b079"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22historical+fiction%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "8d3a33283cdb05af988769ab6335a76f93d9ed5bdb5a7fc3ddf52ce39ca965cc"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22literary+fiction%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "bfe6a5c40ba68283ff06f85af0255c40739af8a200e61d811e2854982ffce807"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22classic+literature%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "bf1980512e5bb2a8b1ec2b328565a3264150c46e077dc5f8b824b46b8e99e85b"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22adventure%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "292241efdefb2fc7e0c961a404e4a981b68ec72631ff85733084f43594a5358e"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22humor%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "c6bc5e12b65a05f021ded6138dbe66d966732893850fd68d60d280716f48339e"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22short+stories%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "5f30652766569e23cdc009717fa9e0b0f99ad60750de2768a80acccc001a1ca6"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22graphic+novels%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "3d4da9f2c55b023d8dcc8a0426798b168abff7f78f4866787e6fc5e7851eef46"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22magic%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "968e5f24b7327765047f90155f4dc7cdd19a89f5c11df13dcc549245d0ab7f04"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22coming+of+age%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "9e07b43cf2f85a12a90ee6dc3de31de82683845d548e712e31aab9e8866cc04e"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22friendship%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "aee650e4cc2022c281ba78d4b14101a2f45733471a35b9920dd6b6d0886a878b"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22juvenile+fiction%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "322cda44799392ad7348e57d7dce076139aa5542f8510b00283edb572a0e5596"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22picture+books%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "f7066a7c5f154beeb84b3ab958ac5bd64d0a5be76abca9214042c21541720b24"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22biography%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "807555bef611b0cf29f6c7d08994ec76eb0a5ddfdd2c085cd8c41c2961ee812f"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22autobiography%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "584c62f9a0cca3cc1461ac40dc40c530c0d86cfe8193e7c482c8d08214c77105"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22history%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "a158872ede4868aa23025b817747a547ec78d56c893de90afe9af390709036be"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22science%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "ae10f11efeef2db9bae828aa202cdeb43a0992e45b66f65ed892020ac9e867c1"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22psychology%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "d2f4038950547bfbe06062f7e739171d3db7e0295d7fd903220ad857ebd37fdf"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22self-help%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "7b7d42f2c25d6778fd1daeba87761ceac99b459647fabff775f85381da06e92b"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22business%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "50fedc490e489cd44ce444781153caa4e0d92992525b8de24976cd97dc19be2b"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22economics%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "04f481634a5c190c1d5f16917fd816c87a5058c355f0c3d8d84a49f5af482a29"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22philosophy%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "82b03bc54b12e997413ff5f12b727e9b8c7cc54275d7093d471d618328a73b48"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22poetry%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "149e2e92530ca3ac1b09ca9c35f7ceed5a0ec4ee18879dd995d5cf09da082ce7"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22essays%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "8aa1584f825ff8ea6fd791476c49cf00c179164ace8e9bbbc6fc6980240cf195"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22travel%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "2be1fde38cb0dca4387e95721ecf99f227a1ee20398158df8d69f89c766da70d"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22cooking%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "8e2052e746006f9eb0385bd1ac6061420c851953b0e484077efb728010b2dd48"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22nature%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "6d7251fa30051ecb90f18799045ff3ac518599fb48c7dbe887d4f0e3afb6710f"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22true+crime%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "40d3b4c18c588123aea5c66ae51e47318d5cc0b16465a9eefcda40af52651e4d"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22religion%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "202663a06b61822b4d568d0c5494f7216df38e391c7b01b9fbd025889bc3e133"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22health%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "bdce619f4d5bacd53b79493c0dafcb1ea835e5d4de798850062fdb72d63f8b2b"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22art%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "006cf6d25904c92467eb31af2ee9f61813064648d2390d93f868b89be8dbe168"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22music%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "88ea485a08abbad07be6dfca9871d3ae9b9e4bc607e7e8a99a8c2075a75f17ba"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22politics+and+government%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "5ad39e3547ff9dc1c3c3f1fc7a957679353c8966f26d56e99483a1fbfaeff86a"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22memoir%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "2281b5f3eca6982d583552f49149d5cca01ee43b12e14e833f56d58df47f4755"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22mythology%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "4a8e0fc8d12a7c5bcb9283d4e06c4e7ddf8f6176cf022d1a40d6447b8b537d88"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22fairy+tales%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "569f80fffac7313e8c335de827ff46dafbec5eeb39d8cfd6c5411893f3f60899"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22war%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "e49a7e6612c882ec9b594fd0ac098fc3b702e7c1fea483e116c8e4292fa6b313"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22family+life%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "d1cf575b410faffe82cf1551032099e1e3360087ebd6358e8b48f8c768423651"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22detective+and+mystery+stories%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "cb26bc3124176f875cf09d831ffa257d9233ac99053d065c80c3b8856935ce35"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=subject%3A%22love%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+        "sha256": "98ab07d17e69f93ae008f6380e92b2d0d9a33022f43379b7d019067b6f0b0d59"
+      }
+    ],
+    "addedWorkIds": [
+      "OL100672W",
+      "OL10263W",
+      "OL102749W",
+      "OL103123W",
+      "OL103372W",
+      "OL10432709W",
+      "OL10460640W",
+      "OL1052133W",
+      "OL1063267W",
+      "OL1063588W",
+      "OL1089297W",
+      "OL1095427W",
+      "OL1168007W",
+      "OL1168083W",
+      "OL119421W",
+      "OL1230613W",
+      "OL1268413W",
+      "OL134834W",
+      "OL138052W",
+      "OL13806374W",
+      "OL1455042W",
+      "OL14856842W",
+      "OL14908941W",
+      "OL14942956W",
+      "OL15110516W",
+      "OL151411W",
+      "OL151515W",
+      "OL15155002W",
+      "OL151632W",
+      "OL151798W",
+      "OL15270622W",
+      "OL15366912W",
+      "OL15401200W",
+      "OL15678068W",
+      "OL157040W",
+      "OL15719630W",
+      "OL15839737W",
+      "OL15914981W",
+      "OL15980243W",
+      "OL15987908W",
+      "OL15992072W",
+      "OL16085155W",
+      "OL16142094W",
+      "OL16151508W",
+      "OL16224122W",
+      "OL16239519W",
+      "OL16282945W",
+      "OL16332124W",
+      "OL16336633W",
+      "OL16361029W",
+      "OL16607146W",
+      "OL16664287W",
+      "OL166894W",
+      "OL166952W",
+      "OL1672346W",
+      "OL1673205W",
+      "OL16807730W",
+      "OL16819897W",
+      "OL16821606W",
+      "OL17054790W",
+      "OL17075811W",
+      "OL17076473W",
+      "OL17076678W",
+      "OL17078706W",
+      "OL17184556W",
+      "OL17203232W",
+      "OL17231441W",
+      "OL17319838W",
+      "OL17332479W",
+      "OL17352669W",
+      "OL17356252W",
+      "OL17356883W",
+      "OL17360811W",
+      "OL17370186W",
+      "OL17508740W",
+      "OL17603394W",
+      "OL17610986W",
+      "OL17641518W",
+      "OL17713267W",
+      "OL17714701W",
+      "OL17715454W",
+      "OL17732W",
+      "OL17793648W",
+      "OL17823218W",
+      "OL17824318W",
+      "OL17825802W",
+      "OL17837119W",
+      "OL17850410W",
+      "OL17860744W",
+      "OL17864836W",
+      "OL17891134W",
+      "OL17930368W",
+      "OL18016709W",
+      "OL18020194W",
+      "OL18108064W",
+      "OL18147687W",
+      "OL18147901W",
+      "OL1815443W",
+      "OL18203673W",
+      "OL1822313W",
+      "OL1833989W",
+      "OL18417W",
+      "OL1846076W",
+      "OL1865528W",
+      "OL1874705W",
+      "OL1874827W",
+      "OL18766691W",
+      "OL1878267W",
+      "OL18819818W",
+      "OL1892617W",
+      "OL1897582W",
+      "OL1898308W",
+      "OL1906484W",
+      "OL19096402W",
+      "OL1938178W",
+      "OL1966485W",
+      "OL1966488W",
+      "OL19680630W",
+      "OL1968364W",
+      "OL1968368W",
+      "OL19714233W",
+      "OL19722003W",
+      "OL19744000W",
+      "OL1974545W",
+      "OL1974548W",
+      "OL19747970W",
+      "OL19761410W",
+      "OL19791590W",
+      "OL1992198W",
+      "OL20033244W",
+      "OL2003465W",
+      "OL20068530W",
+      "OL20090688W",
+      "OL20097532W",
+      "OL20234863W",
+      "OL20354498W",
+      "OL20465177W",
+      "OL2056818W",
+      "OL20577143W",
+      "OL20600W",
+      "OL20646061W",
+      "OL20808172W",
+      "OL2096536W",
+      "OL20965973W",
+      "OL21084352W",
+      "OL21177W",
+      "OL21216897W",
+      "OL2163649W",
+      "OL21640039W",
+      "OL21775531W",
+      "OL22448002W",
+      "OL23166W",
+      "OL23204W",
+      "OL23481W",
+      "OL23535656W",
+      "OL2392324W",
+      "OL239940W",
+      "OL24034W",
+      "OL24156W",
+      "OL24178205W",
+      "OL24390422W",
+      "OL244537W",
+      "OL24542623W",
+      "OL24557376W",
+      "OL25291486W",
+      "OL25296570W",
+      "OL25312237W",
+      "OL25344431W",
+      "OL25436364W",
+      "OL25515697W",
+      "OL257746W",
+      "OL257943W",
+      "OL258902W",
+      "OL259010W",
+      "OL261159W",
+      "OL261202W",
+      "OL261794W",
+      "OL262421W",
+      "OL2625431W",
+      "OL262554W",
+      "OL2629977W",
+      "OL263273W",
+      "OL26345722W",
+      "OL26460746W",
+      "OL264729W",
+      "OL2647505W",
+      "OL26492W",
+      "OL266178W",
+      "OL267096W",
+      "OL267174W",
+      "OL267968W",
+      "OL268217W",
+      "OL2683364W",
+      "OL27203W",
+      "OL27245843W",
+      "OL27297240W",
+      "OL27310398W",
+      "OL273184W",
+      "OL273644W",
+      "OL274505W",
+      "OL27479W",
+      "OL27482W",
+      "OL27495W",
+      "OL27513W",
+      "OL27634W",
+      "OL276558W",
+      "OL27733867W",
+      "OL278022W",
+      "OL27818823W",
+      "OL278437W",
+      "OL2827199W",
+      "OL28353073W",
+      "OL28570037W",
+      "OL28952677W",
+      "OL2917168W",
+      "OL29226517W",
+      "OL29240850W",
+      "OL2960639W",
+      "OL2965102W",
+      "OL298031W",
+      "OL29983W",
+      "OL3126628W",
+      "OL3140822W",
+      "OL3151202W",
+      "OL32466W",
+      "OL3261155W",
+      "OL3296482W",
+      "OL3335245W",
+      "OL3348011W",
+      "OL3353439W",
+      "OL3510570W",
+      "OL3524935W",
+      "OL35623W",
+      "OL362427W",
+      "OL36287W",
+      "OL3636266W",
+      "OL38388117W",
+      "OL38663W",
+      "OL3946622W",
+      "OL40873W",
+      "OL4110479W",
+      "OL41495W",
+      "OL41892022W",
+      "OL42975424W",
+      "OL43024W",
+      "OL4321141W",
+      "OL43426400W",
+      "OL4461578W",
+      "OL45089W",
+      "OL455305W",
+      "OL455327W",
+      "OL45790W",
+      "OL45809W",
+      "OL45846W",
+      "OL45885W",
+      "OL462007W",
+      "OL46241W",
+      "OL46760W",
+      "OL468431W",
+      "OL471565W",
+      "OL471576W",
+      "OL471724W",
+      "OL47181W",
+      "OL471932W",
+      "OL476641W",
+      "OL483391W",
+      "OL492640W",
+      "OL492646W",
+      "OL492647W",
+      "OL492658W",
+      "OL49488W",
+      "OL498463W",
+      "OL498556W",
+      "OL503666W",
+      "OL50548W",
+      "OL50565W",
+      "OL50567W",
+      "OL509183W",
+      "OL5110680W",
+      "OL514629W",
+      "OL515051W",
+      "OL52267W",
+      "OL527464W",
+      "OL52987W",
+      "OL53908W",
+      "OL55649W",
+      "OL55806W",
+      "OL5682519W",
+      "OL5720023W",
+      "OL5727686W",
+      "OL5735175W",
+      "OL5735360W",
+      "OL5735363W",
+      "OL5749847W",
+      "OL5760013W",
+      "OL5781992W",
+      "OL5782000W",
+      "OL5801795W",
+      "OL5819895W",
+      "OL5819962W",
+      "OL58402W",
+      "OL5840870W",
+      "OL59133W",
+      "OL59800W",
+      "OL59863W",
+      "OL6027236W",
+      "OL61981W",
+      "OL61982W",
+      "OL627084W",
+      "OL628450W",
+      "OL629052W",
+      "OL64365W",
+      "OL6443533W",
+      "OL653987W",
+      "OL66059W",
+      "OL66513W",
+      "OL66554W",
+      "OL66562W",
+      "OL66946W",
+      "OL675783W",
+      "OL676009W",
+      "OL69612W",
+      "OL697880W",
+      "OL7095112W",
+      "OL70988W",
+      "OL71037W",
+      "OL71042W",
+      "OL71056W",
+      "OL716850W",
+      "OL731644W",
+      "OL74504W",
+      "OL76827W",
+      "OL76833W",
+      "OL76837W",
+      "OL77015W",
+      "OL77609W",
+      "OL77746W",
+      "OL796465W",
+      "OL80021W",
+      "OL8034119W",
+      "OL810991W",
+      "OL81591W",
+      "OL81601W",
+      "OL81610W",
+      "OL81613W",
+      "OL81626W",
+      "OL81627W",
+      "OL81629W",
+      "OL81631W",
+      "OL81632W",
+      "OL81633W",
+      "OL8165007W",
+      "OL8193416W",
+      "OL8193465W",
+      "OL82536W",
+      "OL82537W",
+      "OL82548W",
+      "OL82560W",
+      "OL82563W",
+      "OL82565W",
+      "OL82586W",
+      "OL82870W",
+      "OL8483260W",
+      "OL8571036W",
+      "OL85892W",
+      "OL86707W",
+      "OL8721462W",
+      "OL872932W",
+      "OL875437W",
+      "OL8756330W",
+      "OL891786W",
+      "OL892130W",
+      "OL893414W",
+      "OL9170454W",
+      "OL93082W",
+      "OL93227W",
+      "OL953162W",
+      "OL972930W",
+      "OL98130W",
+      "OL98459W",
+      "OL9897484W"
+    ]
+  },
+  "readerCounts": {
+    "queries": [
+      {
+        "url": "https://openlibrary.org/search.json?q=key%3A%28%22%2Fworks%2FOL100672W%22+OR+%22%2Fworks%2FOL102483W%22+OR+%22%2Fworks%2FOL10263W%22+OR+%22%2Fworks%2FOL102749W%22+OR+%22%2Fworks%2FOL103123W%22+OR+%22%2Fworks%2FOL103372W%22+OR+%22%2Fworks%2FOL1037811W%22+OR+%22%2Fworks%2FOL10432709W%22+OR+%22%2Fworks%2FOL10460640W%22+OR+%22%2Fworks%2FOL1052133W%22+OR+%22%2Fworks%2FOL1063267W%22+OR+%22%2Fworks%2FOL1063588W%22+OR+%22%2Fworks%2FOL1067314W%22+OR+%22%2Fworks%2FOL1073898W%22+OR+%22%2Fworks%2FOL1089297W%22+OR+%22%2Fworks%2FOL1095427W%22+OR+%22%2Fworks%2FOL11327982W%22+OR+%22%2Fworks%2FOL1168007W%22+OR+%22%2Fworks%2FOL1168083W%22+OR+%22%2Fworks%2FOL119421W%22+OR+%22%2Fworks%2FOL11999891W%22+OR+%22%2Fworks%2FOL1230601W%22+OR+%22%2Fworks%2FOL1230613W%22+OR+%22%2Fworks%2FOL1230690W%22+OR+%22%2Fworks%2FOL1268413W%22+OR+%22%2Fworks%2FOL1317211W%22+OR+%22%2Fworks%2FOL134834W%22+OR+%22%2Fworks%2FOL138052W%22+OR+%22%2Fworks%2FOL13806374W%22+OR+%22%2Fworks%2FOL1455042W%22+OR+%22%2Fworks%2FOL14856842W%22+OR+%22%2Fworks%2FOL14908941W%22+OR+%22%2Fworks%2FOL14942956W%22+OR+%22%2Fworks%2FOL14958204W%22+OR+%22%2Fworks%2FOL15094430W%22+OR+%22%2Fworks%2FOL15110516W%22+OR+%22%2Fworks%2FOL151411W%22+OR+%22%2Fworks%2FOL151515W%22+OR+%22%2Fworks%2FOL15155002W%22+OR+%22%2Fworks%2FOL151632W%22%29&limit=40&fields=key%2Creadinglog_count",
+        "sha256": "9fa5592de13231f9dcd863be5ba5877366aa60b15fc5bc88fda940ffb3ddc04a"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=key%3A%28%22%2Fworks%2FOL151798W%22+OR+%22%2Fworks%2FOL15187506W%22+OR+%22%2Fworks%2FOL15211798W%22+OR+%22%2Fworks%2FOL15270622W%22+OR+%22%2Fworks%2FOL1527356W%22+OR+%22%2Fworks%2FOL15358691W%22+OR+%22%2Fworks%2FOL15366912W%22+OR+%22%2Fworks%2FOL15400582W%22+OR+%22%2Fworks%2FOL15401200W%22+OR+%22%2Fworks%2FOL15556315W%22+OR+%22%2Fworks%2FOL15678068W%22+OR+%22%2Fworks%2FOL15683431W%22+OR+%22%2Fworks%2FOL157040W%22+OR+%22%2Fworks%2FOL15719630W%22+OR+%22%2Fworks%2FOL158041W%22+OR+%22%2Fworks%2FOL15839737W%22+OR+%22%2Fworks%2FOL15914981W%22+OR+%22%2Fworks%2FOL15980243W%22+OR+%22%2Fworks%2FOL15987908W%22+OR+%22%2Fworks%2FOL15992072W%22+OR+%22%2Fworks%2FOL16014245W%22+OR+%22%2Fworks%2FOL16031718W%22+OR+%22%2Fworks%2FOL16085155W%22+OR+%22%2Fworks%2FOL16142094W%22+OR+%22%2Fworks%2FOL16151508W%22+OR+%22%2Fworks%2FOL16224122W%22+OR+%22%2Fworks%2FOL16239519W%22+OR+%22%2Fworks%2FOL16239762W%22+OR+%22%2Fworks%2FOL16282945W%22+OR+%22%2Fworks%2FOL16314245W%22+OR+%22%2Fworks%2FOL16332124W%22+OR+%22%2Fworks%2FOL16336633W%22+OR+%22%2Fworks%2FOL16361029W%22+OR+%22%2Fworks%2FOL16444438W%22+OR+%22%2Fworks%2FOL16509148W%22+OR+%22%2Fworks%2FOL16607146W%22+OR+%22%2Fworks%2FOL16664287W%22+OR+%22%2Fworks%2FOL166894W%22+OR+%22%2Fworks%2FOL166952W%22+OR+%22%2Fworks%2FOL1672346W%22%29&limit=40&fields=key%2Creadinglog_count",
+        "sha256": "a6309a87343aac7e027c06722c13f661ba1971842dd5a99efefe13a62535ad01"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=key%3A%28%22%2Fworks%2FOL1673205W%22+OR+%22%2Fworks%2FOL16806877W%22+OR+%22%2Fworks%2FOL16807730W%22+OR+%22%2Fworks%2FOL16819897W%22+OR+%22%2Fworks%2FOL16820059W%22+OR+%22%2Fworks%2FOL16821606W%22+OR+%22%2Fworks%2FOL17054790W%22+OR+%22%2Fworks%2FOL17075811W%22+OR+%22%2Fworks%2FOL17076473W%22+OR+%22%2Fworks%2FOL17076678W%22+OR+%22%2Fworks%2FOL17078706W%22+OR+%22%2Fworks%2FOL17184556W%22+OR+%22%2Fworks%2FOL17203232W%22+OR+%22%2Fworks%2FOL17231441W%22+OR+%22%2Fworks%2FOL17319838W%22+OR+%22%2Fworks%2FOL17332479W%22+OR+%22%2Fworks%2FOL17352669W%22+OR+%22%2Fworks%2FOL17356252W%22+OR+%22%2Fworks%2FOL17356883W%22+OR+%22%2Fworks%2FOL17360811W%22+OR+%22%2Fworks%2FOL17370186W%22+OR+%22%2Fworks%2FOL17508740W%22+OR+%22%2Fworks%2FOL17546674W%22+OR+%22%2Fworks%2FOL17603394W%22+OR+%22%2Fworks%2FOL17606111W%22+OR+%22%2Fworks%2FOL17610507W%22+OR+%22%2Fworks%2FOL17610986W%22+OR+%22%2Fworks%2FOL17619932W%22+OR+%22%2Fworks%2FOL17641518W%22+OR+%22%2Fworks%2FOL17713267W%22+OR+%22%2Fworks%2FOL17714701W%22+OR+%22%2Fworks%2FOL17715454W%22+OR+%22%2Fworks%2FOL17715915W%22+OR+%22%2Fworks%2FOL17716925W%22+OR+%22%2Fworks%2FOL17732W%22+OR+%22%2Fworks%2FOL17762235W%22+OR+%22%2Fworks%2FOL17778665W%22+OR+%22%2Fworks%2FOL17793648W%22+OR+%22%2Fworks%2FOL17795349W%22+OR+%22%2Fworks%2FOL17797130W%22%29&limit=40&fields=key%2Creadinglog_count",
+        "sha256": "59a4264315a47796f5098f7db457def48252cf9bc55807b4e71af3c5515df43d"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=key%3A%28%22%2Fworks%2FOL17797857W%22+OR+%22%2Fworks%2FOL17800180W%22+OR+%22%2Fworks%2FOL17800586W%22+OR+%22%2Fworks%2FOL17807435W%22+OR+%22%2Fworks%2FOL17823218W%22+OR+%22%2Fworks%2FOL17824318W%22+OR+%22%2Fworks%2FOL17825802W%22+OR+%22%2Fworks%2FOL17837119W%22+OR+%22%2Fworks%2FOL17837968W%22+OR+%22%2Fworks%2FOL17850410W%22+OR+%22%2Fworks%2FOL17860744W%22+OR+%22%2Fworks%2FOL17864836W%22+OR+%22%2Fworks%2FOL17891134W%22+OR+%22%2Fworks%2FOL17930368W%22+OR+%22%2Fworks%2FOL18012166W%22+OR+%22%2Fworks%2FOL18016709W%22+OR+%22%2Fworks%2FOL18020194W%22+OR+%22%2Fworks%2FOL18108064W%22+OR+%22%2Fworks%2FOL1810842W%22+OR+%22%2Fworks%2FOL1812933W%22+OR+%22%2Fworks%2FOL18139176W%22+OR+%22%2Fworks%2FOL18147687W%22+OR+%22%2Fworks%2FOL18147901W%22+OR+%22%2Fworks%2FOL1815443W%22+OR+%22%2Fworks%2FOL18203673W%22+OR+%22%2Fworks%2FOL1822313W%22+OR+%22%2Fworks%2FOL1833989W%22+OR+%22%2Fworks%2FOL18417W%22+OR+%22%2Fworks%2FOL1846076W%22+OR+%22%2Fworks%2FOL1847023W%22+OR+%22%2Fworks%2FOL1865528W%22+OR+%22%2Fworks%2FOL1874705W%22+OR+%22%2Fworks%2FOL1874827W%22+OR+%22%2Fworks%2FOL18766691W%22+OR+%22%2Fworks%2FOL1878267W%22+OR+%22%2Fworks%2FOL18819818W%22+OR+%22%2Fworks%2FOL1892617W%22+OR+%22%2Fworks%2FOL1897582W%22+OR+%22%2Fworks%2FOL1898308W%22+OR+%22%2Fworks%2FOL1898309W%22%29&limit=40&fields=key%2Creadinglog_count",
+        "sha256": "10556b032536c57429f2b4b113ce102ad068d8e5c65000f581d1f5bd9e1dc7cb"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=key%3A%28%22%2Fworks%2FOL1906484W%22+OR+%22%2Fworks%2FOL19096402W%22+OR+%22%2Fworks%2FOL19351054W%22+OR+%22%2Fworks%2FOL1938178W%22+OR+%22%2Fworks%2FOL19552275W%22+OR+%22%2Fworks%2FOL1963251W%22+OR+%22%2Fworks%2FOL1966485W%22+OR+%22%2Fworks%2FOL1966488W%22+OR+%22%2Fworks%2FOL1966501W%22+OR+%22%2Fworks%2FOL19667762W%22+OR+%22%2Fworks%2FOL19680630W%22+OR+%22%2Fworks%2FOL1968364W%22+OR+%22%2Fworks%2FOL1968368W%22+OR+%22%2Fworks%2FOL19714233W%22+OR+%22%2Fworks%2FOL19722003W%22+OR+%22%2Fworks%2FOL19744000W%22+OR+%22%2Fworks%2FOL1974545W%22+OR+%22%2Fworks%2FOL1974548W%22+OR+%22%2Fworks%2FOL19747970W%22+OR+%22%2Fworks%2FOL19761410W%22+OR+%22%2Fworks%2FOL19791590W%22+OR+%22%2Fworks%2FOL1983087W%22+OR+%22%2Fworks%2FOL1992198W%22+OR+%22%2Fworks%2FOL19963111W%22+OR+%22%2Fworks%2FOL20019347W%22+OR+%22%2Fworks%2FOL20029303W%22+OR+%22%2Fworks%2FOL20033244W%22+OR+%22%2Fworks%2FOL2003465W%22+OR+%22%2Fworks%2FOL20068530W%22+OR+%22%2Fworks%2FOL20090688W%22+OR+%22%2Fworks%2FOL20097532W%22+OR+%22%2Fworks%2FOL2010436W%22+OR+%22%2Fworks%2FOL20150260W%22+OR+%22%2Fworks%2FOL20153382W%22+OR+%22%2Fworks%2FOL20234863W%22+OR+%22%2Fworks%2FOL20354498W%22+OR+%22%2Fworks%2FOL20465177W%22+OR+%22%2Fworks%2FOL2056818W%22+OR+%22%2Fworks%2FOL20577143W%22+OR+%22%2Fworks%2FOL20600W%22%29&limit=40&fields=key%2Creadinglog_count",
+        "sha256": "be2274bd054ae9f9a35f9c185aa5b9a084bbdb47a180f9a5d5559b70b0394279"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=key%3A%28%22%2Fworks%2FOL20646061W%22+OR+%22%2Fworks%2FOL20715162W%22+OR+%22%2Fworks%2FOL20760650W%22+OR+%22%2Fworks%2FOL20768475W%22+OR+%22%2Fworks%2FOL20796936W%22+OR+%22%2Fworks%2FOL20808172W%22+OR+%22%2Fworks%2FOL2096536W%22+OR+%22%2Fworks%2FOL20965973W%22+OR+%22%2Fworks%2FOL2099016W%22+OR+%22%2Fworks%2FOL21084352W%22+OR+%22%2Fworks%2FOL21177W%22+OR+%22%2Fworks%2FOL21181790W%22+OR+%22%2Fworks%2FOL21216897W%22+OR+%22%2Fworks%2FOL21435W%22+OR+%22%2Fworks%2FOL2163649W%22+OR+%22%2Fworks%2FOL21640039W%22+OR+%22%2Fworks%2FOL21745884W%22+OR+%22%2Fworks%2FOL21775531W%22+OR+%22%2Fworks%2FOL22448002W%22+OR+%22%2Fworks%2FOL23166W%22+OR+%22%2Fworks%2FOL23204W%22+OR+%22%2Fworks%2FOL2347897W%22+OR+%22%2Fworks%2FOL23481W%22+OR+%22%2Fworks%2FOL23535656W%22+OR+%22%2Fworks%2FOL23746568W%22+OR+%22%2Fworks%2FOL2392324W%22+OR+%22%2Fworks%2FOL239940W%22+OR+%22%2Fworks%2FOL24034W%22+OR+%22%2Fworks%2FOL24156W%22+OR+%22%2Fworks%2FOL24178205W%22+OR+%22%2Fworks%2FOL24218388W%22+OR+%22%2Fworks%2FOL24390422W%22+OR+%22%2Fworks%2FOL244537W%22+OR+%22%2Fworks%2FOL24542623W%22+OR+%22%2Fworks%2FOL24557376W%22+OR+%22%2Fworks%2FOL25291486W%22+OR+%22%2Fworks%2FOL25296570W%22+OR+%22%2Fworks%2FOL25312237W%22+OR+%22%2Fworks%2FOL25344431W%22+OR+%22%2Fworks%2FOL25436364W%22%29&limit=40&fields=key%2Creadinglog_count",
+        "sha256": "2d6c07a19c73c0a43b8638205e1d7c5d13f9543cd9b8aac2e96158804af938d1"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=key%3A%28%22%2Fworks%2FOL25515697W%22+OR+%22%2Fworks%2FOL257746W%22+OR+%22%2Fworks%2FOL2577486W%22+OR+%22%2Fworks%2FOL257788W%22+OR+%22%2Fworks%2FOL257943W%22+OR+%22%2Fworks%2FOL258902W%22+OR+%22%2Fworks%2FOL259010W%22+OR+%22%2Fworks%2FOL261159W%22+OR+%22%2Fworks%2FOL261202W%22+OR+%22%2Fworks%2FOL261794W%22+OR+%22%2Fworks%2FOL262421W%22+OR+%22%2Fworks%2FOL262463W%22+OR+%22%2Fworks%2FOL262496W%22+OR+%22%2Fworks%2FOL2625422W%22+OR+%22%2Fworks%2FOL2625431W%22+OR+%22%2Fworks%2FOL262554W%22+OR+%22%2Fworks%2FOL2629977W%22+OR+%22%2Fworks%2FOL263273W%22+OR+%22%2Fworks%2FOL26345722W%22+OR+%22%2Fworks%2FOL26446888W%22+OR+%22%2Fworks%2FOL26460746W%22+OR+%22%2Fworks%2FOL264729W%22+OR+%22%2Fworks%2FOL2647505W%22+OR+%22%2Fworks%2FOL26492W%22+OR+%22%2Fworks%2FOL266158W%22+OR+%22%2Fworks%2FOL266178W%22+OR+%22%2Fworks%2FOL26663382W%22+OR+%22%2Fworks%2FOL267096W%22+OR+%22%2Fworks%2FOL267174W%22+OR+%22%2Fworks%2FOL267968W%22+OR+%22%2Fworks%2FOL268217W%22+OR+%22%2Fworks%2FOL2683364W%22+OR+%22%2Fworks%2FOL2693077W%22+OR+%22%2Fworks%2FOL2718328W%22+OR+%22%2Fworks%2FOL27203W%22+OR+%22%2Fworks%2FOL27245843W%22+OR+%22%2Fworks%2FOL27294413W%22+OR+%22%2Fworks%2FOL27297240W%22+OR+%22%2Fworks%2FOL27310398W%22+OR+%22%2Fworks%2FOL273184W%22%29&limit=40&fields=key%2Creadinglog_count",
+        "sha256": "d2e51b49a28ce317e6cc447445a647fb95bf94b430257562382a747c1e0cdbfc"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=key%3A%28%22%2Fworks%2FOL273644W%22+OR+%22%2Fworks%2FOL27420W%22+OR+%22%2Fworks%2FOL274505W%22+OR+%22%2Fworks%2FOL2746369W%22+OR+%22%2Fworks%2FOL27479W%22+OR+%22%2Fworks%2FOL27482W%22+OR+%22%2Fworks%2FOL27495W%22+OR+%22%2Fworks%2FOL27513W%22+OR+%22%2Fworks%2FOL27634W%22+OR+%22%2Fworks%2FOL276558W%22+OR+%22%2Fworks%2FOL27729743W%22+OR+%22%2Fworks%2FOL27733867W%22+OR+%22%2Fworks%2FOL278022W%22+OR+%22%2Fworks%2FOL27818823W%22+OR+%22%2Fworks%2FOL278437W%22+OR+%22%2Fworks%2FOL2827199W%22+OR+%22%2Fworks%2FOL28353073W%22+OR+%22%2Fworks%2FOL28521353W%22+OR+%22%2Fworks%2FOL28570037W%22+OR+%22%2Fworks%2FOL28952677W%22+OR+%22%2Fworks%2FOL28953746W%22+OR+%22%2Fworks%2FOL28954802W%22+OR+%22%2Fworks%2FOL2897798W%22+OR+%22%2Fworks%2FOL2917168W%22+OR+%22%2Fworks%2FOL29226517W%22+OR+%22%2Fworks%2FOL29240850W%22+OR+%22%2Fworks%2FOL2943594W%22+OR+%22%2Fworks%2FOL2960639W%22+OR+%22%2Fworks%2FOL2965102W%22+OR+%22%2Fworks%2FOL298031W%22+OR+%22%2Fworks%2FOL29914687W%22+OR+%22%2Fworks%2FOL29983W%22+OR+%22%2Fworks%2FOL31191485W%22+OR+%22%2Fworks%2FOL3126628W%22+OR+%22%2Fworks%2FOL3140822W%22+OR+%22%2Fworks%2FOL3151202W%22+OR+%22%2Fworks%2FOL318900W%22+OR+%22%2Fworks%2FOL32195W%22+OR+%22%2Fworks%2FOL32466W%22+OR+%22%2Fworks%2FOL3261155W%22%29&limit=40&fields=key%2Creadinglog_count",
+        "sha256": "a2fe4dea600045f5fe9c977d8e6c3945d8ba109be87dfad81598dab7c7286a82"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=key%3A%28%22%2Fworks%2FOL3296482W%22+OR+%22%2Fworks%2FOL3296483W%22+OR+%22%2Fworks%2FOL3335245W%22+OR+%22%2Fworks%2FOL3348011W%22+OR+%22%2Fworks%2FOL3353439W%22+OR+%22%2Fworks%2FOL3368231W%22+OR+%22%2Fworks%2FOL3388961W%22+OR+%22%2Fworks%2FOL34224558W%22+OR+%22%2Fworks%2FOL3457792W%22+OR+%22%2Fworks%2FOL3510570W%22+OR+%22%2Fworks%2FOL3518640W%22+OR+%22%2Fworks%2FOL3524935W%22+OR+%22%2Fworks%2FOL35623W%22+OR+%22%2Fworks%2FOL362427W%22+OR+%22%2Fworks%2FOL36287W%22+OR+%22%2Fworks%2FOL3636266W%22+OR+%22%2Fworks%2FOL3792044W%22+OR+%22%2Fworks%2FOL37949460W%22+OR+%22%2Fworks%2FOL38382569W%22+OR+%22%2Fworks%2FOL38388117W%22+OR+%22%2Fworks%2FOL38495W%22+OR+%22%2Fworks%2FOL38663W%22+OR+%22%2Fworks%2FOL38847W%22+OR+%22%2Fworks%2FOL39160W%22+OR+%22%2Fworks%2FOL39275W%22+OR+%22%2Fworks%2FOL3946622W%22+OR+%22%2Fworks%2FOL407498W%22+OR+%22%2Fworks%2FOL40873W%22+OR+%22%2Fworks%2FOL40879W%22+OR+%22%2Fworks%2FOL41078W%22+OR+%22%2Fworks%2FOL41081W%22+OR+%22%2Fworks%2FOL4110479W%22+OR+%22%2Fworks%2FOL41495W%22+OR+%22%2Fworks%2FOL41892022W%22+OR+%22%2Fworks%2FOL4233169W%22+OR+%22%2Fworks%2FOL42407991W%22+OR+%22%2Fworks%2FOL42577236W%22+OR+%22%2Fworks%2FOL42975424W%22+OR+%22%2Fworks%2FOL43024W%22+OR+%22%2Fworks%2FOL43113687W%22%29&limit=40&fields=key%2Creadinglog_count",
+        "sha256": "83d7bb453f2fc153d23f4b1c524ad59ffa201ca025cf3751267edefc2a51d75d"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=key%3A%28%22%2Fworks%2FOL4321141W%22+OR+%22%2Fworks%2FOL4325274W%22+OR+%22%2Fworks%2FOL43426400W%22+OR+%22%2Fworks%2FOL4461578W%22+OR+%22%2Fworks%2FOL450063W%22+OR+%22%2Fworks%2FOL45089W%22+OR+%22%2Fworks%2FOL45499W%22+OR+%22%2Fworks%2FOL455305W%22+OR+%22%2Fworks%2FOL455327W%22+OR+%22%2Fworks%2FOL457175W%22+OR+%22%2Fworks%2FOL45790W%22+OR+%22%2Fworks%2FOL45809W%22+OR+%22%2Fworks%2FOL45846W%22+OR+%22%2Fworks%2FOL45885W%22+OR+%22%2Fworks%2FOL462007W%22+OR+%22%2Fworks%2FOL46241W%22+OR+%22%2Fworks%2FOL46374W%22+OR+%22%2Fworks%2FOL46390W%22+OR+%22%2Fworks%2FOL46398W%22+OR+%22%2Fworks%2FOL46401W%22+OR+%22%2Fworks%2FOL46760W%22+OR+%22%2Fworks%2FOL468431W%22+OR+%22%2Fworks%2FOL471565W%22+OR+%22%2Fworks%2FOL471576W%22+OR+%22%2Fworks%2FOL471724W%22+OR+%22%2Fworks%2FOL47181W%22+OR+%22%2Fworks%2FOL471932W%22+OR+%22%2Fworks%2FOL471940W%22+OR+%22%2Fworks%2FOL472250W%22+OR+%22%2Fworks%2FOL472542W%22+OR+%22%2Fworks%2FOL472549W%22+OR+%22%2Fworks%2FOL476641W%22+OR+%22%2Fworks%2FOL476846W%22+OR+%22%2Fworks%2FOL483391W%22+OR+%22%2Fworks%2FOL486967W%22+OR+%22%2Fworks%2FOL492640W%22+OR+%22%2Fworks%2FOL492646W%22+OR+%22%2Fworks%2FOL492647W%22+OR+%22%2Fworks%2FOL492658W%22+OR+%22%2Fworks%2FOL49488W%22%29&limit=40&fields=key%2Creadinglog_count",
+        "sha256": "588d570f04fa626b71c6046bddd4abb3c6cfbb511e9e3f950023c63e83633f5b"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=key%3A%28%22%2Fworks%2FOL498463W%22+OR+%22%2Fworks%2FOL498556W%22+OR+%22%2Fworks%2FOL503666W%22+OR+%22%2Fworks%2FOL50548W%22+OR+%22%2Fworks%2FOL50565W%22+OR+%22%2Fworks%2FOL50567W%22+OR+%22%2Fworks%2FOL509183W%22+OR+%22%2Fworks%2FOL5110680W%22+OR+%22%2Fworks%2FOL514629W%22+OR+%22%2Fworks%2FOL515051W%22+OR+%22%2Fworks%2FOL51948W%22+OR+%22%2Fworks%2FOL52266W%22+OR+%22%2Fworks%2FOL52267W%22+OR+%22%2Fworks%2FOL527464W%22+OR+%22%2Fworks%2FOL528094W%22+OR+%22%2Fworks%2FOL52987W%22+OR+%22%2Fworks%2FOL53908W%22+OR+%22%2Fworks%2FOL55649W%22+OR+%22%2Fworks%2FOL55806W%22+OR+%22%2Fworks%2FOL5682519W%22+OR+%22%2Fworks%2FOL5720023W%22+OR+%22%2Fworks%2FOL5727686W%22+OR+%22%2Fworks%2FOL5731542W%22+OR+%22%2Fworks%2FOL5735175W%22+OR+%22%2Fworks%2FOL5735360W%22+OR+%22%2Fworks%2FOL5735363W%22+OR+%22%2Fworks%2FOL5738154W%22+OR+%22%2Fworks%2FOL5749847W%22+OR+%22%2Fworks%2FOL5760013W%22+OR+%22%2Fworks%2FOL5781992W%22+OR+%22%2Fworks%2FOL5782000W%22+OR+%22%2Fworks%2FOL5801795W%22+OR+%22%2Fworks%2FOL5819456W%22+OR+%22%2Fworks%2FOL5819895W%22+OR+%22%2Fworks%2FOL5819962W%22+OR+%22%2Fworks%2FOL58402W%22+OR+%22%2Fworks%2FOL5840870W%22+OR+%22%2Fworks%2FOL59133W%22+OR+%22%2Fworks%2FOL59800W%22+OR+%22%2Fworks%2FOL59863W%22%29&limit=40&fields=key%2Creadinglog_count",
+        "sha256": "be2fcf4b2310a0f100671210448d5ff91f944ace5dfbdb359e9269a43c7717c4"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=key%3A%28%22%2Fworks%2FOL6027236W%22+OR+%22%2Fworks%2FOL61981W%22+OR+%22%2Fworks%2FOL61982W%22+OR+%22%2Fworks%2FOL627084W%22+OR+%22%2Fworks%2FOL628450W%22+OR+%22%2Fworks%2FOL629052W%22+OR+%22%2Fworks%2FOL64365W%22+OR+%22%2Fworks%2FOL6443533W%22+OR+%22%2Fworks%2FOL653987W%22+OR+%22%2Fworks%2FOL66059W%22+OR+%22%2Fworks%2FOL66513W%22+OR+%22%2Fworks%2FOL66554W%22+OR+%22%2Fworks%2FOL66562W%22+OR+%22%2Fworks%2FOL66946W%22+OR+%22%2Fworks%2FOL675783W%22+OR+%22%2Fworks%2FOL676009W%22+OR+%22%2Fworks%2FOL679358W%22+OR+%22%2Fworks%2FOL69178W%22+OR+%22%2Fworks%2FOL695408W%22+OR+%22%2Fworks%2FOL69612W%22+OR+%22%2Fworks%2FOL697880W%22+OR+%22%2Fworks%2FOL7095112W%22+OR+%22%2Fworks%2FOL70988W%22+OR+%22%2Fworks%2FOL71037W%22+OR+%22%2Fworks%2FOL71042W%22+OR+%22%2Fworks%2FOL71056W%22+OR+%22%2Fworks%2FOL716850W%22+OR+%22%2Fworks%2FOL72282W%22+OR+%22%2Fworks%2FOL72313W%22+OR+%22%2Fworks%2FOL731644W%22+OR+%22%2Fworks%2FOL74128W%22+OR+%22%2Fworks%2FOL74504W%22+OR+%22%2Fworks%2FOL76827W%22+OR+%22%2Fworks%2FOL76833W%22+OR+%22%2Fworks%2FOL76837W%22+OR+%22%2Fworks%2FOL77015W%22+OR+%22%2Fworks%2FOL77609W%22+OR+%22%2Fworks%2FOL77746W%22+OR+%22%2Fworks%2FOL7924103W%22+OR+%22%2Fworks%2FOL7924208W%22%29&limit=40&fields=key%2Creadinglog_count",
+        "sha256": "f7fcedfbb1d8893c8f7946aa6865f8a37155c89a764b166b0417d39a46d53900"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=key%3A%28%22%2Fworks%2FOL796465W%22+OR+%22%2Fworks%2FOL796601W%22+OR+%22%2Fworks%2FOL7967812W%22+OR+%22%2Fworks%2FOL80021W%22+OR+%22%2Fworks%2FOL8034119W%22+OR+%22%2Fworks%2FOL810991W%22+OR+%22%2Fworks%2FOL81586W%22+OR+%22%2Fworks%2FOL81591W%22+OR+%22%2Fworks%2FOL81597W%22+OR+%22%2Fworks%2FOL81601W%22+OR+%22%2Fworks%2FOL81606W%22+OR+%22%2Fworks%2FOL81610W%22+OR+%22%2Fworks%2FOL81613W%22+OR+%22%2Fworks%2FOL81626W%22+OR+%22%2Fworks%2FOL81627W%22+OR+%22%2Fworks%2FOL81629W%22+OR+%22%2Fworks%2FOL81631W%22+OR+%22%2Fworks%2FOL81632W%22+OR+%22%2Fworks%2FOL81633W%22+OR+%22%2Fworks%2FOL81634W%22+OR+%22%2Fworks%2FOL8165007W%22+OR+%22%2Fworks%2FOL8193416W%22+OR+%22%2Fworks%2FOL8193465W%22+OR+%22%2Fworks%2FOL82536W%22+OR+%22%2Fworks%2FOL82537W%22+OR+%22%2Fworks%2FOL82548W%22+OR+%22%2Fworks%2FOL82560W%22+OR+%22%2Fworks%2FOL82563W%22+OR+%22%2Fworks%2FOL82565W%22+OR+%22%2Fworks%2FOL82586W%22+OR+%22%2Fworks%2FOL82870W%22+OR+%22%2Fworks%2FOL8369445W%22+OR+%22%2Fworks%2FOL8400950W%22+OR+%22%2Fworks%2FOL8479867W%22+OR+%22%2Fworks%2FOL8483260W%22+OR+%22%2Fworks%2FOL8571036W%22+OR+%22%2Fworks%2FOL85892W%22+OR+%22%2Fworks%2FOL86707W%22+OR+%22%2Fworks%2FOL8721462W%22+OR+%22%2Fworks%2FOL872932W%22%29&limit=40&fields=key%2Creadinglog_count",
+        "sha256": "e2148721975e49e646e9e1aeac81d8abf72a449144de13d6d92ff80847213644"
+      },
+      {
+        "url": "https://openlibrary.org/search.json?q=key%3A%28%22%2Fworks%2FOL875437W%22+OR+%22%2Fworks%2FOL8756330W%22+OR+%22%2Fworks%2FOL891786W%22+OR+%22%2Fworks%2FOL892130W%22+OR+%22%2Fworks%2FOL893414W%22+OR+%22%2Fworks%2FOL9170454W%22+OR+%22%2Fworks%2FOL93082W%22+OR+%22%2Fworks%2FOL93227W%22+OR+%22%2Fworks%2FOL94858W%22+OR+%22%2Fworks%2FOL953162W%22+OR+%22%2Fworks%2FOL972930W%22+OR+%22%2Fworks%2FOL979517W%22+OR+%22%2Fworks%2FOL98130W%22+OR+%22%2Fworks%2FOL98174W%22+OR+%22%2Fworks%2FOL98459W%22+OR+%22%2Fworks%2FOL9897484W%22+OR+%22%2Fworks%2FOL9973101W%22%29&limit=17&fields=key%2Creadinglog_count",
+        "sha256": "3d87481d7c0147b5bf5790eba3d8a32410f6a25a79f79c693bfd8d56871e97b1"
+      }
+    ],
+    "withReaders": 501
   }
 }

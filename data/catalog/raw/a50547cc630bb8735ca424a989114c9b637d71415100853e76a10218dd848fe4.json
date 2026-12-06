@@ -1,0 +1,56 @@
+{
+  "url": "https://openlibrary.org/works/OL25436364W.json",
+  "retrievedAt": "2026-12-06T00:13:35.400628+00:00",
+  "sha256": "769937bc0d87b9d044e1ca1e6252384f333e808bf8389140a502aaa7279d4349",
+  "data": {
+    "type": {
+      "key": "/type/work"
+    },
+    "title": "The Mountain Is You",
+    "subjects": [
+      "Self-help techniques",
+      "Mind and body",
+      "Self-defeating behavior",
+      "Self-actualization (Psychology)",
+      "Self-realization",
+      "Self-esteem",
+      "Self Concept",
+      "Défaitisme",
+      "Réalisation de soi",
+      "Estime de soi"
+    ],
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL8946931A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "key": "/works/OL25436364W",
+    "covers": [
+      13838236
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "This book is about self sabotage. Why we do it, when we do it, and how to stop doing it-for good. Coexisting but conflicting needs create self-sabotaging behaviors. This is why we resist efforts to change, often until they feel completely futile. But by extracting crucial insight from our most damaging habits, building emotional intelligence by better understanding our brains and bodies, releasing past experiences at a cellular level, and learning to act as our highest potential future selves, we can step out of our own way and into our potential. For centuries, the mountain has been used as a metaphor for the big challenges we face, especially ones that seem impossible to overcome. To scale our mountains, we actually have to do the deep internal work of excavating trauma, building resilience, and adjusting how we show up for the climb. In the end, it is not the mountain we master, but ourselves."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 10,
+    "revision": 10,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2021-09-30T08:01:29.772582"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:18.012570"
+    }
+  }
+}

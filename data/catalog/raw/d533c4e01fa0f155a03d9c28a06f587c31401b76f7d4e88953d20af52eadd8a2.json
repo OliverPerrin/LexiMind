@@ -1,0 +1,174 @@
+{
+  "url": "https://openlibrary.org/works/OL8483260W.json",
+  "retrievedAt": "2026-12-06T00:11:25.768966+00:00",
+  "sha256": "4d983e30e876b819d7199ebe0b7432289f2d99413515239a5e1ba265c593e761",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Greg Heffley finds thrust into middle school, where undersized weaklings like him share the hallways with much bigger kids who are already shaving. But nothing scares Greg more than the moldy piece of cheese on the blacktop. Can he and his best friend, Rowley Jefferson, make it through the year without getting the Cheese Touch?"
+    },
+    "title": "Diary of a Wimpy Kid",
+    "covers": [
+      14376136,
+      6297693,
+      6487820,
+      597805,
+      2646387,
+      6297763,
+      8598370,
+      8637917,
+      8358629,
+      8475721,
+      8433349,
+      8256594,
+      8256593,
+      7268970,
+      9407045,
+      8138158,
+      8904218,
+      10843580,
+      11064845,
+      12880229,
+      8415099,
+      13286476,
+      10485110,
+      10525243,
+      11050428,
+      13904044,
+      12292637,
+      12334989,
+      12390997,
+      12445911,
+      13875021,
+      13941133,
+      13978357,
+      13978371,
+      14057989,
+      14057988,
+      14130857,
+      14130858,
+      8570154,
+      8952870,
+      9325874
+    ],
+    "subject_places": [
+      "School",
+      "Home",
+      "Plainview",
+      "12 Surrey Street"
+    ],
+    "subjects": [
+      "School stories",
+      "Families",
+      "Diaries",
+      "Middle schools",
+      "Family life",
+      "Fiction",
+      "Children's stories",
+      "Schools",
+      "Friendship",
+      "Juvenile fiction",
+      "Comics & Graphic Novels",
+      "Socialization",
+      "Interpersonal Relations",
+      "Child",
+      "Humorous fiction",
+      "Friends",
+      "Family",
+      "Children's fiction",
+      "Schools, fiction",
+      "Friendship, fiction",
+      "Diaries, fiction",
+      "Polish language materials",
+      "Materiał w Języku Polskim",
+      "Polish language",
+      "Middle schools -- Fiction",
+      "Friendship -- Fiction",
+      "Schools -- Fiction",
+      "Diaries -- Fiction",
+      "Large type books",
+      "JUVENILE FICTION -- Social Issues -- Friendship",
+      "JUVENILE FICTION -- Humorous Stories",
+      "Wimpy kid",
+      "official",
+      "jeff kinney",
+      "Humorous stories",
+      "Translations into Chinese",
+      "Children's stories, American"
+    ],
+    "subject_people": [
+      "Greg Heffley",
+      "Rodrick Heffley",
+      "Manny Heffley",
+      "Susan Heffley",
+      "Frank Heffley",
+      "Rowley Jefferson",
+      "Mr. Jefferson",
+      "Mrs. Jefferson",
+      "Jeff Kinney"
+    ],
+    "key": "/works/OL8483260W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2832500A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "September - June [UNKNOWN YEAR]",
+      "2014",
+      "early 2000s"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "Youtube Review",
+        "url": "https://https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327630L"
+        },
+        "position": "1"
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL165T"
+      },
+      {
+        "key": "/tags/OL172T"
+      },
+      {
+        "key": "/tags/OL178T"
+      },
+      "/tags/OL172T"
+    ],
+    "latest_revision": 110,
+    "revision": 110,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T22:51:03.609155"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-28T23:17:09.923616"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "url": "https://openlibrary.org/works/OL3261155W.json",
+  "retrievedAt": "2026-12-06T00:14:35.166263+00:00",
+  "sha256": "197ed472e1a4e6dddc3b01d204c3f0d14ad1cd5725df1f188caaa431664fc0d7",
+  "data": {
+    "title": "Outlander",
+    "subject_times": [
+      "18th century",
+      "20th century",
+      "1689-1745"
+    ],
+    "covers": [
+      14428230,
+      9272729,
+      373715,
+      243432,
+      6449373,
+      6548767,
+      239277,
+      238961,
+      12000548,
+      529799,
+      7384313,
+      10860829,
+      78759,
+      -1,
+      10932602,
+      10745175,
+      10860828,
+      12000557,
+      978144,
+      10776803,
+      12678189,
+      13846175
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "It wasn't a very likely place for disappearances, at least at first glance."
+    },
+    "subject_places": [
+      "Scotland",
+      "England"
+    ],
+    "first_publish_date": "1991",
+    "key": "/works/OL3261155W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL531502A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "dewey_number": [
+      "813/.54"
+    ],
+    "subjects": [
+      "Man-woman relationships, fiction",
+      "Historical fiction",
+      "Culloden, Battle of, Scotland, 1746",
+      "Jacobite Rebellion, 1745-1746 in fiction",
+      "History",
+      "Scotland in fiction",
+      "Fiction",
+      "Jacobite Rebellion, 1745-1746",
+      "Culloden, Battle of Scotland, 1746",
+      "Time travel in fiction",
+      "Culloden, Battle of, Scotland, 1746 in fiction",
+      "Man-woman relationships in fiction",
+      "Love stories",
+      "Time travel",
+      "Jacobite Rebellion (1745-1746) fast (OCoLC)fst00981043",
+      "War stories",
+      "Historical",
+      "Culloden, Battle of (Scotland : 1746) fast (OCoLC)fst00884970",
+      "Fantastic fiction",
+      "Romance",
+      "Fantasy",
+      "Space and time",
+      "Fantasy fiction",
+      "Fiction, romance, time travel",
+      "Fraser, claire (fictitious character), fiction",
+      "Fiction, romance, historical",
+      "Fiction, historical",
+      "Fraser, jamie (fictitious character), fiction",
+      "Jacobite rebellion, 1745-1746, fiction",
+      "Scotland, fiction",
+      "nyt:combined-print-and-e-book-fiction=2014-01-19",
+      "New York Times bestseller",
+      "Fiction, historical, general",
+      "Action",
+      "American literature",
+      "Culloden (Scotland), Battle of, 1746",
+      "Romantic suspense fiction",
+      "English Historical fiction"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "excerpts": [
+      {
+        "excerpt": "It wasn't a very likely place for disappearances, at least at first glance."
+      }
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Unrivaled storytelling. Unforgettable characters. Rich historical detail. These are the hallmarks of Diana Gabaldon’s work. Her New York Times bestselling Outlander novels have earned the praise of critics and captured the hearts of millions of fans. Here is the story that started it all, introducing two remarkable characters, Claire Beauchamp Randall and Jamie Fraser, in a spellbinding novel of passion and history that combines exhilarating adventure with a love story for the ages.\r\n\r\nOne of the top ten best-loved novels in America, as seen on PBS’s The Great American Read!\r\n\r\nScottish Highlands, 1945. Claire Randall, a former British combat nurse, is just back from the war and reunited with her husband on a second honeymoon when she walks through a standing stone in one of the ancient circles that dot the British Isles. Suddenly she is a Sassenach—an “outlander”—in a Scotland torn by war and raiding clans in the year of Our Lord . . . 1743.\r\n\r\nClaire is catapulted into the intrigues of a world that threatens her life, and may shatter her heart. Marooned amid danger, passion, and violence, Claire learns her only chance of safety lies in Jamie Fraser, a gallant young Scots warrior. What begins in compulsion becomes urgent need, and Claire finds herself torn betw"
+    },
+    "subject_people": [
+      "Claire Randall",
+      "Jamie Frazer",
+      "Frank Randall",
+      "Claire Randall (Fictitious character)",
+      "Jamie Fraser (Fictitious character from Gabaldon)"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL336999L"
+        },
+        "position": "1"
+      }
+    ],
+    "genres": [
+      "/tags/OL177T",
+      "/tags/OL170T",
+      "/tags/OL169T",
+      "/tags/OL163T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 48,
+    "revision": 48,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T03:07:43.368249"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T22:01:16.380210"
+    }
+  }
+}

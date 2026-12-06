@@ -1,0 +1,62 @@
+{
+  "url": "https://openlibrary.org/works/OL257746W.json",
+  "retrievedAt": "2026-12-06T00:09:56.761520+00:00",
+  "sha256": "b415f9466f24681ab9b094a60424b89d67d76381b651726878a751c0b8b086ed",
+  "data": {
+    "title": "The Eyes of Darkness",
+    "key": "/works/OL257746W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL33088A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      12547107
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "AT SIX MINUTES PAST MIDNIGHT, TUESDAY MORNing, on the way home from a late rehearsal of her new stage show, Tina Evans saw her son, Danny, in a stranger's car."
+    },
+    "first_publish_date": "1993",
+    "subjects": [
+      "Mothers and sons",
+      "Fiction",
+      "Fiction, horror",
+      "Mothers and sons, fiction",
+      "Fiction, thrillers, suspense",
+      "Las vegas (nev.), fiction",
+      "Mothers and daughters, fiction"
+    ],
+    "description": "Tina Evans has spent a year suffering from incredible heartache since her son Danny's tragic death. But now, with her Vegas show about to premiere, Tina can think of no better time for a fresh start. Maybe she can finally move on and put her grief behind her.\r\n\r\nOnly there is a message for Tina, scrawled on the chalkboard in Danny's room: NOT DEAD. Two words that send her on a terrifying journey from the bright lights of Las Vegas to the cold shadows of the High Sierras, where she uncovers a terrible secret..",
+    "subject_places": [
+      "Las Vegas (Nev.)"
+    ],
+    "genres": [
+      "/tags/OL171T",
+      "/tags/OL180T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 33,
+    "revision": 33,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-24T00:36:36.861649"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-15T18:38:58.453504"
+    }
+  }
+}

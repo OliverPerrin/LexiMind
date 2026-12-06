@@ -1,0 +1,140 @@
+{
+  "url": "https://openlibrary.org/works/OL98459W.json",
+  "retrievedAt": "2026-12-06T00:10:33.167069+00:00",
+  "sha256": "d5b9ccf57b7d692054cdfb8f7a32af92631213427751e042713aa9542fe5cba6",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Slaughterhouse-Five is one of the world's great anti-war books. Centering on the infamous fire-bombing of Dresden, Billy Pilgrim's odyssey through time reflects the mythic journey of our own fractured lives as we search for meaning in what we are afraid to know."
+    },
+    "title": "Slaughterhouse-Five",
+    "covers": [
+      12727001,
+      12726993,
+      30262,
+      6705631,
+      5000449,
+      7890961,
+      4992387,
+      29738,
+      1642095,
+      78494,
+      996087,
+      6674665,
+      7997164,
+      8541947,
+      8577935,
+      9054025,
+      10105003,
+      10468148,
+      10469648,
+      10510663,
+      10738493,
+      10807383,
+      12499164,
+      12503001,
+      12908537,
+      1013719,
+      8392784,
+      8743913,
+      12234345,
+      12277916,
+      12359570,
+      12706263,
+      10583565,
+      14899989,
+      8359851,
+      8438063
+    ],
+    "key": "/works/OL98459W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL20187A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_places": [
+      "Dresden",
+      "Germany"
+    ],
+    "subjects": [
+      "American science fiction",
+      "bombing of Dresden",
+      "Open Library staff picks",
+      "military fiction",
+      "World War II",
+      "World War, 1939-1945",
+      "literature and the war",
+      "free will and determinism",
+      "Fiction",
+      "Animals",
+      "Boats and boating",
+      "Accelerated Reader",
+      "Domestic animals",
+      "American fiction (fictional works by one author)",
+      "Fiction, general",
+      "Fiction, war & military",
+      "World war, 1939-1945, fiction",
+      "Classic Literature",
+      "Drama",
+      "Vonnegut, kurt, 1922-2007",
+      "American literature, history and criticism",
+      "Destruction and pillage",
+      "World War (1939-1945) fast (OCoLC)fst01180924",
+      "Roman américain",
+      "Literature",
+      "American literature",
+      "Literatură americană",
+      "Roman",
+      "Time travel",
+      "Voyages dans le temps",
+      "Romans, nouvelles",
+      "Science fiction",
+      "Prisoners of war",
+      "Children and war",
+      "Historical fiction",
+      "Ficción",
+      "Guerra Mundial 11, 1939-1945",
+      "American Fantasy fiction",
+      "American Spy stories",
+      "Slaughterhouse-five (Vonnegut, Kurt)",
+      "War stories",
+      "War",
+      "Literary Fiction"
+    ],
+    "subject_people": [
+      "Billy Pilgrim"
+    ],
+    "subject_times": [
+      "1939-1945"
+    ],
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL167T",
+      "/tags/OL179T",
+      "/tags/OL170T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 36,
+    "revision": 36,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T16:58:29.600954"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T02:35:35.748449"
+    }
+  }
+}

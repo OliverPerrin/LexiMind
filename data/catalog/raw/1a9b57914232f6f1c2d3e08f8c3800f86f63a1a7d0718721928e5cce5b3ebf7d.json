@@ -1,0 +1,144 @@
+{
+  "url": "https://openlibrary.org/works/OL471576W.json",
+  "retrievedAt": "2026-12-06T00:10:08.915070+00:00",
+  "sha256": "ecef37c1aa5ecd35ecbb51187a942e5ff3b350aec139f85697bf4ad7c5c897ef",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "***While en route from Syria to Paris, in the middle of a freezing winter's night, the Orient Express is stopped dead in its tracks by a snowdrift.*** Passengers awake to find the train still stranded and to discover that a wealthy American has been brutally stabbed to death in his private compartment. Incredibly, that compartment is locked from the inside. With no escape into the wintery landscape the killer must still be on board. ***Fortunately, the brilliant Belgian inspector Hercule Poirot is also on board, having booked the last available berth.***\r\n\r\n***Murder on the Orient Express is one of Agatha Christie’s most famous novels***, owing no doubt to a combination of its romantic setting and the ingeniousness of its plot; its non-exploitative reference to the sensational kidnapping and murder of the infant son of Charles and Anne Morrow Lindbergh only two years prior; and a popular ***1974 film adaptation, starring Albert Finney as Poirot - one of the few cinematic versions of a Christie work that met with the approval, however mild, of the author herself.***"
+    },
+    "title": "Murder on the Orient Express",
+    "covers": [
+      11100465,
+      8078191,
+      12452783,
+      12750387,
+      12902763,
+      13470495,
+      13622488,
+      14286175,
+      14286176,
+      7675671,
+      10924982,
+      14170071,
+      13875296,
+      13940426
+    ],
+    "subject_places": [
+      "Belgrade",
+      "England",
+      "Istanbul",
+      "Belgium"
+    ],
+    "subjects": [
+      "Agatha Christie",
+      "P.I.",
+      "Hercule Poirot",
+      "Detective",
+      "Murder",
+      "Mystery",
+      "Juvenile",
+      "Humour",
+      "Fiction",
+      "Literature",
+      "Stories",
+      "Private investigators",
+      "Private investigators in fiction",
+      "Travel",
+      "Railroad",
+      "Trains",
+      "Express trains",
+      "Orient Express",
+      "Littérature anglaise",
+      "Roman anglais",
+      "Orient Express (Express train)",
+      "Regény",
+      "Angol irodalom",
+      "Hercule Poirot (Fictitious character)",
+      "Detective and mystery stories",
+      "Railroad stories",
+      "Railroad travel",
+      "Poirot, Hercule (Personaje literario)",
+      "Novela policíaca",
+      "Ficción",
+      "Investigation",
+      "Juvenile fiction",
+      "Poirot, hercule (fictitious character), fiction",
+      "Private investigators, fiction",
+      "Fiction, mystery & detective, traditional",
+      "French imprints",
+      "Translations into French",
+      "English Detective and mystery stories",
+      "French fiction",
+      "English fiction",
+      "English literature",
+      "Readers",
+      "English language, textbooks for foreign speakers",
+      "Hercule Poirot (Fictional character)",
+      "Mystery fiction",
+      "Large type books",
+      "Dorian. Grey (Fictitious character)",
+      "Détectives",
+      "Romans, nouvelles",
+      "Orient-Express (Train rapide)",
+      "Meurtre",
+      "Enquêtes",
+      "Spanish language materials",
+      "Novela",
+      "Detectives privados",
+      "Comics & graphic novels, crime & mystery",
+      "American literature",
+      "Private Investigator"
+    ],
+    "subject_people": [
+      "Hercule Poirot (Fictitious character)",
+      "Poirot",
+      "Hercule (Fictitious character)"
+    ],
+    "key": "/works/OL471576W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL27695A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1932 - 1975",
+      "England"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL337952L"
+        },
+        "position": "10"
+      }
+    ],
+    "genres": [
+      "/tags/OL175T",
+      "/tags/OL174T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 45,
+    "revision": 45,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T02:57:06.485874"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T23:10:42.545993"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "url": "https://openlibrary.org/works/OL21640039W.json",
+  "retrievedAt": "2026-12-06T00:13:06.229296+00:00",
+  "sha256": "d056fc77107d75db133218278b0df9509b32a87655e08651d31b397d52f47444",
+  "data": {
+    "title": "The Psychology of Money",
+    "covers": [
+      10389354,
+      11301348,
+      15215448
+    ],
+    "key": "/works/OL21640039W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL8276761A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "Timeless lessons on wealth, greed, and happiness doing well with money isn’t necessarily about what you know. It’s about how you behave. And behavior is hard to teach, even to really smart people. How to manage money, invest it, and make business decisions are typically considered to involve a lot of mathematical calculations, where data and formulae tell us exactly what to do. But in the real world, people don’t make financial decisions on a spreadsheet. They make them at the dinner table, or in a meeting room, where personal history, your unique view of the world, ego, pride, marketing, and odd incentives are scrambled together. In the psychology of money, the author shares 19 short stories exploring the strange ways people think about money and teaches you how to make better sense of one of life’s most important matters."
+    },
+    "subjects": [
+      "Money",
+      "Consumption (Economics)",
+      "Quality of life",
+      "Attitude change",
+      "Accounting",
+      "Ethics",
+      "Self-help techniques",
+      "Psychology",
+      "Finance",
+      "Personal",
+      "Satisfaction",
+      "Wealth, management",
+      "Psychological aspects",
+      "Wealth",
+      "Personal Finance",
+      "Financial literacy",
+      "Management",
+      "Richesse",
+      "BUSINESS & ECONOMICS",
+      "Investing",
+      "Money Management",
+      "Investments & Securities",
+      "General"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 36,
+    "revision": 36,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2020-08-25T14:33:04.139526"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:23.453257"
+    }
+  }
+}

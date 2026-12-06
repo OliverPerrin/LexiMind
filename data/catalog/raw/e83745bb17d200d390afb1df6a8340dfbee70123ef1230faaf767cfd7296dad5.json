@@ -1,0 +1,87 @@
+{
+  "url": "https://openlibrary.org/works/OL8571036W.json",
+  "retrievedAt": "2026-12-06T00:15:22.199492+00:00",
+  "sha256": "dd3dfb2a70bca796c96d786999d93a41b0eca7d7cedac0bc871b5b30c23ced65",
+  "data": {
+    "subjects": [
+      "Fiction",
+      "Educational games",
+      "Juvenile literature",
+      "Development",
+      "Juvenile ficton",
+      "Activity programs",
+      "Toddlers",
+      "Early childhood education",
+      "Animals",
+      "Motion",
+      "Stories in rhyme",
+      "Concepts",
+      "Infants",
+      "Locomotion",
+      "Parent and infant",
+      "Juvenile fiction",
+      "Color",
+      "Colors",
+      "Counting",
+      "Size",
+      "Juvenile Fiction / Nature & the Natural World",
+      "Specimens",
+      "Toy and movable books",
+      "Children: Grades 1-2",
+      "Children: Babies Toddlers",
+      "Board books",
+      "Baths",
+      "Monkeys",
+      "Sky",
+      "Clouds",
+      "Sun",
+      "Planets",
+      "Astronomy",
+      "Shapes",
+      "Geometry",
+      "Habitations",
+      "Miniature books"
+    ],
+    "key": "/works/OL8571036W",
+    "title": "Van Gogh's World of Color",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1399735A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL2875620A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      544185
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 32,
+    "revision": 32,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T22:58:08.109748"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-12-01T16:18:30.119400"
+    }
+  }
+}

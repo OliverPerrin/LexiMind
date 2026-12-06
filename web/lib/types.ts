@@ -10,6 +10,8 @@ export interface Book {
   moods: string[];
   firstPublished: number | null;
   firstPublishedSource?: { name: string; url: string };
+  /** Open Library readers who shelved the work; a popularity signal, not a rating. */
+  readers?: number;
   source: { name: string; url: string; retrievedAt: string };
   identifiers: { openLibraryWork: string; isbns: string[] };
   descriptionSource?: string | null;

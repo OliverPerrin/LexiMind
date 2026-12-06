@@ -1,0 +1,123 @@
+{
+  "url": "https://openlibrary.org/works/OL15992072W.json",
+  "retrievedAt": "2026-12-06T00:13:26.581041+00:00",
+  "sha256": "ebf97dcd10966d313bf6a2538970dd78998a6e90fbc07ca35a9172c9e7d45928",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "In his mega bestseller, Thinking, Fast and Slow, Daniel Kahneman, world-famous psychologist and winner of the Nobel Prize in Economics, takes us on a groundbreaking tour of the mind and explains the two systems that drive the way we think.\r\n\r\nSystem 1 is fast, intuitive, and emotional; System 2 is slower, more deliberative, and more logical. The impact of overconfidence on corporate strategies, the difficulties of predicting what will make us happy in the future, the profound effect of cognitive biases on everything from playing the stock market to planning our next vacation―each of these can be understood only by knowing how the two systems shape our judgments and decisions.\r\n\r\nEngaging the reader in a lively conversation about how we think, Kahneman reveals where we can and cannot trust our intuitions and how we can tap into the benefits of slow thinking. He offers practical and enlightening insights into how choices are made in both our business and our personal lives―and how we can use different techniques to guard against the mental glitches that often get us into trouble. Topping bestseller lists for almost ten years, Thinking, Fast and Slow is a contemporary classic, an essential book that has changed the lives of millions of readers."
+    },
+    "title": "Thinking, Fast and Slow",
+    "covers": [
+      13290711,
+      6974986,
+      6974985,
+      8717338,
+      10159179,
+      7273847,
+      7334984,
+      10108444,
+      12311139,
+      10722256,
+      12633737,
+      8104984,
+      11351784,
+      13449734,
+      13556196,
+      13127364,
+      9350643,
+      12853924,
+      9159855
+    ],
+    "subjects": [
+      "Intuition",
+      "Thought and thinking",
+      "Reasoning",
+      "Decision making",
+      "New York Times bestseller",
+      "Long Now Manual for Civilization",
+      "Thinking",
+      "Kognition",
+      "77.32 intelligence, creativity",
+      "New York Times reviewed",
+      "Reason",
+      "Cognition",
+      "Self-actualization (Psychology)",
+      "Cognitive psychology",
+      "Psychology",
+      "Schlussfolgern",
+      "Entscheidungsfindung",
+      "Priming",
+      "Spiegel-Bestseller",
+      "Verhaltensökonomie",
+      "Zwei Systeme",
+      "2970: Taschenbuch / Sachbücher/Politik, Gesellschaft, Wirtschaft",
+      "Bf441 .k238 2011",
+      "2012 a-186",
+      "Bf 441",
+      "Bf 441 k12 2011",
+      "153.4/2",
+      "Nyt:hardcover_business_books=2012-02-25",
+      "Tankande",
+      "Beslutsfattande",
+      "Besliskunde",
+      "Resonerande",
+      "Psykologiska aspekter",
+      "Emotions and cognition",
+      "Tänkande",
+      "Pensée",
+      "Prise de décision",
+      "Raison",
+      "Émotions et cognition"
+    ],
+    "subject_people": [
+      "Richard Thaler",
+      "Amos Tversky"
+    ],
+    "key": "/works/OL15992072W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2066695A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/2011/11/27/books/review/thinking-fast-and-slow-by-daniel-kahneman-book-review.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "http://query.nytimes.com/gst/fullpage.html?res=9401E3D81630F934A15752C1A9679D8B63",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 133,
+    "revision": 133,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2011-07-29T14:50:20.233338"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:23.453257"
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "url": "https://openlibrary.org/works/OL81610W.json",
+  "retrievedAt": "2026-12-06T00:16:33.024892+00:00",
+  "sha256": "9ea39b01cf40289af72a9ab414c99926bead9e77c094ca1eca625b532793812f",
+  "data": {
+    "description": "Cujo (/ˈkjuːdʒoʊ/) is a 1981 psychological horror novel by American writer Stephen King about a rabid Saint Bernard. The novel won the British Fantasy Award in 1982 and was made into a film in 1983.",
+    "links": [
+      {
+        "title": "StephenKing.com - Cujo",
+        "url": "https://www.stephenking.com/library/novel/cujo.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Cujo - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cujo",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Cujo (novel) | Stephen King Wiki | FANDOM powered by Wikia",
+        "url": "https://stephenking.fandom.com/wiki/Cujo_(novel)",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Rereading Stephen King: week 11 – Cujo",
+        "url": "https://www.theguardian.com/books/2012/nov/02/rereading-stephen-king-cujo",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Cujo",
+    "covers": [
+      8570003,
+      -1,
+      10297534,
+      10851105,
+      11369259,
+      11131390,
+      11490573,
+      12108233,
+      12108424,
+      12325804,
+      12448010,
+      12448009,
+      13795703,
+      13944520
+    ],
+    "subject_places": [
+      "Castle Rock",
+      "Maine",
+      "New York",
+      "Joe Cambers' garage"
+    ],
+    "subjects": [
+      "psychological horror",
+      "Fiction",
+      "Rabies in fiction",
+      "Dogs in fiction",
+      "Dogs",
+      "Rabies",
+      "Horror",
+      "American Horror tales",
+      "American literature",
+      "Fiction, horror",
+      "Maine, fiction",
+      "Large type books",
+      "Saint Bernard dog",
+      "Spanish language materials",
+      "Perros",
+      "Novela",
+      "Rabia",
+      "Saint Bernard dogs",
+      "Fiction, media tie-in",
+      "Horror - General",
+      "Fiction - Horror",
+      "Children: Young Adult (Gr. 7-9)",
+      "History",
+      "Politics and government",
+      "Horror fiction",
+      "Suspense"
+    ],
+    "subject_people": [
+      "Bernie Carbo",
+      "Cujo",
+      "Dinah",
+      "Mr. Clean",
+      "Mrs. Beasley",
+      "Rusty",
+      "Sharp Cereal Professor",
+      "Willie",
+      "Abby",
+      "Billy",
+      "Brock",
+      "Lisa",
+      "Marcy",
+      "Rocky",
+      "Samantha",
+      "George Bannerman",
+      "Katrina Bannerman",
+      "Victoria Bannerman",
+      "Stringer Beaulieu",
+      "Lewis Belasco",
+      "Billy Bellamy",
+      "Dave Bergeron",
+      "Joan Brady",
+      "Althea Breakstone",
+      "Roger Breakstone",
+      "Timothy Breakstone",
+      "Gretchen Brooks",
+      "Holly Brooks",
+      "Jim Brooks Jr.",
+      "Vin Callahan",
+      "brett Camber",
+      "Charity Camber",
+      "Joe Camber",
+      "Evelyn Chalmers",
+      "Ray Crowell",
+      "Reverend Dimmesdale",
+      "Stanley Dobson",
+      "Frank Dodd",
+      "Henrietta",
+      "Mr. Donovan",
+      "Ronnie DuBay",
+      "Carol Dunbarger",
+      "Roscoe Fisher",
+      "Michael Fournier",
+      "Alma Frechette",
+      "Billy Freeman",
+      "Debbie Gehringer",
+      "Dr. Gresham",
+      "Yancey Harrington",
+      "Arnold Heebert",
+      "Mary Kate Hendrasen",
+      "Mr. Hewitt",
+      "Randy Hofnager",
+      "Mr. Johnson",
+      "Harry Jones",
+      "Steve Kemp",
+      "Allison MacKenzie",
+      "Joe Magruder",
+      "Vin Marchant",
+      "Rob Martin",
+      "Masen",
+      "Andy Masen",
+      "Marty Masen",
+      "Robert Masen",
+      "Lou McNally",
+      "Cathy Meara",
+      "George Meara",
+      "Mr. Miller",
+      "Freddy Milliken",
+      "John Milliken",
+      "Kim Milliken",
+      "Cerhyl Moody",
+      "John Mousam",
+      "Tommy Neadeau",
+      "Gary Pervier",
+      "Sally Petrie",
+      "Dr. Quentin",
+      "Fred Redding",
+      "Etta Ringgold",
+      "Donna Rose",
+      "Dwight Sampson",
+      "Old Man Seltzer",
+      "Carroll Sharp",
+      "Mr. Souper",
+      "Richie Simms",
+      "John smith",
+      "Mr. Steigmeyer",
+      "Adam Swallow",
+      "J. Walter Thompson",
+      "Alva Thornton",
+      "Bessie Thornton",
+      "Red Timmins",
+      "Pauline Toothaker",
+      "Buddy Torgeson",
+      "Hank Townsend",
+      "Donna Trenton",
+      "Theodore Trenton",
+      "Vic Trenton",
+      "Joanie Welsh",
+      "Mr. Welsh",
+      "William Wolfe"
+    ],
+    "key": "/works/OL81610W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL19981A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "ONCE UPON A TIME, not so long ago, a monster came to the small town of Castle Rock, Maine.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "genres": [
+      "/tags/OL180T",
+      "/tags/OL171T"
+    ],
+    "latest_revision": 62,
+    "revision": 62,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T04:57:55.334864"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T05:39:07.600238"
+    }
+  }
+}

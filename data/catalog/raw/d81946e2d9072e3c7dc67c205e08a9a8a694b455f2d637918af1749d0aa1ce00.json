@@ -1,0 +1,329 @@
+{
+  "url": "https://openlibrary.org/works/OL81626W.json",
+  "retrievedAt": "2026-12-06T00:08:01.402501+00:00",
+  "sha256": "c567fd20fa2b7157bfbf441dcabf94fbdef95ae3f1927b5aefc3fc250ecfa912",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The story of misfit high-school girl, Carrie White, who gradually discovers that she has telekinetic powers. Repressed by a domineering, ultra-religious mother and tormented by her peers at school, her efforts to fit in lead to a dramatic confrontation during the senior prom.\r\n([source](https://stephenking.com/library/novel/carrie.html))\r\n\r\n---\r\n\r\nAlso contained in:\r\n\r\n- [The Shining / 'Salem's Lot / Night Shift / Carrie](https://openlibrary.org/works/OL19558521W)\r\n\r\n---\r\n\r\nSee also:\r\n\r\n- [Selected from Carrie](https://openlibrary.org/works/OL11018609W/Selected_from_Carrie)"
+    },
+    "links": [
+      {
+        "title": "StephenKing.com - Carrie",
+        "url": "https://stephenking.com/library/novel/carrie.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Carrie (novel) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Carrie_(novel)",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Carrie | Stephen King Wiki | FANDOM powered by Wikia",
+        "url": "https://stephenking.fandom.com/wiki/Carrie",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "How Carrie changed Stephen King's life, and began a generation of horror",
+        "url": "https://www.theguardian.com/books/2014/apr/04/carrie-stephen-king-horror",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Rereading Stephen King: week one – Carrie",
+        "url": "https://www.theguardian.com/books/2012/may/24/rereading-stephen-king-carrie",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Carrie",
+    "covers": [
+      9256043,
+      9349963,
+      12108431,
+      12327757
+    ],
+    "subject_places": [
+      "Chamberlain",
+      "Maine",
+      "Appalachia"
+    ],
+    "subjects": [
+      "occult & supernatural fiction",
+      "psychological thrillers",
+      "Fiction",
+      "Horror",
+      "American Horror tales",
+      "Epistolary novel",
+      "telekinesis",
+      "Menarche",
+      "proms",
+      "menstruation",
+      "banned book",
+      "Estudiantes de escuelas secundarias",
+      "Psicocinética",
+      "Psychokinesis",
+      "Teenage girls",
+      "Social isolation",
+      "High school students",
+      "Madres e hijas",
+      "Mothers and daughters",
+      "Ficción",
+      "Aislamiento social",
+      "Child abuse",
+      "Bullying",
+      "Supernatural",
+      "Horror stories",
+      "Fiction, horror",
+      "Belonging",
+      "FICTION / Horror",
+      "FICTION / Occult & Supernatural",
+      "FICTION / Thrillers / Psychological",
+      "Elèves du secondaire",
+      "Romans",
+      "Horreur",
+      "Psychokinésie",
+      "Violence envers les enfants",
+      "Good and evil",
+      "Revenge",
+      "Bullies",
+      "English fiction",
+      "Translations into Spanish",
+      "Escuelas secundarias",
+      "Novela",
+      "Estudiantes",
+      "Abuso de niños",
+      "Novela inglés",
+      "Traducciones en español",
+      "Cuentos populares de terror",
+      "Spanish language materials",
+      "Estudiantes de escuela secundaria",
+      "Psicokinesis",
+      "Novela inglesa",
+      "Traducciones al español",
+      "American literature",
+      "Arabic language",
+      "White, carrie (fictitious character), fiction",
+      "Chamberlain (me. : imaginary place), fiction",
+      "Maine, fiction",
+      "Large type books",
+      "Science Fiction - General",
+      "King, Stephen - Prose & Criticism",
+      "Fiction - Horror",
+      "Classics",
+      "Horror - General",
+      "collection:Name",
+      "Telepathy",
+      "Horror & Ghost Stories",
+      "Horror fiction",
+      "Thriller"
+    ],
+    "subject_people": [
+      "Brucie",
+      "Cindi",
+      "David",
+      "Fern",
+      "Galatea",
+      "Gramma",
+      "Josie and the Moonglows",
+      "Peter",
+      "The Billy Bosnan Band",
+      "Black Man",
+      "Junkman",
+      "Harold Allison",
+      "Judith Brigham Allison",
+      "J.W. Bankson",
+      "Don Barrett",
+      "Mrs. Bicente",
+      "Uncle Billy",
+      "Henry Blake",
+      "Tina Blake",
+      "P.P.J. Bliss",
+      "Harry Block",
+      "David Bracken",
+      "Doug Brann",
+      "John Brigham",
+      "Lennie Brock",
+      "Chief Burton",
+      "Eddie Cantor",
+      "Mr. Chairman",
+      "William A. Chamberlain",
+      "George Chizmar",
+      "Sadie Cochran",
+      "Maureen Cowan",
+      "Mel Crager",
+      "Morton Cratzchberken",
+      "Myra Crewes",
+      "George Dawson",
+      "Mrs. Dawson",
+      "Steve Deighan",
+      "Billy DeLois",
+      "Rita L. Desjardin",
+      "Sam Deveaux",
+      "Mr. Downer",
+      "Otis Doyle",
+      "Henry Drain",
+      "Marcel Dubay",
+      "Teddy Duchamp",
+      "Tommy Erbter",
+      "Ray Evarts",
+      "Mr. Evers",
+      "Don Farnham",
+      "Roger Fearon",
+      "George Fielding",
+      "Miss Fish",
+      "Coach Gaines",
+      "Uncle Galen",
+      "Mrs. Garrison",
+      "Kenny Garson",
+      "Lou Garson",
+      "Jeane Gault",
+      "Brent Gillian",
+      "Julia Givens",
+      "Ruth Gogan",
+      "Henry Grade",
+      "Frank Grier",
+      "Vicky Hanscom",
+      "Chris Hargensen",
+      "John Hargensen",
+      "Billy Harris",
+      "Irwin Henty",
+      "Mrs. Henty",
+      "Freddy Holt",
+      "Estelle Horan",
+      "Mrs. Horan",
+      "Frieda Jason",
+      "Amelia Jenks",
+      "Annie Jenks",
+      "Pete Jenks",
+      "Sandra Jenks",
+      "George Jerome",
+      "Vicky Jones",
+      "Donna Kellogg",
+      "Hubert Kelly",
+      "Edwin King",
+      "Mr. Kirk",
+      "Virginia Kirk",
+      "Mrs. Klein",
+      "Andrea Kolintz",
+      "George Kramer",
+      "Mr. Lavoie",
+      "Mr. Lublin",
+      "Mrs. Lublin",
+      "Gerald Luponet",
+      "Miss Macaferty",
+      "Jessica MacLean",
+      "Holly Marshall",
+      "Georgia McLaughlin",
+      "Sally Mc Manus",
+      "Thomas B. Mears",
+      "Thomas G. Mearton",
+      "Vic Mooney",
+      "Peter Morton",
+      "Elton Mott",
+      "Billy Nolan",
+      "Dale Norbert",
+      "Dick O'Connell",
+      "Freddy Overlook",
+      "Danny Patrick",
+      "Peter Philpott",
+      "Bobby Pickett",
+      "Plessy",
+      "Billy Preston",
+      "Thomas K. Quillan",
+      "Mr. Ross",
+      "Tommy Ross",
+      "Saunders",
+      "Georgette Shyres",
+      "Helen Shyres",
+      "Cora Simard",
+      "Mr. Simard",
+      "Rhonda Simard",
+      "Jerry Smith",
+      "Mrs. Smith",
+      "Terry Smith",
+      "Mr. Snell",
+      "Mrs. Snell",
+      "Sue Snell",
+      "Mortimer Snerd",
+      "Rachel Spies",
+      "Henry Stampel",
+      "Sandra Stenchfield",
+      "Mr. Stephens",
+      "John Swithen",
+      "Irma Swope",
+      "Peter Taber",
+      "Jackie Talbot",
+      "Donna Thibodeau",
+      "Mary Lila Grace Thibodeau",
+      "William C. Throneberry",
+      "Red Trelawny",
+      "Henry Trennant",
+      "Bruce Trevor",
+      "Dale Ullman",
+      "Jessica Upshaw",
+      "Josie Vreck",
+      "Mrs. Warwick",
+      "Norma Watson",
+      "Carietta White",
+      "Margaret White",
+      "Mrs. Yorraty"
+    ],
+    "key": "/works/OL81626W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL19981A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "It was reliably reported by several persons that a rain of stones fell from a clear blue sky on Carlin Street in the town of Chamberlain on August 17th.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_publish_date": "1974",
+    "cover_edition": {
+      "key": "/books/OL10680274M"
+    },
+    "genres": [
+      "/tags/OL171T",
+      "/tags/OL180T",
+      "/tags/OL179T",
+      "/tags/OL174T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 82,
+    "revision": 82,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T04:57:55.334864"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T04:23:22.361913"
+    }
+  }
+}

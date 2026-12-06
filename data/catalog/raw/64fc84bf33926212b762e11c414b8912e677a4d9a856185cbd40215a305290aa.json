@@ -1,0 +1,186 @@
+{
+  "url": "https://openlibrary.org/works/OL15719630W.json",
+  "retrievedAt": "2026-12-06T00:09:40.185991+00:00",
+  "sha256": "9a85ebebb7e2fe3daa7f2656be751745e8c13148e681ae2be01a3cb3c000896a",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "‘Divergent’ is the first in a trilogy of dystopian, YA novels by Veronica Roth. The book is written from Beatrice Prior’s (Tris), point of view and is written in short chapters making it easy to put down and pick up again.\r\n\r\nThe story is fast paced with full on action throughout. It contains elements of humour and romance, alongside some seriously brutal scenes, especially during Tris’s initiation. There is also quite a few though provoking moments.\r\n\r\nThis was one of the first YA novels that I read and I found myself hooked right through to the very last word.\r\n\r\nThe scenes are described in detail giving you a clear picture and making it easy to visualise the on goings in your head.\r\n\r\nTris can be a little moody at times and doubts herself too much, but this only adds to her good nature, fun, determined and strong personality which we see blossom throughout\r\n\r\nThe ending wasn’t what I expected, thus my need to get the second book, ‘Insurgent’, straight away. I Needed to know what happened next.\r\n\r\nI surprisingly found myself enjoying Divergent much more than I first thought I would, and thus my love of YA novels began.\r\n\r\nDivergent was made into a movie back in 2014. If you have seen the film but not read the book then you are missing out on vital aspects of the plot and characters, that didn’t appear in the film. I enjoyed the film, just not as much as the book."
+    },
+    "title": "Divergent",
+    "covers": [
+      13274634,
+      7235415,
+      6743899,
+      7276222,
+      8443818,
+      8456781,
+      8772267,
+      7274569,
+      8570010,
+      7898465,
+      8698652,
+      11189162,
+      7280650,
+      9341951,
+      12371523,
+      7277273,
+      7704230,
+      8472154,
+      8398084,
+      8541430,
+      8764948,
+      10123776,
+      10313031,
+      10531183,
+      10560979,
+      10851456,
+      12206175,
+      11217274,
+      12774682,
+      13809737,
+      13689483,
+      13524866,
+      13701440,
+      14436539
+    ],
+    "subject_places": [
+      "Chicago"
+    ],
+    "subjects": [
+      "New York Times bestseller",
+      "nyt:paperback_books=2012-02-25",
+      "Families",
+      "Family",
+      "Juvenile fiction",
+      "Social classes",
+      "Courage",
+      "Fiction",
+      "Identity",
+      "Identity (Psychology)",
+      "Dystopias",
+      "Children's fiction",
+      "Identity, fiction",
+      "Family, fiction",
+      "Courage, fiction",
+      "Science fiction",
+      "dystopian",
+      "dystopian fiction",
+      "YA",
+      "dystopian YA",
+      "bestseller",
+      "future",
+      "Family life",
+      "Identity (Philosophical concept)",
+      "Romance",
+      "Individuality",
+      "Social Themes",
+      "Values & Virtues",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Large type books",
+      "Valentía",
+      "Spanish language materials",
+      "Familia",
+      "Ficción",
+      "Clases sociales",
+      "Identidad (Psicología)",
+      "Film adaptations",
+      "Juvenile literature",
+      "Science fiction films",
+      "Divergent (Motion picture)",
+      "Child and youth non-fiction",
+      "Cinema",
+      "Choice (Psychology)",
+      "Conformity",
+      "Affiliation (Philosophy)",
+      "Science-fiction",
+      "Choix (Psychologie)",
+      "Romans, nouvelles",
+      "Conformisme",
+      "Roman pour jeunes adultes",
+      "Identité (Psychologie)",
+      "Familles",
+      "Classes sociales",
+      "Sci-Fi",
+      "Young Adult",
+      "Young adult fiction"
+    ],
+    "subject_people": [
+      "Beatrice (Tris)",
+      "Candor",
+      "Abnegation",
+      "Dauntless",
+      "Amity",
+      "Erudite",
+      "four"
+    ],
+    "key": "/works/OL15719630W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL6895646A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_times": [
+      "dystopian future"
+    ],
+    "links": [
+      {
+        "url": "https://preview.aer.io/Divergent-MjQzODg=?social=0&retail=0&emailcap=0",
+        "title": "preview",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "bookpage publisher with 5:35 listening",
+        "url": "https://www.harpercollins.com/products/divergent-veronica-roth?variant=40827907211298",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL334925L"
+        },
+        "position": "1"
+      }
+    ],
+    "genres": [
+      "/tags/OL179T",
+      "/tags/OL177T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      },
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 35,
+    "revision": 35,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2011-04-29T18:36:33.598522"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:38:06.009573"
+    }
+  }
+}

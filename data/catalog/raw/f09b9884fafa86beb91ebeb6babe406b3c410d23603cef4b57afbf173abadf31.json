@@ -1,0 +1,175 @@
+{
+  "url": "https://openlibrary.org/works/OL23204W.json",
+  "retrievedAt": "2026-12-06T00:10:25.438407+00:00",
+  "sha256": "e7f8e80b612cfd5edc986db3ba5da316a9c185c5d1b2e84676b7541487e2d825",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The second book in John Steinbeck’s labor trilogy, Of Mice and Men is a touching tale of two migrant laborers in search of work and eventual liberation from their social circumstances. Fiercely devoted to one another, George and Lennie plan to save up to finance their dream of someday owning a small piece of land. The pair seems unstoppable until tragedy strikes and their hopes come crashing down, forcing George to make a difficult decision regarding the welfare of his best friend.\r\n\r\nThe novel is set on a ranch in Soledad, CA. Author Frank Bergon recalls reading Of Mice and Men for the first time as a teenager living in the San Joaquin Valley and remembers how he saw “as if in a jolt of light the ordinary surroundings of [his] life become worthy of literature.” Steinbeck works to propagate the notion that meaningful stories emerge from the marginalized; that even those on the fringes of society can make deserving contributions to the literary canon.\r\n\r\nSource: http://www.steinbeck.org/about-john/his-works/\r\n\r\n\r\n----------\r\nAlso contained in:\r\n - [Cannery Row / Of Mice and Men](https://openlibrary.org/works/OL23172W/Cannery_Row_Of_Mice_and_Men)\r\n - [Grapes of Wrath / The Moon is Down / Cannery Row / East of Eden / Of Mice and Men][1]\r\n - [Novels and Stories 1932-1937](https://openlibrary.org/works/OL23167W)\r\n - [Short Novels of John Steinbeck](https://openlibrary.org/works/OL23185W/The_Short_Novels_of_John_Steinbeck)\r\n - [Steinbeck](https://openlibrary.org/works/OL23183W/Steinbeck)\r\n - [Steinbeck Pocket Book](https://openlibrary.org/works/OL16051131W/The_Steinbeck_Pocket_Book)\r\n\r\n  [1]: https://openlibrary.org/works/OL23165W/The_Grapes_of_Wrath_The_Moon_is_Down_Cannery_Row_East_of_Eden_Of_Mice_and_Men"
+    },
+    "links": [
+      {
+        "title": "Of Mice and Men - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Of_Mice_and_Men",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "His Works - National Steinbeck Center",
+        "url": "http://www.steinbeck.org/about-john/his-works/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Of Mice and Men by John Steinbeck",
+        "url": "https://love-books-review.com/blog/of-mice-and-men-john-steinbeck/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Of Mice and Men",
+    "covers": [
+      14319003,
+      -1
+    ],
+    "subject_places": [
+      "California",
+      "Salinas River Valley",
+      "Salinas, Valle del Río (California)",
+      "Soledad CA",
+      "Salinas River Valley (Calif.)",
+      "Salinas, Vallée du (Calif.)"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "A few miles south of Soledad, the Salinas River drops in close to\r\nthe hillside bank and runs deep and green.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "first_publish_date": "1937",
+    "subject_people": [
+      "George Milton",
+      "Lennie Small"
+    ],
+    "key": "/works/OL23204W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL25788A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1930s",
+      "20th century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "contemporary fiction",
+      "Labor Trilogy",
+      "Male friendship",
+      "Goal (Psychology)",
+      "western stories",
+      "Fiction",
+      "Vida ranchera",
+      "Men",
+      "People with mental disabilities",
+      "Classic Literature",
+      "Ranch life",
+      "Drifters",
+      "Retrasados mentales",
+      "Open Library Staff Picks",
+      "Vaqueros",
+      "open_syllabus_project",
+      "Friendship",
+      "Amistad entre hombres",
+      "Cowboys",
+      "Ficción",
+      "Literary",
+      "Small Town & Rural",
+      "Cowhands",
+      "Farm life",
+      "Cow-boys",
+      "Vie rurale",
+      "Classical literature",
+      "Roman",
+      "Amitié masculine",
+      "Historical fiction",
+      "American fiction (fictional works by one author)",
+      "California, fiction",
+      "Children's fiction",
+      "Voyages and travels, fiction",
+      "People with disabilities, fiction",
+      "Friendship, fiction",
+      "Fiction, general",
+      "West (u.s.), fiction",
+      "Large type books",
+      "American literature",
+      "Critique et interprétation",
+      "Littérature française",
+      "Étude et enseignement",
+      "Fiction, fantasy, general",
+      "Study guides",
+      "Examinations",
+      "Comic books, strips",
+      "Of mice and men (Steinbeck, John)",
+      "American fiction",
+      "Roman américain",
+      "Romans, nouvelles",
+      "Personnes ayant une déficience intellectuelle",
+      "Vie au ranch",
+      "Migrant labor",
+      "Drama",
+      "American drama (dramatic works by one author)",
+      "Fiction, psychological",
+      "collectionID:bannedbooks",
+      "Livres en gros caractères",
+      "Large print books",
+      "Hommes",
+      "Amitié",
+      "Juvcol",
+      "Children's literature",
+      "Readers",
+      "Theater programs",
+      "Specimens",
+      "Habimah",
+      "Mice",
+      "Psychological fiction",
+      "Classics",
+      "Literary Fiction"
+    ],
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL182T",
+      "/tags/OL170T",
+      "/tags/OL169T",
+      "/tags/OL167T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 114,
+    "revision": 114,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-08T21:50:57.551649"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T02:35:35.748449"
+    }
+  }
+}

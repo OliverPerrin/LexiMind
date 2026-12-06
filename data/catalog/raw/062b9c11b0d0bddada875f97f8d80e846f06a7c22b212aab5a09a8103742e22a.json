@@ -1,0 +1,331 @@
+{
+  "url": "https://openlibrary.org/works/OL267096W.json",
+  "retrievedAt": "2026-12-06T00:10:35.373682+00:00",
+  "sha256": "e46b6a544977be8eea7e4cfa5a749c8eaf8450755884152d8aec973c62a5b4cc",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Described by William Faulkner as the best novel ever written and by Fyodor Dostoevsky as “flawless,” Anna Karenina tells of the doomed love affair between the sensuous and rebellious Anna and the dashing officer, Count Vronsky. Tragedy unfolds as Anna rejects her passionless marriage and thereby exposes herself to the hypocrisies of society. Set against a vast and richly textured canvas of nineteenth-century Russia, the novel's seven major characters create a dynamic imbalance, playing out the contrasts of city and country life and all the variations on love and family happiness."
+    },
+    "links": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anna_Karenina",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "VIAF ID: 185779105",
+        "url": "https://viaf.org/viaf/185779105",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "inventaire.io",
+        "url": "https://inventaire.io/entity/wd:Q147787",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Анна Каренина",
+    "covers": [
+      2560652,
+      8236261,
+      2751827,
+      869620,
+      109287,
+      452362,
+      371637,
+      295453,
+      5257991,
+      103626,
+      2199649,
+      2596468,
+      104233,
+      314295,
+      417441,
+      5645395,
+      908565,
+      5743912,
+      1053046,
+      118543,
+      111128,
+      10408278,
+      6889845,
+      4903218,
+      8357891,
+      8739100,
+      9251452,
+      8863311,
+      8889468,
+      9185809,
+      10325813,
+      10510091,
+      10521266,
+      10559218,
+      10692942,
+      10827898,
+      7411537,
+      5923377,
+      5947677,
+      8758750,
+      8583364,
+      10523810,
+      10849593,
+      10871759,
+      11145902,
+      3062541,
+      6822864,
+      8447382,
+      10177683,
+      10440040,
+      10523811,
+      10139549,
+      10238393,
+      4972201,
+      3335299,
+      8617136,
+      1048387,
+      11545728,
+      11589221,
+      12069755,
+      12621911,
+      12639895,
+      11349198,
+      11589220,
+      11608906,
+      11979116,
+      12122531,
+      12164250,
+      12208348,
+      12226026,
+      12227185,
+      12272672,
+      12337969,
+      12756296,
+      12836000,
+      13265283,
+      13959252,
+      1983328,
+      13949445,
+      13515944,
+      13844089,
+      14440594,
+      13666674,
+      13124300,
+      13615058,
+      13675541,
+      13180796,
+      14909319,
+      12369923,
+      971333,
+      971334,
+      10924561,
+      12279353,
+      12296499,
+      12340756,
+      12385660,
+      14440595,
+      13476813,
+      5202197,
+      5202196,
+      12109702,
+      12208350,
+      12208351,
+      13123457,
+      13927107,
+      14083369,
+      14083370,
+      11150374,
+      1757605,
+      1757604,
+      1825818,
+      2482016,
+      13302683,
+      1826925,
+      1826927,
+      2822314,
+      2822385,
+      11160689,
+      13616086,
+      1826922,
+      1826923,
+      1826924,
+      1826926,
+      1826935,
+      2822310,
+      2822311,
+      2822312,
+      2822313,
+      14890462,
+      7396464,
+      12052292,
+      12326763,
+      7913226,
+      11678400,
+      13525487
+    ],
+    "subject_places": [
+      "Russia",
+      "Russia (Federation)",
+      "Israel"
+    ],
+    "first_publish_date": "August 1, 1997",
+    "subject_people": [
+      "Anna Karenina"
+    ],
+    "key": "/works/OL267096W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL26783A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1533-1917",
+      "1801-1917",
+      "19th century",
+      "end of 19th century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Fiction",
+      "Adultery",
+      "Married women",
+      "Social life and customs",
+      "Social conditions",
+      "Upper class women",
+      "Russian literature",
+      "Upper class",
+      "Classic Literature",
+      "Literature",
+      "Drama",
+      "Non-English Fiction",
+      "Romance",
+      "Russian fiction",
+      "open_syllabus_project",
+      "Long Now Manual for Civilization",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 12",
+      "Continental European fiction (fictional works by one author)",
+      "Married people, fiction",
+      "History",
+      "Manners and customs",
+      "Russia",
+      "Love stories",
+      "FICTION / Classics",
+      "FICTION / Literary",
+      "Literary",
+      "Spanish: Adult Fiction",
+      "Slavic philology",
+      "Romance fiction",
+      "morals",
+      "Chang pian xiao shuo",
+      "Translations into English",
+      "Translations from Russian",
+      "English fiction",
+      "Mujeres casadas",
+      "Novela",
+      "Adulterio",
+      "Ancient, Classical & Medieval",
+      "Russian Novel And Short Story",
+      "Literature - Classics / Criticism",
+      "Classics",
+      "Romance - General",
+      "Cuentos de amor",
+      "Vida social y costumbres",
+      "Ficción",
+      "Literature and fiction, historical fiction",
+      "Fiction, romance, historical, general",
+      "Adultery -- Fiction",
+      "Didactic fiction",
+      "Russia -- Fiction",
+      "Large type books",
+      "Femmes mariées",
+      "Romans, nouvelles",
+      "Wives",
+      "Fiction, general",
+      "Youth",
+      "Conduct of life",
+      "Suicide in literature",
+      "Criticism and interpretation",
+      "Anna Karenina (Fictitious character)",
+      "Suicide",
+      "Adultery--russia--fiction",
+      "Married women--fiction",
+      "Adultery--fiction",
+      "Pg3366 .a6 1995",
+      "891.73/3",
+      "Anna Karenina (Tolstoy, Leo, graf)",
+      "Translations into Japanese",
+      "Karénine, Anna (Personnage fictif)",
+      "Conditions sociales",
+      "Mœurs et coutumes",
+      "Theater programs",
+      "Specimens",
+      "Teʼaṭron ha-ʻironi Beʼer-Shevaʻ (Beersheba, Israel)",
+      "Literature, collections",
+      "Marriage",
+      "Love",
+      "Literary collections"
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q147787"
+      ],
+      "bookbrainz": [
+        "db8dcaf9-eaac-4900-9cb2-301e387f554b"
+      ],
+      "musicbrainz": [
+        "c2a47dcc-0ddc-493d-9f55-bc91deb613fb"
+      ],
+      "librarything": [
+        "2340"
+      ],
+      "goodreads": [
+        "2507928"
+      ]
+    },
+    "dewey_number": [
+      "891.733 TOL"
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "KARENIN and his wife continued to live under the same roof, to meet every day, and yet to remain entire strangers to each other."
+    },
+    "excerpts": [
+      {
+        "excerpt": "KARENIN and his wife continued to live under the same roof, to meet every day, and yet to remain entire strangers to each other."
+      }
+    ],
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL167T",
+      "/tags/OL177T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 123,
+    "revision": 123,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-24T16:39:18.816364"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:30:39.407692"
+    }
+  }
+}

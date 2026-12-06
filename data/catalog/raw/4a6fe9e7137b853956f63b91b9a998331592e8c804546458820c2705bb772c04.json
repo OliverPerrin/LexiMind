@@ -1,0 +1,91 @@
+{
+  "url": "https://openlibrary.org/works/OL509183W.json",
+  "retrievedAt": "2026-12-06T00:16:04.248149+00:00",
+  "sha256": "58143a605613aecf3dad76efcf112d95e9aaf0ac54b4b462728686c848b0c3b7",
+  "data": {
+    "title": "Speak",
+    "key": "/works/OL509183W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL33825A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Children's fiction",
+      "Interpersonal relations, fiction",
+      "Schools, fiction",
+      "Rape, fiction",
+      "Mental health",
+      "Teenage girls",
+      "Emotional problems",
+      "Social isolation",
+      "Juvenile fiction",
+      "Fiction",
+      "High schools",
+      "Schools",
+      "Emotional problems of children",
+      "Rape",
+      "Emotional problems of teenagers",
+      "Emotionally disturbed children",
+      "Large type books",
+      "Girls, fiction",
+      "Emotions, fiction",
+      "collectionID:EanesChallenge",
+      "Emotional problems--fiction",
+      "High schools--fiction",
+      "Schools--fiction",
+      "Rape--fiction",
+      "Psychic trauma",
+      "Psychic trauma--fiction",
+      "Pz7.a54385 sp 2011",
+      "[fic]",
+      "Zhang pian xiao shuo",
+      "Ficción juvenil",
+      "Violación",
+      "Problemas emocionales",
+      "Escuelas secundarias"
+    ],
+    "covers": [
+      10857543,
+      -1,
+      1001913,
+      3350674,
+      12355638
+    ],
+    "description": "\"Speak up for yourself--we want to know what you have to say.\" From the first moment of her freshman year at Merryweather High, Melinda knows this is a big fat lie, part of the nonsense of high school. She is friendless, outcast, because she busted an end-of-summer party by calling the cops, so now nobody will talk to her, let alone listen to her. As time passes, she becomes increasingly isolated and practically stops talking altogether. Only her art class offers any solace, and it is through her work on an art project that she is finally able to face what really happened at that terrible party: she was raped by an upperclassman, a guy who still attends Merryweather and is still a threat to her. Her healing process has just begun when she has another violent encounter with him. But this time Melinda fights back, refuses to be silent, and thereby achieves a measure of vindication.\r\n\r\nIn Laurie Halse Anderson's powerful novel, an utterly believable heroine with a bitterly ironic voice delivers a blow to the hypocritical world of high school. She speaks for many a disenfranchised teenager while demonstrating the importance of speaking up for oneself.",
+    "subject_places": [
+      "Mei guo"
+    ],
+    "subject_times": [
+      "Xiandai"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL167T"
+      }
+    ],
+    "latest_revision": 21,
+    "revision": 21,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T04:05:48.420565"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-18T09:00:29.098568"
+    }
+  }
+}

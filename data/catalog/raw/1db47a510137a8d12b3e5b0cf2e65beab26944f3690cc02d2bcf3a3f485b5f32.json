@@ -1,0 +1,238 @@
+{
+  "url": "https://openlibrary.org/works/OL5735363W.json",
+  "retrievedAt": "2026-12-06T00:09:01.577288+00:00",
+  "sha256": "a2ca6bb556a7f0d1cfd87b699ebd390729d0eb40a5c0b9c70a8d4bed8b73070f",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The Hunger Games is a 2008 dystopian novel by the American writer Suzanne Collins. It is written in the perspective of 16-year-old Katniss Everdeen, who lives in the future, post-apocalyptic nation of Panem in North America. The Capitol, a highly advanced metropolis, exercises political control over the rest of the nation. The Hunger Games is an annual event in which one boy and one girl aged 12–18 from each of the twelve districts surrounding the Capitol are selected by lottery to compete in a televised battle royale to the death.\r\n\r\nThe book received critical acclaim from major reviewers and authors. It was praised for its plot and character development. In writing The Hunger Games, Collins drew upon Greek mythology, Roman gladiatorial games, and contemporary reality television for thematic content. The novel won many awards, including the California Young Reader Medal, and was named one of Publishers Weekly's \"Best Books of the Year\" in 2008.\r\n\r\nThe Hunger Games was first published in hardcover on September 14, 2008, by Scholastic, featuring a cover designed by Tim O'Brien."
+    },
+    "links": [
+      {
+        "title": "THE HUNGER GAMES - Suzanne Collins",
+        "url": "http://www.suzannecollinsbooks.com/the_hunger_games_69765.htm",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Hunger Games (novel) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Hunger_Games_(novel)",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Suzanne Collins Talks About ‘The Hunger Games,’ the Books and the Movies",
+        "url": "https://www.nytimes.com/2018/10/18/books/suzanne-collins-talks-about-the-hunger-games-the-books-and-the-movies.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Hunger Games by Suzanne Collins - review",
+        "url": "https://www.theguardian.com/books/2013/nov/22/review-the-hunger-games-suzanne-collins",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Hunger Games - Shmoop",
+        "url": "https://www.shmoop.com/hunger-games/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "SparkNotes: The Hunger Games",
+        "url": "https://www.sparknotes.com/lit/the-hunger-games/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/2024",
+        "url": "https://thegreatestbooks.org/items/2024",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Hunger Games",
+    "covers": [
+      12646537,
+      -1
+    ],
+    "subject_places": [
+      "Panem",
+      "The Capitol",
+      "The Pentagon",
+      "District 12",
+      "The nation of Panem and District 12"
+    ],
+    "subjects": [
+      "severe poverty",
+      "starvation",
+      "oppression",
+      "effects of war",
+      "self-sacrifice",
+      "Science fiction",
+      "Apocalyptic fiction",
+      "Dystopian fiction",
+      "Fiction",
+      "Juvenile works",
+      "Novels",
+      "Young adult works",
+      "Juvenile fiction",
+      "contensts",
+      "Young adult fiction",
+      "Game shows",
+      "Television programs",
+      "New York Times bestseller",
+      "Contests",
+      "nyt:series_books=2010-08-21",
+      "Long Now Manual for Civilization",
+      "Reality television programs",
+      "Television game shows",
+      "Survival",
+      "Interpersonal relations",
+      "Roman",
+      "Amerikanisches Englisch",
+      "Sisters",
+      "Young women",
+      "Dystopias",
+      "Survival skills",
+      "Blind",
+      "Books and reading",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Survival Stories",
+      "Action & Adventure",
+      "Children's fiction",
+      "Survival, fiction",
+      "Interpersonal relations, fiction",
+      "Contests, fiction",
+      "Television, fiction",
+      "Large type books",
+      "Future",
+      "violent",
+      "life risking",
+      "bravery.",
+      "Roman pour jeunes adultes",
+      "Habiletés de survie",
+      "Roman d'aventures",
+      "Concours et compétitions",
+      "Relations humaines",
+      "Romans, nouvelles",
+      "Émissions televiseés",
+      "Spanish language materials",
+      "Supervivencia",
+      "Novela juvenil",
+      "Relaciones humanas",
+      "Programas de televisión",
+      "Concursos",
+      "Fantastische Erzahlung",
+      "Fantastische Literatur",
+      "Action and adventure fiction",
+      "Contests Fiction",
+      "Fictional Work",
+      "Interpersonal relations Fiction",
+      "Jeux télévisés Romans, nouvelles, etc. pour la jeunesse",
+      "Reality television programs Fiction",
+      "Reality television programs Juvenile fiction",
+      "Romans",
+      "Survival Fiction",
+      "Survival skills Fiction",
+      "Television game shows Juvenile fiction",
+      "Television programs Fiction",
+      "Émissions télévisées",
+      "Novela",
+      "Televisión",
+      "Programas",
+      "Competencias",
+      "American fiction",
+      "Translations into Chinese",
+      "Chinese language materials",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Literature and fiction, juvenile",
+      "Short stories",
+      "Fantasy fiction",
+      "American literature, study and teaching",
+      "Serie:The_Hunger_Games"
+    ],
+    "subject_people": [
+      "Katniss Everdeen",
+      "Peeta Mellark",
+      "Gale Hawthorne",
+      "Elmo",
+      "President Snow",
+      "Primrose Everdeen",
+      "Effie",
+      "Haymitch Abernathy",
+      "Cinna",
+      "Effie Trincket",
+      "Rue",
+      "Cato",
+      "Foxface",
+      "Clove",
+      "Thresh",
+      "Madge Undersee",
+      "Mayor Undersee",
+      "Venia",
+      "Flavius",
+      "Octavia",
+      "Atala",
+      "Glimmer",
+      "Caesar Flickerman",
+      "Claudius Templesmith",
+      "Gamemakers",
+      "Peacekeepers"
+    ],
+    "key": "/works/OL5735363W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1394359A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "Future"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL163T"
+      },
+      {
+        "key": "/tags/OL164T"
+      },
+      {
+        "key": "/tags/OL179T"
+      }
+    ],
+    "latest_revision": 173,
+    "revision": 173,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T11:10:55.999788"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:23.453257"
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "url": "https://openlibrary.org/works/OL3946622W.json",
+  "retrievedAt": "2026-12-06T00:12:39.743320+00:00",
+  "sha256": "b1df939bd0bd7dd944426bd7b7167d07fe9213e293dc0c438987786e989363ca",
+  "data": {
+    "links": [
+      {
+        "title": "Wikipedia: \"The Book of Five Rings\"",
+        "url": "https://en.wikipedia.org/wiki/The_Book_of_Five_Rings",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Amazon.com",
+        "url": "https://www.amazon.com/Book-Five-Rings-Miyamoto-Musashi/dp/9354991203/ref=sr_1_1?crid=3QONG76HHR2LL&dib=eyJ2IjoiMSJ9.gh2siQdcQllQOeaonlXmow.jK79fyboFe2s7EpFHVoNBvJNVhJnpDOFEWsz-JIFsxs&dib_tag=se&keywords=9354991203&nsdOptOutParam=true&qid=1777544398&s=books&sprefix=9388118731%2Cstripbooks-intl-ship%2C457&sr=1-1",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Booksdata.org",
+        "url": "https://generalpress.booksdata.org/book/BD00054770/the-book-of-five-rings-miyamoto-musashi-9789354991202",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Gorin no sho",
+    "covers": [
+      6621293,
+      4672670,
+      817547,
+      859475,
+      635200,
+      675073,
+      877656,
+      9322274,
+      10026696,
+      10245601,
+      13507021,
+      13000953,
+      13910839,
+      13547594,
+      14466829,
+      10534606,
+      10560932,
+      11346816,
+      11371490,
+      13986677,
+      14124254,
+      1005169,
+      13450688,
+      13458925,
+      2296323,
+      1004935,
+      1005104,
+      763071,
+      1043822,
+      1053756,
+      8397818,
+      14033065,
+      10021064,
+      13441651,
+      12341099,
+      12874375
+    ],
+    "subject_places": [
+      "Japan",
+      "Japón-",
+      "Japonia-",
+      "Japón"
+    ],
+    "subjects": [
+      "Biography",
+      "Bushido",
+      "Ciencia militar",
+      "Early works to 1800",
+      "Kendo",
+      "Management",
+      "Martial arts",
+      "Military art and science",
+      "Obras anteriores a 1800",
+      "Swordplay",
+      "Swordsmen",
+      "Art et science militaires",
+      "Ouvrages avant 1800",
+      "New Age / Body, Mind & Spirit",
+      "Spanish: Adult Nonfiction",
+      "Occultism",
+      "Cults",
+      "Religion - General",
+      "Swordplay, japan",
+      "Military art and science, early works to 1800",
+      "Taoism",
+      "Japans",
+      "Sports, asia",
+      "Esgrima",
+      "Stick fighting",
+      "Epe es",
+      "Japon",
+      "Philosophie japonaise",
+      "Histoire",
+      "Espadachines",
+      "Hand-to-hand fighting, Oriental",
+      "Long Now Manual for Civilization",
+      "Kendō",
+      "Cultura",
+      "Civilización",
+      "Zibilizazioa",
+      "Kultura",
+      "Usos y costumbres",
+      "Ohitura eta usadioak",
+      "Arte y ciencia militar",
+      "Philosophy",
+      "Classics",
+      "Nonfiction",
+      "History",
+      "Military Science",
+      "Literary collections",
+      "Japanese Philosophy"
+    ],
+    "key": "/works/OL3946622W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2716232A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": "A psychological guide to strategy applicable to business, philosophy, or martial arts, written by sixteenth-century warrior Miyamoto Musashi as a means of explaining his success as a practitioner of Japanese swordfighting, or Kendo.",
+    "first_publish_date": "1982",
+    "subject_times": [
+      "Early works to 1800"
+    ],
+    "subject_people": [
+      "Munenori Yagyū (1571-1646)",
+      "Shōji Ōkōchi",
+      "Musashi Miyamoto (1584-1645)"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 34,
+    "revision": 34,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T04:55:26.408229"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-12-05T09:29:25.430809"
+    }
+  }
+}

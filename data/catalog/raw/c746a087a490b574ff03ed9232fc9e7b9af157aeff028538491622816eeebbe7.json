@@ -1,0 +1,85 @@
+{
+  "url": "https://openlibrary.org/works/OL16239519W.json",
+  "retrievedAt": "2026-12-06T00:20:22.242821+00:00",
+  "sha256": "9a800c83819be68043e051bca6aa2b85529819752e69b6a6df99639bd7c930c3",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Orphaned by the Border Wars, Alina Starkov is taken from obscurity and her only friend, Mal, to become the protegé of the mysterious Darkling, who trains her to join the magical elite in the belief that she is the Sun Summoner, who can destroy the monsters of the Fold."
+    },
+    "covers": [
+      13816048
+    ],
+    "key": "/works/OL16239519W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL7032054A"
+        }
+      }
+    ],
+    "title": "Shadow and Bone",
+    "subjects": [
+      "Magic",
+      "Ability",
+      "Fantasy fiction",
+      "Orphans",
+      "Fantasy",
+      "Monsters",
+      "Fiction",
+      "Children's fiction",
+      "Magic, fiction",
+      "Monsters, fiction",
+      "Orphans, fiction",
+      "Juvenile fiction",
+      "Imaginary wars and battles",
+      "Fairy Tales & Folklore",
+      "Good vs evil",
+      "nyt:chapter-books=2012-06-24",
+      "New York Times bestseller",
+      "Series:Shadow-and-Bone",
+      "First Person (Point of View)",
+      "High Fantasy",
+      "Paranormal",
+      "Romance",
+      "Romance fiction",
+      "Young Adult",
+      "Young Adult Fantasy",
+      "Series:Grishaverse",
+      "Young adult fiction"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL331109L"
+        },
+        "position": "1"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL177T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 32,
+    "revision": 32,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2011-11-04T09:11:43.335968"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:38:06.009573"
+    }
+  }
+}

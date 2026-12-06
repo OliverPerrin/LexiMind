@@ -1,0 +1,96 @@
+{
+  "url": "https://openlibrary.org/works/OL29226517W.json",
+  "retrievedAt": "2026-12-06T00:09:09.305356+00:00",
+  "sha256": "7fa118ceffd3223381cc416b411ffa9dca1b66a1fd52cf5a2c62f12db1bb1590",
+  "data": {
+    "type": {
+      "key": "/type/work"
+    },
+    "title": "Fourth Wing",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7825177A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "key": "/works/OL29226517W",
+    "description": {
+      "type": "/type/text",
+      "value": "Twenty-year-old Violet Sorrengail was supposed to enter the Scribe Quadrant, living a quiet life among books and history. Now, the commanding general—also known as her tough-as-talons mother—has ordered Violet to join the hundreds of candidates striving to become the elite of Navarre: dragon riders.\r\n\r\nBut when you’re smaller than everyone else and your body is brittle, death is only a heartbeat away...because dragons don’t bond to “fragile” humans. They incinerate them.\r\n\r\nWith fewer dragons willing to bond than cadets, most would kill Violet to better their own chances of success. The rest would kill her just for being her mother’s daughter—like Xaden Riorson, the most powerful and ruthless wingleader in the Riders Quadrant.\r\n\r\nShe’ll need every edge her wits can give her just to see the next sunrise.\r\n\r\nYet, with every day that passes, the war outside grows more deadly, the kingdom's protective wards are failing, and the death toll continues to rise. Even worse, Violet begins to suspect leadership is hiding a terrible secret.\r\n\r\nFriends, enemies, lovers. Everyone at Basgiath War College has an agenda—because once you enter, there are only two ways out: graduate or die."
+    },
+    "subjects": [
+      "Fantasía",
+      "Fantasy",
+      "ficciones",
+      "Fiction",
+      "Romántica",
+      "Romance",
+      "Romántico",
+      "joven adulto",
+      "Young adult fiction",
+      "nyt:combined-print-and-e-book-fiction=2023-05-21",
+      "New York Times bestseller",
+      "Serie:The_Empyrean",
+      "Ficción"
+    ],
+    "covers": [
+      14407898
+    ],
+    "identifiers": {
+      "librarything": [
+        "29708246"
+      ]
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL331363L"
+        },
+        "position": "1"
+      }
+    ],
+    "links": [
+      {
+        "title": "Fourth wing PDF",
+        "url": "https://www.lokepub.com/novel/fourth-wing/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Fourth wing PDF",
+        "url": "https://chesserresources.com/doc/fourth-wing-the-empyrean-by-rebecca-yarros/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL169T"
+      },
+      {
+        "key": "/tags/OL177T"
+      }
+    ],
+    "latest_revision": 23,
+    "revision": 23,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2022-10-20T05:47:25.436747"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T20:03:11.525843"
+    }
+  }
+}

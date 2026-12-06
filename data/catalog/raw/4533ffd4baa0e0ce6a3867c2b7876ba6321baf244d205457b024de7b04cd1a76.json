@@ -1,0 +1,94 @@
+{
+  "url": "https://openlibrary.org/works/OL20354498W.json",
+  "retrievedAt": "2026-12-06T00:09:11.475687+00:00",
+  "sha256": "ee38ccd437cd339caa7d446f6e5033f9350622ba4baee522b326a8df43e85a99",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Boy meets boy.\r\nBoys become friends.\r\nBoys fall in love.\r\n\r\nCharlie and Nick are at the same school, but they've never met ... until one day when they're made to sit together.\r\nThey quickly become friends, and soon Charlie is falling hard for Nick, even though he doesn't think he has a chance.\r\n\r\nBut love works in surprising ways, and Nick is more interested in Charlie than either of them realise."
+    },
+    "title": "Heartstopper, Volume 1",
+    "covers": [
+      9020805,
+      10411931,
+      12749584,
+      10449407,
+      12567876,
+      12272102,
+      12869874
+    ],
+    "subjects": [
+      "Young adult fiction, comics & graphic novels, lgbt",
+      "Young adult fiction, comics & graphic novels, lgbtq+",
+      "High schools",
+      "Comic books, strips",
+      "Boys",
+      "Gays",
+      "Love in adolescence",
+      "Friendship",
+      "Mental illness",
+      "nyt:graphic-books-and-manga=2022-05-08",
+      "New York Times bestseller",
+      "High school students",
+      "LGBTQ graphic novels",
+      "LGBTQ young adult"
+    ],
+    "subject_people": [
+      "Charlie Spring",
+      "Nick Nelson"
+    ],
+    "key": "/works/OL20354498W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7614645A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL329102L"
+        },
+        "position": "1"
+      }
+    ],
+    "identifiers": {
+      "bookbrainz": [
+        "0e293ac3-2e4f-442f-9f78-8f0706528e01"
+      ],
+      "librarything": [
+        "21968105"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL173T"
+      },
+      {
+        "key": "/tags/OL177T"
+      }
+    ],
+    "latest_revision": 24,
+    "revision": 24,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-10-26T13:22:16.577781"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-18T08:59:26.358086"
+    }
+  }
+}

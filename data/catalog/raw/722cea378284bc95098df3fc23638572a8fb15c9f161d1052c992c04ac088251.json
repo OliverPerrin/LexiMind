@@ -1,0 +1,280 @@
+{
+  "url": "https://openlibrary.org/works/OL69612W.json",
+  "retrievedAt": "2026-12-06T00:11:21.362215+00:00",
+  "sha256": "cebb5ce4b145c72bfee962a2a371b670a8930c3c41ba28dc7b72d8dbac4a46f5",
+  "data": {
+    "description": "A ten-year-old orphan comes to live in a lonely house on the Yorkshire moors where she discovers an invalid cousin and the mysteries of a locked garden.",
+    "key": "/works/OL69612W",
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Fiction, general",
+      "Friendship, fiction",
+      "People with disabilities, fiction",
+      "Great britain, fiction",
+      "Child and youth fiction",
+      "Children's fiction",
+      "Gardens, fiction",
+      "England, fiction",
+      "American literature",
+      "Orphans, fiction",
+      "Great britain, history, fiction",
+      "English language",
+      "Orphans",
+      "Juvenile fiction",
+      "Gardens",
+      "Fiction",
+      "Children with disabilities",
+      "Loneliness in children",
+      "Fiction, coming of age",
+      "Fantasy fiction",
+      "Toy and movable books",
+      "American fiction",
+      "People with disabilities",
+      "Stories",
+      "Huérfanos",
+      "Ficción juvenil",
+      "Jardines",
+      "Impedidos",
+      "Friendship",
+      "Sick children",
+      "History",
+      "Families",
+      "Pictorial works",
+      "Familles",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Amitié",
+      "Jardins",
+      "Ouvrages illustrés",
+      "Children's stories, American",
+      "Great Britain",
+      "Personnes handicapées",
+      "Girls, fiction",
+      "American literature, study and teaching",
+      "American fiction, history and criticism",
+      "Children",
+      "Enfants",
+      "Romans, nouvelles",
+      "Orphelins",
+      "Roman pour la jeunesse",
+      "Physically handicapped",
+      "England",
+      "Literature",
+      "Dictionaries",
+      "Chinese",
+      "Selbsterziehung",
+      "Freundschaft",
+      "Garten",
+      "Waisenkind",
+      "Korean",
+      "Spanish",
+      "French",
+      "Therapeutic use",
+      "Gardening",
+      "Cousins",
+      "Spanish language materials",
+      "Detective and mystery stories",
+      "strategies",
+      "classic",
+      "Physically disabled children",
+      "Children's stories, English",
+      "People with physical disabilities",
+      "Juvenile literature",
+      "Children's stories",
+      "JUVENILE FICTION / Family / Orphans & Foster Homes",
+      "JUVENILE FICTION / Girls & Women",
+      "JUVENILE FICTION / Social Themes / Friendship",
+      "JUVENILE FICTION / Lifestyles / Country Life",
+      "JUVENILE FICTION / Disabilities & Special Needs",
+      "English language, textbooks for foreign speakers",
+      "Readers",
+      "British and irish fiction (fictional works by one author)",
+      "Grandparents, fiction",
+      "Great britain, history, 19th century, fiction",
+      "Grandfathers",
+      "Language and languages, study and teaching",
+      "Love, fiction",
+      "Mystery and detective stories",
+      "Fiction, mystery & detective, general",
+      "Private investigators, fiction",
+      "Literature and fiction, juvenile",
+      "Fiction, action & adventure",
+      "Fiction, thrillers, suspense",
+      "Classic Literature",
+      "Long Now Manual for Civilization",
+      "Friendship in children",
+      "Loneliness",
+      "Fiction, fantasy, general",
+      "Reading"
+    ],
+    "covers": [
+      12622062,
+      9025496,
+      11235414,
+      794497,
+      9290906,
+      8236879,
+      8141465,
+      8236878,
+      2412693,
+      50001,
+      1260554,
+      458115,
+      2111082,
+      24536,
+      8505379,
+      8975281,
+      9005725,
+      1123321,
+      7438312,
+      8317813,
+      8763647,
+      8770903,
+      8787086,
+      9033989,
+      10186236,
+      1990190,
+      5019124,
+      788352,
+      5071901,
+      105836,
+      8600439,
+      8686562,
+      8761986,
+      8765735,
+      4660060,
+      110710,
+      7811110,
+      8021324,
+      8021807,
+      8970686,
+      10122124,
+      2740602,
+      5092213,
+      3005640,
+      417935,
+      1968154,
+      3013159,
+      2740671,
+      8600447,
+      8739052,
+      9213156,
+      10122115,
+      10186235,
+      4969426,
+      5269861,
+      1067800,
+      4799041,
+      10610336,
+      8926648,
+      10471355,
+      1288605,
+      11121480,
+      4939624,
+      833243,
+      751824,
+      7279395,
+      10654993,
+      6637832,
+      11365489,
+      11560074,
+      11603844,
+      11966971,
+      12095536,
+      12377090,
+      12617741,
+      12620356,
+      13643585,
+      11951414,
+      5076286,
+      11980038,
+      13442838
+    ],
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL23767A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "The Secret Garden",
+    "subject_places": [
+      "Yorkshire (England)",
+      "England",
+      "Great Britain",
+      "Yorkshire",
+      "Yorkshire (Inglaterra)",
+      "India"
+    ],
+    "subject_people": [
+      "Frances Hodgson Burnett (1849-1924)",
+      "Sherlock Holmes"
+    ],
+    "subject_times": [
+      "20th century",
+      "Edward VII, 1901-1910",
+      "1900"
+    ],
+    "links": [
+      {
+        "title": "The Secret Garden: Annotated with Reading Strategies",
+        "url": "https://www.smashwords.com/books/view/673548",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "ePub",
+        "url": "https://www.smashwords.com/books/download/673548/8/latest/0/0/the-secret-garden-annotated-with-reading-strategies.epub",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "MOBI (Kindle)",
+        "url": "https://www.smashwords.com/books/download/673548/4/latest/0/0/the-secret-garden-annotated-with-reading-strategies.mobi",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "PDF",
+        "url": "https://www.smashwords.com/books/download/673548/1/latest/0/0/the-secret-garden-annotated-with-reading-strategies.pdf",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL174T",
+      "/tags/OL175T",
+      "/tags/OL164T",
+      "/tags/OL180T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "content_formats": [
+      {
+        "key": "/tags/OL128T"
+      }
+    ],
+    "latest_revision": 82,
+    "revision": 82,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-16T05:15:16.306558"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T23:13:46.355988"
+    }
+  }
+}

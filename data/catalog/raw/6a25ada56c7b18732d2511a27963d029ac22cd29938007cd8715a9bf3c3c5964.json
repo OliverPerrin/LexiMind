@@ -1,0 +1,184 @@
+{
+  "url": "https://openlibrary.org/works/OL71037W.json",
+  "retrievedAt": "2026-12-06T00:11:43.441645+00:00",
+  "sha256": "710b402e2bd58d00f1c7392dbf360db0ae064d72f54deb4aac11227faf1f8d16",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Four adventurous siblings—Peter, Susan, Edmund, and Lucy Pevensie—step through a wardrobe door and into the land of Narnia, a land frozen in eternal winter and enslaved by the power of the White Witch. But when almost all hope is lost, the return of the Great Lion, Aslan, signals a great change . . . and a great sacrifice.\r\n\r\nJourney into the land beyond the wardrobe! The Lion, the Witch and the Wardrobe is the second book in C. S. Lewis's classic fantasy series, which has been captivating readers of all ages for over sixty years. This is a stand-alone novel, but if you would like journey back to Narnia, read The Horse and His Boy, the third book in The Chronicles of Narnia.\r\n([source](http://www.cslewis.com/us/books/hardcover/the-lion-the-witch-and-the-wardrobe/9780060234812/))\r\n\r\n---\r\n\r\nAlso contained in:\r\n\r\n- [Chronicles of Narnia](https://openlibrary.org/works/OL70988W/The_Chronicles_of_Narnia)\r\n- [Tales of Narnia](https://openlibrary.org/works/OL71080W)"
+    },
+    "links": [
+      {
+        "title": "The Lion, the Witch and the Wardrobe - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Lion,_the_Witch_and_the_Wardrobe",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Lion, the Witch and the Wardrobe by C. S. Lewis - review",
+        "url": "https://www.theguardian.com/childrens-books-site/2015/may/23/review-cs-lewis-lion-witch-and-wardrobe",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Lion, the Witch and the Wardrobe",
+    "covers": [
+      -1,
+      8441376,
+      10123765,
+      10345986,
+      10706406,
+      1046642,
+      1052213,
+      29170
+    ],
+    "subject_places": [
+      "England",
+      "Narnia",
+      "Narnia (Imaginary place)",
+      "Narnia  (Imaginary place)s",
+      "Narnia (Lugar imaginario)",
+      "London",
+      "Cair Paravel",
+      "Stone Table"
+    ],
+    "subjects": [
+      "the Blitz",
+      "fauns",
+      "Turkish Delight",
+      "lions",
+      "English Children's stories",
+      "Fantasy & Magic",
+      "Action & Adventure",
+      "Classics",
+      "English Fantasy fiction",
+      "Witches",
+      "Winter",
+      "Science Fiction & Fantasy",
+      "English Christian fiction",
+      "Spanish language materials",
+      "Fiction",
+      "Good and evil",
+      "Leones",
+      "Open Library Staff Picks",
+      "Brujas",
+      "Magic",
+      "Translations from English",
+      "Children's stories, English",
+      "Ficción juvenil",
+      "Novela fantástica",
+      "open_syllabus_project",
+      "Fantasy fiction",
+      "Juvenile fiction",
+      "Bien y mal",
+      "Fantasy",
+      "Fairy tales",
+      "Lion",
+      "JUVENILE FICTION / Fantasy & Magic",
+      "Narnia (Imaginary place)",
+      "JUVENILE FICTION / Classics",
+      "Children",
+      "Animals",
+      "Aslan the Lion (Fictitious character)",
+      "JUVENILE FICTION / Action & Adventure",
+      "Friendship",
+      "Narnia (Lugar imaginario)",
+      "Narnia (imaginary place), fiction",
+      "Children's fiction",
+      "Large type books",
+      "Children's literature, study and teaching",
+      "British and irish fiction (fictional works by one author)",
+      "Adventure and adventurers, fiction",
+      "Child and youth fiction",
+      "Lion, fiction",
+      "Witches, fiction",
+      "Short stories",
+      "Literature and fiction, fantasy",
+      "Fiction, fantasy, general",
+      "Fiction, action & adventure",
+      "Pictorial works",
+      "Fiction, thrillers, general",
+      "Accelerated Reader",
+      "5.8.",
+      "History",
+      "Histoire",
+      "Ukraïnsʹka pravoslavna hromada Uspinni︠a︡ Presvi︠a︡toĭ Bohorodyt︠s︡i v Valeĭ-Sureĭ, B.K.",
+      "Ukraĭnsʹka pravoslavna gromada Uspínnja Presvjatoĭ Bogorodicí v Valeǰ-Sureǰ",
+      "Christianity",
+      "Juvenile works",
+      "Siblings"
+    ],
+    "subject_people": [
+      "Aslan",
+      "Lucy Pevensie",
+      "Susan Pevensie",
+      "Edmund Pevensie",
+      "Peter Pevensie",
+      "Jadis the White Witch",
+      "Mr. Beaver",
+      "Mrs. Beaver",
+      "Giant Rumblebuffin",
+      "Father Christmas",
+      "Maugrim",
+      "Mr. Tumnus",
+      "Digory Kirke",
+      "Richard Rahl",
+      "Aslan the Lion (Fictitious character)"
+    ],
+    "key": "/works/OL71037W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL31574A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1940",
+      "1941"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "excerpts": [
+      {
+        "excerpt": "Once ther were four children whose names were Peter, Susan, Edmund and Lucy.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "location": "/works/OL483015W",
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327423L"
+        },
+        "position": "1"
+      }
+    ],
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL179T",
+      "/tags/OL169T",
+      "/tags/OL164T",
+      "/tags/OL180T"
+    ],
+    "latest_revision": 41,
+    "revision": 41,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-16T06:47:05.979819"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T21:40:01.364650"
+    }
+  }
+}

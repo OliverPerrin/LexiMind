@@ -1,0 +1,119 @@
+{
+  "url": "https://openlibrary.org/works/OL17203232W.json",
+  "retrievedAt": "2026-12-06T00:16:22.021011+00:00",
+  "sha256": "df0093d10515e34ac4c4efbfbee39848c0442c86bf4d648ae5475fdf8520b6a1",
+  "data": {
+    "subtitle": "Tales from a Not-So-Glam TV Star",
+    "description": "This is yet another book of Dork Diaries. Nikki is getting her shot to become famous on the news, but there's obstacles. 1.Mackenzie. Will there be another Big Mac attack? 2.Brianna. You think that Brianna is nothing but a cute child, or maybe you think she's a Category 5 hurricane in pigtails? Let's see if Brianna strikes again. You probably know Dork Diaries: Middle School Mayhem, enemies, little sisters, and **ROMANCE**! Will Nikki Maxwell and Brandon Roberts officially KISS?! Read the book to find out :)",
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "https://openlibrary.org/works/OL17203232W/Dork_Diaries_7/edit#about",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Dork Diaries 7",
+    "covers": [
+      7879562,
+      7746331,
+      10328201,
+      7900829,
+      10189342
+    ],
+    "subject_places": [
+      "Westchester",
+      "Highschool",
+      "Home"
+    ],
+    "subjects": [
+      "Diary",
+      "Bands (Music)",
+      "Reality television programs",
+      "Diaries",
+      "Juvenile fiction",
+      "Fiction",
+      "Sound recordings",
+      "Production and direction",
+      "Friendship",
+      "Comics & Graphic Novels",
+      "Social Themes",
+      "Singers",
+      "Maxwell, Nikki (Fictitious character) - Juvenile fiction",
+      "Singers - Juvenile fiction",
+      "Diary fiction - Juvenile fiction",
+      "Children's fiction",
+      "Friendship, fiction",
+      "Bands (music), fiction",
+      "Television, fiction",
+      "Highschool",
+      "Diaries, fiction",
+      "Middle grade",
+      "diary",
+      "romance",
+      "awkwardness",
+      "crushes",
+      "fashion",
+      "body image",
+      "Self-acceptance",
+      "School",
+      "Young Adult",
+      "Family",
+      "Humorous stories",
+      "Humor"
+    ],
+    "subject_people": [
+      "Rachel Renee Russell",
+      "Niki",
+      "MacKenzie",
+      "Nikki Maxwell   Makenzie Hollister"
+    ],
+    "key": "/works/OL17203232W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL6511535A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "Modern",
+      "Highschool",
+      "Present"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327639L"
+        },
+        "position": "7"
+      }
+    ],
+    "genres": [
+      "/tags/OL172T",
+      "/tags/OL177T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 24,
+    "revision": 24,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2015-10-08T21:22:33.527409"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:48:39.016938"
+    }
+  }
+}

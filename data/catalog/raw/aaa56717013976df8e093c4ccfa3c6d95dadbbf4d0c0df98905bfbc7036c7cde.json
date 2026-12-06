@@ -1,0 +1,143 @@
+{
+  "url": "https://openlibrary.org/works/OL1455042W.json",
+  "retrievedAt": "2026-12-06T00:15:08.397035+00:00",
+  "sha256": "efc8c7939a79503f166778e63d9fd32c32a919b45933158ee0f8d671b3499ac0",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "***The famous Swiss classic about Heidi, a five-year-old orphan girl*** who goes to live with her grandfather, and his goats, in an alm (Alpine pasture)...up the Alps. **One of the most loved classics ...both by children and adults, alike.**\r\n\r\n***Little orphan Heidi goes to live high in the Alps with her gruff grandfather and brings happiness to all who know her on the mountain. When Heidi goes to Frankfurt to work in a wealthy household, she dreams of returning to the mountains and meadows, her friend Peter, and her beloved grandfather.***"
+    },
+    "links": [
+      {
+        "title": "wikipedia",
+        "url": "http://en.wikipedia.org/wiki/Heidi",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Project Gutenberg (eBooks and audio)",
+        "url": "http://www.gutenberg.org/ebooks/search/?query=heidi",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Heidi",
+    "covers": [
+      2668686,
+      436131,
+      780292,
+      371636,
+      8783205,
+      8236370,
+      616446,
+      5917648,
+      -1
+    ],
+    "subject_places": [
+      "Swiss Alps",
+      "Switzerland"
+    ],
+    "subjects": [
+      "Johanna Spyri",
+      "Children",
+      "Grades 3-4",
+      "Children's",
+      "Kid's",
+      "Juvenile",
+      "Adult",
+      "Fiction",
+      "Classic",
+      "Literature",
+      "Stories",
+      "Story",
+      "Book",
+      "Chapter books",
+      "Hardcover",
+      "Paperback",
+      "Braille",
+      "Audio book",
+      "e-book",
+      "Family",
+      "5 Year old",
+      "Orphan",
+      "Heidi (fictional character)",
+      "Grandfather",
+      "Nature",
+      "Love of nature",
+      "Goats",
+      "Mountain life",
+      "Swiss Alps",
+      "Swiss (German)",
+      "History",
+      "Invalids",
+      "Grandfathers",
+      "Juvenile fiction",
+      "Orphans",
+      "Children's fiction",
+      "Grandparents, fiction",
+      "Orphans, fiction",
+      "Switzerland, fiction",
+      "Fiction, general",
+      "Girls, fiction",
+      "Grandparent-grandchild relationship",
+      "Juvenile literature",
+      "Switzerland",
+      "Alps, fiction",
+      "Family life, fiction",
+      "Short stories",
+      "Heidi (Fictitious character : Spyri)",
+      "Grandparent and child",
+      "Classics",
+      "Classic Literature",
+      "German fiction",
+      "Translations into English",
+      "Historical fiction",
+      "Ice skating",
+      "collection:Name",
+      "Conduct of life",
+      "Sick children",
+      "City and town life"
+    ],
+    "subject_people": [
+      "Heidi (fictional character)"
+    ],
+    "key": "/works/OL1455042W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL153463A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "Around 1827"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL170T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 105,
+    "revision": 105,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T21:34:21.829639"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T17:40:53.624002"
+    }
+  }
+}

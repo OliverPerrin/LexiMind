@@ -1,0 +1,106 @@
+{
+  "url": "https://openlibrary.org/works/OL16361029W.json",
+  "retrievedAt": "2026-12-06T00:09:47.968843+00:00",
+  "sha256": "d9238a930fe62640d50ce58a11163c6952aa81d6cbaa1c13a900590c8968fbeb",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "For thirty-five girls, the Selection is the chance of a lifetime. The opportunity to escape the life laid out for them since birth. To be swept up in a world of glittering gowns and priceless jewels. To live in a palace and compete for the heart of gorgeous Prince Maxon.\r\n\r\nBut for America Singer, being Selected is a nightmare. It means turning her back on her secret love with Aspen, who is a caste below her. Leaving her home to enter a fierce competition for a crown she doesn't want. Living in a palace that is constantly threatened by violent rebel attacks.\r\n\r\nThen America meets Prince Maxon. Gradually, she starts to question all the plans she's made for herself—and realizes that the life she's always dreamed of may not compare to a future she never imagined."
+    },
+    "title": "The Selection (The Selection #1)",
+    "covers": [
+      7101900,
+      9153825,
+      10112853,
+      -1,
+      10533385,
+      13004040,
+      13292190,
+      9358291,
+      10641563,
+      12339141,
+      12528247,
+      12662752,
+      8113940,
+      10468811,
+      12201252
+    ],
+    "subjects": [
+      "Contests",
+      "Love",
+      "Princes",
+      "JUVENILE FICTION / Love & Romance",
+      "Revolutionaries",
+      "JUVENILE FICTION / Girls & Women",
+      "Social classes",
+      "Fiction",
+      "Marriage",
+      "JUVENILE FICTION / General",
+      "Juvenile fiction",
+      "Matrimonio",
+      "Príncipes",
+      "Juvenile ficción",
+      "Ficción",
+      "Competencia",
+      "Clases sociales",
+      "Korean language materials",
+      "nyt:chapter-books=2012-05-13",
+      "New York Times bestseller",
+      "Children's fiction",
+      "Marriage, fiction",
+      "Contests, fiction",
+      "Princes, fiction",
+      "Love, fiction",
+      "Romance fiction",
+      "Mariage",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Concours et compétitions",
+      "Classes sociales",
+      "Révolutionnaires",
+      "Dystopias"
+    ],
+    "key": "/works/OL16361029W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL6788551A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "Future"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL334584L"
+        },
+        "position": "1"
+      }
+    ],
+    "genres": [
+      "/tags/OL177T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 24,
+    "revision": 24,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2011-12-28T11:08:56.445125"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T09:52:33.892935"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "url": "https://openlibrary.org/works/OL1833989W.json",
+  "retrievedAt": "2026-12-06T00:16:19.720767+00:00",
+  "sha256": "9d1830764a31ed80514b6302d804521bd3f0e2c54260a116ccb7ed81cf2a0d70",
+  "data": {
+    "description": "Christine is brought up by her itinerant musician father, whose death she mourns endlessly. She achieves a singing position in the Paris Opera line, where a mysterious voice teaches her to unleash her musical potential. The voice belongs to Erik, a deformed musical genius who lives in the opera house. As Christine's singing career takes off, her childhood friend Raoul begins to court her, and he and Erik fight jealously for Christine's hand.\r\n\r\n\r\n  [1]: http://litl",
+    "title": "Le fantôme de l'opéra",
+    "covers": [
+      8245407
+    ],
+    "subject_places": [
+      "Paris (France)",
+      "France",
+      "Paris"
+    ],
+    "first_publish_date": "1911",
+    "key": "/works/OL1833989W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL219597A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "20th century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Fiction",
+      "Opera",
+      "Composers",
+      "Phantom of the Opera (Fictitious character)",
+      "Readers",
+      "English language",
+      "Horror stories",
+      "Chinese language",
+      "Chinese",
+      "Reading comprehension",
+      "Foreign speakers",
+      "Textbooks for foreign speakers",
+      "Study and teaching",
+      "Translations into English",
+      "Opera de Paris",
+      "French fiction",
+      "Romance fiction",
+      "Psychological fiction",
+      "Horror tales",
+      "Fiction, thrillers",
+      "Children's fiction",
+      "Paris (france), fiction",
+      "France, fiction",
+      "Phantom of the opera (fictitious character), fiction",
+      "Composers, fiction",
+      "Fiction, gothic",
+      "Fiction, horror",
+      "Readers for new literates",
+      "Musical fiction",
+      "Musicals",
+      "Adaptations",
+      "Juvenile fiction",
+      "Singers",
+      "History"
+    ],
+    "genres": [
+      "/tags/OL171T",
+      "/tags/OL177T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 31,
+    "revision": 31,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:26:31.420810"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-25T13:46:26.696962"
+    }
+  }
+}

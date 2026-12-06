@@ -1,0 +1,154 @@
+{
+  "url": "https://openlibrary.org/works/OL1938178W.json",
+  "retrievedAt": "2026-12-06T00:12:09.963452+00:00",
+  "sha256": "8454b5c66dde72bf3c823714ca3762e463fc7f1a513aabd0c0db2a95f3fc63a3",
+  "data": {
+    "title": "The Gruffalo",
+    "key": "/works/OL1938178W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL232548A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": "The Gruffalo is a British children's picture book by writer and playwright Julia Donaldson, illustrated by Axel Scheffler, that tells the story of a mouse, the protagonist of the book, taking a walk in the woods. The book has sold over 13 million copies, has won several prizes for children's literature, and has been developed into plays on both the West End and Broadway and even an Oscar nominated animated film.\r\n\r\nThe Gruffalo was initially published in 1999 in the United Kingdom by Macmillan Children's Books.",
+    "links": [
+      {
+        "title": "gruffalo.com/world-of/books/gruffalo-books/the-gruffalo",
+        "url": "http://www.gruffalo.com/world-of/books/gruffalo-books/the-gruffalo",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Gruffalo - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Gruffalo",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/3259",
+        "url": "https://thegreatestbooks.org/items/3259",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "covers": [
+      8561698,
+      9333202,
+      9374811,
+      9425895,
+      10089383,
+      10138327,
+      10158833,
+      10192733,
+      10327983,
+      10357584,
+      10470069,
+      9353265,
+      10088968,
+      10281631,
+      3186544,
+      8888563,
+      9026989,
+      9027840,
+      3325424,
+      10111979,
+      10848314,
+      10848315,
+      10954403,
+      11111028,
+      13022493,
+      13243443,
+      13746123,
+      10710290,
+      13694362,
+      13805728,
+      13622358,
+      13694346,
+      13694369,
+      13937356,
+      13614880,
+      12122934
+    ],
+    "subject_places": [
+      "deep dark wood"
+    ],
+    "first_publish_date": "August 11, 2000",
+    "subject_people": [
+      "mouse",
+      "fox",
+      "snake",
+      "owl",
+      "Gruffalo"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "A mouse took a stroll through the deep dark wood.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "subjects": [
+      "Animals",
+      "Juvenile fiction",
+      "Fiction",
+      "Stories in rhyme",
+      "Mice",
+      "Children’s Picture Books",
+      "Children: Kindergarten",
+      "Children's fiction",
+      "Mice, fiction",
+      "Monsters, fiction",
+      "Animals, fiction",
+      "Pictorial works",
+      "Child and youth fiction",
+      "Picture books",
+      "Gruffalo (Fictitious character)",
+      "Tricksters",
+      "Monsters",
+      "Animales-",
+      "Cuentos-",
+      "Libros infantiles",
+      "Lengua inglesa-",
+      "Libros infantiles y juveniles",
+      "Lecturas-",
+      "Ingelesa-",
+      "Haur eta gazteentzako liburuak",
+      "Irakurgaiak-",
+      "Drama",
+      "Juvenile films",
+      "Fear",
+      "Juvenile literature"
+    ],
+    "genres": [
+      "/tags/OL167T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 19,
+    "revision": 19,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:35:56.165683"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T09:13:48.187275"
+    }
+  }
+}

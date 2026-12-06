@@ -1,0 +1,287 @@
+{
+  "url": "https://openlibrary.org/works/OL61981W.json",
+  "retrievedAt": "2026-12-06T00:14:08.684013+00:00",
+  "sha256": "5630f71b079613e0cc95357933aca5b3168c6c0c95b1627c97d0d40578accff8",
+  "data": {
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL18404A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "covers": [
+      7083790,
+      10934453,
+      6513052,
+      8230866,
+      246400,
+      6598996,
+      6514065,
+      441507,
+      104050,
+      8453521,
+      9178313,
+      333019,
+      7984438,
+      8014907,
+      8073488,
+      9106668,
+      8328718,
+      8661355,
+      8912032,
+      9277583,
+      9317404,
+      4943765,
+      7239607,
+      5973474,
+      7207870,
+      3077498,
+      6842893,
+      6972703,
+      971540,
+      3068656,
+      2269808,
+      1260702,
+      500094,
+      6846719,
+      6846838,
+      7020399,
+      6401496,
+      2422982,
+      662268,
+      6969832,
+      8661354
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "This long-awaited new edition of Lattimore's Iliad is designed to bring the book into the twenty-first century—while leaving the poem as firmly rooted in ancient Greece as ever. Lattimore's elegant, fluent verses—with their memorably phrased heroic epithets and remarkable fidelity to the Greek—remain unchanged, but classicist Richard Martin has added a wealth of supplementary materials designed to aid new generations of readers. A new introduction sets the poem in the wider context of Greek life, warfare, society, and poetry, while line-by-line notes at the back of the volume offer explanations of unfamiliar terms, information about the Greek gods and heroes, and literary appreciation. A glossary and maps round out the book.\r\n\r\n\r\n\r\nThe result is a volume that actively invites readers into Homer's poem, helping them to understand fully the worlds in which he and his heroes lived—and thus enabling them to marvel, as so many have for centuries, at Hektor and Ajax, Paris and Helen, and the devastating rage of Achilleus."
+    },
+    "excerpts": [
+      {
+        "excerpt": "And Trojans hearing the brazen voice of Aeacides,\r\nall their spirits quaked – even sleek-maned horses,\r\nsensing death in the wind, slewed their chariots round\r\nand charioteers were struck dumb when they saw that fire,\r\nrelentless, terrible, burst from proud-hearted Achilles' head,\r\nblazing as fiery-eyed Athena fuelled the flames.",
+        "comment": "Interesting piece in the Guardian on Iliad and WWI.",
+        "author": {
+          "key": "/people/george08"
+        }
+      }
+    ],
+    "key": "/works/OL61981W",
+    "links": [
+      {
+        "title": "Full Text available at MIT Classics",
+        "url": "http://classics.mit.edu/Homer/iliad.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Wikipedia entry",
+        "url": "http://en.wikipedia.org/wiki/Iliad",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "wikipedia",
+        "url": "http://en.wikipedia.org/wiki/Iliad",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_people": [
+      "Achilles",
+      "Aeneas",
+      "Agamemnon",
+      "Andromache",
+      "Hector",
+      "Helen",
+      "Homer",
+      "Paris",
+      "Priam",
+      "Telemon",
+      "Trojans",
+      "Homère"
+    ],
+    "subject_places": [
+      "Troy",
+      "Turkey",
+      "Troy (Extinct city)",
+      "Ilium"
+    ],
+    "subject_times": [
+      "Trojan War",
+      "Bronze Age"
+    ],
+    "subjects": [
+      "Odysseus (Greek mythology)",
+      "Greeks",
+      "Poetry",
+      "Classical literature",
+      "Poesía",
+      "Open Library Staff Picks",
+      "Greek Epic poetry",
+      "Hector (Legendary character)",
+      "Textual Criticism",
+      "Achilles (Greek mythology)",
+      "Greek Mythology",
+      "Criticism and interpretation",
+      "Medieval and modern Latin literature",
+      "Trojan War",
+      "Aquiles (Mitología griega)",
+      "Helen of Troy (Greek mythology)",
+      "LITERARY COLLECTIONS / Ancient, Classical & Medieval",
+      "Guerra de Troya",
+      "Homer",
+      "Greek Gods",
+      "English language",
+      "Poesia épica",
+      "Greek poetry",
+      "Hexameter",
+      "dactylic hexameter",
+      "Literature and the war",
+      "Achilles (Greek mythology) in literature",
+      "Greek language",
+      "epic poem",
+      "Miami University (Oxford, Ohio)",
+      "History and criticism",
+      "Early works to 1800",
+      "Literatura grega clássica",
+      "Poesía épica griega",
+      "Fiction",
+      "Trojan War. fast (OCoLC)fst01157294",
+      "Fiction, general",
+      "Poetry (poetic works by one author)",
+      "Fiction (fictional works by one author)",
+      "Epic poetry",
+      "Trojan war, literature and the war",
+      "Greek language, readers",
+      "Continental european fiction (fictional works by one author)",
+      "Classical philology",
+      "Hymns, Greek (Classical)",
+      "In literature",
+      "Trojan War in literature",
+      "Epic poetry, history and criticism",
+      "Fiction, historical",
+      "Fiction, war & military",
+      "War, fiction",
+      "Poetry, collections",
+      "Iliad (Homer)",
+      "War poetry",
+      "Literature",
+      "great_books_of_the_western_world",
+      "Trojanska kriget",
+      "Greek language materials",
+      "Poésie",
+      "Guerre de Troie",
+      "Achille (Mythologie grecque)",
+      "Poésie épique grecque",
+      "POETRY / Ancient & Classical",
+      "Greek literature",
+      "Ilias (Homerus)",
+      "Latin literature",
+      "Mythologie grecque",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "War",
+      "War, juvenile literature",
+      "Mythology",
+      "Translations into English",
+      "Translations",
+      "Trojan War. cct",
+      "Grekisk hjältediktning",
+      "Översättning till engelska",
+      "Poesi",
+      "Kommentar",
+      "Translations into Italian",
+      "Translations into Greek (Modern)",
+      "Traductions anglaises",
+      "Translations into French",
+      "English Translations",
+      "Translations into Spanish",
+      "Traducciones al español",
+      "Greek poetry, translations into english",
+      "Translations into Latin",
+      "Achilles",
+      "Epic poetry, greek",
+      "Epic poetry, greek--translations into english",
+      "Achilles (greek mythology)--fiction",
+      "Greeks--turkey--fiction",
+      "Mythology, greek--fiction",
+      "Trojan war--fiction",
+      "Pa4025.a2 r53 2003",
+      "883/.01",
+      "Achilles (greek mythology)--poetry",
+      "Trojan war--poetry",
+      "Pa4020 .p9 1995",
+      "883/.001",
+      "Pa4025.a2 v47 2011",
+      "883.01",
+      "Achilles--poetry",
+      "Pa4025.a2 l38 2011",
+      "Pa4020 .a1 1978",
+      "Pa4025.a2 j67 2008",
+      "Miami university (oxford, ohio). erodelphian society",
+      "Translations into icelandic",
+      "Literature in spanish",
+      "Gree epic poetry",
+      "Translations into chinese",
+      "Translations into german",
+      "Translations into armenian",
+      "Translations into ukrainian",
+      "Translations into turkish",
+      "Poesias epicas griegas",
+      "Versification",
+      "Homer.\u001e 4",
+      "Translations into irish",
+      "Translations into dutch",
+      "Translations into arabic",
+      "Translations into croatian",
+      "Greco-roman folklore & mythology",
+      "Ancient greek poetry",
+      "Patroclus (Greek mythology)",
+      "Long Now Manual for Civilization",
+      "Grammar",
+      "Trojan War fast (OCoLC)fst01157294 (uri) http://id.worldcat.org/fast/fst01157294",
+      "Classics",
+      "Trojan War fast (uri) http://id.worldcat.org/fast/fst01157294",
+      "Italian language",
+      "Dialects",
+      "Texts",
+      "Lesbians",
+      "Comic books, strips",
+      "Lesbianism",
+      "Pictorial American wit and humor",
+      "Adventure",
+      "Mythology, Greek"
+    ],
+    "title": "Ἰλιάς",
+    "type": {
+      "key": "/type/work"
+    },
+    "genres": [
+      "/tags/OL164T",
+      "/tags/OL170T",
+      "/tags/OL174T",
+      "/tags/OL176T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 144,
+    "revision": 144,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-16T00:31:43.557423"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-25T13:46:04.344418"
+    }
+  }
+}

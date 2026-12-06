@@ -1,0 +1,195 @@
+{
+  "url": "https://openlibrary.org/works/OL3296483W.json",
+  "retrievedAt": "2026-12-06T00:14:49.609253+00:00",
+  "sha256": "b6b68dca893dc063062a63417d2186e5d6d5b929df065fa7cc4e5eb60da8a79a",
+  "data": {
+    "lc_classifications": [
+      "GT2850 .P65 2006"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "What should we have for dinner? The question has confronted us since man discovered fire, but according to Michael Pollan, the bestselling author of The Botany of Desire, how we answer it today, at the dawn of the twenty-first century, may well determine our very survival as a species. Should we eat a fast-food hamburger? Something organic? Or perhaps something we hunt, gather, or grow ourselves? The omnivore’s dilemma has returned with a vengeance, as the cornucopia of the modern American supermarket and fast-food outlet confronts us with a bewildering and treacherous food landscape. What’s at stake in our eating choices is not only our own and our children’s health, but the health of the environment that sustains life on earth.\r\n\r\nIn this groundbreaking book, one of America’s most fascinating, original, and elegant writers turns his own omnivorous mind to the seemingly straightforward question of what we should have for dinner. To find out, Pollan follows each of the food chains that sustain us—industrial food, organic or alternative food, and food we forage ourselves—from the source to a final meal, and in the process develops a definitive account of the American way of eating. His absorbing narrative takes us from Iowa cornfields to food-science laboratories, from feedlots and fast-food restaurants to organic farms and hunting grounds, always emphasizing our dynamic coevolutionary relationship with the handful of plant and animal species we depend on. Each time Pollan sits down to a meal, he deploys his unique blend of personal and investigative journalism to trace the origins of everything consumed, revealing what we unwittingly ingest and explaining how our taste for particular foods and flavors reflects our evolutionary inheritance.\r\n\r\nThe surprising answers Pollan offers to the simple question posed by this book have profound political, economic, psychological, and even moral implications for all of us. Beautifully written and thrillingly argued, The Omnivore’s Dilemma promises to change the way we think about the politics and pleasure of eating. For anyone who reads it, dinner will never again look, or taste, quite the same.\r\n([source][1])\r\n\r\n\r\n  [1]: https://michaelpollan.com/books/the-omnivores-dilemma/"
+    },
+    "links": [
+      {
+        "title": "michaelpollan.com/books/the-omnivores-dilemma/",
+        "url": "https://michaelpollan.com/books/the-omnivores-dilemma/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Omnivore's Dilemma - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Omnivore%27s_Dilemma",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Omnivore's Dilemma. A Natural History of Four Meals",
+    "covers": [
+      8596706,
+      10466945,
+      7816726,
+      7816719,
+      7239983,
+      7701126,
+      6418839,
+      7701146,
+      8967359,
+      8920958,
+      12872766,
+      14462004,
+      12229033
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "What should we have for dinner?"
+    },
+    "subject_places": [
+      "South Dakota",
+      "Kansas",
+      "California",
+      "East Coast",
+      "Virginia",
+      "United States",
+      "États-Unis"
+    ],
+    "first_publish_date": "2006",
+    "subject_people": [
+      "Michael Pollan",
+      "Joel Salatin"
+    ],
+    "key": "/works/OL3296483W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL539266A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL92896A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL9608312A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "What should we have for dinner?"
+      },
+      {
+        "excerpt": "Air-conditioned, odorless, illuminated by buzzing fluorescent tubes, the American supermarket doesn’t present itself as having very much to do with Nature.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "subjects": [
+      "foodies",
+      "feral pigs",
+      "wild mushrooms",
+      "abalone",
+      "salads",
+      "leaf vegetables",
+      "sourdough",
+      "wild yeast",
+      "cherries",
+      "Whole Foods Market",
+      "omnivores",
+      "food chains",
+      "organic food",
+      "American cuisine",
+      "Food habits",
+      "nyt:paperback_nonfiction=2008-10-04",
+      "New York Times bestseller",
+      "Food preferences",
+      "Evolution",
+      "Agriculture",
+      "Habitudes alimentaires",
+      "Feeding Behavior",
+      "Ernährungsgewohnheit",
+      "Préférences alimentaires",
+      "Évolution",
+      "Ernährungsökologie",
+      "Eating customs",
+      "Nahrungskette",
+      "Large type books",
+      "History",
+      "HEALTH & FITNESS",
+      "Diet & Nutrition",
+      "Nutrition",
+      "SOCIAL SCIENCE",
+      "Agriculture & Food",
+      "Essgewohnheit",
+      "Kochen",
+      "COOKING / History",
+      "HEALTH & FITNESS / Diet & Nutrition / Nutrition",
+      "SOCIAL SCIENCE / Agriculture & Food",
+      "Maaltijden",
+      "Eetcultuur",
+      "Hábitos alimentares",
+      "Gt2850 .p65 2006",
+      "Gt 2850 p65 2006",
+      "394.1/2",
+      "Juvenile literature",
+      "Food supply",
+      "Juvenile Nonfiction",
+      "Nature",
+      "Nonfiction",
+      "Ecology",
+      "Food",
+      "Food industry and trade",
+      "Aliments",
+      "Foods",
+      "Feeding habits",
+      "Matkultur",
+      "Livsmedelskonsumtion",
+      "Préférences alimentaires",
+      "Alimentos -- Preferencias",
+      "COOKING -- History",
+      "HEALTH & FITNESS -- Diet & Nutrition -- Nutrition",
+      "SOCIAL SCIENCE -- Anthropology",
+      "Hábitos alimenticios",
+      "Hunting",
+      "Biological Evolution",
+      "Food chains (Ecology)",
+      "Cooking"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "dewey_number": [
+      "394.1/2"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 45,
+    "revision": 45,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T03:17:20.693884"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T04:42:06.659385"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "url": "https://openlibrary.org/works/OL17715454W.json",
+  "retrievedAt": "2026-12-06T00:16:14.268648+00:00",
+  "sha256": "be821099785aaac28919e1346f7e20cc625bc84e52f1838fb0fe8b0ddbdae36b",
+  "data": {
+    "subject_people": [
+      "Scarlett Dragna",
+      "Legend",
+      "Donatella \"Tella\" Dragna",
+      "Julian Santos",
+      "Dante (Caraval)"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "A legendary competition.\r\nA mesmerizing romance.\r\nAn unbreakable bond\r\nbetween two sisters.\r\n\r\nScarlett Dragna has never left the tiny island where she and her sister, Tella, live with their powerful, and cruel, father. Now Scarlett’s father has arranged a marriage for her, and Scarlett thinks her dreams of seeing Caraval—the faraway, once-a-year performance where the audience participates in the show—are over.\r\n\r\nBut this year, Scarlett’s long-dreamt-of invitation finally arrives. With the help of a mysterious sailor, Tella whisks Scarlett away to the show. Only, as soon as they arrive, Tella is kidnapped by Caraval’s mastermind organizer, Legend. It turns out that this season’s Caraval revolves around Tella, and whoever finds her first is the winner.\r\n\r\nScarlett has been told that everything that happens during Caraval is only an elaborate performance. Nevertheless she becomes enmeshed in a game of love, heartbreak, and magic. And whether Caraval is real or not, Scarlett must find Tella before the five nights of the game are over or a dangerous domino effect of consequences will be set off, and her beloved sister will disappear forever.\r\n\r\nWelcome, welcome to Caraval . . . beware of getting swept too far away."
+    },
+    "key": "/works/OL17715454W",
+    "title": "Caraval",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7387659A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      7990753,
+      8541495,
+      8738780,
+      8738792,
+      8881360,
+      10176794,
+      12657286,
+      13709219,
+      8738793
+    ],
+    "subjects": [
+      "Serie:Caraval",
+      "Festivals, fiction",
+      "Kidnapping, fiction",
+      "Marriage, fiction",
+      "Sisters, fiction",
+      "Contests, fiction",
+      "Fantasy fiction",
+      "Children's fiction",
+      "Treasure hunt (Game)",
+      "Kidnapping",
+      "Arranged marriage",
+      "Juvenile fiction",
+      "Fiction",
+      "American Fantasy fiction",
+      "Sisters",
+      "Festivals",
+      "Contests",
+      "nyt:young-adult-hardcover=2017-02-19",
+      "New York Times bestseller",
+      "Fathers and daughters",
+      "Performing arts",
+      "Audiences",
+      "Reality",
+      "Arranged marriage -- Fiction",
+      "Contests -- Fiction",
+      "Fantasy fiction, American -- Fiction",
+      "Festivals -- Fiction",
+      "Kidnapping -- Fiction",
+      "Sisters -- Fiction",
+      "Treasure hunt (Game) -- Fiction",
+      "American literature"
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q105457810"
+      ],
+      "librarything": [
+        "17258018"
+      ]
+    },
+    "genres": [
+      "/tags/OL169T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 18,
+    "revision": 18,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2017-05-23T13:58:24.945686"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:05.640121"
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://openlibrary.org/works/OL46760W.json",
+  "retrievedAt": "2026-12-06T00:19:56.740453+00:00",
+  "sha256": "7d780c5ae08d5a1ecf978fb81a2e11c7a1c82cd756865ff007ac088676efac79",
+  "data": {
+    "description": "A story about the early life of Jeannette Walls. The memoir is an exposing work about her early life and growing up on the run and often homeless. It presents a different perspective of life from all over the United States and the struggle a girl had to find normalcy as she grew into an adult.",
+    "title": "The Glass Castle",
+    "covers": [
+      11517692,
+      473600,
+      7261875,
+      8791033,
+      8010833,
+      8022422,
+      8407267,
+      10524643,
+      10253629,
+      10776828
+    ],
+    "subject_places": [
+      "Welch",
+      "West Virginia",
+      "United States",
+      "New York (State)",
+      "New York",
+      "Nueva York",
+      "Nueva York (Estado)",
+      "Estados Unidos",
+      "États-Unis",
+      "Virginie-Occidentale",
+      "New York (État)"
+    ],
+    "subjects": [
+      "Poor",
+      "Problem families",
+      "Dysfunctional families",
+      "Homeless persons",
+      "Case studies",
+      "New York Times bestseller",
+      "Family relationships",
+      "nyt:paperback_nonfiction=2007-03-03",
+      "Biography",
+      "Children of alcoholics",
+      "Extraterrestrial beings",
+      "Science fiction",
+      "Survival",
+      "War",
+      "Fiction",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 12",
+      "Child of Impaired Parents",
+      "Family Relations",
+      "Large type books",
+      "West virginia, biography",
+      "Rural poor",
+      "Poor, united states",
+      "Journalists, biography",
+      "New York Times reviewed",
+      "nyt:e-book-nonfiction=2011-02-13",
+      "Casos de estudio",
+      "Biografi a.",
+      "Hijos de padres alcoho licos",
+      "Desamparados",
+      "Pobres",
+      "Familias problema ticas",
+      "Relaciones familiares",
+      "Familias problemáticas",
+      "Hijos de padres alcohólicos",
+      "Personas sin hogar",
+      "Biografía",
+      "Childhood and youth",
+      "Women journalists",
+      "Pobreza",
+      "Families",
+      "Hijos de alcohólicos",
+      "Familias",
+      "Poverty",
+      "Relaciones de familia",
+      "Problemas familiares",
+      "Biographies",
+      "Enfance et jeunesse",
+      "Famille",
+      "Enfants d'alcooliques",
+      "Familles inadaptées",
+      "Cas, Études de",
+      "Pauvres",
+      "Sans-abri",
+      "Relations familiales",
+      "Enfant d'alcoolique",
+      "Famille dysfonctionnelle",
+      "Itinérance",
+      "Jeunesse (Biographie)",
+      "Pauvreté",
+      "Biographie",
+      "Enfant de parents alcooliques",
+      "Document",
+      "collectionID:EanesChallenge",
+      "collectionID:ConroeChallenge",
+      "Adult Children",
+      "Alcoholism",
+      "collectionID:bannedbooks",
+      "Walls, jeannette",
+      "Children of alcoholics--united states--biography",
+      "Children of alcoholics--west virginia--welch--biography",
+      "Dysfunctional families--united states--case studies",
+      "Dysfunctional families--west virginia--welch--case studies",
+      "Poor--west virginia--welch--biography",
+      "Homeless persons--family relationships",
+      "Homeless persons--new york (state)--new york--family relationships",
+      "Homeless persons--family relationships--new york (state)--new york",
+      "Hv5132 .w35 2005",
+      "Ws 105.5.f2 w215g 2005",
+      "362.82/092 b",
+      "Social work & human services",
+      "General & miscellaneous biography",
+      "United states studies",
+      "Family memoirs - biography",
+      "Public affairs & policies",
+      "Patient narratives",
+      "Social problems",
+      "Personal narratives"
+    ],
+    "subject_people": [
+      "Jeannette Walls",
+      "Rose Mary Walls",
+      "Rex Walls",
+      "Brian Walls",
+      "Lori Walls",
+      "Maureen Walls",
+      "Jeannette Walls (1960-)"
+    ],
+    "key": "/works/OL46760W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL34287A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/2005/03/13/books/review/013COVERPROSE.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 89,
+    "revision": 89,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T11:34:21.437031"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:43:20.926276"
+    }
+  }
+}

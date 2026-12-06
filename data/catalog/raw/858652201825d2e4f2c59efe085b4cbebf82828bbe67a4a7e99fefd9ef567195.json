@@ -1,0 +1,110 @@
+{
+  "url": "https://openlibrary.org/works/OL50567W.json",
+  "retrievedAt": "2026-12-06T00:10:49.751252+00:00",
+  "sha256": "992acdcf4846078ad63bade35ad6071da0e55508e9515dc7ca2b6804fefbeb4b",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Two girls who grow up to become women. Two friends who become something worse than enemies. In this brilliantly imagined novel, Toni Morrison tells the story of Nel Wright and Sula Peace, who meet as children in the small town of Medallion, Ohio. Their devotion is fierce enough to withstand bullies and the burden of a dreadful secret. It endures even after Nel has grown up to be a pillar of the black community and Sula has become a pariah. But their friendship ends in an unforgivable betrayal—or does it end? Terrifying, comic, ribald and tragic, Sula is a work that overflows with life."
+    },
+    "title": "Sula",
+    "covers": [
+      8384008,
+      10193408,
+      -1,
+      12347874,
+      13496518
+    ],
+    "subject_places": [
+      "Ohio"
+    ],
+    "subjects": [
+      "Fiction",
+      "African American women",
+      "Female friendship",
+      "City and town life",
+      "Romans, nouvelles",
+      "Fiction in English",
+      "Amitié féminine",
+      "Vie urbaine",
+      "Noires américaines",
+      "Literature",
+      "Ohio",
+      "Domestic fiction",
+      "open_syllabus_project",
+      "African Americans",
+      "1000blackgirlbooks",
+      "American fiction (fictional works by one author)",
+      "Ohio, fiction",
+      "African americans, fiction",
+      "Fiction, family life",
+      "Southern states, fiction",
+      "Large type books",
+      "Fiction, family life, general",
+      "Children's secrets",
+      "Social norms",
+      "Betrayal",
+      "General",
+      "African american women--ohio--fiction",
+      "African american women--fiction",
+      "City and town life--fiction",
+      "Female friendship--fiction",
+      "Classics",
+      "Historical Fiction",
+      "Literary Fiction",
+      "African American",
+      "LiteratureHistorical",
+      "collection:Name"
+    ],
+    "key": "/works/OL50567W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL31120A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "genres": [
+      "/tags/OL174T"
+    ],
+    "identifiers": {
+      "librarything": [
+        "12851"
+      ],
+      "wikidata": [
+        "Q3503405"
+      ],
+      "goodreads": [
+        "3207953"
+      ]
+    },
+    "subject_people": [
+      "Sula Peace",
+      "Nel Wright",
+      "Jude; Ajax",
+      "Shadrack",
+      "Eva Peace"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 42,
+    "revision": 42,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T13:38:43.937250"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T21:46:53.160195"
+    }
+  }
+}

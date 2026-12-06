@@ -1,0 +1,110 @@
+{
+  "url": "https://openlibrary.org/works/OL80021W.json",
+  "retrievedAt": "2026-12-06T00:12:38.660746+00:00",
+  "sha256": "595f5ee43921e1257a0d940668675105b7f4f11b0cf565de280578a0641f32c6",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "She was born Marguerite, but her brother Bailey nicknamed her Maya (\"mine\"). As little children they were sent to live with their grandmother in Stamps, Arkansas. Their early world revolved around this remarkable woman and the Store she ran for the black community. White people were more than strangers - they were from another planet. And yet, even unseen they ruled. \r\n\r\nThe Store was a microcosm of life: its orderly pattern was a comfort, even among the meanest frustrations. But then came the intruders - first in the form of taunting poorwhite children who were bested only by the grandmother's dignity. But as the awful, unfathomable mystery of prejudice intruded, so did the unexpected joy of a surprise visit by Daddy, the sinful joy of going to Church, the disappointments of a Depression Christmas.\r\n\r\nA visit to St. Louis and the Most Beautiful Mother in the World ended in tragedy - rape. Thereafter Maya refused to speak, except to the person closest to her, Bailey. Eventually, Maya and Bailey followed their mother to California. There, the formative phase of her life (as well as this book) comes to a close with the painful discovery of the true nature of her father, the emergence of a hard-won independence and - perhaps most important - a baby, born out of wedlock, loved and kept.\r\n\r\nSuperbly told, with the poet's gift for language and observation, and charged with the unforgetable emotion of remembered anguish and love - this remarkable autobiography by an equally remarkable black girl from Arkansas captures, indelibly, a world of which most Americans are shamefully ignorant."
+    },
+    "title": "I Know Why the Caged Bird Sings",
+    "covers": [
+      9367075,
+      -1
+    ],
+    "subject_places": [
+      "Arkansas",
+      "United States"
+    ],
+    "subjects": [
+      "Social life and customs",
+      "Entertainers",
+      "Intellectual life",
+      "African American families",
+      "American Authors",
+      "Homes and haunts",
+      "open_syllabus_project",
+      "African American authors",
+      "Biography & Autobiography",
+      "African American women authors",
+      "Childhood and youth",
+      "Biography",
+      "Nonfiction",
+      "Angelou, Maya",
+      "American Women authors",
+      "African American women",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 12",
+      "1000blackgirlbooks",
+      "Homes",
+      "Manners and customs",
+      "Authors, biography",
+      "Arkansas, social life and customs",
+      "Angelou, maya, 1928-2014",
+      "African americans, biography",
+      "African American entertainers",
+      "Autobiography",
+      "History and criticism",
+      "Social conditions",
+      "Country life",
+      "nyt:combined-print-and-e-book-nonfiction=2014-06-15",
+      "New York Times bestseller",
+      "Autoras afronorteamericanas",
+      "Artistas",
+      "Biografía",
+      "Childhood and youthangelou, maya",
+      "Homes and hauntsangelou, maya",
+      "African american women authors--20th century--biography",
+      "Authors, american",
+      "Authors, american--20th century--biography",
+      "Authors, american--homes and haunts",
+      "Authors, american--homes and haunts--arkansas",
+      "Entertainers--united states--biography",
+      "African american families--arkansas",
+      "African american authors--biography",
+      "Ps3551.n464 z466 2009",
+      "Political science",
+      "Black authors",
+      "Public Policy",
+      "Race relations",
+      "Identity (Psychology)",
+      "Civil rights",
+      "African American children"
+    ],
+    "subject_people": [
+      "Maya Angelou"
+    ],
+    "key": "/works/OL80021W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL28885A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "20th century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 61,
+    "revision": 61,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T01:31:49.033163"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-12-05T12:51:08.487802"
+    }
+  }
+}

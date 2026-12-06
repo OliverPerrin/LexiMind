@@ -1,0 +1,82 @@
+{
+  "url": "https://openlibrary.org/works/OL151632W.json",
+  "retrievedAt": "2026-12-06T00:15:06.184839+00:00",
+  "sha256": "46c676b8db6edd712cbf7811dd38347487872abc61a21567aba69748efbfc20f",
+  "data": {
+    "title": "Physics",
+    "covers": [
+      7145464
+    ],
+    "first_publish_date": "1472",
+    "subject_people": [
+      "Aristotle"
+    ],
+    "key": "/works/OL151632W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL22105A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "Early works to 1800"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Physics textbooks",
+      "Outlines, syllabi",
+      "Textbooks",
+      "Philosophy of nature",
+      "Philosophy",
+      "Criticism and interpretation",
+      "Science textbooks",
+      "Filosofia antiga",
+      "Early works to 1800",
+      "Ancient Science",
+      "Obres anteriors a 1800",
+      "Commentaries",
+      "Physics",
+      "Fi sica",
+      "Physics, early works to 1800",
+      "Biology",
+      "Aristotle",
+      "Physics--early works to 1800",
+      "Physicsphilosophy",
+      "Q151 .a72 1996",
+      "500",
+      "08.21",
+      "18.43",
+      "Philosophy, ancient",
+      "Long Now Manual for Civilization",
+      "Science",
+      "Libraries",
+      "Ancient Philosophy",
+      "Science, ancient"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Nearly all the works Aristotle (384-322 BCE) prepared for publication are lost; the priceless ones extant are lecture-materials, notes, and memoranda (some are spurious). They can be categorized as practical; logical; physical; metaphysical; on art; other; fragments."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 43,
+    "revision": 43,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-19T23:22:20.267455"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T00:19:04.620758"
+    }
+  }
+}

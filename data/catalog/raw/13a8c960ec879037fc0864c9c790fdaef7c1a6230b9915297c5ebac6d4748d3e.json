@@ -1,0 +1,119 @@
+{
+  "url": "https://openlibrary.org/works/OL15839737W.json",
+  "retrievedAt": "2026-12-06T00:13:36.508258+00:00",
+  "sha256": "7d8a42fa1a71ec757cb931ccfe02c575b5b2bcd685b11f82b61b6e0855e2eb0f",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Fragments of a Great Secret have been found in the oral traditions, in literature, in religions and philosophies throughout the centuries. For the first time, all the pieces of The Secret come together in an incredible revelation that will be life-transforming for all who experience it. In this book, you'll learn how to use The Secret in every aspect of your life - money, health, relationships, happiness, and in every interaction you have in the world. You'll begin to understand the hidden, untapped power that's within you, and this revelation can bring joy to every aspect of your life. The Secret contains wisdom from modern-day teachers - men and women who have used it to achieve health, wealth, and happiness. By applying the knowledge of The Secret, they bring to light compelling stories of eradicating disease, acquiring massive wealth, overcoming obstacles, and achieving what many would regard as impossible."
+    },
+    "title": "The Secret",
+    "covers": [
+      845815,
+      6803217,
+      1945049,
+      1385942,
+      9356802,
+      -1,
+      10468924,
+      10049502,
+      13597757
+    ],
+    "subjects": [
+      "the Law of Attraction",
+      "positive thinking",
+      "New Thought",
+      "Success",
+      "Psychological aspects of Success",
+      "Psychological aspects",
+      "Self-actualization (Psychology)",
+      "Happiness",
+      "Mind & Spirit / Personal Transformation\"\"",
+      "New Age Movement",
+      "Personal Guidance",
+      "Body, Mind & Spirit",
+      "Adult Nonfiction",
+      "Self help"
+    ],
+    "key": "/works/OL15839737W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL3096588A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "pages": "10",
+        "author": {
+          "key": "/people/robinlionheart"
+        },
+        "excerpt": "Thoughts are magnetic, and thoughts have a frequency. As you think, those thoughts are sent out into the Universe, and they magnetically attract all like things that are on the same frequency. Everything sent out returns to the source. And that source is You."
+      },
+      {
+        "author": {
+          "key": "/people/robinlionheart"
+        },
+        "excerpt": "The only reason why people do not have what they want is because they are thinking more about what they don't want than what they do want. Listen to your thoughts, and listen to the words you are saying. The law is absolute and there are no mistakes.",
+        "pages": "12"
+      },
+      {
+        "pages": "100",
+        "author": {
+          "key": "/people/robinlionheart"
+        },
+        "comment": "on money",
+        "excerpt": "The only reason any person does not have enough money is because they are blocking money from coming to them with their thoughts."
+      },
+      {
+        "comment": "on disease",
+        "pages": "132",
+        "author": {
+          "key": "/people/robinlionheart"
+        },
+        "excerpt": "You cannot “catch” anything unless you think you can, and thinking you can is inviting it to you with your thought. You are also inviting illness if you are listening to people talking about their illness. As you listen, you are giving all your thought and focus to illness, and when you give all of your thought to something, you are asking for it."
+      },
+      {
+        "excerpt": "Food cannot cause you to put on weight, unless you _think_ it can.",
+        "comment": "on weight gain",
+        "pages": "59",
+        "author": {
+          "key": "/people/robinlionheart"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      },
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL162T"
+      },
+      {
+        "key": "/tags/OL169T"
+      }
+    ],
+    "latest_revision": 38,
+    "revision": 38,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2011-07-08T17:42:26.701606"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T00:19:46.486807"
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "url": "https://openlibrary.org/works/OL26492W.json",
+  "retrievedAt": "2026-12-06T00:12:51.858812+00:00",
+  "sha256": "b67f599119972ee278de4f98c3dd9b86173290a576ae5900bb00e8ffb2e90214",
+  "data": {
+    "first_publish_date": "1892",
+    "title": "The Autobiography of Benjamin Franklin",
+    "covers": [
+      5647361,
+      5825511,
+      7883945,
+      419931,
+      6382008,
+      5804073,
+      4186107,
+      902430,
+      5188257,
+      3185241,
+      6677528,
+      874668,
+      747752,
+      1468477,
+      392058,
+      1260533,
+      693484,
+      6822759,
+      6875878,
+      6876343,
+      6877615,
+      6901134,
+      7380905,
+      7380904,
+      7380903,
+      7380902,
+      7380901,
+      7881579,
+      7881580,
+      7918165,
+      7941492,
+      7963495,
+      8005944,
+      6367037,
+      6330188,
+      6328086,
+      8527100,
+      6027714,
+      8620856,
+      8793105,
+      -1,
+      5900523,
+      7012367,
+      9299574,
+      7253206,
+      10567701,
+      10614384,
+      10920753,
+      11047340,
+      11236690,
+      11523332,
+      12374689,
+      14432864
+    ],
+    "lc_classifications": [
+      "E302.6.F7 A2 1892",
+      "E302.6.F7 A2 1849",
+      "E302.6.F7 A2 1949a",
+      "E302.6 F7 A2 1949"
+    ],
+    "key": "/works/OL26492W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL26170A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": "Few men could compare to Benjamin Franklin. Virtually self-taught, he excelled as an athlete, a man of letters, a printer, a scientist, a wit, an inventor, an editor, and a writer, and he was probably the most successful diplomat in American history. David Hume hailed him as the first great philosopher and great man of letters in the New World.\r\n\r\nWritten initially to guide his son, Franklin's autobiography is a lively, spellbinding account of his unique and eventful life. Stylistically his best work, it has become a classic in world literature, one to inspire and delight readers everywhere.",
+    "subject_places": [
+      "United States",
+      "Pennsylvania",
+      "Philadelphia",
+      "France",
+      "Statesmen",
+      "United States of America"
+    ],
+    "subject_people": [
+      "Benjamin Franklin (1706-1790)",
+      "Frank Woodworth Pine (1869-)",
+      "John Woolman (1720-1772)"
+    ],
+    "subject_times": [
+      "Revolution, 1789-1799",
+      "1775-1783",
+      "To 1775",
+      "18th century"
+    ],
+    "subjects": [
+      "Wills",
+      "Scientists",
+      "Printers",
+      "American Maxims",
+      "Inventors",
+      "Correspondence",
+      "Philosophers",
+      "Politics and government",
+      "Statesman",
+      "Open Library Staff Picks",
+      "Maxims",
+      "Will",
+      "History",
+      "Portraits",
+      "Sources",
+      "Quakers",
+      "Education",
+      "Childhood and youth",
+      "Biography",
+      "Statesmen",
+      "Franklin, benjamin, 1706-1790",
+      "Statesmen, biography",
+      "Statesmen, united states",
+      "Scientists, biography",
+      "Education, united states",
+      "United states, biography",
+      "Biography & Autobiography",
+      "Nonfiction",
+      "Classic Literature",
+      "Fiction",
+      "Dictionaries",
+      "English language",
+      "French",
+      "Historical",
+      "Spanish",
+      "Politics",
+      "Meteorology",
+      "Diplomacy",
+      "Theology",
+      "franklin",
+      "life",
+      "governor",
+      "great",
+      "colonies",
+      "tion",
+      "afterward",
+      "going",
+      "good deal",
+      "lord howe",
+      "lord hillsborough",
+      "great deal",
+      "ten years",
+      "public mind",
+      "public domain",
+      "franklin wrote",
+      "young man",
+      "paper money",
+      "Korean",
+      "Foreign relations",
+      "Diplomatic relations",
+      "Large type books",
+      "United states, history",
+      "BIOGRAPHY & AUTOBIOGRAPHY / Personal Memoirs",
+      "Hommes d'État",
+      "Biographies",
+      "Autobiografie",
+      "Operating systems (Computers)",
+      "Problems, exercises",
+      "UNIX (computer operating system)",
+      "Solaris (Computer file)",
+      "Linux (computer operating system)",
+      "French language",
+      "Founding Fathers of the United States",
+      "Franklin, benjamin , 1706-1790",
+      "Statesmen--united states--biography",
+      "E302.6.f7 a3 1996",
+      "973.3/092 b",
+      "Politique et gouvernement",
+      "Textbooks",
+      "Franklin, Benjamin,",
+      "American Authors",
+      "Imprimeurs",
+      "Scientifiques",
+      "HISTORY / Modern / 18th Century",
+      "HISTORY / United States / Revolutionary Period (1775-1800)",
+      "Drama",
+      "Kings and rulers",
+      "Succession",
+      "Regicides",
+      "Murder victims' families",
+      "Melancholy",
+      "Fathers",
+      "Death",
+      "Ghosts",
+      "Revenge",
+      "Guilt",
+      "Princes",
+      "Library",
+      "Personal copy",
+      "Conduct of life",
+      "Pseudomorphs",
+      "Personal Finance",
+      "Early works to 1800",
+      "Readers",
+      "Public",
+      "Great Britain"
+    ],
+    "dewey_number": [
+      "973.3/092/4",
+      "B",
+      "973.3/092"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "MY WRITING."
+      },
+      {
+        "excerpt": "TWYFORD, at the Bishop of St. Asaph's, 1771."
+      }
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "MY WRITING."
+    },
+    "links": [
+      {
+        "title": "Booksdata.org",
+        "url": "https://generalpress.booksdata.org/book/BD00068228/the-autobiography-of-benjamin-franklin-benjamin-franklin-b00tm6ttf0",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL170T",
+      "/tags/OL167T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "content_formats": [
+      {
+        "key": "/tags/OL128T"
+      }
+    ],
+    "latest_revision": 45,
+    "revision": 45,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-12T22:31:17.033421"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-25T13:46:40.459972"
+    }
+  }
+}

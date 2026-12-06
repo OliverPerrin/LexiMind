@@ -1,0 +1,183 @@
+{
+  "url": "https://openlibrary.org/works/OL81601W.json",
+  "retrievedAt": "2026-12-06T00:12:46.390746+00:00",
+  "sha256": "32156206515537b0cd774a117470e905559fbb0737906efa922bb3858b783981",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "On Writing is both a textbook for writers and a memoir of Stephen's life and will, thus, appeal even to those who are not aspiring writers. If you've always wondered what led Steve to become a writer and how he came to be the success he is today, this will answer those questions.\r\n\r\n([source][1])\r\n\r\n\r\n  [1]: https://stephenking.com/library/nonfiction/on_writing_a_memoir_of_the_craft.html"
+    },
+    "links": [
+      {
+        "title": "StephenKing.com - On Writing: A Memoir of the Craft",
+        "url": "https://stephenking.com/library/nonfiction/on_writing_a_memoir_of_the_craft.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "On Writing: A Memoir of the Craft - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/On_Writing:_A_Memoir_of_the_Craft",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "King's English - Review | The Guardian",
+        "url": "https://www.theguardian.com/books/2000/oct/07/biography.stephenking",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "On Writing",
+    "covers": [
+      9255939,
+      9778833,
+      10245685,
+      10466378,
+      10893157,
+      10702001,
+      11942411,
+      11123654,
+      -1,
+      14193417,
+      14193416,
+      14193418,
+      14193419,
+      12275911,
+      12302121
+    ],
+    "subject_places": [
+      "Lisbon Falls",
+      "Maine"
+    ],
+    "subjects": [
+      "Salem’s Lot",
+      "science fiction",
+      "Happy Stamps",
+      "The Elements of Style",
+      "drinking",
+      "adverbs",
+      "Horror tales--Authorship",
+      "Locus Award winner",
+      "Bram Stoker Award winner",
+      "Arte de escribir",
+      "Novelistas estadounidenses",
+      "Biografía",
+      "Autores estadounidenses",
+      "American Novelists",
+      "Technique",
+      "Literary Memoir",
+      "American Authors",
+      "Authorship",
+      "Memoir",
+      "Horror tales",
+      "Cuentos de terror",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 12",
+      "Authors, biography",
+      "Horror tales, authorship",
+      "King, stephen, 1947-",
+      "Performing arts, biography",
+      "nyt:education=2014-12-07",
+      "New York Times bestseller",
+      "Personal memoirs",
+      "[document]",
+      "Style",
+      "Écrivains américains",
+      "Biographies",
+      "Récits d'horreur",
+      "Art d'écrire",
+      "Récits personnels",
+      "Création littéraire",
+      "Document",
+      "King, stephen , 1947-",
+      "Authorshipking, stephen , 1947-",
+      "Authors, american",
+      "Authors, american--20th century--biography",
+      "American authors--biography",
+      "Horror fiction--technique",
+      "Ps3561.i483 z475 2010",
+      "813/.54",
+      "Biography: general",
+      "Creative writing guides",
+      "Biography/Autobiography",
+      "Biography & Autobiography",
+      "Biography / Autobiography",
+      "Literary",
+      "Composition & Creative Writing - General",
+      "Language Arts & Disciplines / Composition & Creative Writing",
+      "20th century",
+      "Horror fiction",
+      "Authors",
+      "Literature: history & criticism",
+      "Writing",
+      "Biography"
+    ],
+    "subject_people": [
+      "Stephen King",
+      "Tabitha King",
+      "Uncle Oren",
+      "Annie Wilkes",
+      "Bryan Smith",
+      "E. B. White",
+      "Paul Filebrown",
+      "H. P. Lovecraft",
+      "John Grisham",
+      "Paul Sheldon",
+      "Randall Flagg",
+      "Stephen King (1947-)"
+    ],
+    "key": "/works/OL81601W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL19981A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "In the early ninties (it might have been 1992, but it's hard to remember when you're having a good time) I joined a rock and roll band composed mostly of writers.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_times": [
+      "20th century",
+      "Siglo XX"
+    ],
+    "first_publish_date": "November 2001",
+    "cover_edition": {
+      "key": "/books/OL7950387M"
+    },
+    "genres": [
+      "/tags/OL179T",
+      "/tags/OL171T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 80,
+    "revision": 80,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T04:57:55.334864"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:02:45.422394"
+    }
+  }
+}

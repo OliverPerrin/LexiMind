@@ -1,0 +1,173 @@
+{
+  "url": "https://openlibrary.org/works/OL2965102W.json",
+  "retrievedAt": "2026-12-06T00:10:14.418483+00:00",
+  "sha256": "708d97057150f91b68da9269856a82852148b1ca7eb0208b935c30ec419798dd",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "This is Christopher's murder mystery story. There are no lies in this story because Christopher can't tell lies. Christopher does not like strangers or the colours yellow or brown or being touched. On the other hand, he knows all the countries in the world and their capital cities and every prime number up to 7507. When Christohper decides to find out who killed the neighbour's dog, his mystery story becomes more complicated than he could ever have predicted."
+    },
+    "title": "The Curious Incident of the Dog in the Night-Time",
+    "covers": [
+      7890719,
+      12699806,
+      12895448,
+      13790962,
+      13188995,
+      13776107,
+      8543389,
+      12360354,
+      12561107,
+      12831023,
+      14020772,
+      14020771,
+      -1
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "It was 7 minutes after midnight."
+    },
+    "first_publish_date": "2004",
+    "key": "/works/OL2965102W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL453119A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "It was 7 minutes after midnight."
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "England, fiction",
+      "Fiction, mystery & detective, general",
+      "Young adult fiction",
+      "Literature",
+      "Autism",
+      "Fiction",
+      "Patients",
+      "Asperger's syndrome",
+      "open_syllabus_project",
+      "Dogs",
+      "Savants (Savant syndrome)",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 12",
+      "Mutterentbehrung",
+      "Tötung",
+      "Alltag",
+      "Aufklärung",
+      "Männliche Jugend",
+      "Asperger-Syndrom",
+      "Konflikt",
+      "Mystery & Detective",
+      "JUVENILE FICTION",
+      "General",
+      "Children's fiction",
+      "Mystery and detective stories",
+      "Puzzles",
+      "Autistic Disorder",
+      "Roman pour la jeunesse anglophone",
+      "Autistic youth",
+      "Fictional Works Publication Type",
+      "Autism in children",
+      "Skönlitteratur",
+      "Aspergers syndrom",
+      "Psychology",
+      "The",
+      "Curious",
+      "Incident",
+      "Of",
+      "Dog",
+      "In",
+      "Night",
+      "Time",
+      "Mystery",
+      "Fiction, crime",
+      "Children's plays",
+      "Plays",
+      "Drama (dramatic works by one author)",
+      "Autismo",
+      "Ficción",
+      "Sabios (Síndrome del sabio)",
+      "Begabung",
+      "Belletristische Darstellung",
+      "Ma nnliche Jugend",
+      "Erwachsenwerden",
+      "Swindon",
+      "Traductions françaises",
+      "Autisme",
+      "Enfant autiste",
+      "Autisme infantile dans la littérature",
+      "Littérature anglaise",
+      "Roman anglais",
+      "Novela",
+      "Personas excepcionales",
+      "Criticism and interpretation",
+      "English literature",
+      "Study guides",
+      "Autism in literature",
+      "Asperger's syndrome in literature",
+      "Guides de l'étudiant",
+      "Idiots-savants",
+      "Curious incident of the dog in the night-time (Haddon, Mark)",
+      "Fathers and sons",
+      "Adolescents autistes",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Chiens",
+      "Pères et fils",
+      "Ouvrages pour la jeunesse",
+      "Enquêtes criminelles",
+      "Adolescent",
+      "Autiste",
+      "Idiot-savant"
+    ],
+    "subject_places": [
+      "Dogs",
+      "England",
+      "Swindon",
+      "Paris",
+      "UK",
+      "Angleterre"
+    ],
+    "subject_people": [
+      "Christopher"
+    ],
+    "subject_times": [
+      "Modern Ages",
+      "20th Century"
+    ],
+    "identifiers": {
+      "librarything": [
+        "2930"
+      ]
+    },
+    "genres": [
+      "/tags/OL175T",
+      "/tags/OL174T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 33,
+    "revision": 33,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T01:16:06.328828"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T21:51:54.653164"
+    }
+  }
+}

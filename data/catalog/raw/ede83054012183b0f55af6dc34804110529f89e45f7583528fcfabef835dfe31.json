@@ -1,0 +1,274 @@
+{
+  "url": "https://openlibrary.org/works/OL266178W.json",
+  "retrievedAt": "2026-12-06T00:12:29.784441+00:00",
+  "sha256": "1cc2270ba8c31ae48c6b671165ab68a69a574d3d3d1bc1801f2cb2e3e17314c6",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Het Achterhuis is de titel van het dagboek van Anne Frank (1929-1945) voor het eerst uitgegeven op 25 juni 1947. Het is genoemd naar het onderduikpand Het Achterhuis op de Prinsengracht en is het verhaal van een ondergedoken jong Joods meisje ten tijde van de Tweede Wereldoorlog. Het is wereldwijd een van de meest gelezen boeken. Sinds 2009 staat Annes dagboek op de Werelderfgoedlijst voor documenten van UNESCO.\r\n\r\n\r\n----------\r\nAlso contained in:\r\n[Works of Anne Frank](https://openlibrary.org/works/OL2931445W)"
+    },
+    "links": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Diary_of_a_Young_Girl",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "VIAF ID: 214026744",
+        "url": "https://viaf.org/viaf/214026744",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Het Achterhuis | Anne Frank Stichting",
+        "url": "https://www.annefrank.org/nl/anne-frank/het-achterhuis/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Diary of Anne Frank - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Diary_of_a_Young_Girl",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Het achterhuis - Het onderduikadres van Anne Frank - Schooltv",
+        "url": "https://schooltv.nl/video/het-achterhuis-het-onderduikadres-van-anne-frank/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "inventaire.io",
+        "url": "https://inventaire.io/entity/wd:Q6911",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "ebooks.edu.gr/ebooks/handle/8547/5550",
+        "url": "https://ebooks.edu.gr/ebooks/handle/8547/5550",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Het Achterhuis",
+    "covers": [
+      8584021,
+      8943134,
+      9668645,
+      10198465,
+      10464871,
+      10729822,
+      3265911,
+      -1,
+      10678136,
+      10678137,
+      11061949,
+      11450839,
+      11559566,
+      8581365,
+      8246259,
+      12013446,
+      12102290,
+      12102438,
+      8952128,
+      10521678,
+      12997973,
+      13156377,
+      995632,
+      10449050,
+      12390556,
+      13615199,
+      13268273
+    ],
+    "subject_places": [
+      "Netherlands",
+      "Amsterdam (Netherlands)",
+      "Amsterdam",
+      "De guo",
+      "Europe",
+      "Pays-Bas"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "Vrijdag 12 Juni was ik al om 6 uur wakker en dat is heel begrijpelijk, daar ik jarig was.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      },
+      {
+        "excerpt": "I hope I will be able to confide everything to you, as I have never been able to confide in anyone, and I hope you will be a great source of comfort and support.",
+        "comment": "first sentence, English translation",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      },
+      {
+        "excerpt": "Aus: Die Tagebucher der Anne Frank."
+      },
+      {
+        "excerpt": "On Friday, June 12th I woke up at six o'clock and no wonder; it was my birthday.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "first_publish_date": "October 3, 1982",
+    "subject_people": [
+      "Anne Frank (1929-1945)",
+      "Otto Frank (1889-1980)",
+      "Peter van Pels",
+      "Auguste van Pels",
+      "Fritz Pfeffer",
+      "Peter"
+    ],
+    "key": "/works/OL266178W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL446842A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1940-45",
+      "1944",
+      "1942",
+      "1943",
+      "Jin dai",
+      "Xian dai",
+      "German occupation, 1940-1945",
+      "1940-1945"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "autobiographies",
+      "ethnic relations",
+      "Dutch literature",
+      "Jews-Netherlands",
+      "German occupation",
+      "Library Staff Picks",
+      "Race relations",
+      "Jews",
+      "Diaries",
+      "Jewish Personal narratives",
+      "Holocaust",
+      "Jewish girls",
+      "open_syllabus_project",
+      "World War, 1939-1945",
+      "Persecutions",
+      "Holocaust, Jewish (1939-1945)",
+      "Juvenile literature",
+      "Personal narratives",
+      "Biography",
+      "History",
+      "Dagböcker",
+      "Personliga berättelser",
+      "Förintelsen",
+      "Holocaust, 1939-1945",
+      "Judenvernichtung",
+      "Jewish holocaust (1933-1945)",
+      "Genocide",
+      "Historia",
+      "Guerra Mundial II, 1939-1945",
+      "Judíos",
+      "Jewis personal narratives",
+      "Holocaust, Jewish (1939-1945) fast (OCoLC)fst00958866",
+      "Holocaust, jewish (1939-1945), personal narratives",
+      "Jews, europe",
+      "Jews, persecutions",
+      "Frank, anne, 1929-1945",
+      "World war, 1939-1945, personal narratives",
+      "Frank, anne, 1929-1945, juvenile literature",
+      "World war, 1939-1945, jews",
+      "World war, 1939-1945, juvenile literature",
+      "Netherlands, history",
+      "Netherlands, juvenile literature",
+      "Jews, netherlands",
+      "Large type books",
+      "Books and reading",
+      "Reading (Elementary)",
+      "Language arts (Elementary)",
+      "Children",
+      "World war, 1939-1945, personal narratives, jewish",
+      "World war, 1939-1945, netherlands",
+      "Ri ji ti xiao shuo",
+      "Suo xie ben",
+      "JUVENILE NONFICTION",
+      "Biography & Autobiography",
+      "Science & Technology",
+      "People & Places",
+      "German language books",
+      "Korean language materials",
+      "Bilingual",
+      "World War 1939-45",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 12",
+      "Spanish language materials",
+      "Women, biography, juvenile literature",
+      "Women, biography",
+      "Judenverfolgung",
+      "Biografía",
+      "Holocauste, 1939-1945",
+      "Récits personnels",
+      "Juifs",
+      "Persécutions",
+      "Journaux intimes",
+      "Guerre mondiale, 1939-1945",
+      "Histoire",
+      "Holocaust, Jewish (1939-1945) fast (OCoLC)fst00958866 (uri) http://id.worldcat.org/fast/fst00958866",
+      "Girls",
+      "Anne Frank House"
+    ],
+    "lc_classifications": [
+      "DS"
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Aus: Die Tagebucher der Anne Frank."
+    },
+    "identifiers": {
+      "wikidata": [
+        "Q6911"
+      ],
+      "bookbrainz": [
+        "fb53c4a0-6368-4a9e-a998-f9e3d0e12101"
+      ],
+      "librarything": [
+        "3032251"
+      ],
+      "goodreads": [
+        "3532896"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 83,
+    "revision": 83,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-24T15:00:26.851325"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-22T10:45:58.565067"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "url": "https://openlibrary.org/works/OL527464W.json",
+  "retrievedAt": "2026-12-06T00:13:05.088773+00:00",
+  "sha256": "44c76c5f22c09bb49aec9e4a387be8a7d65d0e256d16f6c60942b6df124f5861",
+  "data": {
+    "title": "Think and Grow Rich",
+    "key": "/works/OL527464W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL37117A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Wealth",
+      "Success",
+      "Filosofía",
+      "Success in business",
+      "Éxito",
+      "Spanish language materials",
+      "Exito en los negocios",
+      "New Thought",
+      "Pensamiento nuevo",
+      "Motivation (psychology)",
+      "Self-actualization (psychology)",
+      "Personal Finance",
+      "Think and grow rich (Hill, Napoleon)",
+      "Self-help techniques",
+      "Business",
+      "Carnegie, andrew, 1835-1919",
+      "Erfolg",
+      "Lebensführung",
+      "Éxito en los negocios",
+      "Conduct of life",
+      "Succès dans les affaires",
+      "Morale pratique",
+      "Finance, personal",
+      "Government business enterprises",
+      "Government executives",
+      "Salaries"
+    ],
+    "covers": [
+      14542536,
+      3133157,
+      10668751,
+      10668750,
+      12393118,
+      12369677,
+      13120904,
+      3350374,
+      10865952,
+      13193361,
+      13238810,
+      14084860,
+      14084861
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Napoleon Hill's quintessential volume _Think and grow rich_, the all-time bestseller in the field of professional success, outlines the laws of success and sets the standard of today's motivational thinking."
+    },
+    "subject_people": [
+      "Andrew Carnegie (1835-1919)",
+      "Napoleon Hill (1883-1970)"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 74,
+    "revision": 74,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T04:30:42.038122"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:23.453257"
+    }
+  }
+}

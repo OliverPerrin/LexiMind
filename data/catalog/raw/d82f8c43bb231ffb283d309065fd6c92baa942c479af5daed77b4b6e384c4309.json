@@ -1,0 +1,61 @@
+{
+  "url": "https://openlibrary.org/works/OL20808172W.json",
+  "retrievedAt": "2026-12-06T00:08:26.309439+00:00",
+  "sha256": "406070f1abd8db3e5d0c9ede863a6875c681f808b0c0c6e18d9bc3c73c6bf457",
+  "data": {
+    "title": "Punk 57",
+    "covers": [
+      10107803
+    ],
+    "key": "/works/OL20808172W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7680979A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "\"We were perfect together. Until we met.\"\r\n\r\nMisha\r\n\r\nI can’t help but smile at the words in her letter. She misses me.\r\n\r\nIn fifth grade, my teacher set us up with pen pals from a different school. Thinking I was a girl, with a name like Misha, the other teacher paired me up with her student, Ryen. My teacher, believing Ryen was a boy like me, agreed.\r\n\r\nIt didn’t take long for us to figure out the mistake. And in no time at all, we were arguing about everything. The best take-out pizza. Android vs. iPhone. Whether or not Eminem is the greatest rapper ever…\r\n\r\nAnd that was the start. For the next seven years, it was us.\r\n\r\nHer letters are always on black paper with silver writing. Sometimes there’s one a week or three in a day, but I need them. She’s the only one who keeps me on track, talks me down, and accepts everything I am.\r\n\r\nWe only had three rules. No social media, no phone numbers, no pictures. We had a good thing going. Why ruin it?\r\n\r\nUntil I run across a photo of a girl online. Name’s Ryen, loves Gallo’s pizza, and worships her iPhone. What are the chances?\r\n\r\nF*ck it. I need to meet her.\r\n\r\nI just don’t expect to hate what I find.\r\n\r\nRyen\r\n\r\nHe hasn’t written in three months. Something’s wrong. Did he die? Get arrested? Knowing Misha, neither would be a stretch.\r\n\r\nWithout him around, I’m going crazy. I need to know someone is listening. It’s my own fault. I should've gotten his number or picture or something.\r\n\r\nHe could be gone forever.\r\n\r\nOr right under my nose, and I wouldn’t even know it."
+    },
+    "subjects": [
+      "Romance",
+      "New Adult",
+      "Contemporary",
+      "Young Adult",
+      "Contemporary Romance",
+      "Fiction",
+      "Adult",
+      "Dark",
+      "Fiction, romance, general",
+      "Fiction, thrillers, suspense",
+      "High school"
+    ],
+    "genres": [
+      "/tags/OL177T",
+      "/tags/OL180T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 8,
+    "revision": 8,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2020-06-01T13:27:34.225859"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T00:50:03.770136"
+    }
+  }
+}

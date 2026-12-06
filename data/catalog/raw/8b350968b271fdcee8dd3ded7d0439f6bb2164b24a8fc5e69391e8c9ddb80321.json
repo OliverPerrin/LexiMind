@@ -1,0 +1,146 @@
+{
+  "url": "https://openlibrary.org/works/OL70988W.json",
+  "retrievedAt": "2026-12-06T00:20:24.432610+00:00",
+  "sha256": "0eb945e2ebaa45e09c71e4de41a025469755581b1503c230a4bdc40fbbfc5e2a",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Journeys to the end of the world, fantastic creatures, and epic battle between good and evil - what more could any reader ask for in one book? The book that has it all is THE LION, THE WITCH AND THE WARDROBE, written in 1919 by C.S. Lewis. But Lewis did not stop there. Six more books followed and together they became known as The Chronicles of Narnia.\r\n\r\nFor the past fifty years, The Chronicles of Narnia has transcended the fantasy genre to become part of the canon of classic literature. Each of the seven books is a masterpiece, drawing the reader into a world where magic meets reality, and the result is a fictional world whose scope has fascinated generations.\r\n\r\nThis edition presents all seven books - unabridged - in one impressive volume. The books are presented here according to Lewis's preferred order, each chapter graced with an illustration by the original artist, Pauline Baynes. This edition also contains C. S. Lewis's essay \"On Three Ways of Writing for Children,\" in which he explains precisely how the magic of Narnia and the realm of fantasy appeal not only to children but to discerning readers of all ages. Deceptively simple and direct, The Chronicles of Narnia continue to captivate fans with adventures, characters, and truths that speak to all readers, even fifty years after the books were first published.\r\n--front flap\r\n\r\nContains:\r\nThe Magician's Nephew; [The Lion, the Witch and the Wardrobe](https://openlibrary.org/works/OL71175W); The Horse and His Boy; Prince Caspian; The Voyage of the Dawn Treader; The Silver Chair; and The Last Battle."
+    },
+    "title": "The Chronicles of Narnia",
+    "covers": [
+      9321656,
+      13671,
+      -1,
+      12934,
+      1057966,
+      10525366
+    ],
+    "subject_places": [
+      "England",
+      "Narnia",
+      "London",
+      "Cair Paravel",
+      "Stone Table"
+    ],
+    "subjects": [
+      "Fantasy fiction",
+      "Fiction",
+      "Juvenile works",
+      "Juvenile fiction",
+      "Juvenile audience",
+      "Action and adventure fiction",
+      "Princes",
+      "Fairy tales",
+      "Friendship",
+      "Witches",
+      "the Blitz",
+      "fauns",
+      "Turkish Delight",
+      "lions",
+      "English Children's stories",
+      "Fantasy & Magic",
+      "Action & Adventure",
+      "Classics",
+      "English Fantasy fiction",
+      "Winter",
+      "Science Fiction & Fantasy",
+      "English Christian fiction",
+      "Leones",
+      "Brujas",
+      "Magic",
+      "Children's stories",
+      "English",
+      "Ficción juvenil",
+      "Novela fantástica",
+      "Bien y mal",
+      "Lion",
+      "Animals Action & Adventure",
+      "JUVENILE FICTION / Legends, Myths, Fables",
+      "JUVENILE FICTION / Fantasy & Magic",
+      "Narnia (Imaginary place)",
+      "JUVENILE FICTION / Classics",
+      "Children's fiction",
+      "Narnia (imaginary place), fiction",
+      "Magic, fiction",
+      "Child and youth fiction",
+      "Fiction, fantasy, general",
+      "Lewis, c. s. (clive staples), 1898-1963",
+      "Fantasy fiction, history and criticism",
+      "Literary recreations",
+      "Questions and answers",
+      "Princesses, fiction",
+      "Christianity",
+      "Good and evil",
+      "Siblings",
+      "Children",
+      "Fantasy"
+    ],
+    "subject_people": [
+      "Aslan",
+      "Lucy Pevensie",
+      "Susan Pevensie",
+      "Edmund Pevensie",
+      "Peter Pevensie",
+      "Jadis the White Witch",
+      "Mr. Beaver",
+      "Mrs. Beaver",
+      "Giant Rumblebuffin",
+      "Father Christmas",
+      "Maugrim",
+      "Mr. Tumnus",
+      "Digory Kirke",
+      "Richard Rahl"
+    ],
+    "key": "/works/OL70988W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL31574A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1940",
+      "1941"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "This is a story about something that happened long ago when your grandfather was a child."
+    },
+    "first_publish_date": "May 4, 1998",
+    "excerpts": [
+      {
+        "excerpt": "This is a story about something that happened long ago when your grandfather was a child."
+      }
+    ],
+    "subtitle": "The Complete Set",
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL164T",
+      "/tags/OL174T",
+      "/tags/OL179T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 39,
+    "revision": 39,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-16T06:47:05.979819"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:34:32.427533"
+    }
+  }
+}

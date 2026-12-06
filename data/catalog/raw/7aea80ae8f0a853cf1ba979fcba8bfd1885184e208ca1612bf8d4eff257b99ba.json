@@ -1,0 +1,82 @@
+{
+  "url": "https://openlibrary.org/works/OL2647505W.json",
+  "retrievedAt": "2026-12-06T00:16:06.449488+00:00",
+  "sha256": "71249c62c8192e8615db73266372844d969c188222da23f0dbe45cbbd3ebae43",
+  "data": {
+    "title": "Women Who Love Too Much",
+    "covers": [
+      10857537,
+      76137,
+      4649631,
+      8344421
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "IT WAS JILL'S FIRST SESSION, AND SHE LOOKED DOUBTFUL."
+    },
+    "excerpts": [
+      {
+        "excerpt": "IT WAS JILL'S FIRST SESSION, AND SHE LOOKED DOUBTFUL."
+      }
+    ],
+    "first_publish_date": "1985",
+    "key": "/works/OL2647505W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL385931A"
+        }
+      }
+    ],
+    "dewey_number": [
+      "155.6/33"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Alcoholics",
+      "Alcohólicos",
+      "Amor",
+      "Aspectos psicológicos",
+      "Family relationships",
+      "Group psychotherapy",
+      "Love",
+      "Mental health",
+      "Psychological aspects",
+      "Psychological aspects of Love",
+      "Psychology",
+      "Relaciones familiares",
+      "Relationship addiction",
+      "Treatment",
+      "Women",
+      "Women, mental health",
+      "Women -- Psychology",
+      "Women, sexual behavior",
+      "Interpersonal relations",
+      "Compulsive behavior"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Discusses \"loving too much\" as a pattern of thoughts, feelings, and behaviors which certain women develop as a reponse to various problems in their family backgrounds."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 23,
+    "revision": 23,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T00:09:11.276569"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T19:35:02.360794"
+    }
+  }
+}

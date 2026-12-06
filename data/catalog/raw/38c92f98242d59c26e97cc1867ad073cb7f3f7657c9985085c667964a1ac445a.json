@@ -1,0 +1,179 @@
+{
+  "url": "https://openlibrary.org/works/OL268217W.json",
+  "retrievedAt": "2026-12-06T00:15:56.474191+00:00",
+  "sha256": "09ca241985d0ab35ec01c22e180ec353f06a14d78120e7a5ea38d9ac9a9f2797",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Are You There God? It's Me, Margaret. is a 1970 novel by Judy Blume, typically categorized as a young adult book. It follows a sixth-grade girl who has grown up without a religious affiliation, due to her parents' interfaith marriage. The novel explores her quest for a single religion, while confronting typical issues faced by early adolescent girls going through puberty, such as buying her first bra, having her first period, and feeling attracted to certain boys. The novel has been frequently challenged since the 1980s for its frank discussions of sexual and religious topics.\r\n\r\nIn 2010, the book was placed on Time's list of the top 100 fiction books written in English since 1923."
+    },
+    "links": [
+      {
+        "title": "judyblume.com/books/middle/margaret",
+        "url": "http://www.judyblume.com/books/middle/margaret.php",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Are You There God? It's Me, Margaret. - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Are_You_There_God%3F_It%27s_Me,_Margaret.",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Judy Blume's Are You There God? It’s Me, Margaret to be adapted for film",
+        "url": "https://www.theguardian.com/film/2018/oct/18/judy-blumes-are-you-there-god-its-me-margaret-to-be-adapted-for-film",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "'Are You There, God? It's Me, Margaret' - Entertainment | HowStuffWorks",
+        "url": "https://entertainment.howstuffworks.com/arts/literature/are-you-there-god-its-me-margaret.htm",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/6",
+        "url": "https://thegreatestbooks.org/items/6",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Are You There God? It's Me, Margaret",
+    "covers": [
+      12388102,
+      10830185,
+      8749988,
+      10831278,
+      12214389
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Are you there God?"
+    },
+    "subject_places": [
+      "New York City",
+      "Farbrook",
+      "New Jersey",
+      "Heaven"
+    ],
+    "first_publish_date": "December 1, 1982",
+    "subject_people": [
+      "God",
+      "Margaret Simon",
+      "Philip Leroy",
+      "Barbara Simon",
+      "Herbert Simon",
+      "Sylvia Simon",
+      "Nancy Wheeler",
+      "Gretchen Potter",
+      "Janie Loomis",
+      "Evan Wheeler",
+      "Moose Freed",
+      "Miles J. Benedict Jr.",
+      "Laura Danker",
+      "Mary Hutchins",
+      "Paul Hutchins"
+    ],
+    "key": "/works/OL268217W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL220198A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "Are you there God?"
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Children's Middle Grade Books",
+      "young adult novels",
+      "puberty",
+      "menarche",
+      "Christians",
+      "Jews",
+      "sanitary napkins",
+      "menstruation",
+      "Seven Minutes in Heaven",
+      "Religions",
+      "Fiction",
+      "Adolescent girls",
+      "Teenage girls",
+      "Children's fiction",
+      "Religions, fiction",
+      "Conduct of life, fiction",
+      "Girls, fiction",
+      "Conduct of life",
+      "Spanish language materials",
+      "Missionaries",
+      "Correspondence",
+      "Friendship, fiction",
+      "Youth, fiction",
+      "Adolescence, fiction",
+      "God, fiction",
+      "New jersey, fiction",
+      "Religious life",
+      "Juvenile fiction",
+      "Family life, fiction",
+      "Conduct of life in fiction",
+      "Teenage girls in fiction",
+      "Religions in fiction",
+      "Friendship in adolescence",
+      "Brassieres",
+      "Children's stories",
+      "award:Nēnē_award",
+      "Young Adult",
+      "Classics",
+      "Middle Grade",
+      "Childrens",
+      "Realistic Fiction",
+      "Contemporary",
+      "Prayer",
+      "Children's books",
+      "Coming of age"
+    ],
+    "cover_edition": {
+      "key": "/books/OL10488145M"
+    },
+    "identifiers": {
+      "librarything": [
+        "10181"
+      ],
+      "wikidata": [
+        "Q4466947"
+      ],
+      "goodreads": [
+        "4121"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 51,
+    "revision": 51,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-24T18:37:28.105639"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:27:39.258567"
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "url": "https://openlibrary.org/works/OL462007W.json",
+  "retrievedAt": "2026-12-06T00:12:17.655774+00:00",
+  "sha256": "35687e189295e541b9f34c15371acbed5c0132836d5d56c40d0092130b1e7dbd",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The adventures of the three Darling children in Never-Never Land with Peter Pan, the boy who would not grow up.\r\n\r\n\r\n----------\r\n###German-language description:\r\nPeter Pan, das ist der Junge, der nie erwachsen wird und auf einer Insel lebt, auf der alles möglich st. Wendy und ihre Brüder können noch nicht ahnen, was sie erwartet, als sie auf der Insel landen: Zusammen mit anderen Kindern geraten sie in die Hände gefährlicher Piraten! Doch Rettung naht, denn auf Peter Pan können sich seine Freunde verlassen."
+    },
+    "title": "Peter Pan",
+    "covers": [
+      8237052,
+      12370080,
+      10554981,
+      10250433,
+      12342536,
+      12199919,
+      12494282,
+      13915244,
+      13284233,
+      14193301,
+      13533761,
+      13461483,
+      13720145,
+      5822189,
+      12621984,
+      12692857
+    ],
+    "subject_places": [
+      "Kensington Gardens (London, England)",
+      "Neverland"
+    ],
+    "subjects": [
+      "Open Library Staff Picks",
+      "English Children's fiction",
+      "Pop-up books",
+      "Toy and movable books",
+      "Never-Never Land (Imaginary place)",
+      "Specimens",
+      "Juvenile fiction",
+      "Fiction",
+      "Peter Pan (Fictitious character)",
+      "open_syllabus_project",
+      "Children's stories",
+      "Classic Literature",
+      "Drama",
+      "Fantasy",
+      "Pirates",
+      "Children's plays",
+      "Fairy plays",
+      "Large type books",
+      "Fairies",
+      "Darling, Wendy (Fictitious character : Barrie)",
+      "Children's fiction",
+      "Peter pan (fictitious character), fiction",
+      "Fantasy fiction",
+      "London (england), fiction",
+      "English literature",
+      "Never-never land (imaginary place), fiction",
+      "Adventure and adventurers, fiction",
+      "Boys",
+      "English Fantasy fiction",
+      "nyt:picture-books=2008-11-23",
+      "New York Times bestseller",
+      "Captain Hook (Fictitious character)",
+      "Brothers and sisters, fiction",
+      "Youth, fiction",
+      "Child and youth fiction",
+      "Plays",
+      "Pirates, fiction",
+      "Imaginary societies",
+      "Cartoons and comics",
+      "Classics",
+      "Fiction, general",
+      "Fiction, fantasy, general",
+      "Collectors and collecting",
+      "Fairies, fiction",
+      "Drama (dramatic works by one author)",
+      "Children's literature",
+      "Freundschaft",
+      "Klassiker",
+      "Junge",
+      "Insel",
+      "Geschwister",
+      "Wunder",
+      "Kinder",
+      "Piraten",
+      "Gefahr",
+      "helfen",
+      "Verlass",
+      "Fairy tales",
+      "Fantasy literature",
+      "Peter Pan (Fictitious character) -- Fiction",
+      "Never-Never Land (Imaginary place) -- Fiction",
+      "Pirates -- Fiction",
+      "Fairies -- Fiction"
+    ],
+    "key": "/works/OL462007W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL26997A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "identifiers": {
+      "wikidata": [
+        "Q3435337"
+      ]
+    },
+    "links": [
+      {
+        "title": "Antolin - Leseförderung von Klasse 1 bis 10",
+        "url": "https://antolin.westermann.de/booksearch.do?qs=1&jq_book_id=&qs_keywords=&keywords=Peter+Pan",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_people": [
+      "Peter Pan",
+      "Margaret Ogilvy Barrie"
+    ],
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL167T",
+      "/tags/OL169T",
+      "/tags/OL164T"
+    ],
+    "latest_revision": 69,
+    "revision": 69,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T02:40:14.345827"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:20:38.216586"
+    }
+  }
+}

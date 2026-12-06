@@ -1,0 +1,203 @@
+{
+  "url": "https://openlibrary.org/works/OL5782000W.json",
+  "retrievedAt": "2026-12-06T00:20:29.965706+00:00",
+  "sha256": "37982d5f6a82c87f9fab19b0c1186a9196f2b97b569b3ad002f10816eecc4d87",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "After 103 weeks on the New York Times bestseller list and with four million copies of The Kite Runner shipped, Khaled Hosseini returns with a beautiful, riveting, and haunting novel that confirms his place as one of the most important literary writers today.\r\n\r\nPropelled by the same superb instinct for storytelling that made The Kite Runner a beloved classic, A Thousand Splendid Suns is at once an incredible chronicle of thirty years of Afghan history and a deeply moving story of family, friendship, faith, and the salvation to be found in love.\r\n\r\nBorn a generation apart and with very different ideas about love and family, Mariam and Laila are two women brought jarringly together by war, by loss and by fate. As they endure the ever escalating dangers around them—in their home as well as in the streets of Kabul—they come to form a bond that makes them both sisters and mother-daughter to each other, and that will ultimately alter the course not just of their own lives but of the next generation. With heart-wrenching power and suspense, Hosseini shows how a woman's love for her family can move her to shocking and heroic acts of self-sacrifice, and that in the end it is love, or even the memory of love, that is often the key to survival.\r\n\r\nA stunning accomplishment, A Thousand Splendid Suns is a haunting, heartbreaking, compelling story of an unforgiving time, an unlikely friendship, and an indestructible love.\r\n([source][1])\r\n\r\n\r\n  [1]: https://khaledhosseini.com/books/a-thousand-splendid-suns/"
+    },
+    "links": [
+      {
+        "title": "khaledhosseini.com/books/a-thousand-splendid-suns/",
+        "url": "https://khaledhosseini.com/books/a-thousand-splendid-suns/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "A Thousand Splendid Suns - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/A_Thousand_Splendid_Suns",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Behind the veil",
+        "url": "https://www.theguardian.com/books/2007/may/19/featuresreviews.guardianreview21",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "A Thousand Splendid Suns - CliffsNotes",
+        "url": "https://www.cliffsnotes.com/literature/t/a-thousand-splendid-suns/book-summary",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "A thousand splendid suns door Khaled Hosseini (Zeker Weten Goed ...",
+        "url": "https://www.scholieren.com/verslag/zekerwetengoed/a-thousand-splendid-suns-khaled-hosseini",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "A Thousand Splendid Suns by Khaled Hosseini - Interview | | BookPage",
+        "url": "https://bookpage.com/interviews/8408-khaled-hosseini-fiction#.XO-LMRYzZhE",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/2007/05/29/books/29kaku.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/2007/06/03/books/review/See-t.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "A Thousand Splendid Suns",
+    "covers": [
+      8579790,
+      2010945,
+      -1,
+      10516166,
+      11177657,
+      11465665,
+      13525000,
+      11030685,
+      14527910,
+      10787106,
+      11963700,
+      12743477,
+      15156005,
+      13277289,
+      15160111
+    ],
+    "subject_places": [
+      "Afghanistan",
+      "Herat",
+      "Kabul",
+      "Murree"
+    ],
+    "subjects": [
+      "desertion",
+      "Sufism",
+      "Pashhtuns",
+      "domestic abuse",
+      "Tajiks",
+      "Taliban",
+      "Pinocchio",
+      "Literature",
+      "Families",
+      "Family",
+      "Intergenerational relations",
+      "Women",
+      "Loss (Psychology)",
+      "Family relationships",
+      "Family sagas",
+      "Friendship",
+      "Families -- Fiction.",
+      "Fiction",
+      "Ehefrau",
+      "Social conditions",
+      "Arranged marriage",
+      "Ehemann",
+      "Unterdrückung",
+      "Family life",
+      "Afghanistan, fiction",
+      "Fiction, family life",
+      "Modern & contemporary fiction (post c 1945)",
+      "General",
+      "Frauenfreundschaft",
+      "Altersunterschied",
+      "Large type books",
+      "nyt:trade-fiction-paperback=2008-12-14",
+      "New York Times bestseller",
+      "New York Times reviewed",
+      "Familia",
+      "Novela",
+      "Afganistán",
+      "Fiction, family life, general",
+      "Social life and customs",
+      "Fictional works"
+    ],
+    "subject_people": [
+      "Mariam",
+      "Laila",
+      "Rasheed",
+      "Tariq",
+      "Nana",
+      "Mullah Faizullah",
+      "Jalil",
+      "Hakim",
+      "Fariba",
+      "Aziza",
+      "Zalmai"
+    ],
+    "key": "/works/OL5782000W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1412764A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1959",
+      "1978",
+      "1976",
+      "1989",
+      "1987",
+      "1993",
+      "1997"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "excerpts": [
+      {
+        "excerpt": "Mariam was five years old the first time she heard the word harami.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL170T"
+      },
+      {
+        "key": "/tags/OL174T"
+      }
+    ],
+    "latest_revision": 59,
+    "revision": 59,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T17:58:21.861697"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T00:45:27.629016"
+    }
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "url": "https://openlibrary.org/works/OL81631W.json",
+  "retrievedAt": "2026-12-06T00:08:12.733510+00:00",
+  "sha256": "03495c79867f3718d580efd411ee455b82977e1032a5227636b3a0a5c77946b2",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Pet Sematary is a 1983 horror novel by American writer Stephen King. The novel was nominated for a World Fantasy Award for Best Novel in 1986"
+    },
+    "links": [
+      {
+        "title": "StephenKing.com - Pet Sematary",
+        "url": "https://stephenking.com/library/novel/pet_sematary.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Pet Sematary - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pet_Sematary",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Pet Sematary | Stephen King Wiki | FANDOM powered by Wikia",
+        "url": "https://stephenking.fandom.com/wiki/Pet_Sematary",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "‘Pet Sematary’ Directors Get Ahead of Fan Backlash to Explain Major Change From Stephen King Novel",
+        "url": "https://www.indiewire.com/2019/02/pet-sematary-directors-change-stephen-king-novel-dead-daughter-1202042085/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Stephen King Was Fine With That Major ‘Pet Sematary’ Plot Change",
+        "url": "https://www.slashfilm.com/pet-sematary-plot-change/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Pet Sematary",
+    "covers": [
+      12015500,
+      12325138,
+      13182877,
+      10441816,
+      13766914
+    ],
+    "subject_places": [
+      "Maine",
+      "United States",
+      "Chicago",
+      "University of Maine",
+      "Ludlow",
+      "Pet Sematary"
+    ],
+    "subjects": [
+      "fiction",
+      "psychological trauma",
+      "spinal meningitis",
+      "flashback",
+      "heart attack",
+      "burial ground",
+      "Micmac Indians",
+      "World War II",
+      "solitaire",
+      "pet cemeteries",
+      "Juvenile audience",
+      "Paranormal fiction",
+      "Horror fiction",
+      "Horror tales",
+      "Cemeteries",
+      "Animals",
+      "Country life",
+      "Resurrection",
+      "Ficción",
+      "Resurrección",
+      "Sobrenatural",
+      "Fiction, horror",
+      "Large type books",
+      "Creed, louis (fictitious character), fiction",
+      "Maine, fiction",
+      "General",
+      "Fiction - General",
+      "Occult",
+      "Thrillers",
+      "Pets",
+      "Death",
+      "Suspense",
+      "Horror"
+    ],
+    "subject_people": [
+      "Biffer",
+      "Bowser",
+      "Cujo",
+      "Fred",
+      "General Pchatton",
+      "Hannah",
+      "Hanratty Zac",
+      "Marta",
+      "Polynesia",
+      "Ringo",
+      "Smucky",
+      "Spot",
+      "Trixie",
+      "Wendigo",
+      "Winston Churchill Sir (1874-1965)",
+      "Carla",
+      "Frank",
+      "Herk",
+      "Kim",
+      "Marie",
+      "Randy",
+      "George Anderson",
+      "Bill Baterman",
+      "Mrs. Baterman",
+      "Timmy Baterman",
+      "Hannibal Benson",
+      "Mrs. Berryman",
+      "Louella Bisson",
+      "Stanley Bouchard",
+      "Alan Bowie",
+      "Burt Bowie",
+      "Kendall Bowie",
+      "Dr. Bracemunn",
+      "Mrs. Bradleigh",
+      "George Buck",
+      "Mrs. Buddinger",
+      "Michael Burns",
+      "Mrs. Cabron",
+      "George Capon",
+      "Joan Charlton",
+      "Bill Cleveland",
+      "Joan Cleveland",
+      "Betty Coslaw",
+      "Judson Crandall",
+      "Norma Crandall",
+      "Pete Crandall",
+      "Eileen Creed",
+      "Gage William Creed",
+      "Louis Albert Creed",
+      "Rachel Creed",
+      "Ruthie Creed",
+      "David Dandridge",
+      "Missy Dandridge",
+      "Roger Dandridge",
+      "Judy DeLessio",
+      "Tommy Dessler",
+      "Peter Dimmart",
+      "Donny Donahue",
+      "Donniker",
+      "Fritchie",
+      "Huey Garber",
+      "Dory Goldman",
+      "Irwin Goldman",
+      "Rachel Goldman",
+      "Zelda Goldman",
+      "Barbara Grinnell",
+      "Rob Grinnell",
+      "Albion Groatley",
+      "Dana Hall",
+      "Dean Hall",
+      "Carl Hannah",
+      "Surrendra Hardu",
+      "Carl Hodge",
+      "Ruthie Hodge",
+      "Peter Humperton",
+      "Richard Irving",
+      "Will Jeppson",
+      "Quentin L. Jolander",
+      "Erica Jong",
+      "Lieutenant Kinsman",
+      "Dr. Latrhop",
+      "Reverend Laughlin",
+      "Pete LaVasseur",
+      "Linda Lavesque",
+      "Anson Ludlow",
+      "Joesph Ludlow",
+      "Joseph Ludlow",
+      "Andrew Marvell",
+      "Steve Masterton",
+      "Zac McGovern",
+      "Katy McGown",
+      "Rene Michaud",
+      "Henry Montez",
+      "Lester Morgan",
+      "Mortonson",
+      "Dr. Murray",
+      "Alberta Burnham Nedeau",
+      "Victor Pascow",
+      "Andy Pasioca",
+      "Ruthie Perks",
+      "Phipps",
+      "Alan Purinton",
+      "Laurine Purinton",
+      "Lucy Purinton",
+      "Dee Dee Ramone",
+      "Matty Ryder",
+      "Mr. Ryder",
+      "Dr. Rynzwyck",
+      "Dorothy Sayers",
+      "Scanlon",
+      "Ariel Sharon",
+      "Mrs. Stapleton",
+      "Mrs. Story",
+      "Missus Stratton",
+      "Wickes Sullivan",
+      "Billy Symonds",
+      "Mandy Symonds",
+      "Stephen Symonds",
+      "George Tardiff",
+      "Troutman",
+      "Dr. Tucker",
+      "Mrs. Vinton",
+      "Marjorie Washburn",
+      "Dr. Weybridge",
+      "Tremont Withers"
+    ],
+    "key": "/works/OL81631W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL19981A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "Louis Creed, who had lost his father at three and who had never known a grandfather, never expected to find a father as he entered his middle age, but that was exactly what happened...although he called this man a friend, as a grown man must do when he finds the man who should have been his father relatively late in life.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_times": [
+      "1980s"
+    ],
+    "first_publish_date": "February 1996",
+    "genres": [
+      "/tags/OL180T",
+      "/tags/OL171T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 88,
+    "revision": 88,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T04:57:55.334864"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:16:54.408792"
+    }
+  }
+}

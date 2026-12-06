@@ -1,0 +1,136 @@
+{
+  "url": "https://openlibrary.org/works/OL471724W.json",
+  "retrievedAt": "2026-12-06T00:20:38.845776+00:00",
+  "sha256": "97c13abbd6fea1cb8e836e843a7e371614edc67690d7496e2663ea5622afdf4d",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The tranquillity of a cruise along the Nile was shattered by the discovery that Linnet Ridgeway ( Linnet Doyle) had been shot through the head. She was young, stylish, rich and beautiful. A girl who had everything... until she lost her life.\r\n\r\nHercule Poirot recalled an earlier outburst by a fellow passenger: 'I'd like to put my dear little pistol against her head and just press the trigger.' Yet in this exotic setting nothing was ever quite what it seemed..."
+    },
+    "title": "Death on the Nile",
+    "covers": [
+      14066646,
+      9716799,
+      10486666,
+      13941646
+    ],
+    "subject_places": [
+      "Egypt",
+      "Egipto",
+      "England",
+      "The Nile",
+      "Belgium",
+      "Nile River",
+      "Ying guo"
+    ],
+    "subjects": [
+      "Belgians",
+      "Fiction",
+      "Hercule Poirot (Fictitious character)",
+      "Private investigators",
+      "English Detective and mystery stories",
+      "Historical Fiction",
+      "Mystery",
+      "Romance",
+      "Poirot, Hercule (Personaje literario)",
+      "Detectives privados",
+      "Novela",
+      "Belgas",
+      "Ficción",
+      "Agatha Christie",
+      "Detective",
+      "Hercule Poirot",
+      "Classic",
+      "British",
+      "Literature",
+      "Audiobook",
+      "Braile",
+      "Cruiseship",
+      "Travel",
+      "Asea",
+      "Crime",
+      "Suspense",
+      "Humour",
+      "Investigadores privados",
+      "Egypt, fiction",
+      "Poirot, hercule (fictitious character), fiction",
+      "Fiction, mystery & detective, traditional",
+      "Private investigators, fiction",
+      "Large type books",
+      "Detective and mystery stories",
+      "Roman",
+      "Roman policier",
+      "Lectures et morceaux choisis",
+      "English literature",
+      "Fiction, crime",
+      "Fiction, thrillers, suspense",
+      "Fiction, mystery & detective, general",
+      "Fiction, thrillers, crime",
+      "Fiction, family life, general",
+      "Zhen tan xiao shuo",
+      "Zhang pian xiao shuo",
+      "Comic books, strips",
+      "Readers",
+      "English language",
+      "Investigation",
+      "Murder",
+      "Français (Langue)"
+    ],
+    "subject_people": [
+      "Hercule Poirot (Fictitious character)",
+      "Jacqueline de Bellefort",
+      "Tim Allerson",
+      "Mrs. Allerson",
+      "Mrs. Otterbourne",
+      "Rosalie Otterbourne",
+      "Simon Doyle",
+      "Linnet Ridgeway (later Doyle)",
+      "Mr. Pennington"
+    ],
+    "key": "/works/OL471724W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL27695A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "Written by Agatha Christie after coming back from a winter in Egypt.",
+      "20th Century - 1930s",
+      "Xiandai"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL337952L"
+        },
+        "position": "18"
+      }
+    ],
+    "genres": [
+      "/tags/OL170T",
+      "/tags/OL175T",
+      "/tags/OL177T",
+      "/tags/OL174T",
+      "/tags/OL166T",
+      "/tags/OL180T"
+    ],
+    "latest_revision": 56,
+    "revision": 56,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T02:57:06.485874"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:01:30.839874"
+    }
+  }
+}

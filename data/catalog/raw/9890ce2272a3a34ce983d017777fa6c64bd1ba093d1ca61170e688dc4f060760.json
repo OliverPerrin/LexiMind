@@ -1,0 +1,135 @@
+{
+  "url": "https://openlibrary.org/works/OL16807730W.json",
+  "retrievedAt": "2026-12-06T00:20:13.334051+00:00",
+  "sha256": "79e7d05c30ed3b7b66e43dbd664ecf62b8423d7007f70b29ab29a875108a5564",
+  "data": {
+    "title": "House of Hades",
+    "key": "/works/OL16807730W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL30765A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "Hazel stands at a crossroads. She and the remaining crew of the Argo II could return home with the Athena Parthenos statue and try to stop Camp Half-Blood and Camp Jupiter from going to war. Or they could continue their quest to find the House of Hades, where they might be able to open the Doors of Death, rescue their friends Percy and Annabeth from Tartarus, and prevent monsters from being reincarnated in the mortal world. Whichever road they decide to take, they have to hurry, because time is running out. Gaea, the bloodthirsty Earth Mother, has set the date of August 1 for her rise to power.\r\n\r\nAnnabeth and Percy are overwhelmed. How will the two of them make it through Tartarus? Starving, thirsty, and in pain, they are barely able to stumble on in the dark and poisonous landscape that holds new horrors at every turn. They have no way of locating the Doors of Death. Even if they did, a legion of Gaea's strongest monsters guards the Doors on the Tartarus side. Annabeth and Percy can't exactly launch a frontal assault.\r\n\r\nDespite the terrible odds, Hazel, Annabeth, Percy, and the other demigods of the prophecy know that there is only one choice: to attempt the impossible. Not just for themselves, but for everyone they love. Even though love can be the riskiest choice of all.\r\n\r\nJoin the demigods as they face their biggest challenges yet in The House of Hades, the hair-raising penultimate book in the best-selling Heroes of Olympus series."
+    },
+    "covers": [
+      8057334,
+      9326739,
+      7279123,
+      7777344,
+      7824864,
+      8776651,
+      9035468,
+      10651946,
+      -1,
+      11313060,
+      11620509,
+      8347570,
+      12950080,
+      7272538,
+      12201324
+    ],
+    "subject_places": [
+      "Tartarus",
+      "Camp Half-Blood",
+      "Camp Jupiter"
+    ],
+    "subjects": [
+      "Serie:The_Heroes_of_Olympus",
+      "Juvenile fiction",
+      "Roman Mythology",
+      "Greek Mythology",
+      "Quests (Expeditions)",
+      "Fiction",
+      "Camps",
+      "Fantasy & Magic",
+      "Action & Adventure",
+      "General",
+      "Legends, Myths, Fables",
+      "Greek & Roman",
+      "Romans, nouvelles",
+      "Mythologie romaine",
+      "Mythologie grecque",
+      "Roman adolescent anglais",
+      "Greek Gods",
+      "Mitología romana",
+      "Ficción juvenil",
+      "Mitología griega",
+      "Campamentos",
+      "Children's stories",
+      "American fiction",
+      "Children's fiction",
+      "Adventure and adventurers, fiction",
+      "Fantasy fiction",
+      "Heroes, fiction",
+      "Fiction, humorous, general",
+      "Fiction, romance, general",
+      "Child and youth fiction",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Voyages dans d'autres mondes",
+      "Quête"
+    ],
+    "subject_people": [
+      "Percy Jackson",
+      "Annabeth Chase",
+      "Leo Valdez",
+      "Piper Mclean",
+      "Jason Grace",
+      "Hazel Levesque",
+      "Frank Zhang",
+      "Hera (Greek deity)",
+      "Gaia (Greek deity)",
+      "Percy Jackson (Fictitious character)",
+      "Hades (Greek deity)"
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q2274863",
+        "1"
+      ],
+      "librarything": [
+        "13677041",
+        "1"
+      ]
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL334593L"
+        },
+        "position": "4"
+      }
+    ],
+    "genres": [
+      "/tags/OL164T",
+      "/tags/OL169T",
+      "/tags/OL172T",
+      "/tags/OL177T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 9,
+    "revision": 9,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2013-10-12T01:57:14.712816"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T17:47:31.817699"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "url": "https://openlibrary.org/works/OL15401200W.json",
+  "retrievedAt": "2026-12-06T00:20:03.380488+00:00",
+  "sha256": "b3ecbb24e55f26382adb5fc26b536d0d033614992dd7b585181f5580a88bbb3e",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Jason has a problem. He doesn’t remember anything before waking up on a school bus holding hands with a girl. Apparently she’s his girlfriend Piper, his best friend is a kid named Leo, and they’re all students in the Wilderness School, a boarding school for “bad kids.” What he did to end up here, Jason has no idea―except that everything seems very wrong.\r\n\r\nPiper has a secret. Her father has been missing for three days, and her vivid nightmares reveal that he’s in terrible danger. Now her boyfriend doesn’t recognize her, and when a freak storm and strange creatures attack during a school field trip, she, Jason, and Leo are whisked away to someplace called Camp Half-Blood. What is going on?\r\n\r\nLeo has a way with tools. His new cabin at Camp Half-Blood is filled with them. Seriously, the place beats Wilderness School hands down, with its weapons training, monsters, and fine-looking girls. What’s troubling is the curse everyone keeps talking about, and that a camper’s gone missing. Weirdest of all, his bunkmates insist they are all―including Leo―related to a god."
+    },
+    "title": "The Lost Hero",
+    "covers": [
+      12848687,
+      7632718,
+      6622100,
+      7912396,
+      7503951,
+      8475949,
+      8506556,
+      8738468,
+      8774014,
+      9111901,
+      10525422,
+      10639681,
+      11272975,
+      6757582,
+      12112316,
+      12724650,
+      7632734,
+      7372387,
+      8138068,
+      14474289,
+      13707050
+    ],
+    "subject_places": [
+      "Detroit",
+      "Canada",
+      "Quebec",
+      "Long Island",
+      "Grand Canyon",
+      "Arizona",
+      "California",
+      "New York",
+      "Houston",
+      "Texas"
+    ],
+    "subjects": [
+      "Serie:The_Heroes_of_Olympus",
+      "nyt:chapter_books=2010-11-06",
+      "New York Times bestseller",
+      "kids",
+      "teens",
+      "Greek Mythology",
+      "Juvenile fiction",
+      "Fiction",
+      "Gaia (Greek deity)",
+      "Camps",
+      "Monsters",
+      "Children's fiction",
+      "Fantasy fiction",
+      "Gods, fiction",
+      "Camps, fiction",
+      "Monsters, fiction",
+      "nyt:paperback-books=2012-04-22",
+      "Roman Mythology",
+      "Action & Adventure",
+      "Young adult fiction",
+      "Literatura estadounidense",
+      "Novela estadounidense",
+      "Siglo XIX",
+      "Mitología griega",
+      "Ficción juvenil",
+      "Monstruos",
+      "Campamentos",
+      "Hera (Greek deity)",
+      "Children",
+      "Adventure",
+      "Fantasy"
+    ],
+    "subject_people": [
+      "Annabeth Chase",
+      "Jason Grace",
+      "Piper McLean",
+      "Leo Valdez",
+      "Hera",
+      "Gaia",
+      "Percy Jackson",
+      "Zeus",
+      "Hades"
+    ],
+    "key": "/works/OL15401200W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL30765A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "Modern Times",
+      "21st-Century",
+      "Modern day America"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "Submarino",
+        "url": "http://www.submarino.com.br/produto/1/23819030/heroi+perdido,+o:+os+herois+do+olimpo+-+livro+um",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q2356878"
+      ],
+      "librarything": [
+        "9822197"
+      ]
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL334593L"
+        },
+        "position": "1"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL164T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 60,
+    "revision": 60,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2010-10-12T14:19:14.069085"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:34:28.205729"
+    }
+  }
+}

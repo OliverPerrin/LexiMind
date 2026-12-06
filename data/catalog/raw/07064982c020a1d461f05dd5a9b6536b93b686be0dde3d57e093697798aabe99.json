@@ -1,0 +1,65 @@
+{
+  "url": "https://openlibrary.org/works/OL24542623W.json",
+  "retrievedAt": "2026-12-06T00:09:08.193131+00:00",
+  "sha256": "588a067a89a3634248bcf171121410b049198db19e53bc317d4d7cee9199e408",
+  "data": {
+    "type": {
+      "key": "/type/work"
+    },
+    "title": "Better Than the Movies",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL3752315A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "covers": [
+      11182600
+    ],
+    "key": "/works/OL24542623W",
+    "subjects": [
+      "Children's fiction",
+      "coming-of-age",
+      "first love",
+      "summer vacation",
+      "movies",
+      "following your heart",
+      "New York Times bestseller",
+      "Dreams",
+      "Teen fiction",
+      "High school",
+      "Friendship",
+      "Family",
+      "Contemporary Romance",
+      "Young adult fiction"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "A USA TODAY and New York Times bestseller\r\n\r\nPerfect for fans of Kasie West and Jenn Bennett, this “sweet and funny” (Kerry Winfrey, author of Waiting for Tom Hanks) teen rom-com follows a hopelessly romantic teen girl and her cute yet obnoxious neighbor as they scheme to get her noticed by her untouchable crush.\r\n\r\nPerpetual daydreamer Liz Buxbaum gave her heart to Michael a long time ago. But her cool, aloof forever crush never really saw her before he moved away. Now that he’s back in town, Liz will do whatever it takes to get on his radar—and maybe snag him as a prom date—even befriend Wes Bennet.\r\n\r\nThe annoyingly attractive next-door neighbor might seem like a prime candidate for romantic comedy fantasies, but Wes has only been a pain in Liz’s butt since they were kids. Pranks involving frogs and decapitated lawn gnomes do not a potential boyfriend make. Yet, somehow, Wes and Michael are hitting it off, which means Wes is Liz’s in.\r\n\r\nBut as Liz and Wes scheme to get Liz noticed by Michael so she can have her magical prom moment, she’s shocked to discover that she likes being around Wes. And as they continue to grow closer, she must reexamine everything she thought she knew about love—and rethink her own ideas of what Happily Ever After should look like."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL177T"
+      }
+    ],
+    "latest_revision": 21,
+    "revision": 21,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2021-05-29T10:06:08.353836"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:38:19.383104"
+    }
+  }
+}

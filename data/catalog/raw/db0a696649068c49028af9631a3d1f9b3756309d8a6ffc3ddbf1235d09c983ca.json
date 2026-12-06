@@ -1,0 +1,119 @@
+{
+  "url": "https://openlibrary.org/works/OL3792044W.json",
+  "retrievedAt": "2026-12-06T00:13:54.217856+00:00",
+  "sha256": "187e8014037f53d198faa68b0fc7cdfd025f623272b21ec6eece4b95ede09e5f",
+  "data": {
+    "subjects": [
+      "Success",
+      "Wealth",
+      "New Thought",
+      "Riqueza",
+      "Éxito",
+      "Finance",
+      "New Age",
+      "Self-Improvement",
+      "Nonfiction",
+      "Self-help techniques",
+      "Finance, personal",
+      "Mind, Body, Spirit",
+      "Personal Finance",
+      "Business & Economics",
+      "Consumer Finance",
+      "General",
+      "Personal Finance - General",
+      "Personal Growth - Happiness",
+      "Personal Growth - Success",
+      "Body, Mind & Spirit / General",
+      "Personal Finance - Money Management",
+      "Ethics"
+    ],
+    "key": "/works/OL3792044W",
+    "title": "The science of getting rich, or, financial success through creative thought",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL2660366A"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL3302842A"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL3075134A"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL3236926A"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      854989,
+      691106,
+      1119778,
+      2981897,
+      2298087,
+      2981910,
+      879921,
+      10465809,
+      12602472,
+      3350324,
+      7088620,
+      2292530,
+      2292485,
+      1857530,
+      1996925,
+      2009370,
+      2009482,
+      2292464,
+      2991774,
+      1945047,
+      7551831,
+      7840821,
+      8593478,
+      12615712,
+      8819861,
+      11113180,
+      2889500,
+      2098726
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "As featured in the bestselling book The Secret, here is the landmark guide to wealth creation republished with the classic essay How to Get What You Want.Wallace D. Wattles spent a lifetime considering the laws of success as he found them in the work of the worlds great philosophers. He then turned his life effort into this simple, slender book  a volume that he vowed could replace libraries of philosophy, spirituality, and self-help for the purpose of attaining one definite goal: a life of prosperity.Wattles describes a definite science of wealth attraction, built on the foundation of one commanding idea: There is a thinking stuff from which all things are madeA thought, in this substance, produces the thing that is imaged by the thought.In his seventeen short, straight-to-the-point chapters, Wattles shows how to use this idea, how to overcome barriers to its application, and how work with very direct methods that awaken it in your life. He further explains how creation and not competition is the hidden key to wealth attraction, and how your power to get rich uplifts everyone around you.The Science of Getting Rich concludes with Wattles rare essay How to Get Want You Want  a brilliant refresher of his laws of wealth creation."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 6,
+    "revision": 6,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T04:29:29.698270"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-15T14:24:06.291518"
+    }
+  }
+}

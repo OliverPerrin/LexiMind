@@ -60,6 +60,63 @@ MODERN_SUBJECTS = [
 ]
 SEARCH_FIELDS = "key,title,author_name,author_key,first_publish_year,cover_i,subject,language"
 
+# The widest selection: each subject's most-shelved works, by Open Library's
+# reading-log sort. Bounded per subject like every other selection here.
+POPULAR_SUBJECTS = [
+    "thriller",
+    "suspense",
+    "romance",
+    "young adult fiction",
+    "fantasy",
+    "science fiction",
+    "dystopias",
+    "horror",
+    "mystery",
+    "crime",
+    "historical fiction",
+    "literary fiction",
+    "classic literature",
+    "adventure",
+    "humor",
+    "short stories",
+    "graphic novels",
+    "magic",
+    "coming of age",
+    "friendship",
+    "juvenile fiction",
+    "picture books",
+    "biography",
+    "autobiography",
+    "history",
+    "science",
+    "psychology",
+    "self-help",
+    "business",
+    "economics",
+    "philosophy",
+    "poetry",
+    "essays",
+    "travel",
+    "cooking",
+    "nature",
+    "true crime",
+    "religion",
+    "health",
+    "art",
+    "music",
+    "politics and government",
+    "memoir",
+    "mythology",
+    "fairy tales",
+    "war",
+    "family life",
+    "detective and mystery stories",
+    "love",
+]
+POPULAR_LIMIT = 20
+READER_COUNT_FIELDS = "key,readinglog_count"
+READER_COUNT_BATCH = 40
+
 
 def _verify_cache_pin(client: OpenLibraryClient, response: dict, expected: dict) -> None:
     cache = client.cache_dir / (hashlib.sha256(response["url"].encode()).hexdigest() + ".json")
@@ -137,6 +194,98 @@ def _add_modern_books(client: OpenLibraryClient, review: dict, modern: dict, boo
     }
 
 
+def _add_popular_books(
+    client: OpenLibraryClient,
+    review: dict,
+    books: dict,
+    decided: set,
+    rejected: list,
+) -> dict:
+    """Admit each subject's most-shelved works that no earlier selection decided.
+
+    Runs last so reviewed selections keep their records and their exclusions.
+    Years are Open Library search years, as for the subject selections.
+    """
+    queries, added = [], []
+    for subject in POPULAR_SUBJECTS:
+        response = client.get(
+            "/search.json",
+            {
+                "q": f'subject:"{subject}" language:eng',
+                "sort": "readinglog",
+                "limit": POPULAR_LIMIT,
+                "fields": SEARCH_FIELDS,
+            },
+        )
+        results = response["data"].get("docs")
+        if not isinstance(results, list) or len(results) > POPULAR_LIMIT:
+            raise CatalogueIntegrityError(
+                f"Popular search exceeded its bounded selection: {response['url']}"
+            )
+        queries.append({"url": response["url"], "sha256": response["sha256"]})
+        for result in results:
+            key = result.get("key") if isinstance(result, dict) else None
+            if not isinstance(key, str):
+                rejected.append({"work": None, "reason": "Missing work identifier"})
+                continue
+            if key in books or key in decided:
+                continue
+            try:
+                book = apply_review(make_book(result, client.get(key + ".json")), review)
+            except SourceRecordError as error:
+                rejected.append({"work": key, "reason": str(error)})
+                continue
+            decided.add(key)
+            if book is None:
+                reason = review["excludedWorks"][key.split("/")[-1]]["reason"]
+                rejected.append({"work": key, "reason": reason})
+            elif book["coverUrl"] is None:
+                rejected.append({"work": key, "reason": "No cover image for a popular selection"})
+            else:
+                books[key] = book
+                added.append(book["id"])
+        print(f"popular {subject}: {len(books)} verified work records", flush=True)
+    return {
+        "sort": "readinglog",
+        "limit": POPULAR_LIMIT,
+        "queries": queries,
+        "addedWorkIds": sorted(added),
+    }
+
+
+def _add_reader_counts(client: OpenLibraryClient, books: dict, candidates: set) -> dict:
+    """Record how many Open Library readers have shelved each admitted work.
+
+    Lookups cover every candidate work, admitted or not, so that a later review
+    decision changes no request and the build still reproduces offline.
+    """
+    queries = []
+    keys = sorted(candidates | set(books))
+    for start in range(0, len(keys), READER_COUNT_BATCH):
+        batch = keys[start : start + READER_COUNT_BATCH]
+        response = client.get(
+            "/search.json",
+            {
+                "q": "key:(" + " OR ".join(f'"{key}"' for key in batch) + ")",
+                "limit": len(batch),
+                "fields": READER_COUNT_FIELDS,
+            },
+        )
+        results = response["data"].get("docs")
+        if not isinstance(results, list) or len(results) > len(batch):
+            raise CatalogueIntegrityError(f"Reader-count lookup is malformed: {response['url']}")
+        queries.append({"url": response["url"], "sha256": response["sha256"]})
+        for result in results:
+            key = result.get("key") if isinstance(result, dict) else None
+            count = result.get("readinglog_count") if isinstance(result, dict) else None
+            if key in batch and key in books and type(count) is int and count >= 0:
+                books[key]["readers"] = count
+    return {
+        "queries": queries,
+        "withReaders": sum("readers" in book for book in books.values()),
+    }
+
+
 def build_catalogue(
     client: OpenLibraryClient,
     review: dict,
@@ -191,6 +340,9 @@ def build_catalogue(
         if modern_review is not None
         else None
     )
+    decided = seen | {"/works/" + work_id for work_id in (modern_review or {}).get("works", {})}
+    popular_selection = _add_popular_books(client, review, books, decided, rejected)
+    reader_counts = _add_reader_counts(client, books, decided)
     catalogue = sorted(books.values(), key=lambda book: book["id"])
     validate_catalogue(catalogue)
     manifest = {
@@ -198,8 +350,12 @@ def build_catalogue(
         "source": "https://openlibrary.org/developers/api",
         "metadataLicense": "https://openlibrary.org/developers/licensing",
         "build": f"python3 scripts/build_book_catalog.py --offline --per-subject {per_subject}",
-        "buildOptions": {"perSubject": per_subject, "extraQueryLimit": 6},
-        "selection": "Bounded English-language subject search results; not a representative or exhaustive catalogue.",
+        "buildOptions": {
+            "perSubject": per_subject,
+            "extraQueryLimit": 6,
+            "popularLimit": POPULAR_LIMIT,
+        },
+        "selection": "Bounded English-language subject search results, plus each listed subject's most-shelved works; not a representative or exhaustive catalogue.",
         "count": len(catalogue),
         "withDescription": sum(bool(book["description"]) for book in catalogue),
         "withCover": sum(bool(book["coverUrl"]) for book in catalogue),
@@ -213,6 +369,7 @@ def build_catalogue(
             "title_description_subjects": "Open Library work record (search subjects only if work subjects absent)",
             "authors": "Open Library search document for the same verified work and author IDs",
             "firstPublished": "Open Library search year (nonpositive values become null); modern additions use explicitly reviewed primary publication evidence and firstPublishedSource",
+            "readers": "Open Library reading-log count (want to read, currently reading, already read) from the cached lookups in readerCounts; absent when the lookup returned none",
             "genres": "Deterministic exact-subject mapping in src/catalog/openlibrary.py",
             "moods": "Empty: no validated editorial mood source",
             "isbns": "Empty: edition-level ISBNs are intentionally not flattened into a work identifier",
@@ -220,6 +377,8 @@ def build_catalogue(
     }
     if modern_selection is not None:
         manifest["modernSelection"] = modern_selection
+    manifest["popularSelection"] = popular_selection
+    manifest["readerCounts"] = reader_counts
     validate_catalogue(catalogue, manifest)
     return catalogue, manifest
 

@@ -1,0 +1,62 @@
+{
+  "url": "https://openlibrary.org/works/OL20577143W.json",
+  "retrievedAt": "2026-12-06T00:08:52.233923+00:00",
+  "sha256": "116161776f5ff6620172d92d8fb162485e8fe6091a8e067b6f7bcf1a79cc606b",
+  "data": {
+    "title": "Ugly Love",
+    "subjects": [
+      "Fiction, romance, contemporary",
+      "New York Times bestseller",
+      "Air pilots",
+      "Fiction",
+      "Man-woman relationships",
+      "Love",
+      "Pilotes d'aéronef",
+      "Romans, nouvelles",
+      "Relations entre hommes et femmes"
+    ],
+    "key": "/works/OL20577143W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7315784A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      12856728,
+      12699297,
+      8888470,
+      12208593,
+      15139092
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "ATTRACTION AT FIRST SIGHT CAN BE MESSY… When Tate Collins finds airline pilot Miles Archer passed out in front of her apartment door, it is definitely not love at first sight. They wouldn’t even go so far as to consider themselves friends. But what they do have is an undeniable mutual attraction. He doesn’t want love and she doesn’t have time for a relationship, but their chemistry cannot be ignored. Once their desires are out in the open, they realize they have the perfect set-up, as long as Tate can stick to two rules: Never ask about the past and don’t expect a future. Tate is determined that she can handle it, but when she realises that she can’t, will she be able to say no to her sexy pilot when he lives just next door?"
+    },
+    "genres": [
+      "/tags/OL177T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 43,
+    "revision": 43,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-12-18T14:00:01.084571"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:05.640121"
+    }
+  }
+}

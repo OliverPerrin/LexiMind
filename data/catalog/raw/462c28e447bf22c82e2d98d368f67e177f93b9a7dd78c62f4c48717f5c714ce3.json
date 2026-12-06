@@ -1,0 +1,163 @@
+{
+  "url": "https://openlibrary.org/works/OL20153382W.json",
+  "retrievedAt": "2026-12-06T00:15:43.437781+00:00",
+  "sha256": "0ae2dc25f5190da6ff2c2bfdb0aa03beb5a5055d0344511445e960ba1df3d144",
+  "data": {
+    "description": "“Masked intruders dragged Jean McConville, a 38-year-old widow and mother of 10, from her Belfast home in 1972. In this meticulously reported book — as finely paced as a novel — Keefe uses McConville’s murder as a prism to tell the history of the Troubles in Northern Ireland. Interviewing people on both sides of the conflict, he transforms the tragic damage and waste of the era into a searing, utterly gripping saga.” – New York Times Book Review, Ten Best Books of the Year\r\n\r\nFrom award-winning New Yorker staff writer Patrick Radden Keefe, a stunning, intricate narrative about a notorious killing in Northern Ireland and its devastating repercussions\r\n\r\nIn December 1972, Jean McConville, a thirty-eight-year-old mother of ten, was dragged from her Belfast home by masked intruders, her children clinging to her legs. They never saw her again. Her abduction was one of the most notorious episodes of the vicious conflict known as The Troubles. Everyone in the neighborhood knew the I.R.A. was responsible. But in a climate of fear and paranoia, no one would speak of it. In 2003, five years after an accord brought an uneasy peace to Northern Ireland, a set of human bones was discovered on a beach. McConville’s children knew it was their mother when they were told a blue safety pin was attached to the dress–with so many kids, she had always kept it handy for diapers or ripped clothes.\r\n\r\nPatrick Radden Keefe’s mesmerizing book on the bitter conflict in Northern Ireland and its aftermath uses the McConville case as a starting point for the tale of a society wracked by a violent guerrilla war, a war whose consequences have never been reckoned with. The brutal violence seared not only people like the McConville children, but also I.R.A. members embittered by a peace that fell far short of the goal of a united Ireland, and left them wondering whether the killings they committed were not justified acts of war, but simple murders. From radical and impetuous I.R.A. terrorists such as Dolours Price, who, when she was barely out of her teens, was already planting bombs in London and targeting informers for execution, to the ferocious I.R.A. mastermind known as The Dark, to the spy games and dirty schemes of the British Army, to Gerry Adams, who negotiated the peace but betrayed his hardcore comrades by denying his I.R.A. past–Say Nothing conjures a world of passion, betrayal, vengeance, and anguish.",
+    "links": [
+      {
+        "title": "patrickraddenkeefe.com/books",
+        "url": "https://www.patrickraddenkeefe.com/books",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Patrick Radden Keefe's 'Say Nothing': Review - The Atlantic",
+        "url": "https://www.theatlantic.com/entertainment/archive/2019/03/patrick-radden-keefes-say-nothing-review/582811/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Say Nothing (book) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Say_Nothing_(book)",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Say Nothing: A True Story of Murder and Memory in Northern ...",
+        "url": "https://bookmarks.reviews/reviews/say-nothing-a-true-story-of-murder-and-memory-in-northern-ireland/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "'Say Nothing' Is A Panoramic History Of Northern Ireland's ...",
+        "url": "https://www.npr.org/2019/03/04/698552913/say-nothing-murder-memory-and-a-masterful-history-of-the-troubles",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/2019/02/20/books/review-say-nothing-murder-northern-ireland-patrick-radden-keefe.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/2019/02/22/books/review/say-nothing-patrick-radden-keefe.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "publisher details page",
+        "url": "https://www.penguinrandomhouse.com/books/90837/say-nothing-by-patrick-radden-keefe/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Say Nothing",
+    "covers": [
+      9242450,
+      10217486,
+      10488504,
+      14060574,
+      14060573
+    ],
+    "subject_places": [
+      "Northern Ireland",
+      "Belfast",
+      "Ireland",
+      "London",
+      "John J. Burns Library",
+      "Boston College",
+      "Europe"
+    ],
+    "subjects": [
+      "European World History",
+      "Troubles",
+      "history",
+      "Abduction",
+      "Northern ireland, history",
+      "Murder, ireland",
+      "nyt:combined-print-and-e-book-nonfiction=2019-03-17",
+      "New York Times bestseller",
+      "New York Times reviewed",
+      "nyt:paperback-nonfiction=2020-03-15",
+      "Political violence",
+      "Violence",
+      "Religious aspects",
+      "Provisional IRA",
+      "Irish Republican Army",
+      "Murder",
+      "True Crime"
+    ],
+    "subject_people": [
+      "Jean McConville",
+      "IRA",
+      "Dolours Price",
+      "The Dark",
+      "Gerry Adams"
+    ],
+    "key": "/works/OL20153382W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL6511583A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL9942209A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "December 1972",
+      "2003",
+      "2013"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "excerpts": [
+      {
+        "excerpt": "The John J. Burns Library occupies a grand Neo-Gothic building on the leafy campus of Boston College.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL166T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 28,
+    "revision": 28,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-10-04T03:32:11.361911"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:51:49.323128"
+    }
+  }
+}

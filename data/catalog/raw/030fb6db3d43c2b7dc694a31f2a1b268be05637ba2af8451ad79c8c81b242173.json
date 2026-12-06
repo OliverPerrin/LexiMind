@@ -1,0 +1,73 @@
+{
+  "url": "https://openlibrary.org/works/OL2099016W.json",
+  "retrievedAt": "2026-12-06T00:15:46.825597+00:00",
+  "sha256": "296ea74ac17edd79117764e1e6fc97a31ff7fc57ae8679a9945dbb7e22ac60e3",
+  "data": {
+    "title": "Invisible darkness",
+    "covers": [
+      372178,
+      772830,
+      372179
+    ],
+    "subject_places": [
+      "Ontario",
+      "St. Catherines",
+      "St. Catharines"
+    ],
+    "first_publish_date": "1996",
+    "subject_people": [
+      "Paul Bernardo",
+      "Karla Homolka"
+    ],
+    "key": "/works/OL2099016W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL259282A"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL1872666A"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Murder",
+      "Trials (Murder)",
+      "Case studies",
+      "Murder, canada",
+      "Procès (Meurtre)",
+      "Nonfiction",
+      "True Crime"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Invisible Darkness is the story of one of the more bizarre cases in recent memory--killings so sensational that they prompted the Canadian government, in the interests of justice, to silence its national press and to lock foreign journalists out of the courts.To all appearances, Paul and Karla Bernardo had a fairytale marriage--beautiful working-class girl weds bright upper-middle-class guy and they buy a fashionable dream house in the suburbs. But, bored with his straight, prestigious accounting job, Paul soon went freelance as an international smuggler. He also revealed his boredom with conventional sex--enough so that, one Christmas Eve, he persuaded his wife to drug her own sister and engage in a menage a trois, during which the sister died (a bungling coroner ruled her death accidental).The couple then upped the ante, kidnapping and imprisoning several high school girls for sexual marathons, which they videotaped before savagely murdering their captives. When the girls' bodies were found, the police were stymied (although Paul had been accused of rape and given a DNA test that vanished for two years and only recently was linked to some fifty sexual-assault cases) until Karla tried to have her husband arrested for wife beating. During questioning, she confessed to the crimes and is now serving two concurrent twelve-year sentences for manslaughter in exchange for testifying against her husband who was jailed for life.From the Paperback edition."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 10,
+    "revision": 10,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:53:54.721351"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-22T10:18:29.217463"
+    }
+  }
+}

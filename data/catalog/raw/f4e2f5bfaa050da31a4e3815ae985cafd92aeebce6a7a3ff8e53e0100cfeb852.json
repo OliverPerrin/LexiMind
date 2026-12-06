@@ -1,0 +1,171 @@
+{
+  "url": "https://openlibrary.org/works/OL5801795W.json",
+  "retrievedAt": "2026-12-06T00:14:52.928853+00:00",
+  "sha256": "6860b5c3edc3b8060aa49855151c14b1456b018dc139aa6845923540cf9415fa",
+  "data": {
+    "key": "/works/OL5801795W",
+    "title": "Fast Food Nation",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1422119A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL11737951A"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      -1,
+      8392930,
+      11332317,
+      11747540,
+      14897691
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "To a degree both engrossing and alarming, the story of fast food is the story of postwar Amerca. Though created by a handful of mavericks, the fast food industry has triggered the homogenization of our society. Fast food has hastened the malling of our landscape, widened the chasm between rich and poor, fueled an epidemic of obesity, and propelled the juggernaut of American cultural imperialism abroad. That's a lengthy list of charges, but Eric Schlosser makes them stick with an artful mix of first-rate reportage, wry wit, and careful reasoning.\r\n\r\nSchlosser's myth-shattering survey stretches from the California subdivisions where the business was born to the industrial corridor along the New Jersey Turnpike where many of fast food's flavors are concocted. He hangs out with the teenagers who make the restaurants run and communes with those unlucky enough to hold America's most dangerous job -- meatpacker. He travels to Las Vegas for a giddily surreal franchisers' convention where Mikhail Gorbachev delivers the keynote address. He even ventures to England and Germany to clock the rate at which those countries are becoming fast food nations.\r\n\r\nAlong the way, Schlosser unearths a trove of fascinating, unsettling truths -- from the unholy alliance between fast food and Hollywood to the seismic changes the industry has wrought in food production, popular culture, and even real estate. He also uncovers the fast food chains' efforts to reel in the youngest, most susceptible consumers even while they hone their institutionalized exploitation of teenagers and minorities. Schlosser then turns a critical eye toward the hot topic of globalization -- a phenomenon launched by fast food.\r\n\r\nFAST FOOD NATION is a groundbreaking work of investigation and cultural history that may change the way America thinks about the way it eats."
+    },
+    "subject_places": [
+      "Estados Unidos",
+      "United States",
+      "California",
+      "New Jersey Turnpike",
+      "Las Vegas",
+      "England",
+      "Germany",
+      "USA"
+    ],
+    "subjects": [
+      "current events",
+      "McDonald's",
+      "social science",
+      "popular culture",
+      "feeding behavior",
+      "foods",
+      "trade marks",
+      "food industry",
+      "health hazards",
+      "food safety",
+      "Voedingsgewoonten",
+      "Fastfood",
+      "Health & Fitness",
+      "Media Studies",
+      "Industria y comercio",
+      "Restaurantes de comida rápida",
+      "Cookery",
+      "Cooking & Food",
+      "Nonfiction",
+      "Alimentos",
+      "Cuisine américaine",
+      "Fast food restaurants",
+      "Food industry and trade",
+      "Alimentos de conveniencia",
+      "Convenience foods",
+      "Food habits",
+      "Diet",
+      "Ernährungsgewohnheit",
+      "Ess- und Trinksitte",
+      "Ernährung",
+      "Fast Food",
+      "Lebensmittelindustrie",
+      "Lebensmittelfälschung",
+      "Convienience foods",
+      "Large type books",
+      "Comida de preparación rápida",
+      "Comida basura",
+      "Industria alimentaria",
+      "History",
+      "United states, social life and customs",
+      "Restaurants, united states",
+      "Restaurants-minute",
+      "Aliments",
+      "Industrie et commerce",
+      "Aliments précuisinés",
+      "New York Times reviewed",
+      "Diet in disease",
+      "Habitudes alimentaires",
+      "Cuisine",
+      "Régimes alimentaires",
+      "Recipes",
+      "Customs & Traditions",
+      "Agribusiness",
+      "Labor",
+      "Fast food restaurants--united states",
+      "Food industry and trade--united states",
+      "Convenience foods--united states",
+      "Fast foods",
+      "Diet, western",
+      "Business & economics--industries--agribusiness",
+      "Business & economics--labor",
+      "Social science--popular culture",
+      "Snabbmatsrestauranger",
+      "Snabbmat",
+      "Fast food restaurants--history",
+      "Fast food restaurants--united states--history",
+      "Tx945.3 .s355 2012",
+      "338.1/973",
+      "Bus077000 bus070120 hea017000 his054000 his036060",
+      "Western Diet",
+      "BUSINESS & ECONOMICS",
+      "Industries",
+      "American Cooking",
+      "Nutritive Value",
+      "Quality",
+      "Sociology",
+      "Food",
+      "Social aspects",
+      "Politics",
+      "Health",
+      "Cooking"
+    ],
+    "subject_people": [
+      "Mikhail Gorbachev",
+      "Eric Schlosser"
+    ],
+    "excerpts": [
+      {
+        "comment": "first sentence.",
+        "excerpt": "CHEYENNE MOUNTAIN SITS on the eastern slope of Colorado\"s Front \r\nRange, rising steeply from the prairie and overlooking the city of \r\nColorado Springs.",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "links": [
+      {
+        "url": "http://www.nytimes.com/2001/01/30/books/books-of-the-times-hold-the-pickles-hold-the-lettuce.html",
+        "title": "New York Times review",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 30,
+    "revision": 30,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T18:00:44.275800"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T04:42:14.642844"
+    }
+  }
+}

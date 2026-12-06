@@ -1,0 +1,184 @@
+{
+  "url": "https://openlibrary.org/works/OL483391W.json",
+  "retrievedAt": "2026-12-06T00:09:29.160862+00:00",
+  "sha256": "0875505bad98432d20237846a14f456291c4bba671a1799d2bd16e3d86715879",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Charlotte's Web is a book of children's literature by American author E. B. White and illustrated by Garth Williams; it was published on October 15, 1952, by Harper & Brothers. The novel tells the story of a livestock pig named Wilbur and his friendship with a barn spider named Charlotte. When Wilbur is in danger of being slaughtered by the farmer, Charlotte writes messages praising Wilbur (such as \"Some Pig\") in her web in order to persuade the farmer to let him live.\r\n\r\n\r\n----------\r\nAlso contained in:\r\n[Novels](https://openlibrary.org/works/OL483326W)"
+    },
+    "subjects": [
+      "Farm life",
+      "Animals",
+      "Juvenile fiction",
+      "Domestic animals",
+      "Fantasy",
+      "Spiders",
+      "Fiction",
+      "Friendship",
+      "Swine",
+      "Massachusetts Children's Book Award winner",
+      "Readers",
+      "Pets",
+      "Open Library Staff Picks",
+      "Latin language materials",
+      "Pigs",
+      "Folklore",
+      "Spanish language materials",
+      "American farm life",
+      "Ficción juvenil",
+      "Cerdos",
+      "Arañas",
+      "Amistad",
+      "Animales domésticos",
+      "Vida agrícola",
+      "Children's stories",
+      "Korean language materials",
+      "Blind",
+      "Books and reading",
+      "English language",
+      "For National Curriculum Key Stage 2",
+      "English",
+      "English (ie as school subject)",
+      "Spanish stories",
+      "Award winning books",
+      "Farms",
+      "Newbery Honor",
+      "Spiders, fiction",
+      "Children's fiction",
+      "Pigs, fiction",
+      "Friendship, fiction",
+      "Domestic animals, fiction",
+      "Farm life, fiction",
+      "Humorous stories",
+      "Chinese language materials",
+      "Stuart Little (Fictitious character)",
+      "Trumpeter swan",
+      "Mice",
+      "Swans",
+      "Children's books",
+      "Stories",
+      "Materiales en español",
+      "Spanish language",
+      "Novela juvenil",
+      "French language materials",
+      "Fantasy fiction",
+      "Women, fiction",
+      "Pets, fiction",
+      "Animals, fiction",
+      "Love, fiction",
+      "Insects, fiction",
+      "Authors, juvenile literature",
+      "Authors",
+      "Domestic animals, juvenile literature",
+      "Porcs",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Exploitations agricoles",
+      "Araignées",
+      "Tong hua",
+      "Newbery Medal",
+      "Children's stories, Italian",
+      "Newbery Honor book",
+      "crianÃ§a",
+      "Juvenile works"
+    ],
+    "key": "/works/OL483391W",
+    "title": "Charlotte's Web",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL30250A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      8461797,
+      -1,
+      14292271
+    ],
+    "lc_classifications": [
+      "PZ7.W58277"
+    ],
+    "links": [
+      {
+        "title": "Charlotte's Web - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charlotte%27s_Web",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Caught in the finest web - Review: Charlotte's Web by EB White | Books | The Guardian",
+        "url": "https://www.theguardian.com/books/2002/nov/23/featuresreviews.guardianreview23",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Charlotte's Web Book Review - Common Sense Media",
+        "url": "https://www.commonsensemedia.org/book-reviews/charlottes-web",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Official web site (Scholastic)",
+        "url": "https://www.scholastic.com/charlottesweb/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_places": [
+      "Zuckerman's Farm",
+      "Queensborough Bridge"
+    ],
+    "first_publish_date": "November 1, 1991",
+    "subject_people": [
+      "Fern Arable",
+      "Wilbur",
+      "Charlotte A. Cavatica",
+      "Avery Arable",
+      "John Arable",
+      "Templeton",
+      "Homer Zuckerman"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "“Where's Papa going with that axe?” said Fern to her mother as they were setting the table for breakfast.",
+        "comment": "First sentence.",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "dewey_number": [
+      "-Fic-"
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL172T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 50,
+    "revision": 50,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T03:17:08.374071"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T20:42:28.577004"
+    }
+  }
+}

@@ -43,8 +43,64 @@ GENRE_RULES = {
     "Poetry": ("poetry", "poems"),
     "Essays": ("essays", "american essays", "literary collections"),
     "Children's books": ("children's fiction", "juvenile fiction", "children's stories"),
+    "Thriller": (
+        "thriller",
+        "thrillers",
+        "suspense",
+        "suspense fiction",
+        "fiction, thrillers, general",
+        "fiction, thrillers, suspense",
+        "fiction, suspense",
+    ),
+    "Young adult": ("young adult fiction", "young adult"),
+    "Classics": ("classics", "classic literature", "fiction, classics"),
+    "Dystopian": ("dystopias", "dystopian", "dystopian fiction"),
+    "Humor": ("humor", "humour", "humorous fiction", "humorous stories", "wit and humor"),
+    "True crime": ("true crime",),
+    "Psychology": ("psychology",),
+    "Self-help": (
+        "self-help",
+        "self-help techniques",
+        "self help",
+        "self-actualization (psychology)",
+    ),
+    "Business": ("business", "business & economics", "economics", "success in business"),
+    "Cooking": ("cooking", "cookbooks", "cookery"),
     "Fiction": ("fiction",),
 }
+
+# Popular works carry many loosely related community subjects, so two labels
+# give way to more specific evidence on the same record. A work shelved under a
+# fiction genre is not also shelved as nonfiction because it is tagged "History"
+# or "Psychology", and a work for older readers leaves the children's shelf.
+FICTION_GENRES = frozenset(
+    {
+        "Science fiction",
+        "Fantasy",
+        "Mystery",
+        "Romance",
+        "Historical fiction",
+        "Horror",
+        "Literary fiction",
+        "Thriller",
+        "Dystopian",
+    }
+)
+NONFICTION_GENRES = frozenset(
+    {
+        "Biography",
+        "History",
+        "Science",
+        "Philosophy",
+        "Essays",
+        "True crime",
+        "Psychology",
+        "Self-help",
+        "Business",
+        "Cooking",
+    }
+)
+OLDER_READER_GENRES = frozenset({"Young adult", "Romance", "Thriller", "Horror", "Dystopian"})
 
 
 class SourceRecordError(ValueError):
@@ -172,6 +228,10 @@ class OpenLibraryClient:
 def genres_from_subjects(subjects: list[str]) -> list[str]:
     values = {s.casefold().strip() for s in subjects}
     genres = [genre for genre, aliases in GENRE_RULES.items() if values.intersection(aliases)]
+    if FICTION_GENRES.intersection(genres):
+        genres = [genre for genre in genres if genre not in NONFICTION_GENRES]
+    if OLDER_READER_GENRES.intersection(genres) and "Children's books" in genres:
+        genres.remove("Children's books")
     if len(genres) > 1 and "Fiction" in genres:
         genres.remove("Fiction")
     return genres
@@ -230,7 +290,8 @@ def make_book(search: dict[str, Any], work_response: dict[str, Any]) -> dict[str
     book = {
         "id": key.split("/")[-1],
         "title": work.get("title", ""),
-        "authors": authors,
+        # Two author records with one identical name are one credit, not two.
+        "authors": list(dict.fromkeys(author.strip() for author in authors)),
         "description": description.strip(),
         "descriptionSource": API_BASE + key if description.strip() else None,
         "coverUrl": f"https://covers.openlibrary.org/b/id/{cover_id}-L.jpg"
@@ -414,6 +475,8 @@ def validate_book(book: Any) -> None:
         or not valid_https_source(publication_source.get("url"))
     ):
         raise SourceRecordError("Reviewed publication year requires a named HTTPS source")
+    if "readers" in book and (type(book["readers"]) is not int or book["readers"] < 0):
+        raise SourceRecordError("Reader count must be a nonnegative integer")
     cover = book.get("coverUrl")
     if cover is not None and (
         not isinstance(cover, str)

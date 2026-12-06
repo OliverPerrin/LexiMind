@@ -1,0 +1,183 @@
+{
+  "url": "https://openlibrary.org/works/OL1268413W.json",
+  "retrievedAt": "2026-12-06T00:12:28.683304+00:00",
+  "sha256": "649bb711c6dd3137cfbb20b2b2e34e956fdd14613c8a84a3774d610c31afadd6",
+  "data": {
+    "title": "... Trotzdem Ja zum Leben sagen",
+    "first_publish_date": "December 1998",
+    "key": "/works/OL1268413W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL128213A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "Psychiatrist Viktor Frankl's memoir has riveted generations of readers with its descriptions of life in Nazi death camps and its lessons for spiritual survival. Based on his own experience and the stories of his patients, Frankl argues that we cannot avoid suffering but we can choose how to cope with it, find meaning in it, and move forward with renewed purpose. At the heart of his theory, known as logotherapy, is a conviction that the primary human drive is not pleasure but the pursuit of what we find meaningful. Man's Search for Meaning has become one of the most influential books in America; it continues to inspire us all to find significance in the very act of living."
+    },
+    "links": [
+      {
+        "title": "Man's Search for Meaning - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Man%27s_Search_for_Meaning",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/%E2%80%A6_trotzdem_Ja_zum_Leben_sagen",
+        "title": "… trotzdem Ja zum Leben sagen - Wikipedia",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "covers": [
+      8516506,
+      -1,
+      8386183,
+      1047000,
+      11616493,
+      15011850
+    ],
+    "subject_places": [
+      "Austria",
+      "Germany",
+      "Deutschland"
+    ],
+    "subject_people": [
+      "Viktor Emil Frankl",
+      "God",
+      "Viktor E. Frankl (1905-1997)"
+    ],
+    "subjects": [
+      "Nazi concentration camps",
+      "meaning of life",
+      "freedom of choice",
+      "kapo",
+      "Konzentrationslager",
+      "Erlebnisbericht",
+      "war and conflict",
+      "Biography",
+      "Concentration camps",
+      "Existentialism",
+      "German Prisoners and prisons",
+      "Holocaust, Jewish (1939-1945)",
+      "Logotherapy",
+      "Personal narratives",
+      "Prison psychology",
+      "Prisoners and prisons, German",
+      "Psychological aspects",
+      "Psychological aspects of Concentration camps",
+      "Psychological aspects of Holocaust, Jewish (1939-1945)",
+      "Psychologists",
+      "World War, 1939-1945",
+      "Psychoanalytic Therapy",
+      "War",
+      "Prisons",
+      "Meaning (Psychology)",
+      "Concentration camp inmates",
+      "Camps de concentration",
+      "Psychologie",
+      "Prisonniers",
+      "Logothérapie",
+      "Guerre mondiale, 1939-1945",
+      "Prisonniers et prisons des Allemands",
+      "Existentialisme",
+      "Koncentrationsläger",
+      "PSYCHOLOGY",
+      "Holocaust, 1939-1945",
+      "Social Psychology",
+      "Counseling",
+      "Holocaust, jewish (1939-1945), personal narratives",
+      "Holocaust, jewish (1939-1945), psychological aspects",
+      "Psychologists, biography",
+      "Austria, biography",
+      "Frankl, viktor emil, 1905-1997",
+      "Jing shen fen xi",
+      "Holocaust, Jewish (1939-1945) fast (OCoLC)fst00958866",
+      "Fen xi xin li xue",
+      "Psychiatrie",
+      "Aspect psychologique",
+      "Biographies",
+      "Recits personnels",
+      "Sens (philosophie)",
+      "Holocauste, 1939-1945",
+      "Logotherapie",
+      "Psychologues",
+      "Psicoterapia",
+      "Logoterapia",
+      "Existential psychotherapy",
+      "Existentiell psykoterapi",
+      "Logoterapi",
+      "Livets mening",
+      "Psykologiska aspekter",
+      "Förintelsen",
+      "Internal medicine",
+      "Shoah",
+      "Récits personnels",
+      "Nazi concentration camp inmates",
+      "Holocausto, judío (1939-1945)",
+      "Narrativas personales",
+      "Aspectos psicológicos",
+      "X",
+      "Biografía",
+      "Significación (Psicología)",
+      "Biografías",
+      "Organization & administration",
+      "Existential psychology",
+      "Correspondence",
+      "Drama",
+      "Pathological Psychology",
+      "Psychoanalysis and philosophy",
+      "Psychiatrists & psychologists - biography",
+      "Holocaust - personal narratives",
+      "Holocaust biographies",
+      "Individual psychologists",
+      "Holocaust - study & teaching",
+      "Collected Works",
+      "Warfare",
+      "Psychotherapy",
+      "Spirituality",
+      "Autobiography"
+    ],
+    "lc_classifications": [
+      "D805.G3 F723",
+      "D805.G3 F7233",
+      "D805.G3 F7234"
+    ],
+    "dewey_number": [
+      "131.3460"
+    ],
+    "identifiers": {
+      "librarything": [
+        "918"
+      ],
+      "wikidata": [
+        "Q426369"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 66,
+    "revision": 66,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T20:54:48.657064"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T04:07:42.908455"
+    }
+  }
+}

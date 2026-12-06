@@ -1,0 +1,129 @@
+{
+  "url": "https://openlibrary.org/works/OL77609W.json",
+  "retrievedAt": "2026-12-06T00:14:25.241997+00:00",
+  "sha256": "94e9cf15cc683aec5bb167a397b0f2fddc0d6a8e2074931155b065d51999667d",
+  "data": {
+    "covers": [
+      2208564,
+      4406630,
+      4914595,
+      10712374,
+      8622465,
+      8646602,
+      11507494,
+      13671759,
+      13671758
+    ],
+    "key": "/works/OL77609W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL39465A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "Sein und Zeit",
+    "subjects": [
+      "Espace et temps",
+      "Ontologie",
+      "Existentialism",
+      "Space and time",
+      "Dictionaries, indexes",
+      "Dasein",
+      "Ontology",
+      "Zeit",
+      "Fundamentalontologie",
+      "Metaphysics",
+      "Sein",
+      "Ontologia",
+      "Tijd",
+      "Existência",
+      "Zijn (filosofie)",
+      "Espaço (filosofia)",
+      "Tempo (filosofia)",
+      "Ontologies (vocabularies)",
+      "Ontology (metaphysics)",
+      "PHILOSOPHY",
+      "Addresses, essays, lectures",
+      "Braille",
+      "Collected works",
+      "German Philosophy",
+      "Hölderlin, Friedrich, 1770-1843",
+      "Language",
+      "Language and languages",
+      "Phenomenology",
+      "Poetics",
+      "Poetry",
+      "Space and time.",
+      "Truth",
+      "Concept Formation",
+      "Philosophie du langage",
+      "Thinking",
+      "Poetry as Topic",
+      "Poésie",
+      "Texts",
+      "Language and languages, philosophy",
+      "Heidegger, martin, 1889-1976",
+      "Philosophy, german",
+      "Philosophy, modern, 20th century",
+      "Ontology.\u001e 0",
+      "Phénoménologie",
+      "open_syllabus_project",
+      "Fundamentaltheologie",
+      "B3279.h48 s43 2010",
+      "111",
+      "Philosophy, Chinese"
+    ],
+    "subject_people": [
+      "Martin Heidegger (1889-1976)",
+      "Friedrich Hölderlin (1770-1843)",
+      "Friedrich Holderlin (1770-1843)"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_places": [
+      "German"
+    ],
+    "subject_times": [
+      "20th century"
+    ],
+    "first_publish_date": "1985",
+    "lc_classifications": [
+      "B'3279'H48'S433'1985"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "What is the meaning of being?\" This is the central question of Martin Heidegger's profoundly important work, in which the great philosopher seeks to explain the basic problems of existence. A central influence on later philosophy, literature, art, and criticism -- as well as existentialism and much of postmodern though."
+    },
+    "identifiers": {
+      "wikidata": [
+        "Q404567"
+      ],
+      "goodreads": [
+        "1309352"
+      ],
+      "bookbrainz": [
+        "86db78e1-e448-4f76-923c-9e257aa252c4"
+      ]
+    },
+    "content_formats": [
+      {
+        "key": "/tags/OL128T"
+      }
+    ],
+    "latest_revision": 25,
+    "revision": 25,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-16T10:23:53.515424"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:20:32.464103"
+    }
+  }
+}

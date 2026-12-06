@@ -1,0 +1,176 @@
+{
+  "url": "https://openlibrary.org/works/OL5720023W.json",
+  "retrievedAt": "2026-12-06T00:08:54.305457+00:00",
+  "sha256": "5d0abf6f781cc83f5aa638ee00edb92683dd9d0c3239059d48a21886a7931370",
+  "data": {
+    "title": "Twilight",
+    "covers": [
+      12641977
+    ],
+    "key": "/works/OL5720023W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1391085A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "series:Luz_e_Escuridão",
+      "series:Twilight",
+      "New York Times bestseller",
+      "nyt:series_books=2008-03-15",
+      "School & Education",
+      "Vampires",
+      "Juvenile Fiction",
+      "Fiction",
+      "Children's Books - Young Adult Fiction",
+      "Science Fiction, Fantasy, & Magic",
+      "Children: Young Adult (Gr. 10-12)",
+      "Schools",
+      "Love & Romance",
+      "Horror & Ghost Stories",
+      "Juvenile Fiction / Horror & Ghost Stories",
+      "High schools",
+      "Children's 12-Up - Fiction - Horror",
+      "High school students",
+      "First loves",
+      "Vampires, fiction",
+      "Schools, fiction",
+      "Washington (state), fiction",
+      "Children's fiction",
+      "Love, fiction",
+      "cheese",
+      "Graphic novels",
+      "Adaptations",
+      "Large type books",
+      "Vampiros",
+      "Ficción juvenil",
+      "Escuelas secundarias",
+      "Escuelas",
+      "nyt:hardcover-graphic-books=2010-04-04",
+      "Edward Cullen (Fictitious character)",
+      "Comic books, strips",
+      "Bella Swan (Fictitious character)",
+      "Twilight (Meyer, Stephenie)",
+      "Motion pictures, juvenile literature",
+      "Motion pictures",
+      "Chinese language",
+      "Chang pian xiao shuo",
+      "Simplified characters",
+      "Russian language materials",
+      "Interpersonal attraction",
+      "Upside-down books",
+      "Teenagers",
+      "Comics & graphic novels, romance",
+      "Comics & graphic novels, fantasy",
+      "Translations into Chinese",
+      "Werewolves",
+      "American fiction",
+      "Yan qing xiao shuo",
+      "Interpersonal relations, fiction",
+      "Youth, fiction",
+      "High school",
+      "Junge Frau",
+      "Vampir",
+      "Verlieben",
+      "School stories",
+      "Reading materials",
+      "Children's books",
+      "Spanish language",
+      "Novela juvenil",
+      "Spanish language materials",
+      "Translations from English",
+      "Portuguese fiction",
+      "Novela estadounidense",
+      "Novela",
+      "Interpersonal relations",
+      "Polish language materials",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Écoles",
+      "Love",
+      "Young adult fiction",
+      "Persistence",
+      "Friendship",
+      "Romans, nouvelles",
+      "Élèves du secondaire",
+      "Écoles secondaires",
+      "Premier amour",
+      "Amour",
+      "Roman pour jeunes adultes",
+      "Persévérance",
+      "Amitié",
+      "Paranormal, Occult & Supernatural. . .",
+      "Romance",
+      "Paranormal",
+      "Social Themes",
+      "Dating & Sex",
+      "Außenseiterin",
+      "Gefahr",
+      "Tochter",
+      "Weibliche Jugend",
+      "Wohnungswechsel",
+      "Supernatural fiction",
+      "Mishnah",
+      "American Young adult fiction",
+      "Roman pour jeunes adultes américain",
+      "Comics & graphic novels, fantasy, general"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "About three things I was absolutely positive. First, Edward was a vampire. Second, there was a part of him -- and I didn't know how dominant that part might be -- that thirsted for my blood. And third, I was unconditionally and irrevocably in love with him. When Isabella Swan moves to the gloomy town of Forks and meets the mysterious, alluring Edward Cullen, her life takes a thrilling and terrifying turn. With his porcelain skin, golden eyes, mesmerizing voice, and supernatural gifts, Edward is both irresistible and impenetrable. Up until now, he has managed to keep his true identity hidden, but Bella is determined to uncover his dark secret. What Bella doesn't realize is the closer she gets to him, the more she is putting herself and those around her at risk. And, it might be too late to turn back. Deeply seductive and extraordinarily suspenseful, Twilight will have listeners riveted right until the end. -- Container.\r\n\r\nBella Swan and Edward Cullen, a pair of star-crossed lovers whose forbidden relationship ripens against the backdrop of small-town suspicion and a mysterious coven of vampires."
+    },
+    "subject_places": [
+      "Washington (State)",
+      "Forks (Wash.)",
+      "Seattle (Wash.)",
+      "Seattle",
+      "Phoenix (Ariz.)",
+      "Washington (État)"
+    ],
+    "subject_people": [
+      "Edward Cullen",
+      "Bella Swan",
+      "Jacob Black",
+      "Carlisle Cullen",
+      "Esme Cullen",
+      "Alice Cullen",
+      "Emmett Cullen",
+      "Rosalie Hale",
+      "Jasper Hale",
+      "James",
+      "Victoria",
+      "Laurent",
+      "Billy Black"
+    ],
+    "subject_times": [
+      "xian dai",
+      "Siglo XXI"
+    ],
+    "genres": [
+      "/tags/OL171T",
+      "/tags/OL177T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 62,
+    "revision": 62,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T11:08:50.857829"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:11.434719"
+    }
+  }
+}

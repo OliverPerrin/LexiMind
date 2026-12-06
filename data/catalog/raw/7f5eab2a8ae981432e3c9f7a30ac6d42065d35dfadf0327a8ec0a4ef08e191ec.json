@@ -1,0 +1,125 @@
+{
+  "url": "https://openlibrary.org/works/OL17076678W.json",
+  "retrievedAt": "2026-12-06T00:11:35.696134+00:00",
+  "sha256": "ad14916eec6d4c6ac78ecc773ed5776591e964d5ee9c7057f1a0455912d63d4f",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "A family road trip is supposed to be a lot of fun... Unless, of course, you’re the Heffleys. The journey starts off full of promise, then quickly takes several wrong turns. Gas station bathrooms, crazed seagulls, a fender bender, and a runaway pig — not exactly Greg Heffley’s idea of a good time. But even the worst road trip can turn into an adventure — and this is one the Heffleys won’t soon forget."
+    },
+    "covers": [
+      7316502,
+      8473836,
+      9155310,
+      10242154,
+      8982156,
+      8052461,
+      8771400,
+      8771456,
+      8790455,
+      11431433,
+      12762648,
+      -1,
+      10782700,
+      12892528,
+      14393289,
+      7348223,
+      8121666,
+      8952830,
+      10485960,
+      12358158,
+      14203268,
+      14203267,
+      14203269,
+      13667613
+    ],
+    "key": "/works/OL17076678W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2832500A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "The Long Haul",
+    "subjects": [
+      "Automobile travel",
+      "Humorous stories",
+      "Families",
+      "Diaries",
+      "Comics & Graphic Novels",
+      "Family life",
+      "Fiction",
+      "Vacations",
+      "JUVENILE FICTION",
+      "General",
+      "Children's & Teenage Fiction",
+      "Humorous fiction",
+      "Age level unknown",
+      "Children's fiction",
+      "Automobile travel, fiction",
+      "Vacations, fiction",
+      "Family life, fiction",
+      "Diaries, fiction",
+      "JUVENILE FICTION / Humorous Stories",
+      "JUVENILE FICTION / Comics & Graphic Novels / General",
+      "Diary Of A Wimpy Kid Book 09 Long Haul",
+      "Schools, fiction",
+      "Friendship, fiction",
+      "Drama",
+      "Travel",
+      "Portuguese language materials",
+      "Voyages en automobile",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Familles",
+      "Journaux intimes"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "Diary Of A Wimpy Kid Book 09 Long Haul",
+        "url": "https://archive.org/details/diary-of-a-wimpy-kid-book-09-long-haul_202007/mode/2up",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_people": [
+      "Greg Heffley",
+      "Rodrick Heffley",
+      "Manny Heffley"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327630L"
+        },
+        "position": "9"
+      }
+    ],
+    "genres": [
+      "/tags/OL172T",
+      "/tags/OL167T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 41,
+    "revision": 41,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2014-12-10T02:04:48.452331"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T11:45:10.199198"
+    }
+  }
+}

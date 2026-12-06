@@ -1,0 +1,180 @@
+{
+  "url": "https://openlibrary.org/works/OL2163649W.json",
+  "retrievedAt": "2026-12-06T00:11:29.061435+00:00",
+  "sha256": "6e70b381a16f6a8cdeaf339a5a13d4620dd43cde97d0d96064b9649bcb72d202",
+  "data": {
+    "description": "The Hitchhiker's Guide to the Galaxy is the first of six books in the Hitchhiker's Guide to the Galaxy comedy science fiction \"hexalogy\" by Douglas Adams. The novel is an adaptation of the first four parts of Adams's radio series of the same name. The novel was first published in London on 12 October 1979. It sold 250,000 copies in the first three months.\r\n\r\nThe namesake of the novel is The Hitchhiker's Guide to the Galaxy, a fictional guide book for hitchhikers (inspired by the Hitch-hiker's Guide to Europe) written in the form of an encyclopaedia.\r\n\r\n---\r\n\r\nAlso contained in:\r\n\r\n- [The Hitch Hiker's Guide to the Galaxy: A Trilogy in Four Parts](https://openlibrary.org/works/OL2163692W)\r\n- [The More than Complete Hitchhiker's Guide](https://openlibrary.org/works/OL2163713W)\r\n- [Ultimate Hitchhiker's Guide to the Galaxy](https://openlibrary.org/works/OL2163706W)",
+    "links": [
+      {
+        "title": "VIAF ID: 175419430 (Work)",
+        "url": "http://viaf.org/viaf/175419430",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Wikipedia",
+        "url": "http://en.wikipedia.org/wiki/The_Hitchhiker's_Guide_to_the_Galaxy_(novel)",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Hitchhiker's Guide to the Galaxy by Douglas Adams – review ...",
+        "url": "https://www.theguardian.com/childrens-books-site/2015/jul/09/the-hitchhikers-guide-to-the-galaxy-by-douglas-adams-review",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Hitchhiker's Guide to the Galaxy (book) - Hitchhikers Wiki - Fandom",
+        "url": "https://hitchhikers.fandom.com/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy_(book)",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/104",
+        "url": "https://thegreatestbooks.org/items/104",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "covers": [
+      12986869,
+      13517461,
+      13775462,
+      15153298,
+      13955252
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Far out in the uncharted backwaters of the unfashionable end of the Western Spiral arm of the Galaxy lies a small unregarded yellow sun."
+    },
+    "subject_places": [
+      "Galaxy",
+      "Earth",
+      "Heart of Gold",
+      "Magrathea",
+      "The Restaurant at the End of the Universe"
+    ],
+    "first_publish_date": "March 3, 1984",
+    "subject_people": [
+      "Ford Prefect",
+      "Arthur Dent",
+      "Zaphod Beeblebrox",
+      "Marvin",
+      "Trisha MacMillan",
+      "Slartibartfast",
+      "Deep Thought"
+    ],
+    "key": "/works/OL2163649W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL272947A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "Far out in the uncharted backwaters of the unfashionable end of the Western Spiral arm of the Galaxy lies a small unregarded yellow sun."
+      },
+      {
+        "excerpt": "Far out in the uncharted backwaters of the unfashionable end of the Western Spiral arm of the Galaxy lies a small unregarded yellow sun.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "comic science fiction",
+      "Vogons",
+      "Humorous fiction",
+      "Imaginary voyages",
+      "wit and humour",
+      "Science Fiction",
+      "Interstellar travel",
+      "Fiction",
+      "Interplanetary voyages",
+      "Open Library Staff Picks",
+      "Life on other planets",
+      "Ford Prefect (Fictitious character)",
+      "Arthur Dent (Fictitious character)",
+      "Humorous stories",
+      "Viajes interplanetarios",
+      "Ficción",
+      "Language readers",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 12",
+      "Radio plays",
+      "English literature",
+      "Fiction, science fiction, general",
+      "Fiction, humorous",
+      "Dent, arthur (fictitious character), fiction",
+      "Prefect, ford (fictitious character), fiction",
+      "Fiction, science fiction, action & adventure",
+      "Christian life",
+      "Indians of North America",
+      "Science-fiction",
+      "Fiction, humorous, general",
+      "Fiction, action & adventure",
+      "English language",
+      "Adventure",
+      "Humorous",
+      "Action & adventure",
+      "General",
+      "English & college success -> english -> fiction",
+      "English & college success -> english -> humor",
+      "Fiction in English",
+      "Space Opera",
+      "New Age movement"
+    ],
+    "location": "/works/OL2163649W",
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL326782L"
+        },
+        "position": "1"
+      }
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q3107329"
+      ],
+      "librarything": [
+        "2492277"
+      ]
+    },
+    "genres": [
+      "/tags/OL172T",
+      "/tags/OL179T",
+      "/tags/OL164T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 75,
+    "revision": 75,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T23:03:00.804713"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:44:05.049766"
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "url": "https://openlibrary.org/works/OL24218388W.json",
+  "retrievedAt": "2026-12-06T00:15:45.794811+00:00",
+  "sha256": "0b4ec12e2405d4ed9e77fa9429f77b6c2054df789b6d66cf94f3e61607b71df3",
+  "data": {
+    "type": {
+      "key": "/type/work"
+    },
+    "title": "Empire of Pain",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL6511583A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL5332901A"
+        }
+      }
+    ],
+    "covers": [
+      10678221,
+      11440186,
+      11676542,
+      13621818,
+      14012492,
+      14012491
+    ],
+    "key": "/works/OL24218388W",
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/2021/04/09/books/review-empire-of-pain-sackler-dynasty-patrick-radden-keefe.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/2021/04/13/books/review/empire-of-pain-sackler-dynasty-patrick-radden-keefe.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subjects": [
+      "Biographies",
+      "Pharmaceutical industry",
+      "Corrupt practices",
+      "marketing",
+      "philanthropists",
+      "Oxycodone",
+      "Oxycodone abuse",
+      "Purdue Pharma L.P.",
+      "Biography",
+      "Biography & Memoir",
+      "Business",
+      "nyt:combined-print-and-e-book-nonfiction=2021-05-02",
+      "New York Times bestseller",
+      "New York Times reviewed",
+      "Opioids",
+      "Medication abuse",
+      "Family",
+      "History",
+      "Rich people",
+      "Marketing",
+      "Drug Industry",
+      "Pharmacology",
+      "BIOGRAPHY & AUTOBIOGRAPHY / Rich & Famous",
+      "TRUE CRIME / White Collar Crime",
+      "BUSINESS & ECONOMICS / Industries / Pharmaceutical & Biotechnology",
+      "Families",
+      "Jews",
+      "Rich",
+      "nyt:paperback-nonfiction=2022-11-06",
+      "Riches",
+      "Histoire",
+      "Industrie pharmaceutique",
+      "Pratiques déloyales",
+      "Drugs"
+    ],
+    "subject_people": [
+      "Arthur M. Sackler"
+    ],
+    "subject_places": [
+      "United States"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 14,
+    "revision": 14,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2021-03-06T19:26:48.812108"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T00:41:42.843709"
+    }
+  }
+}

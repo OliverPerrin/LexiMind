@@ -1,0 +1,112 @@
+{
+  "url": "https://openlibrary.org/works/OL15366912W.json",
+  "retrievedAt": "2026-12-06T00:14:27.437471+00:00",
+  "sha256": "69d573da5327077b1f68b973a710bb4b191771aba2d2e6b1548752d39de83437",
+  "data": {
+    "description": "First published in 1516, Thomas More's Utopia is one of the most important works of European humanism. Through the voice of the mysterious traveler Raphael Hythloday, More describes a pagan, communist city-state governed by reason. Addressing such issues as religious pluralism, women's rights, state-sponsored education, colonialism, and justified warfare, Utopia seems remarkably contemporary nearly five centuries after it was written, and it remains a foundational text in philosophy and political theory.",
+    "title": "Utopia",
+    "covers": [
+      7222976,
+      6572854,
+      2886039
+    ],
+    "subject_places": [
+      "Great Britain",
+      "England"
+    ],
+    "subjects": [
+      "Utopias",
+      "Proverbs",
+      "Bibliography",
+      "Utopías",
+      "Fiction",
+      "Miniature books",
+      "Early works to 1800",
+      "Nonfiction",
+      "Consolation",
+      "Politics",
+      "Essays",
+      "Classic Literature",
+      "Specimens",
+      "Correspondence",
+      "Sources",
+      "Politics and government",
+      "Intellectual life",
+      "Humanists",
+      "History",
+      "Christian martyrs",
+      "Statesmen",
+      "Socialisme",
+      "Utopies",
+      "Argent (Monnaie)",
+      "Aspect social",
+      "Ouvrages avant 1800",
+      "Pluralisme religieux",
+      "Communauté",
+      "Vertus",
+      "Relations humaines",
+      "Propriété",
+      "République",
+      "British fiction",
+      "Irish fiction",
+      "Aufsatzsammlung",
+      "British and irish fiction (fictional works by one author)",
+      "Large type books",
+      "Utopia (More, Thomas, Saint)",
+      "Politieke filosofie",
+      "Hx811 1516 .m8 t9",
+      "Hx810.5 .e54 2003",
+      "335.02",
+      "Political theory & ideology",
+      "Philosophical positions & movements",
+      "Intellectual movements",
+      "Major branches of philosophical study",
+      "Fiction & literature classics",
+      "British philosophy",
+      "Renaissance & modern philosophy",
+      "Political science",
+      "History & Theory"
+    ],
+    "subject_people": [
+      "Thomas More Sir, Saint (1478-1535)",
+      "Edward V King of England"
+    ],
+    "key": "/works/OL15366912W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL112972A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "Henry VIII, 1509-1547",
+      "1509-1547",
+      "16th century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "genres": [
+      "/tags/OL174T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 36,
+    "revision": 36,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2010-09-03T16:05:44.333589"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T22:47:17.122638"
+    }
+  }
+}

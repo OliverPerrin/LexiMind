@@ -1,0 +1,56 @@
+{
+  "url": "https://openlibrary.org/works/OL4461578W.json",
+  "retrievedAt": "2026-12-06T00:13:44.209011+00:00",
+  "sha256": "555f20317a69ce518c2a7b96ed137e6493fe1bb12ed1b32d4714bf2b78e8af04",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Maximizing the trader’s state of mind is the key to successful results. Conflicts, contradictions and paradoxes in thinking can spell disaster for even a highly motivated, astute and well grounded trader. Mark Douglas, a trader, personal trading coach, and industry consultant since 1982, sends the message that \"thinking strategy\" will profoundly influence a trader’s success rate. Douglas addresses five very specific issues to give traders the insight and understanding about themselves that will make them consistent winners in the market.Trading In The Zone offers specific solutions to the “people factor” of commodity price movement. It uncovers the true culprit for lack of consistency when it comes to stock picking: lack of focus and self-confidence. Through simple exercises, traders will learn how to think in terms of probabilities, and adopt the specific beliefs necessary to developing a winner’s mindset. Along the way, they’ll gain valuable insights into their own entrenched misconceptions about the market.Backed by compelling examples, Trading In The Zone adds a new dimension to getting an edge on the market. Through a better understanding of themselves, as well as of Wall Street’s realities, traders will come to leverage the power of their psyche for unprecedented profitability."
+    },
+    "covers": [
+      460625
+    ],
+    "key": "/works/OL4461578W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL889404A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "Trading in the zone",
+    "subjects": [
+      "Business",
+      "Nonfiction",
+      "Speculation",
+      "Stocks",
+      "Stock exchanges",
+      "Securities industry",
+      "Investments",
+      "Trading",
+      "Psychology",
+      "Strategy"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 10,
+    "revision": 10,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T06:26:15.233524"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:11.434719"
+    }
+  }
+}

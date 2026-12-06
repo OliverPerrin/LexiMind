@@ -1,0 +1,104 @@
+{
+  "url": "https://openlibrary.org/works/OL628450W.json",
+  "retrievedAt": "2026-12-06T00:15:55.350288+00:00",
+  "sha256": "1e861e67515c3dc1902cca9523a4b469bcb7370f4d19219f97af87fc79ccec7b",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Das Kapital, Karl Marx's seminal work, is the book that above all others formed the twentieth century. From Kapital sprung the economic and political systems that at one time dominated half the earth and for nearly a century kept the world on the brink of war."
+    },
+    "subjects": [
+      "Economics",
+      "Capital",
+      "Communism",
+      "Marxian economics",
+      "Socialism",
+      "Scientific socialism",
+      "One-act plays, American",
+      "One-act plays, English",
+      "History",
+      "Économie politique",
+      "Economics, philosophy",
+      "Early works to 1800",
+      "Philosophy and religion",
+      "Happiness",
+      "Economía",
+      "Capitalism",
+      "Marx, Karl, 1818-1883",
+      "Socialisme",
+      "Communisme",
+      "Economique",
+      "Économie marxiste",
+      "Kapital (Marx, Karl)",
+      "Labor economics",
+      "Assassination attempt, 1986",
+      "Imprisonment",
+      "Long Now Manual for Civilization"
+    ],
+    "key": "/works/OL628450W",
+    "title": "Das Kapital",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL48230A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      10995820
+    ],
+    "links": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Das_Kapital",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q58784",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "VIAF ID: 189504446",
+        "url": "https://viaf.org/viaf/189504446",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_people": [
+      "Karl Marx (1818-1883)"
+    ],
+    "subject_times": [
+      "19th century"
+    ],
+    "subject_places": [
+      "India"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 31,
+    "revision": 31,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T06:45:28.641797"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:20:23.101730"
+    }
+  }
+}

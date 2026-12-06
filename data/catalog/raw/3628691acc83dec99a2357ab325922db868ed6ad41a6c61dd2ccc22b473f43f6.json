@@ -1,0 +1,88 @@
+{
+  "url": "https://openlibrary.org/works/OL15683431W.json",
+  "retrievedAt": "2026-12-06T00:19:55.653346+00:00",
+  "sha256": "5373eefa078ee8a614b9e202e69d2dd176f4160bb258f9ce73761271acf91434",
+  "data": {
+    "subjects": [
+      "New York Times bestseller",
+      "Memory",
+      "memory improvement",
+      "mnemonics",
+      "brain training",
+      "neuroscience",
+      "psychology",
+      "personal development",
+      "Large type books",
+      "Mnemonics",
+      "nyt:paperback-nonfiction=2012-03-18",
+      "New York Times reviewed",
+      "Self-Improvement",
+      "Memoir",
+      "Nonfiction"
+    ],
+    "key": "/works/OL15683431W",
+    "title": "Moonwalking with Einstein",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL6890425A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL9104801A"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      14426425,
+      6707427,
+      8052345,
+      10639591
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "The blockbuster phenomenon that charts an amazing journey of the mind while revolutionizing our concept of memory\r\n\r\n“Highly entertaining.” —Adam Gopnik, The New Yorker\r\n\r\n“Funny, curious, erudite, and full of useful details about ancient techniques of training memory.” —The Boston Globe\r\n\r\nAn instant bestseller that has now become a classic, Moonwalking with Einstein recounts Joshua Foer's yearlong quest to improve his memory under the tutelage of top \"mental athletes.\" He draws on cutting-edge research, a surprising cultural history of remembering, and venerable tricks of the mentalist's trade to transform our understanding of human memory. From the United States Memory Championship to deep within the author's own mind, this is an electrifying work of journalism that reminds us that, in every way that matters, we are the sum of our memories."
+    },
+    "links": [
+      {
+        "url": "http://www.nytimes.com/2011/03/08/books/08book.html",
+        "title": "New York Times review",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "http://www.nytimes.com/2011/03/13/books/review/book-review-moonwalking-with-einstein-by-joshua-foer.html",
+        "title": "New York Times review",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 11,
+    "revision": 11,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2011-03-04T16:26:29.887994"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T01:36:38.782656"
+    }
+  }
+}

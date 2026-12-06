@@ -1,0 +1,519 @@
+{
+  "url": "https://openlibrary.org/works/OL257943W.json",
+  "retrievedAt": "2026-12-06T00:09:18.222372+00:00",
+  "sha256": "3df3e176e497577b0a486f70430d73e67f13d71b9219b6bd7d3bcd609a37e779",
+  "data": {
+    "first_publish_date": "January 5, 1998",
+    "key": "/works/OL257943W",
+    "title": "A Game of Thrones",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL234664A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      9269962,
+      -1,
+      8782363,
+      9059878,
+      10584235,
+      11261391,
+      12329609,
+      12338481,
+      13871375,
+      12115212
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "***A Game of Thrones*** is the inaugural novel in ***A Song of Ice and Fire***, an epic series of fantasy novels crafted by the American author **George R. R. Martin**. Published on August 1, 1996, this novel introduces readers to the richly detailed world of Westeros and Essos, where political intrigue, power struggles, and magical elements intertwine.\r\n\r\nThe story unfolds through multiple perspectives, each chapter focusing on a different character, allowing readers to experience the narrative from various angles. This complex structure has become a hallmark of Martin's storytelling, immersing readers in the lives and motivations of a diverse cast.\r\n\r\n### Plot Summary\r\n\r\nSet in the fictional continents of Westeros and Essos, the narrative revolves around the power struggles among noble families vying for the Iron Throne, the seat of power in the Seven Kingdoms of Westeros. The story is rich with political intrigue, betrayal, and epic battles, as well as a deep exploration of themes such as loyalty, honor, and the consequences of power.\r\n\r\n### Themes\r\n\r\nThe novel explores themes of power, loyalty, and the moral complexities of leadership. It delves into the consequences of ambition and the struggle between personal honor and political necessity. The richly detailed world-building and intricate character development make ***A Game of Thrones*** a compelling and immersive read.\r\n\r\n### Key Characters\r\n\r\n- **Eddard \"Ned\" Stark**: The honorable Lord of Winterfell and Warden of the North, known for his unwavering honor and sense of duty.\r\n- **Catelyn Stark**: The devoted wife of Eddard Stark, whose strength and wisdom guide her family through challenging times.\r\n- **Robert Baratheon**: The King of the Seven Kingdoms, who won the throne through rebellion. His reign is marked by political intrigue and personal struggles, reflecting the broader conflicts of the realm.\r\n- **Cersei Lannister**: The ambitious and cunning Queen of Westeros, whose political acumen and determination make her a formidable presence in the court.\r\n- **Jaime Lannister**: A skilled swordsman and member of the Kingsguard, known for his prowess in battle and complex loyalties.\r\n- **Tyrion Lannister**: The witty and resourceful dwarf, known for his sharp mind and cunning, navigating the treacherous politics of the realm.\r\n- **Daenerys Targaryen**: An exiled princess of House Targaryen, seeking to reclaim her birthright and restore her family's dynasty.\r\n- **Jon Snow**: The bastard son of Eddard Stark, who joins the Night's Watch and faces unique challenges in the far north.\r\n- **Sansa Stark**: The eldest daughter of Eddard Stark, initially known for her naivety and romantic ideals, who learns to navigate the complexities of court life.\r\n- **Arya Stark**: The youngest daughter of Eddard Stark, known for her spirited and adventurous nature, seeking her own path in the world.\r\n- **Bran Stark**: The second son of Eddard Stark, whose life takes a dramatic turn.\r\n\r\n### Awards and Recognition\r\n\r\n- Winner of the 1997 Locus Award\r\n- Nominated for the 1997 Nebula Award\r\n- Nominated for the 1997 World Fantasy Award\r\n- Winner of the 1997 Hugo Award for Best Novella for \"Blood of the Dragon,\" which includes the Daenerys Targaryen chapters from the novel\r\n- Became a New York Times Bestseller in January 2011 and reached No. 1 on the list in July 2011\r\n\r\nFollowed by: [***A Clash of Kings***][1]\r\n\r\n[1]: https://openlibrary.org/works/OL257939W"
+    },
+    "lc_classifications": [
+      "PS3563.A7239 G36 1996"
+    ],
+    "links": [
+      {
+        "title": "Official Book Page - A Game of Thrones (A Song of Ice and Fire, Book One) | George R.R. Martin",
+        "url": "https://georgerrmartin.com/grrm_book/a-game-of-thrones-a-song-of-ice-and-fire-book-one/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Wikipedia - A Game of Thrones",
+        "url": "https://en.wikipedia.org/wiki/A_Game_of_Thrones",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "A Wiki of Ice and Fire - A Game of Thrones",
+        "url": "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "TV Tropes - A Game of Thrones (Literature)",
+        "url": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/AGameOfThrones",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "dewey_number": [
+      "813/.54"
+    ],
+    "subject_places": [
+      "Westeros",
+      "Seven Kingdoms",
+      "North",
+      "Winterfell",
+      "Winter town",
+      "Karhold",
+      "Last Hearth",
+      "White Harbor",
+      "Wolfswood",
+      "White Knife",
+      "Bear Island",
+      "Gift",
+      "Mole's Town",
+      "Wall",
+      "Castle Black",
+      "Shadow Tower",
+      "Eastwatch-by-the-Sea",
+      "Long Barrow",
+      "Beyond the Wall",
+      "Haunted forest",
+      "Riverlands",
+      "Riverrun",
+      "Twins",
+      "Harrenhal",
+      "Raventree Hall",
+      "Darry",
+      "Seagard",
+      "Stone Hedge",
+      "Blackwater Rush",
+      "Trident",
+      "Blue Fork",
+      "Green Fork",
+      "Red Fork",
+      "Tumblestone",
+      "Vale of Arryn",
+      "Eyrie",
+      "Bloody Gate",
+      "Stone (waycastle)",
+      "Snow (waycastle)",
+      "Sky (waycastle)",
+      "Gates of the Moon",
+      "Gulltown",
+      "Fingers",
+      "Three Sisters",
+      "Giant's Lance",
+      "Alyssa's Tears",
+      "Mountains of the Moon",
+      "Casterly Rock",
+      "Golden Tooth",
+      "Lannisport",
+      "Crownlands",
+      "Kingsroad",
+      "King's Landing",
+      "Red Keep",
+      "Great Sept of Baelor",
+      "Kingswood",
+      "Dragonstone",
+      "Stormlands",
+      "Storm's End",
+      "Reach",
+      "Highgarden",
+      "Narrow sea",
+      "Essos",
+      "Braavos",
+      "Lys",
+      "Myr",
+      "Pentos",
+      "Norvos",
+      "Qohor",
+      "Ghoyan Drohe",
+      "Dothraki sea",
+      "Vaes Dothrak",
+      "Qarth",
+      "Meereen",
+      "Summer Isles",
+      "Asshai",
+      "Sunset Lands"
+    ],
+    "subject_people": [
+      "Eddard Stark",
+      "Catelyn Stark",
+      "Robb Stark",
+      "Sansa Stark",
+      "Arya Stark",
+      "Bran Stark",
+      "Rickon Stark",
+      "Jon Snow",
+      "Theon Greyjoy",
+      "Luwin",
+      "Rodrik Cassel",
+      "Jory Cassel",
+      "Vayon Poole",
+      "Jeyne Poole",
+      "Alyn",
+      "Tomard",
+      "Hallis Mollen",
+      "Harwin",
+      "Mordane",
+      "Mikken",
+      "Old Nan",
+      "Hodor",
+      "Osha",
+      "Syrio Forel",
+      "Rickard Karstark",
+      "Harrion Karstark",
+      "Eddard Karstark",
+      "Torrhen Karstark",
+      "Galbart Glover",
+      "Robett Glover",
+      "Mors Umber",
+      "Hother Umber",
+      "Jon Umber (the Greatjon)",
+      "Jon Umber (the Smalljon)",
+      "Maege Mormont",
+      "Wylis Manderly",
+      "Wendel Manderly",
+      "Roose Bolton",
+      "Hoster Tully",
+      "Edmure Tully",
+      "Brynden Tully",
+      "Robin Ryger",
+      "Utherydes Wayn",
+      "Tytos Blackwood",
+      "Jonos Bracken",
+      "Jason Mallister",
+      "Patrek Mallister",
+      "Marq Piper",
+      "Walder Frey",
+      "Stevron Frey",
+      "Walder Frey (Black Walder)",
+      "Emmon Frey",
+      "Aenys Frey",
+      "Jared Frey",
+      "Hosteen Frey",
+      "Merrett Frey",
+      "Walder Frey (Little Walder)",
+      "Lothar Frey",
+      "Walder Frey (Big Walder)",
+      "Walder Rivers",
+      "Lysa Arryn",
+      "Robert Arryn",
+      "Yohn Royce",
+      "Robar Royce",
+      "Nestor Royce",
+      "Mya Stone",
+      "Lyn Corbray",
+      "Anya Waynwood",
+      "Colemon",
+      "Mord",
+      "Robert Baratheon",
+      "Joffrey Baratheon",
+      "Myrcella Baratheon",
+      "Tommen Baratheon",
+      "Renly Baratheon",
+      "Bryce Caron",
+      "Tywin Lannister",
+      "Cersei Lannister",
+      "Jaime Lannister",
+      "Tyrion Lannister",
+      "Kevan Lannister",
+      "Lancel Lannister",
+      "Ilyn Payne",
+      "Podrick Payne",
+      "Bronn",
+      "Sandor Clegane",
+      "Gregor Clegane",
+      "Addam Marbrand",
+      "Harys Swyft",
+      "Loras Tyrell",
+      "Horas Redwyne",
+      "Hobber Redwyne",
+      "Barristan Selmy",
+      "Arys Oakheart",
+      "Boros Blount",
+      "Mandon Moore",
+      "Meryn Trant",
+      "Preston Greenfield",
+      "Balon Swann",
+      "Petyr Baelish",
+      "Varys",
+      "Pycelle",
+      "Gyles Rosby",
+      "Aron Santagar",
+      "Janos Slynt",
+      "Dontos Hollard",
+      "Lothor Brune",
+      "Jalabhar Xho",
+      "Gendry",
+      "Marillion",
+      "Chataya",
+      "Shae",
+      "Timett",
+      "Shagga",
+      "Beric Dondarrion",
+      "Thoros of Myr",
+      "Jeor Mormont",
+      "Aemon",
+      "Benjen Stark",
+      "Othell Yarwyck",
+      "Bowen Marsh",
+      "Donal Noye",
+      "Alliser Thorne",
+      "Dywen",
+      "Yoren",
+      "Waymar Royce",
+      "Chett",
+      "Samwell Tarly",
+      "Grenn",
+      "Pypar",
+      "Dareon",
+      "Jaremy Rykker",
+      "Three-eyed crow",
+      "Viserys Targaryen",
+      "Daenerys Targaryen",
+      "Jorah Mormont",
+      "Illyrio Mopatis",
+      "Drogo",
+      "Qotho",
+      "Cohollo",
+      "Haggo",
+      "Rakharo",
+      "Jhogo",
+      "Aggo",
+      "Doreah",
+      "Irri",
+      "Jhiqui",
+      "Mirri Maz Duur",
+      "Illyrio",
+      "Jon Arryn",
+      "Sansa Stark Joffrey Stark",
+      "Lysa Stark",
+      "Peter Baelish",
+      "Others",
+      "wildlings",
+      "Viserys",
+      "Daenerys",
+      "Khal Drogo",
+      "Dothraki",
+      "Rhaegar Targaryen",
+      "Stannis Baratheon",
+      "Brandon Stark",
+      "Rickard Stark"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "\"We should start back,\" Gared urged as the woods began to grow dark around them.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      },
+      {
+        "excerpt": "Bran thought about it. “Can a man still be brave if he’s afraid?” “That is the only time a man can be brave,” his father told him.",
+        "comment": "Chapter: Bran I",
+        "author": {
+          "key": "/people/huginn4126"
+        }
+      },
+      {
+        "excerpt": "\"Yet our way is the older way. The blood of the First Men still flows in the veins of the Starks, and we hold to the belief that the man who passes the sentence should swing the sword. If you would take a man’s life, you owe it to him to look into his eyes and hear his final words. And if you cannot bear to do that, then perhaps the man does not deserve to die.\"",
+        "comment": "Chapter: Bran I",
+        "author": {
+          "key": "/people/huginn4126"
+        }
+      },
+      {
+        "excerpt": "Every noble house had its words. Family mottoes, touchstones, prayers of sorts, they boasted of honor and glory, promised loyalty and truth, swore faith and courage. All but the Starks. Winter is coming, said the Stark words.",
+        "comment": "Chapter: Catelyn I",
+        "author": {
+          "key": "/people/huginn4126"
+        }
+      },
+      {
+        "excerpt": "Some old wounds never truly heal, and bleed again at the slightest word.",
+        "comment": "Chapter: Eddard I",
+        "author": {
+          "key": "/people/huginn4126"
+        }
+      },
+      {
+        "excerpt": "\"Never forget what you are, for surely the world will not. Make it your strength. Then it can never be your weakness. Armor yourself in it, and it will never be used to hurt you.\"",
+        "comment": "Chapter: Jon I",
+        "author": {
+          "key": "/people/huginn4126"
+        }
+      },
+      {
+        "excerpt": "\"My mind is my weapon. My brother has his sword, King Robert has his warhammer, and I have my mind … and a mind needs books as a sword needs a whetstone, if it is to keep its edge.\"",
+        "comment": "Chapter: Tyrion II",
+        "author": {
+          "key": "/people/huginn4126"
+        }
+      },
+      {
+        "excerpt": "\"Let me tell you something about wolves, child. When the snows fall and the white winds blow, the lone wolf dies, but the pack survives. Summer is the time for squabbles. In winter, we must protect one another, keep each other warm, share our strengths. So if you must hate, Arya, hate those who would truly do us harm. Septa Mordane is a good woman, and Sansa … Sansa is your sister. You may be as different as the sun and the moon, but the same blood flows through both your hearts. You need her, as she needs you … and I need both of you, gods help me.\"",
+        "comment": "Chapter: Arya II",
+        "author": {
+          "key": "/people/huginn4126"
+        }
+      },
+      {
+        "excerpt": "\"The common people pray for rain, healthy children, and a summer that never ends,\" Ser Jorah told her. \"It is no matter to them if the high lords play their game of thrones, so long as they are left in peace.\" He gave a shrug. \"They never are.\"",
+        "comment": "Chapter: Daenerys III",
+        "author": {
+          "key": "/people/huginn4126"
+        }
+      },
+      {
+        "excerpt": "\"When you play the game of thrones, you win or you die. There is no middle ground.\"",
+        "comment": "Chapter: Eddard XII",
+        "author": {
+          "key": "/people/huginn4126"
+        }
+      },
+      {
+        "excerpt": "\"Night gathers, and now my watch begins. It shall not end until my death. I shall take no wife, hold no lands, father no children. I shall wear no crowns and win no glory. I shall live and die at my post. I am the sword in the darkness. I am the watcher on the walls. I am the fire that burns against the cold, the light that brings the dawn, the horn that wakes the sleepers, the shield that guards the realms of men. I pledge my life and honor to the Night’s Watch, for this night and all the nights to come.\"",
+        "comment": "Chapter: Jon VI",
+        "author": {
+          "key": "/people/huginn4126"
+        }
+      },
+      {
+        "excerpt": "\"The things we love destroy us every time, lad. Remember that.\"",
+        "comment": "Chapter: Jon VII",
+        "author": {
+          "key": "/people/huginn4126"
+        }
+      }
+    ],
+    "subjects": [
+      "Adult",
+      "Action & Adventure",
+      "Fantasy",
+      "High Fantasy",
+      "Epic",
+      "Epic Fantasy",
+      "Epic Fiction",
+      "Epic Literature",
+      "Fiction, fantasy, epic",
+      "Fiction, fantasy, general",
+      "Science Fiction",
+      "Fantastic Fiction",
+      "Fiction",
+      "Ficción",
+      "Moral Ambiguity",
+      "Betrayal",
+      "Loyalty",
+      "Family",
+      "Revenge",
+      "Vengeance",
+      "Bien y mal",
+      "War and Conflict",
+      "Imaginary Wars and Battles",
+      "Guerras imaginarias",
+      "Politics",
+      "Intrigue",
+      "Feudalism",
+      "Royalty and Nobility",
+      "Knights",
+      "Seasons",
+      "Invierno",
+      "Trial by Combat",
+      "Voyages and Travels",
+      "Walls",
+      "Penal Colonies",
+      "Magic",
+      "Dragons",
+      "Supernatural",
+      "Wights",
+      "Folk Healers",
+      "Incest",
+      "Forced Marriage",
+      "Persistent Vegetative States",
+      "Imaginary Places",
+      "Seven Kingdoms (Imaginary Place)",
+      "Hugo Award Winner",
+      "Ignotus Award Winner",
+      "Locus Award Winner",
+      "New York Times Bestseller",
+      "Fantasy fiction",
+      "Novela",
+      "Reyes y soberanos",
+      "Guerra civil",
+      "nyt:trade_fiction_paperback=2011-09-10",
+      "Accessible book",
+      "Protected DAISY",
+      "OverDrive",
+      "nyt:mass-market-paperback=2011-04-10",
+      "Seven kingdoms (imaginary place), fiction",
+      "American Fantasy fiction",
+      "series:A Song of Ice and Fire",
+      "Courts and courtiers",
+      "Good and evil",
+      "Winter",
+      "Kings and rulers",
+      "General",
+      "Civil war"
+    ],
+    "identifiers": {
+      "bookbrainz": [
+        "56b98999-106d-4c3b-bd46-25aa2a92ea52"
+      ],
+      "musicbrainz": [
+        "a7499a1b-73b5-493c-9cef-26f96ee33eba"
+      ],
+      "wikidata": [
+        "Q1751870"
+      ]
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327002L"
+        },
+        "position": "1"
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL163T"
+      },
+      {
+        "key": "/tags/OL164T"
+      },
+      {
+        "key": "/tags/OL169T"
+      }
+    ],
+    "latest_revision": 99,
+    "revision": 99,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-24T00:36:36.861649"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T04:56:09.590634"
+    }
+  }
+}

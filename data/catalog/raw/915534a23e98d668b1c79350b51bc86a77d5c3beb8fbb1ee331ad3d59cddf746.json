@@ -1,0 +1,95 @@
+{
+  "url": "https://openlibrary.org/works/OL6027236W.json",
+  "retrievedAt": "2026-12-06T00:09:37.989269+00:00",
+  "sha256": "b12b67c43b7bad4746e3de1adf0c0a020ffd17ec80d633ba1b7122607b5855a4",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "When Thomas wakes up in the lift, the only thing he can remember is his first name.  His memory is blank.  But he's not alone.  When the lift's doors open, Thomas finds himself surrounded by kids who welcome him to the Glade--a large, open expanse surrounded by stone walls.  Just like Thomas, the Gladers don't know why or how they got to the Glade.  All they know is that every morning the stone doors to the maze that surrounds them have opened.  Every night they've closed tight.  And every 30 days a new boy has been delivered in the lift.  Thomas was expected.  But the next day, a girl is sent up--the first girl to ever arrive in the Glade.  And more surprising yet is the message she delivers.  Thomas might be more important than he could ever guess.  If only he could unlock the dark secrets buried within his mind.  From the Hardcover edition."
+    },
+    "covers": [
+      10464801,
+      7911800,
+      6283404,
+      7293733,
+      8763043,
+      10179247,
+      11503515,
+      7783004,
+      10398575,
+      -1
+    ],
+    "key": "/works/OL6027236W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1514025A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "The Maze Runner",
+    "subjects": [
+      "Fiction",
+      "Science fiction",
+      "Amnesia",
+      "Cooperativeness",
+      "Labyrinths",
+      "Juvenile Fiction",
+      "Children's fiction",
+      "Amnesia, fiction",
+      "Mazes",
+      "Escapes",
+      "Dystopian",
+      "Social Themes",
+      "Visionary & Metaphysical",
+      "Boys & Men",
+      "Dystopias",
+      "Friendship",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "nyt:paperback-books=2010-09-12",
+      "New York Times bestseller",
+      "Amnesiacs",
+      "Maze puzzles",
+      "Cooperation",
+      "Memory",
+      "Survival",
+      "Young adult fiction"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_people": [
+      "Thomas (The Maze Runner)",
+      "Newt (The Maze Runner)"
+    ],
+    "subject_times": [
+      "Dystopian"
+    ],
+    "genres": [
+      "/tags/OL179T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 25,
+    "revision": 25,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T18:24:03.014202"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:37:44.568614"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "url": "https://openlibrary.org/works/OL20029303W.json",
+  "retrievedAt": "2026-12-06T00:16:05.324432+00:00",
+  "sha256": "492cfda9bf7e7ed49454a682741e35dd8f2bdca560aea89c26cb4c2c02c232c6",
+  "data": {
+    "description": "\"A groundbreaking approach to transforming traumatic legacies passed down in families over generations, by an acclaimed expert in the field Depression. Anxiety. Chronic Pain. Phobias. Obsessive thoughts. The evidence is compelling: the roots of these difficulties may not reside in our immediate life experience or in chemical imbalances in our brains--but in the lives of our parents, grandparents, and even great-grandparents. The latest scientific research, now making headlines, supports what many have long intuited--that traumatic experience can be passed down through generations. It Didn't Start with You builds on the work of leading experts in post-traumatic stress, including Mount Sinai School of Medicine neuroscientist Rachel Yehuda and psychiatrist Bessel van der Kolk, author of The Body Keeps the Score. Even if the person who suffered the original trauma has died, or the story has been forgotten or silenced, memory and feelings can live on. These emotional legacies are often hidden, encoded in everything from gene expression to everyday language, and they play a far greater role in our emotional and physical health than has ever before been understood. As a pioneer in the field of inherited family trauma, Mark Wolynn has worked with individuals and groups on a therapeutic level for over twenty years. It Didn't Start with You offers a pragmatic and prescriptive guide to his method, the Core Language Approach. Diagnostic self-inventories provide a way to uncover the fears and anxieties conveyed through everyday words, behaviors, and physical symptoms. Techniques for developing a genogram or extended family tree create a map of experiences going back through the generations. And visualization, active imagination, and direct dialogue create pathways to reconnection, integration, and reclaiming life and health. It Didn't Start With You is a transformative approach to resolving longstanding difficulties that in many cases, traditional therapy, drugs, or other interventions have not had the capacity to touch\"--",
+    "covers": [
+      8849786,
+      12993710,
+      10469028,
+      10578925,
+      10655902,
+      12108932
+    ],
+    "key": "/works/OL20029303W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7535244A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL8597581A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "It didn't start with you",
+    "subjects": [
+      "Self-actualization (Psychology)",
+      "Psychic trauma",
+      "Memory",
+      "PSYCHOLOGY",
+      "Psychotherapy",
+      "Couples & Family",
+      "Mental Health",
+      "SELF-HELP",
+      "Personal Growth",
+      "General",
+      "Actualización de sí mismo (Psicología)",
+      "Memoria",
+      "Trauma psíquico"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 9,
+    "revision": 9,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-07-19T12:58:59.191683"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-15T14:12:40.571342"
+    }
+  }
+}

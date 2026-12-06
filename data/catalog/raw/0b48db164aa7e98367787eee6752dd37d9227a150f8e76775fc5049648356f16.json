@@ -1,0 +1,104 @@
+{
+  "url": "https://openlibrary.org/works/OL17793648W.json",
+  "retrievedAt": "2026-12-06T00:11:46.721122+00:00",
+  "sha256": "d906cfa4ca48f9239c67a01f162c11bc0f6125dc5a0b8c7c3932c032a81ee0c9",
+  "data": {
+    "description": "Ten years after the horrific murders at Freddy Fazbear's Pizza that ripped their town apart, Charlie, whose father owned the restaurant, and her childhood friends reunite on the anniversary of the tragedy and find themselves at the old pizza place which had been locked up and abandoned for years. After they discover a way inside, they realize that things are not as they used to be. The four adult-sized animatronic mascots that once entertained patrons have changed. They now have a dark secret . . . and a murderous agenda.",
+    "title": "The Silver Eyes (Five Nights At Freddy's #1)",
+    "covers": [
+      8075533,
+      8773591,
+      10463985,
+      10463986,
+      12339176,
+      14135122,
+      15155840,
+      12347314
+    ],
+    "subject_places": [
+      "Hurricane Utah"
+    ],
+    "subjects": [
+      "Horror",
+      "psychology",
+      "animatronics",
+      "Young adult fiction",
+      "Juvenile fiction",
+      "Pizzerias",
+      "Robots",
+      "Fiction",
+      "Five Nights at Freddy's (Video game)",
+      "Zombies",
+      "Horror stories",
+      "Survival",
+      "Children's fiction",
+      "Robots, fiction",
+      "Survival, fiction",
+      "nyt:young-adult-paperback=2016-10-16",
+      "New York Times bestseller",
+      "Action & Adventure",
+      "Media Tie-In",
+      "Short stories",
+      "Murder"
+    ],
+    "key": "/works/OL17793648W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7400619A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL7488901A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1993"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "ISBNdb",
+        "url": "https://isbndb.com/book/9781338134377",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "goodreads",
+        "url": "https://www.goodreads.com/book/show/28233096-the-silver-eyes",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL171T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 17,
+    "revision": 17,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2017-10-05T02:55:46.560875"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:43:54.034787"
+    }
+  }
+}

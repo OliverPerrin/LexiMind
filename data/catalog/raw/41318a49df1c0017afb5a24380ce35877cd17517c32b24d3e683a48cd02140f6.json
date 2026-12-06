@@ -1,0 +1,85 @@
+{
+  "url": "https://openlibrary.org/works/OL20097532W.json",
+  "retrievedAt": "2026-12-06T00:15:39.937602+00:00",
+  "sha256": "3689afe83c809d057d7a17b032ec8a76e989af0c7ddbbca4c567fa38f7683cdd",
+  "data": {
+    "title": "Chaos",
+    "key": "/works/OL20097532W",
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      8760179,
+      9320865,
+      12194469
+    ],
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL7756918A"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL7828191A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL8119562A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subjects": [
+      "Mass murder",
+      "Case studies",
+      "TRUE CRIME / Murder / General",
+      "HISTORY / United States / 20th Century",
+      "POLITICAL SCIENCE / Intelligence & Espionage",
+      "United States. Central Intelligence Agency",
+      "Murderers",
+      "Murder, california",
+      "Manson, charles, 1934-2017",
+      "United states, central intelligence agency",
+      "Legal ethics",
+      "Homicide investigation",
+      "nyt:paperback-nonfiction=2024-06-30",
+      "New York Times bestseller"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "An investigative journalist chronicles his twenty-year obsession with the 1969 Manson murders and describes how he discovered evidence of a cover-up, carelessness from police, misconduct by prosecutors, and potential surveillance by intelligence agents."
+    },
+    "subject_people": [
+      "Charles Manson (1934-2017)",
+      "Charles Manson"
+    ],
+    "subject_times": [
+      "1960’s"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 6,
+    "revision": 6,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-08-23T19:08:20.572990"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-22T09:54:45.621117"
+    }
+  }
+}

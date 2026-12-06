@@ -1,0 +1,89 @@
+{
+  "url": "https://openlibrary.org/works/OL17319838W.json",
+  "retrievedAt": "2026-12-06T00:14:18.562310+00:00",
+  "sha256": "b65655d6cace0476b3c9eadee57f4ac9c167cbfa4eee124f5b8f3d44ff512bb9",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "In this essay -- adapted from her TEDx talk of the same name -- Chimamanda Ngozi Adichie, award-winning author of Americanah, offers readers a unique definition of feminism for the twenty-first century, one rooted in inclusion and awareness. Drawing extensively on her own experiences and her understanding of the often masked realities of sexual politics, here is one remarkable author's exploration of what it means to be a woman now -- and an of-the-moment rallying cry for why we should all be feminists."
+    },
+    "title": "We Should All Be Feminists",
+    "key": "/works/OL17319838W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1393502A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      11324542,
+      -1,
+      13454082,
+      13770023,
+      14020732,
+      14020733
+    ],
+    "subject_places": [
+      "Nigeria"
+    ],
+    "subjects": [
+      "SOCIAL SCIENCE",
+      "Nigerian Authors",
+      "Gender Studies",
+      "Sex differences (Psychology)",
+      "Biography",
+      "POLITICAL SCIENCE",
+      "Feminists",
+      "Social conditions",
+      "Essays",
+      "Feminism & Feminist Theory",
+      "Feminism",
+      "Women",
+      "Nigerian Women authors",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 12",
+      "1000blackgirlbooks",
+      "Women, nigeria",
+      "Authors, biography",
+      "Women, social conditions",
+      "nyt:paperback-nonfiction=2015-04-12",
+      "New York Times bestseller",
+      "Feminism--nigeria",
+      "Sex differences (psychology)--nigeria",
+      "Feminists--nigeria--biography",
+      "Women--social conditions",
+      "Women--nigeria--social conditions",
+      "Authors, nigerian",
+      "Authors, nigerian--biography",
+      "Hq1206 .a35 2014",
+      "Social sciences -> women's studies -> feminist theory",
+      "Social sciences -> social sciences -> gender studies",
+      "Cs.soc_sci.poli_sci.gen_polit_sc"
+    ],
+    "subject_people": [
+      "Chimamanda Ngozi Adichie (1977-)"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 20,
+    "revision": 20,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2016-03-05T09:35:03.275774"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T10:22:47.730478"
+    }
+  }
+}

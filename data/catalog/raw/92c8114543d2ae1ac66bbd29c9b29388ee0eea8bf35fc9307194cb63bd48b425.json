@@ -1,0 +1,93 @@
+{
+  "url": "https://openlibrary.org/works/OL3296482W.json",
+  "retrievedAt": "2026-12-06T00:14:42.939886+00:00",
+  "sha256": "8ef499a2dc2320c7b3b0ffce6030eaaca4b3a4ac64cdaa46d0e19ff79b395013",
+  "data": {
+    "description": "What to eat, what not to eat, and how to think about health: a manifesto for our times\"Eat food. Not too much. Mostly plants.\" These simple words go to the heart of Michael Pollan's In Defense of Food, the well-considered answers he provides to the que",
+    "title": "In Defense of Food",
+    "covers": [
+      2960867,
+      6387085,
+      12691704,
+      13205979
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Eat food. Not too much. Mostly plants."
+    },
+    "first_publish_date": "2008",
+    "key": "/works/OL3296482W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL539266A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "Eat food. Not too much. Mostly plants."
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Nutrition",
+      "nyt:paperback_nonfiction=2009-10-25",
+      "Food habits",
+      "New York Times bestseller",
+      "Food",
+      "Research",
+      "Cooking & Food",
+      "Medical",
+      "Nonfiction",
+      "Sociology",
+      "Natural foods",
+      "Large type books",
+      "Analysis",
+      "Diet Fads",
+      "Nahrungsaufnahme",
+      "Speise",
+      "Ernährung",
+      "Food and drink",
+      "Nutrition and dietetics",
+      "Voedingsgewoonten",
+      "Ernährungserziehung",
+      "Zivilisationskrankheit",
+      "Ernährungsgewohnheit",
+      "Nutritional Physiological Phenomena",
+      "Feeding Behavior"
+    ],
+    "subject_people": [
+      "Albert Howard Sir (1873-1947)",
+      "Ancel Keyes",
+      "John Harvey Kellogg (1852-1943)",
+      "Justus von Liebig",
+      "George S. McGovern (1922-2012)",
+      "Marion Nestle",
+      "Carlo Petrini (1948-2012)",
+      "Weston A. Price",
+      "William Prout (1785-1850)",
+      "Gyorgy Scrinis"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 25,
+    "revision": 25,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T03:17:20.693884"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-13T13:57:19.741795"
+    }
+  }
+}

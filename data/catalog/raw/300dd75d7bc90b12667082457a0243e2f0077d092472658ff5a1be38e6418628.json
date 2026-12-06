@@ -1,0 +1,109 @@
+{
+  "url": "https://openlibrary.org/works/OL20019347W.json",
+  "retrievedAt": "2026-12-06T00:11:55.567970+00:00",
+  "sha256": "0c4bd45a7c71b38af189edbb7557e2428e6c8ac54236b2bf18a983e72077f3da",
+  "data": {
+    "title": "コーヒーが冷めないうちに",
+    "subjects": [
+      "Japanese fiction",
+      "Time travel",
+      "Fiction",
+      "Fantasy",
+      "Magical Realism",
+      "Contemporary",
+      "Japanese Literature",
+      "Science Fiction",
+      "slice-of-life",
+      "romance",
+      "loss",
+      "second chances",
+      "Coffeehouses",
+      "Interpersonal relations",
+      "Voyages dans le temps",
+      "Romans, nouvelles",
+      "Coffee",
+      "Redemption",
+      "Forgiveness",
+      "Friendship",
+      "Love",
+      "Family"
+    ],
+    "key": "/works/OL20019347W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7524457A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL16582214A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "identifiers": {
+      "librarything": [
+        "23437121"
+      ],
+      "wikidata": [
+        "Q108660905"
+      ],
+      "isfdb": [
+        "2594237"
+      ]
+    },
+    "description": "とある街の、とある喫茶店の\r\nとある座席には不思議な都市伝説があった\r\nその席に座ると、望んだとおりの時間に戻れるという\r\n\r\nただし、そこにはめんどくさい……\r\n非常にめんどくさいルールがあった\r\n\r\n1.過去に戻っても、この喫茶店を訪れた事のない者には会う事はできない\r\n2.過去に戻って、どんな努力をしても、現実は変わらない\r\n3.過去に戻れる席には先客がいる\r\nその席に座れるのは、その先客が席を立った時だけ\r\n4.過去に戻っても、席を立って移動する事はできない\r\n5.過去に戻れるのは、コーヒーをカップに注いでから、\r\nそのコーヒーが冷めてしまうまでの間だけ\r\n\r\nめんどくさいルールはこれだけではない\r\nそれにもかかわらず、今日も都市伝説の噂を聞いた客がこの喫茶店を訪れる\r\n\r\n喫茶店の名は、フニクリフニクラ\r\n\r\nあなたなら、これだけのルールを聞かされて\r\nそれでも過去に戻りたいと思いますか?\r\n\r\nこの物語は、そんな不思議な喫茶店で起こった、心温まる四つの奇跡",
+    "covers": [
+      9334159,
+      10138333,
+      10504441,
+      10827447,
+      15096604,
+      10673446,
+      12209280,
+      14175987,
+      -1,
+      12631240,
+      13119621,
+      15196017
+    ],
+    "subject_people": [
+      "Kazu Tokita",
+      "Kei Tokita",
+      "Nagare Tokita"
+    ],
+    "subject_places": [
+      "Tokyo (Japan)",
+      "Japan"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL179T"
+      }
+    ],
+    "latest_revision": 14,
+    "revision": 14,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-07-19T09:18:38.627809"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T04:28:55.592495"
+    }
+  }
+}

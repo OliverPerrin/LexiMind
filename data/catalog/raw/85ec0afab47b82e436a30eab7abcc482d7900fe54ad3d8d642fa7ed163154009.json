@@ -1,0 +1,106 @@
+{
+  "url": "https://openlibrary.org/works/OL15211798W.json",
+  "retrievedAt": "2026-12-06T00:15:42.163109+00:00",
+  "sha256": "334fdfb89934c4920ab7e5773026a3aef2b62e20767e577f04059c563df67aab",
+  "data": {
+    "subtitle": "the FBI's legendary mindhunter explores the key to understanding and catching violent criminals",
+    "description": {
+      "type": "/type/text",
+      "value": "From legendary FBI profiler John Douglas and Mark Olshaker -- authors of the nonfiction international bestsellers Mindhunter, Journey into Darkness, and Obsession -- comes an unprecedented, insightful look at the root of all crime. \r\n\r\nEvery crime is a mystery story with a motive at its heart. With the brilliant insight he brought to his renowned work inside the FBI's elite serial-crime unit, John Douglas pieces together motives behind violent sociopathic behavior. He not only takes us into the darkest recesses of the minds of arsonists, hijackers, bombers, poisoners, assassins, serial killers, and mass murderers, but also the seemingly ordinary people who suddenly kill their families or go on a rampage in the workplace. \r\nDouglas identifies the antisocial personality, showing surprising similarities and differences among various types of deadly offenders. He also tracks the progressive escalation of those criminals' sociopathic behavior. His analysis of such diverse killers as Lee Harvey Oswald, Theodore Kaczynski, and Timothy McVeigh is gripping, but more importantly, helps us learn how to anticipate potential violent behavior before it's too late."
+    },
+    "title": "The anatomy of motive",
+    "covers": [
+      7437718,
+      7003837
+    ],
+    "subject_places": [
+      "United States"
+    ],
+    "subjects": [
+      "Homicide investigation",
+      "Criminal investigation",
+      "Criminal psychology",
+      "Criminal behavior",
+      "Officials and employees",
+      "Biography",
+      "Violent offenders",
+      "United States",
+      "United States. Federal Bureau of Investigation. Behavior Science Unit",
+      "United States. Federal Bureau of Investigation. Behavioral Science Unit",
+      "Federal Bureau of Investigation. Behavioral Science Unit",
+      "Federal Bureau of Investigation",
+      "FBI Academy. Behavioral Science Unit",
+      "FBI Academy",
+      "Crime & criminology",
+      "Criminal or forensic psychology",
+      "Espionage & secret services",
+      "Political structure & processes",
+      "True Crime",
+      "Psychopathology - General",
+      "Infamous Crimes And Criminals",
+      "Intelligence Agencies",
+      "True Crime / Espionage",
+      "Nonfiction - True Crime / Espionage",
+      "General",
+      "Murder - General",
+      "Criminology",
+      "United States. Federal Bureau of Investigation. Behavior Science United",
+      "Crime, sociological aspects",
+      "Criminal investigation, united states",
+      "United states, federal bureau of investigation",
+      "Forensic psychology",
+      "TRUE CRIME / General"
+    ],
+    "subject_people": [
+      "John E. Douglas"
+    ],
+    "key": "/works/OL15211798W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL32880A"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL2636853A"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL577684A"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "genres": [
+      "/tags/OL166T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 16,
+    "revision": 16,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2010-07-16T09:09:19.201724"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T23:27:02.970744"
+    }
+  }
+}

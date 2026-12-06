@@ -1,0 +1,119 @@
+{
+  "url": "https://openlibrary.org/works/OL82870W.json",
+  "retrievedAt": "2026-12-06T00:14:51.803035+00:00",
+  "sha256": "94bd82e7ef442eb65cb6661bf1949aa83d269ecaca1b4b6cae929a665f440074",
+  "data": {
+    "description": "In many ways this was an experimental novel, using several differing narrative styles. Divided into four parts, the author relates the same episodes from four different viewpoints, using a different style for each. The story concerns various members of a Southern family, once wealthy landowners but now struggling to maintain their reputation.",
+    "title": "The Sound and the Fury",
+    "covers": [
+      8292212,
+      10394350,
+      -1,
+      11718651
+    ],
+    "subject_places": [
+      "Early 20th century",
+      "1920's",
+      "Mississippi"
+    ],
+    "subjects": [
+      "American Manuscripts",
+      "Death",
+      "Brothers and sisters",
+      "Aristocracy (Social class)",
+      "Burial",
+      "Manuscripts",
+      "Facsimiles",
+      "Fiction",
+      "Family",
+      "People with mental disabilities",
+      "Social life and customs",
+      "African American women cooks",
+      "Illegitimate children",
+      "Vietnamese language books",
+      "Domestic fiction",
+      "Families",
+      "Yoknapatawpha County (Imaginary place)",
+      "Caddy Compson (Fictitious character)",
+      "Sound and the fury (Faulkner, William)",
+      "Aufsatzsammlung",
+      "American fiction (fictional works by one author)",
+      "Mississippi, fiction",
+      "Compson, caddy (fictitious character), fiction",
+      "Brothers and sisters, fiction",
+      "Yoknapatawpha county (imaginary place), fiction",
+      "Fiction, psychological",
+      "African americans, fiction",
+      "Large type books",
+      "American fiction",
+      "Translations into Persian",
+      "Siblings",
+      "Cooks",
+      "Classical literature",
+      "Ancient Literature",
+      "Familles",
+      "Romans, nouvelles",
+      "Cuisinières noires américaines",
+      "Frères et sœurs",
+      "Personnes ayant une déficience intellectuelle",
+      "Cuisiniers",
+      "Littérature ancienne",
+      "Amerikanisches Englisch",
+      "Siblings, fiction",
+      "Master and servant",
+      "Patronos y empleados",
+      "Ficción",
+      "Retrasados mentales",
+      "Hermanos y hermanas",
+      "Literary",
+      "Faulkner, william , 1897-1962",
+      "People with mental disabilities--fiction",
+      "African american women cooks--fiction",
+      "Aristocracy (social class)--fiction",
+      "Illegitimate children--fiction",
+      "Brothers and sisters--fiction",
+      "Ps3511.a86 s7 1994",
+      "813/.52",
+      "Ps3511.a86 s7 1990",
+      "Ps 3511.a86 s7 1990",
+      "Long Now Manual for Civilization"
+    ],
+    "subject_people": [
+      "Mississippi",
+      "Southern States"
+    ],
+    "key": "/works/OL82870W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL21831A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "The Sound and the Fury",
+        "url": "https://love-books-review.com/blog/the-sound-and-the-fury-william-faulkner/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "latest_revision": 27,
+    "revision": 27,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T07:47:27.823890"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2025-12-05T19:17:38.260519"
+    }
+  }
+}

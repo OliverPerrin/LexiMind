@@ -1,0 +1,70 @@
+{
+  "url": "https://openlibrary.org/works/OL17713267W.json",
+  "retrievedAt": "2026-12-06T00:13:30.964729+00:00",
+  "sha256": "3dae5c3f10f5d0e51395e8db368c63c3d35702d190d4f8412bc17ab6358d4565",
+  "data": {
+    "subtitle": "Rules for Focused Success in a Distracted World",
+    "description": {
+      "type": "/type/text",
+      "value": "One of the most valuable skills in our economy is becoming increasingly rare. If you master this skill, you'll achieve extraordinary results.\r\n\r\nDeep work is the ability to focus without distraction on a cognitively demanding task. It's a skill that allows you to quickly master complicated information and produce better results in less time. Deep work will make you better at what you do and provide the sense of true fulfillment that comes from craftsmanship. In short, deep work is like a super power in our increasingly competitive twenty-first century economy. And yet, most people have lost the ability to go deep-spending their days instead in a frantic blur of e-mail and social media, not even realizing there's a better way.\r\n\r\nIn DEEP WORK, author and professor Cal Newport flips the narrative on impact in a connected age. Instead of arguing distraction is bad, he instead celebrates the power of its opposite. Dividing this book into two parts, he first makes the case that in almost any profession, cultivating a deep work ethic will produce massive benefits. He then presents a rigorous training regimen, presented as a series of four \"rules,\" for transforming your mind and habits to support this skill.\r\n\r\nA mix of cultural criticism and actionable advice, DEEP WORK takes the reader on a journey through memorable stories -- from Carl Jung building a stone tower in the woods to focus his mind, to a social media pioneer buying a round-trip business class ticket to Tokyo to write a book free from distraction in the air -- and no-nonsense advice, such as the claim that most serious professionals should quit social media and that you should practice being bored. DEEP WORK is an indispensable guide to anyone seeking focused success in a distracted world."
+    },
+    "title": "Deep Work",
+    "covers": [
+      7988607,
+      8763269,
+      13537680,
+      11342580,
+      12262073
+    ],
+    "subjects": [
+      "Mental work",
+      "Distraction",
+      "Success",
+      "Cognition",
+      "Mental fatigue",
+      "BUSINESS & ECONOMICS / Time Management",
+      "Labor productivity",
+      "Employee motivation",
+      "Attention",
+      "Distraction (Psychology)",
+      "Success in business",
+      "Achievement",
+      "Commerce",
+      "Thinking",
+      "Digitalisierung",
+      "Aufmerksamkeit",
+      "Wettbewerb",
+      "Fähigkeit",
+      "Erfolg"
+    ],
+    "key": "/works/OL17713267W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2853212A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 22,
+    "revision": 22,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2017-05-17T22:31:41.393586"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:18.012570"
+    }
+  }
+}

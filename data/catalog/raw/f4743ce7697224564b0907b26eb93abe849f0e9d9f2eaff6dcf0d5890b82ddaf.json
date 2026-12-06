@@ -1,0 +1,147 @@
+{
+  "url": "https://openlibrary.org/works/OL492646W.json",
+  "retrievedAt": "2026-12-06T00:08:37.073726+00:00",
+  "sha256": "d4188e701b64f5488003b65d12595267caed1520187fc668c9dbb36c6381c629",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "After a year spent trying to prevent a catastropic war among the Greek gods, Percy Jackson finds his seventh-grade school year unnervingly quiet. His biggest problem is dealing with his new friend, Tyson--a six-foot-three, mentally challenged homeless kid who follows Percy everywhere, making it hard for Percy to have any \"normal\" friends.\r\n\r\nBut things don't stay quiet for long. Percy soon discovers there is trouble at Camp Half-Blood: The magical borders which protect Half-Blood Hill have been poisoned by a mysterious enemy, and the only safe haven for demigods is on the verge of being overrun by mythological monsters. To save the camp, Percy needs the help of his best friend, Grover, who has been taken prisoner by the Cyclops Polyphemus on an island somewhere in the Sea of Monsters--the dangerous waters Greek heroes have sailed for millenia--only today, the Sea of Monsters goes by a new name...the Bermuda Triangle.\r\n\r\nNow Percy and his friends--Grover, Annabeth, and Tyson--must retrieve the Golden Fleece from the Island of the Cyclopes by the end of the summer or Camp Half-Blood will be destroyed. But first, Percy will learn a stunning new secret about his family--one that makes him question whether being claimed as Poseidon's son is an honor or simply a cruel joke."
+    },
+    "covers": [
+      108909,
+      -1,
+      766044,
+      545332,
+      8761206,
+      8782792,
+      8784676,
+      9312971,
+      9312970,
+      9309667,
+      10135601,
+      8748185,
+      8371141,
+      8371210,
+      8642585,
+      8468631,
+      8784238,
+      11171938,
+      11614839,
+      12070338,
+      11116767,
+      7274675,
+      8705122,
+      12171356,
+      12828863,
+      12877847,
+      7386552,
+      7386550,
+      7386549,
+      7386547,
+      8669583,
+      10252564,
+      12202518,
+      12204518,
+      14171451,
+      14171452
+    ],
+    "key": "/works/OL492646W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL30765A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "The Sea of Monsters",
+    "subjects": [
+      "Serie:Percy_Jackson_and_the_Olympians",
+      "Fiction",
+      "Fantasy",
+      "Greek Mythology",
+      "Juvenile fiction",
+      "Camps",
+      "Friendship",
+      "Camps, fiction",
+      "Adventure and adventurers",
+      "Middle school students",
+      "Monsters",
+      "Gods and goddesses",
+      "nyt:series_books=2007-07-21",
+      "New York Times bestseller",
+      "Gods, fiction",
+      "Suspense",
+      "Adaptations",
+      "American fiction",
+      "Action & Adventure",
+      "Legends, Myths, Fables",
+      "Animals, mythical, fiction",
+      "Adventure and adventurers, fiction",
+      "Greece, fiction",
+      "Amistad",
+      "Amitié",
+      "Novela juvenil",
+      "Young adult fiction"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_places": [
+      "Bermuda Triangle",
+      "New York",
+      "New Jersey",
+      "Florida",
+      "Sea of Monsters"
+    ],
+    "subject_people": [
+      "Percy Jackson",
+      "Hades (Greek deity)",
+      "Poseidon (Greek deity)",
+      "Zeus (Greek deity)",
+      "Annabeth Chase"
+    ],
+    "subject_times": [
+      "Modern Times",
+      "21st-Century"
+    ],
+    "identifiers": {
+      "librarything": [
+        "1491561"
+      ],
+      "wikidata": [
+        "Q901384"
+      ]
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327417L"
+        },
+        "position": "2"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL164T",
+      "/tags/OL180T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 43,
+    "revision": 43,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T03:33:16.906643"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:37:36.245484"
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "url": "https://openlibrary.org/works/OL15987908W.json",
+  "retrievedAt": "2026-12-06T00:14:11.922819+00:00",
+  "sha256": "5ceb855e45a7ab89e9f5b01f83d723d9fff0c68fae630543373e1b51e17a3cc2",
+  "data": {
+    "description": "Inside Out & Back Again is a verse novel by Thanhha Lai. The book was awarded the 2011 National Book Award for Young People's Literature and one of the two Newbery Honors. The novel was based on her first year in the United States, as a ten-year-old girl who spoke no English in 1975.",
+    "title": "Inside Out & Back Again",
+    "covers": [
+      11593737,
+      8260469,
+      7025131,
+      7357136,
+      7354193
+    ],
+    "subject_places": [
+      "United States",
+      "Alabama",
+      "Vietnam",
+      "Saigon"
+    ],
+    "subjects": [
+      "Verse novels",
+      "Vietnam War",
+      "North Vietnamese Army",
+      "Juvenile fiction",
+      "stories in verse",
+      "people & places",
+      "social themes",
+      "emigration & immigration",
+      "new experience",
+      "historical juvenile fiction",
+      "Poetry",
+      "Songs",
+      "Verse",
+      "Realistic Fiction",
+      "fiction",
+      "history",
+      "novels in verse",
+      "historical fiction",
+      "refugees",
+      "prejudices",
+      "Children's Literature",
+      "Juvenile audience",
+      "Emigration and immigration",
+      "Vietnamese Americans",
+      "Immigrants",
+      "New York Times bestseller",
+      "nyt:chapter_books=2012-01-28",
+      "Bullies",
+      "Reading Level-Grade 5",
+      "Reading Level-Grade 4",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 6",
+      "Reading Level-Grade 8",
+      "Newbery Honor",
+      "Immigration and emigration",
+      "Children's fiction",
+      "Stories in rhyme",
+      "Vietnamese americans, fiction",
+      "Emigration and immigration, fiction",
+      "Vietnam, fiction",
+      "Alabama, fiction",
+      "award:Newbery_award",
+      "lexile:800",
+      "lexile_range:801-900",
+      "age:min:9",
+      "age:max:12",
+      "grade:min:3",
+      "grade:max:7",
+      "Bullying",
+      "Children's stories",
+      "Juvenile literature"
+    ],
+    "key": "/works/OL15987908W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL6884163A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1971-1980",
+      "1951-"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_people": [
+      "Kim Hà",
+      "Pink Boy",
+      "Mrs. Washington",
+      "Asian Americans",
+      "Vietnamese Americans"
+    ],
+    "links": [
+      {
+        "title": "thanhhalai.com/inside-out-and-back-again",
+        "url": "https://www.thanhhalai.com/inside-out-and-back-again",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Inside_Out_%26_Back_Again",
+        "title": "Inside Out & Back Again - Wikipedia",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "author": {
+          "key": "/people/seabelis"
+        },
+        "excerpt": "Today is Tét,\r\nthe first day,\r\nof the lunar calendar.",
+        "comment": "first sentence"
+      }
+    ],
+    "genres": [
+      "/tags/OL170T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 42,
+    "revision": 42,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2011-07-29T09:10:30.527018"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T09:14:02.186585"
+    }
+  }
+}

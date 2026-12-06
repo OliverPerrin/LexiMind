@@ -1,0 +1,100 @@
+{
+  "url": "https://openlibrary.org/works/OL17860744W.json",
+  "retrievedAt": "2026-12-06T00:08:50.184703+00:00",
+  "sha256": "4fbed3e0baf8ae080ae7a2460a7a0bd4d1e0f4aef2a9d65ae45a61810486ef61",
+  "data": {
+    "title": "A Court of Mist and Fury",
+    "key": "/works/OL17860744W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7115219A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Fantasy",
+      "Fiction",
+      "Fairies",
+      "Blessing and cursing",
+      "Fantasy fiction",
+      "Fairies, fiction",
+      "nyt:young-adult-hardcover=2016-05-22",
+      "New York Times bestseller",
+      "nyt:young-adult-e-book=2016-05-22",
+      "collectionID:TexChallenge2021",
+      "collectionID:KellerChallenge",
+      "collectionID:EanesChallenge",
+      "collectionID:AlpineChallenge",
+      "Adaptations",
+      "Magic",
+      "Courts and courtiers",
+      "Fées",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Cours et courtisans",
+      "Fantasy & Magic",
+      "Love & Romance",
+      "Action & Adventure",
+      "General",
+      "series:A_Court_of_Thorns_and_Roses",
+      "Children's fiction"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Feyre has undergone more trials than one human woman can carry in her heart. Though she's now been granted the powers and lifespan of the High Fae, she is haunted by her time Under the Mountain and the terrible deeds she performed to save the lives of Tamlin and his people.\r\n\r\nAs her marriage to Tamlin approaches, Feyre's hollowness and nightmares consume her. She finds herself split into two different people: one who upholds her bargain with Rhysand, High Lord of the feared Night Court, and one who lives out her life in the Spring Court with Tamlin. While Feyre navigates a dark web of politics, passion, and dazzling power, a greater evil looms. She might just be the key to stopping it, but only if she can harness her harrowing gifts, heal her fractured soul, and decide how she wishes to shape her future-and the future of a world in turmoil.\r\n\r\nBestselling author Sarah J. Maas's masterful storytelling brings this second book in her dazzling, sexy, action-packed series to new heights."
+    },
+    "covers": [
+      14315081,
+      -1
+    ],
+    "subject_people": [
+      "Tam Lin (Legendary character)",
+      "Nesta Archeron",
+      "Rhysand",
+      "Lucien Vanserra",
+      "Tamlin",
+      "Elain Archeron",
+      "Feyre Archeron",
+      "Azriel",
+      "Cassian",
+      "Morrigan"
+    ],
+    "subject_places": [
+      "Prythian"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327003L"
+        },
+        "position": "2"
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL169T"
+      }
+    ],
+    "latest_revision": 60,
+    "revision": 60,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2018-04-25T20:40:23.639477"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:11.434719"
+    }
+  }
+}

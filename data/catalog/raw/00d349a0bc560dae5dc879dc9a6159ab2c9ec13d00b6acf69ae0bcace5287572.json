@@ -1,0 +1,297 @@
+{
+  "url": "https://openlibrary.org/works/OL53908W.json",
+  "retrievedAt": "2026-12-06T00:10:32.087197+00:00",
+  "sha256": "cfb0e90f094367803dee63ff611f2102019e6d1fe7628e63874140b3ee03cf8f",
+  "data": {
+    "description": "Adventures of Huckleberry Finn or as it is known in more recent editions, The Adventures of Huckleberry Finn, is a novel by American author Mark Twain, which was first published in the United Kingdom in December 1884 and in the United States in February 1885.\r\n\r\nCommonly named among the Great American Novels, the work is among the first in major American literature to be written throughout in vernacular English, characterized by local color regionalism. It is told in the first person by Huckleberry \"Huck\" Finn, the narrator of two other Twain novels (Tom Sawyer Abroad and Tom Sawyer, Detective) and a friend of Tom Sawyer. It is a direct sequel to The Adventures of Tom Sawyer.",
+    "links": [
+      {
+        "title": "Adventures of Huckleberry Finn - Wikipedia",
+        "url": "http://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Adventures of Huckleberry Finn (americanliterature.com)",
+        "url": "https://americanliterature.com/author/mark-twain/book/the-adventures-of-huckleberry-finn/summary",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Twain publishes The Adventures of Huckleberry Finn - february 18, 1885 - HISTORY.com",
+        "url": "https://www.history.com/this-day-in-history/twain-publishes-the-adventures-of-huckleberry-finn",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Adventures of Huckleberry Finn book review (commonsensemedia.org)",
+        "url": "https://www.commonsensemedia.org/book-reviews/the-adventures-of-huckleberry-finn",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Amazon",
+        "url": "https://www.amazon.com/dp/1543619665/ref=olp-opf-redir?aod=1&tag=wwwcampusboocom587-20&condition=new",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Adventures of Huckleberry Finn",
+    "covers": [
+      8157718,
+      -1,
+      12242593,
+      12507992
+    ],
+    "subject_places": [
+      "Mississippi River",
+      "Missouri",
+      "Arkansas"
+    ],
+    "subjects": [
+      "Adventure stories",
+      "American fiction (fictional works by one author)",
+      "American literature",
+      "Boys",
+      "Child and youth fiction",
+      "Children's fiction",
+      "Courtship",
+      "English language",
+      "Fugitive slaves",
+      "history",
+      "Humorous stories",
+      "Juvenile fiction",
+      "literature",
+      "Loyalty",
+      "Male friendship",
+      "Manners and customs",
+      "Personnages",
+      "Race relations",
+      "Rafting (Sports)",
+      "Revenge",
+      "Runaway children",
+      "Runaways",
+      "Sisters",
+      "Slaves",
+      "Social classes",
+      "social history-United States-1800s",
+      "Social life and customs",
+      "Travel",
+      "Voyage",
+      "Young women",
+      "American literature, history and criticism, 19th century",
+      "American literature, outlines, syllabi, etc.",
+      "American manuscripts",
+      "amitie masculine",
+      "Dictionaries",
+      "Dummies (Bookselling)",
+      "enfants fugueurs",
+      "English as a second language",
+      "esclaves fugitifs",
+      "Examinations",
+      "Facsimiles",
+      "Foreign speakers",
+      "garcons",
+      "Garçons",
+      "Literary Criticism",
+      "Long Now Manual for Civilization",
+      "Manuscripts",
+      "open_syllabus_project",
+      "Readers",
+      "Readers for new literates",
+      "relations raciales",
+      "Romans",
+      "Rôle selon le sexe dans la littérature",
+      "Specimens",
+      "Study and teaching",
+      "Study guides",
+      "Fiction",
+      "Huckleberry Finn (Fictitious character)",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Voyages",
+      "Amitié",
+      "Histoire",
+      "Fiction, general",
+      "Mississippi river, fiction",
+      "Missouri, fiction",
+      "Adventure and adventurers, fiction",
+      "Slavery, fiction",
+      "Finn, huckleberry (fictitious character), fiction",
+      "Runaways (Fictitious characters)",
+      "Romans, nouvelles",
+      "Friendship, fiction",
+      "Boys, fiction",
+      "Voyages and travels -- Fiction",
+      "Friendship -- Fiction",
+      "Slavery -- Fiction",
+      "Mississippi River -- Fiction",
+      "Missouri -- History -- 19th century -- Fiction",
+      "Children's literature",
+      "American fiction",
+      "Roman américain",
+      "Amitié masculine",
+      "Livres en gros caractères",
+      "Classes sociales",
+      "Jeunes femmes",
+      "Amours",
+      "Sœurs",
+      "Large print books",
+      "Fictional Works Publication Type",
+      "Adventures of Huckleberry Finn (Twain, Mark)",
+      "Criticism and interpretation",
+      "Race relations in literature",
+      "Coming of age",
+      "Huckleberry Finn (Fictional character)",
+      "Humorous",
+      "Action & Adventure",
+      "Mississippi, fiction",
+      "Enslaved persons, fiction",
+      "Fiction, coming of age",
+      "Fiction, humorous, general",
+      "Southern states, fiction",
+      "Finn, huckleberry",
+      "Finn, huckleberry (fictitious character)",
+      "Finn, huckleberry (fictitious character)--fiction",
+      "Runaway children--fiction",
+      "Male friendship--fiction",
+      "Fugitive slaves--fiction",
+      "Race relations--fiction",
+      "Boys--fiction",
+      "Ps1305 .a1 2003",
+      "813/.4",
+      "Twain, mark , 1835-1910",
+      "Boys--travel",
+      "Boys--travel--mississippi river--fiction",
+      "Sex role in literature",
+      "Boys--missouri--fiction",
+      "Ps1305.a2 g73 1995",
+      "Ps1305 .t93 1999",
+      "Boys & men",
+      "In literature",
+      "Spanish",
+      "French",
+      "The adventures of huckleberry finn (twain)",
+      "Relations raciales dans la littérature",
+      "Huckleberry finn",
+      "Finn, huckleberry (personnage fictif)",
+      "Fiction, action & adventure",
+      "Slaves, fiction",
+      "Fiction, humorous",
+      "United states, history",
+      "Twain, mark, 1835-1910",
+      "Sawyer, tom (fictitious character), fiction",
+      "Literature and fiction, juvenile",
+      "Fiction, historical",
+      "Tom sawyer (fictitious character)",
+      "Aventuras-",
+      "Novelas-",
+      "Libros infantiles",
+      "Abenturak-",
+      "Eleberriak-",
+      "Haur eta gazteentzako liburuak",
+      "Wit and humor",
+      "History and criticism",
+      "Library",
+      "Personal copy",
+      "Historical fiction",
+      "African Americans",
+      "Adventure fiction",
+      "Large type books",
+      "Missouri Hannibal",
+      "Mississippi River",
+      "Boys in literature",
+      "Child witnesses",
+      "Rafting",
+      "Runaway teenagers",
+      "Voyages and travels",
+      "Orphans",
+      "Slavery",
+      "Satire",
+      "Adventure and adventurers",
+      "Young men",
+      "Friendship",
+      "Anglais (Langue)",
+      "Humor",
+      "Juvenile literature"
+    ],
+    "subject_people": [
+      "Mark Twain (author)",
+      "Samuel Clemens (author)",
+      "Clemens, S.L. (author)",
+      "Mark Twain (pen name)",
+      "Huckleberry Finn (Fictitious character)",
+      "Huckleberry Finn",
+      "Tom Sawyer",
+      "Jim",
+      "Judge Thatcher",
+      "The Widow Douglas",
+      "Finn, Huckleberry (Fictitious character)",
+      "the king (fictitious character)",
+      "the duke (fictitious character)",
+      "Aunt Sally (fictitious character)",
+      "Aunt Polly (fictitious character)",
+      "Uncle Silas (fictitious character)",
+      "Mark Twain (1835-1910)"
+    ],
+    "location": "/works/OL53908W",
+    "key": "/works/OL53908W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL18319A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "19th century",
+      "1835-1845"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "excerpts": [
+      {
+        "excerpt": "NOTICE Persons attempting to find a motive in this narrative will be prosecuted; persons attempting to find a moral in it will be banished; persons attempting to find a plot in it will be shot.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL164T",
+      "/tags/OL172T",
+      "/tags/OL174T",
+      "/tags/OL178T",
+      "/tags/OL170T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "content_formats": [
+      {
+        "key": "/tags/OL128T"
+      }
+    ],
+    "latest_revision": 324,
+    "revision": 324,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T18:06:09.703894"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T09:13:16.169597"
+    }
+  }
+}

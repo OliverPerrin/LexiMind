@@ -1,0 +1,126 @@
+{
+  "url": "https://openlibrary.org/works/OL47181W.json",
+  "retrievedAt": "2026-12-06T00:16:38.716791+00:00",
+  "sha256": "7009e86e6a615b142fdceb19b16d1effae539e16953bf54e0f362e0177802e54",
+  "data": {
+    "description": "Since it's publication five decades ago, [William L. Shirer](/authors/OL28296A/William_L._Shirer)'s monumental study of [Hitler](/authors/OL108070A/Adolf_Hitler)'s empire has been widely acclaimed as the definitive record of the twentieth century's blackest hours. A worldwide bestseller with millions of copies in print, *The Rise and Fall of the Third Reich* offers an unparalleled and thrillingly told examination of how Adolf Hitler nearly succeeded in conquering the world. Here, in a thoughtful new introduction for the fiftieth anniversary of its National Book Award win, [Ron Rosenbaum](/authors/OL39615A/Ron_Rosenbaum), author of the much-admired [*Explaining Hitler*](/works/OL15826153W/Explaining_Hitler), takes a fresh and penetrating look at this vital and enduring classic and the role it continues to play in today's discussions of the history of Nazi Germany.",
+    "subtitle": "A History of Nazi Germany",
+    "links": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_the_Third_Reich",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "VIAF ID: 179787372",
+        "url": "https://viaf.org/viaf/179787372",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "inventaire.io",
+        "url": "https://inventaire.io/entity/wd:Q655921",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "http://query.nytimes.com/gst/fullpage.html?res=9B01E2DE1630F933A2575BC0A9679D8B63",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Rise and Fall of the Third Reich",
+    "covers": [
+      6558536,
+      4050813,
+      8165101,
+      9351817,
+      489937,
+      10840477,
+      15053032,
+      14920959,
+      14912580,
+      14912416,
+      10674416
+    ],
+    "subject_places": [
+      "Germany"
+    ],
+    "subjects": [
+      "National Book Award Winner",
+      "Third Reich",
+      "National socialism",
+      "History",
+      "World War, 1939-1945",
+      "Germany, history, 1933-1945",
+      "Histoire",
+      "15.70 history of Europe",
+      "Derde Rijk",
+      "National-socialisme",
+      "Germany",
+      "1933-1945",
+      "New York Times reviewed",
+      "Germany--History--1933-1945",
+      "Politics and government"
+    ],
+    "subject_people": [
+      "Adolf Hitler (1889-1945)",
+      "Neville Chamberlain (1869-1940)",
+      "Hermann Goering (1893-1946)",
+      "Benito Mussolini (1883-1945)"
+    ],
+    "key": "/works/OL47181W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL28296A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1933-1945"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_publish_date": "2003",
+    "identifiers": {
+      "wikidata": [
+        "Q655921"
+      ],
+      "bookbrainz": [
+        "18758655-0341-4e8c-b19b-eac8aba8ec5c"
+      ],
+      "librarything": [
+        "3038"
+      ],
+      "goodreads": [
+        "1437584"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 36,
+    "revision": 36,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T11:48:36.911709"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-27T19:19:41.707218"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "url": "https://openlibrary.org/works/OL2960639W.json",
+  "retrievedAt": "2026-12-06T00:20:20.048637+00:00",
+  "sha256": "7499dad2e0ca8525cd366403f3c0a58089c17b05ef11cc01ddc9390c131eed6d",
+  "data": {
+    "covers": [
+      207915,
+      800059,
+      207916,
+      10452631,
+      10466075,
+      5024724,
+      6963906,
+      13833916,
+      8697244,
+      12934084,
+      228820,
+      977571,
+      13653783,
+      10671763,
+      13534409,
+      12671337,
+      13121971
+    ],
+    "first_publish_date": "1992",
+    "key": "/works/OL2960639W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL452231A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subjects": [
+      "Archetype (Psychology)",
+      "Fairy tales",
+      "Folklore",
+      "Psychology",
+      "Self-actualization (Psychology)",
+      "Wild women",
+      "Women",
+      "Femmes sauvages",
+      "Archétype (Psychologie)",
+      "Wildwomen",
+      "Psychologie",
+      "Femmes",
+      "Archetype",
+      "goddess spirituality",
+      "feminine spirituality",
+      "Women, folklore",
+      "Women, psychology",
+      "Psicología",
+      "Mujeres",
+      "Arquetipo (Psicología)",
+      "Mujeres salvajes",
+      "Wild women -- Folklore",
+      "Women -- Folklore",
+      "Women -- Psychology",
+      "Mujeres salvajes -- Folklore",
+      "Mujeres -- Folklore",
+      "Mujeres -- Psicología",
+      "Psicologia",
+      "Instinkt",
+      "Frau",
+      "Archetypus",
+      "Weiblichkeit",
+      "Wilde Frau",
+      "Contes",
+      "Mythologie",
+      "Psychologie analytique",
+      "Wild women--folklore",
+      "Women--psychology",
+      "Women--folklore",
+      "Gr470 .e88 1992",
+      "398/.082",
+      "Corporation law",
+      "Business enterprises",
+      "Law and legislation",
+      "International business enterprises",
+      "Commercial law",
+      "Psychology [MESH]",
+      "Feminism",
+      "Analytische psychologie"
+    ],
+    "title": "Women Who Run with the Wolves",
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "Within every woman there is a wild and natural creature, a powerful force, filled with good instincts, passionate creativity, and ageless knowing. Her name is Wild Woman, but she is an endangered species. Though the gifts of wildish nature come to us at birth, society's attempt to \"civilize\" us into rigid roles has plundered this treasure, and muffled the deep, life-giving messages of our own souls. Without Wild Woman, we become over-domesticated, fearful, uncreative, trapped. Clarissa Pinkola Estes, Ph.D., Jungian analyst and cantadora storyteller, shows how woman's vitality can be restored through what she calls \"psychic archeological digs\" into the ruins of the female unconscious. In Women Who Run with the Wolves, Dr. Estes uses multicultural myths, fairy tales, folk tales, and stories chosen from over twenty years of research that help women reconnect with the healthy, instinctual, visionary attributes of the Wild Woman archetype. Dr. Estes collects the bones of many stories, looking for the archetypal motifs that set a woman's inner life into motion. In Women Who Run with the Wolves, Dr. Estes has created a lexicon for describing the female psyche. Fertile and life-giving, it s a psychology of women in the truest sense, a knowing of the soul."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 25,
+    "revision": 25,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T01:14:43.205363"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T22:12:13.805493"
+    }
+  }
+}

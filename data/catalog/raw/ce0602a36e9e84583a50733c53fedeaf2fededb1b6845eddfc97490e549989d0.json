@@ -1,0 +1,166 @@
+{
+  "url": "https://openlibrary.org/works/OL17356252W.json",
+  "retrievedAt": "2026-12-06T00:12:45.259849+00:00",
+  "sha256": "553f6c6bccea12be2f4b853f65b96f6a0d5cc58cf57ffafb7d1411ca71f23595",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "When Breath Becomes Air is a non-fiction autobiographical book written by American neurosurgeon Paul Kalanithi. It is a memoir about his life and illness, battling stage IV metastatic lung cancer. It was posthumously published by Random House on January 12, 2016."
+    },
+    "links": [
+      {
+        "title": "Official web site",
+        "url": "http://paulkalanithi.com/book/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "When Breath Becomes Air - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/When_Breath_Becomes_Air",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Review: In ‘When Breath Becomes Air,’ Dr. Paul Kalanithi Confronts an Early Death - The New York Times",
+        "url": "https://www.nytimes.com/2016/01/07/books/review-in-when-breath-becomes-air-dr-paul-kalanithi-confronts-an-early-death.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "This book left me in tears | Bill Gates",
+        "url": "https://www.gatesnotes.com/Books/When-Breath-Becomes-Air",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Two dying memoirists wrote bestsellers about their final days. Then their spouses fell in love. - The Washington Post",
+        "url": "https://www.washingtonpost.com/entertainment/books/two-dying-memoirists-wrote-bestsellers-about-their-final-days-then-their-spouses-fell-in-love/2018/01/03/3143305a-ebe5-11e7-9f92-10a2203f6c8d_story.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "When Breath Becomes Air review: A neurosurgeon’s story of terminal illness - The Irish Times",
+        "url": "https://www.irishtimes.com/culture/books/when-breath-becomes-air-review-a-neurosurgeon-s-story-of-terminal-illness-1.2933276",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "When Breath Becomes Air",
+    "covers": [
+      11463139,
+      7434222,
+      10620959,
+      10849441,
+      10865252,
+      10865253,
+      13338248
+    ],
+    "subject_places": [
+      "United States",
+      "Arizona",
+      "California",
+      "New Haven CT",
+      "Yale University",
+      "Stanford University"
+    ],
+    "subjects": [
+      "philosophy",
+      "Neurosurgeons",
+      "Cancer",
+      "Lungs",
+      "Husband and wife",
+      "Patients",
+      "Health",
+      "Biography",
+      "BIOGRAPHY & AUTOBIOGRAPHY",
+      "SOCIAL SCIENCES",
+      "Death & Dying",
+      "Biographies",
+      "MEDICAL",
+      "Lung Neoplasms",
+      "Lung cancer patients",
+      "SOCIAL SCIENCE",
+      "General",
+      "Husbands",
+      "Biografia",
+      "Pulmones",
+      "Cónyuges",
+      "Cirujanos",
+      "Cáncer",
+      "Pacientes",
+      "Biografía",
+      "Lungs, cancer",
+      "Cancer, patients, biography",
+      "Terminally ill, biography",
+      "Surgeons, biography",
+      "Physician and patient",
+      "BIOGRAPHY & AUTOBIOGRAPHY / Personal Memoirs",
+      "MEDICAL / General",
+      "SOCIAL SCIENCE / Death & Dying",
+      "nyt:combined-print-and-e-book-nonfiction=2016-01-31",
+      "New York Times bestseller",
+      "Terminally ill",
+      "Kalanithi, paul",
+      "Healthkalanithi, paul",
+      "Lungs--cancer--patients",
+      "Lungs--cancer--patients--united states--biography",
+      "Neurosurgeons--biography",
+      "Rc280.l8 k35 2016",
+      "2016 d-937",
+      "Wz 100",
+      "Wz 100 k14w 2016",
+      "616.99/424",
+      "Bio026000 med000000 soc036000",
+      "Attitude to Death",
+      "Personal memoirs"
+    ],
+    "subject_people": [
+      "Paul Kalanithi",
+      "Lucy Kalanithi"
+    ],
+    "key": "/works/OL17356252W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7290154A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "I knew with certainty that I would never be a doctor.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 36,
+    "revision": 36,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2016-07-19T18:24:45.650779"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:10:07.534972"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "url": "https://openlibrary.org/works/OL17825802W.json",
+  "retrievedAt": "2026-12-06T00:12:47.444293+00:00",
+  "sha256": "87c8501eb791f95a2e831a3102becb51649a474d2a70b522c909f15657f6e118",
+  "data": {
+    "subtitle": "A Memoir by the Creator of Nike",
+    "covers": [
+      8858487,
+      8900340,
+      9408734,
+      8596787,
+      14502099,
+      12340480,
+      13556109
+    ],
+    "key": "/works/OL17825802W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL6787957A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "Shoe Dog",
+    "subjects": [
+      "Businesspeople, juvenile literature",
+      "Business, juvenile literature",
+      "Business, biography",
+      "nyt:sports=2017-11-12",
+      "New York Times bestseller",
+      "nyt:paperback-nonfiction=2018-05-20",
+      "Sporting goods industry",
+      "Nike (Firm)",
+      "Businesspeople",
+      "Biography",
+      "History",
+      "Businesspeople, biography",
+      "Business enterprises, history",
+      "nyt:business-books=2016-05-08",
+      "nike",
+      "Business",
+      "Sporting goods",
+      "BIOGRAPHY & AUTOBIOGRAPHY",
+      "SPORTS & RECREATION",
+      "Running & Jogging",
+      "Unternehmer",
+      "Sportartikelindustrie",
+      "Nike Inc",
+      "Umschulungswerkstätten für Siedler und Auswanderer",
+      "Athletic shoes",
+      "Long Now Manual for Civilization",
+      "Biografia",
+      "Gente de negocios",
+      "Nike (Compana)",
+      "Knight, Philip H., 1938-",
+      "Knight, Philip H., 1938- -- Biografia",
+      "Businesspeople -- United States -- Biography",
+      "Gente de negocios -- Estados Unidos -- Biografia",
+      "Memoir",
+      "Personal memoirs"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "\"In this candid and riveting memoir, for the first time ever, Nike founder and CEO Phil Knight shares the inside story of the company's early days as an intrepid start-up and its evolution into one of the world's most iconic, game-changing, and profitable brands. In 1962, fresh out of business school, Phil Knight borrowed $50 from his father and created a company with a simple mission: import high-quality, low-cost athletic shoes from Japan. Selling the shoes from the trunk of his lime green Plymouth Valiant, Knight grossed $8,000 his first year. Today, Nike's annual sales top $30 billion. In an age of startups, Nike is the ne plus ultra of all startups, and the swoosh has become a revolutionary, globe-spanning icon, one of the most ubiquitous and recognizable symbols in the world today. But Knight, the man behind the swoosh, has always remained a mystery. Now, for the first time, in a memoir that is candid, humble, gutsy, and wry, he tells his story, beginning with his crossroads moment. At 24, after backpacking around the world, he decided to take the unconventional path, to start his own business--a business that would be dynamic, different. Knight details the many risks and daunting setbacks that stood between him and his dream--along with his early triumphs. Above all, he recalls the formative relationships with his first partners and employees, a ragtag group of misfits and seekers who became a tight-knit band of brothers. Together, harnessing the transcendent power of a shared mission, and a deep belief in the spirit of sport, they built a brand that changed everything\"--"
+    },
+    "subject_places": [
+      "United States",
+      "Estados Unidos"
+    ],
+    "subject_people": [
+      "Philip H. Knight (1938-)"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 19,
+    "revision": 19,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2018-01-07T03:04:21.466423"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:10:28.671765"
+    }
+  }
+}

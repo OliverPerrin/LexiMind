@@ -1,0 +1,1009 @@
+{
+  "url": "https://openlibrary.org/search.json?q=subject%3A%22cooking%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+  "retrievedAt": "2026-12-06T00:14:36.548856+00:00",
+  "sha256": "8e2052e746006f9eb0385bd1ac6061420c851953b0e484077efb728010b2dd48",
+  "data": {
+    "numFound": 94796,
+    "start": 0,
+    "numFoundExact": true,
+    "num_found": 94796,
+    "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+    "q": "subject:\"cooking\" language:eng",
+    "offset": null,
+    "docs": [
+      {
+        "author_key": [
+          "OL2865846A"
+        ],
+        "author_name": [
+          "Timothy Ferriss"
+        ],
+        "cover_i": 539652,
+        "first_publish_year": 2006,
+        "key": "/works/OL3353439W",
+        "language": [
+          "heb",
+          "eng",
+          "spa",
+          "chi",
+          "ger"
+        ],
+        "title": "The 4-Hour Workweek",
+        "subject": [
+          "Business",
+          "Finance",
+          "New York Times bestseller",
+          "Nonfiction",
+          "Part-time self-employment",
+          "Quality of life",
+          "Quality of work life",
+          "Self-actualization (Psychology)",
+          "Self-realization",
+          "Qualité de la vie au travail",
+          "Actualisation de soi",
+          "Arbeitszeit",
+          "Qualité de la vie",
+          "Vergütung",
+          "Lebensarbeitszeitverkürzung",
+          "Réalisation de soi",
+          "nyt:hardcover_business_books=2012-02-25",
+          "Part-time employment",
+          "Self-employed",
+          "Flextime",
+          "Success in business",
+          "Long Now Manual for Civilization",
+          "Quick and easy cooking",
+          "Career development",
+          "Interpersonal relations"
+        ]
+      },
+      {
+        "author_key": [
+          "OL85306A"
+        ],
+        "author_name": [
+          "Laura Esquivel"
+        ],
+        "cover_i": 8372632,
+        "first_publish_year": 1989,
+        "key": "/works/OL953162W",
+        "language": [
+          "ger",
+          "chi",
+          "eng",
+          "spa",
+          "ara",
+          "por"
+        ],
+        "title": "Como agua para chocolate",
+        "subject": [
+          "magical realism",
+          "Self-growth",
+          "passion",
+          "rebellion",
+          "Mexican cuisine",
+          "love at first sight",
+          "Fiction",
+          "familia",
+          "mexican cookery",
+          "mothers and daughters",
+          "Social life and customs",
+          "Cuentos de amor",
+          "Family",
+          "Family life",
+          "Man-woman relationships",
+          "Ficción",
+          "Drama",
+          "Mexican Cooking",
+          "Families",
+          "Love",
+          "Películas cinematográficas",
+          "Novela",
+          "Love stories",
+          "Literature",
+          "Cooking",
+          "Man-woman relationship",
+          "Cocina",
+          "Familias",
+          "Belletristische Darstellung",
+          "Frau",
+          "Kochen",
+          "Alltag",
+          "Manners and customs",
+          "Fiction, general",
+          "Fiction, romance, regional",
+          "Mexico, fiction",
+          "Large type books",
+          "Madre e hija",
+          "Hermanas",
+          "Cocina mexicana",
+          "Teen fiction",
+          "World literature",
+          "Fiction subjects",
+          "Peoples & cultures - fiction",
+          "Fiction, romance, general",
+          "Romance fiction",
+          "Sisters",
+          "Virginity",
+          "Violence",
+          "Food"
+        ]
+      },
+      {
+        "author_key": [
+          "OL8593997A"
+        ],
+        "author_name": [
+          "Michelle Zauner"
+        ],
+        "cover_i": 10462708,
+        "first_publish_year": 2020,
+        "key": "/works/OL22448002W",
+        "language": [
+          "eng"
+        ],
+        "title": "Crying in H Mart",
+        "subject": [
+          "Singers",
+          "Rock musicians",
+          "Biography",
+          "Korean Americans",
+          "Autobiographies",
+          "Biography & Memoir",
+          "Food Memoir & Travel",
+          "nyt:combined-print-and-e-book-nonfiction=2021-05-09",
+          "New York Times bestseller",
+          "Koreans, united states",
+          "Rock musicians, biography",
+          "Singers, biography",
+          "Cooking, korean",
+          "Chanteurs",
+          "Biographies",
+          "Musiciens rock",
+          "Américains d'origine coréenne",
+          "Grief",
+          "Mothers and daughters",
+          "Group identity",
+          "Acculturation",
+          "Mother and child",
+          "Social Identification",
+          "Mother-Child Relations",
+          "Republic of Korea",
+          "United States",
+          "Humans",
+          "Chagrin",
+          "Mères et filles",
+          "Américains d'origine asiatique",
+          "Identité collective",
+          "Mère et enfant",
+          "BIOGRAPHY & AUTOBIOGRAPHY",
+          "Cultural, Ethnic & Regional",
+          "Asian & Asian American",
+          "Essays & Narratives",
+          "FAMILY & RELATIONSHIPS",
+          "Death, Grief, Bereavement",
+          "Japanese Breakfast (Musical group)",
+          "Cooking",
+          "Asian Americans"
+        ]
+      },
+      {
+        "author_key": [
+          "OL9587269A"
+        ],
+        "author_name": [
+          "Bonnie Garmus"
+        ],
+        "cover_i": 12725772,
+        "first_publish_year": 2022,
+        "key": "/works/OL25344431W",
+        "language": [
+          "eng",
+          "spa",
+          "ger",
+          "swe"
+        ],
+        "title": "Lessons in Chemistry",
+        "subject": [
+          "nyt:hardcover-fiction=2022-04-24",
+          "New York Times bestseller",
+          "Women scientists",
+          "Fiction",
+          "Single mothers",
+          "Television cooking shows",
+          "Sex role",
+          "Nineteen sixties",
+          "Mères de famille monoparentale",
+          "Romans, nouvelles",
+          "Émissions de cuisine télévisées",
+          "Rôle selon le sexe",
+          "Années soixante (Vingtième siècle)",
+          "American literature"
+        ]
+      },
+      {
+        "author_key": [
+          "OL2162882A",
+          "OL1302373A",
+          "OL2748330A",
+          "OL795454A",
+          "OL2740926A"
+        ],
+        "author_name": [
+          "Irma S. Rombauer",
+          "Marion Rombauer Becker",
+          "Ethan Becker",
+          "John Becker",
+          "Megan Scott"
+        ],
+        "cover_i": 475157,
+        "first_publish_year": 1931,
+        "key": "/works/OL267968W",
+        "language": [
+          "eng",
+          "yid",
+          "swe"
+        ],
+        "title": "Joy of Cooking",
+        "subject": [
+          "Cookbook",
+          "American Cookery",
+          "Appetizers",
+          "Barbecue cookery",
+          "Breakfasts",
+          "Brunches",
+          "Canning and preserving",
+          "Cocktails",
+          "Cookery (Chicken)",
+          "Cookery (Pasta)",
+          "Cookery (Salad dressing)",
+          "Miniature books",
+          "Pies",
+          "Salad dressing",
+          "Salads",
+          "Soups",
+          "Specimens",
+          "Stews",
+          "Vegetarian cookery",
+          "Kookkunst",
+          "American Cooking",
+          "Cooking (Chicken)",
+          "Barbecuing",
+          "Long Now Manual for Civilization",
+          "Cooking (Pasta)",
+          "Vegetarian cooking",
+          "Cookies",
+          "Desserts",
+          "Baked products",
+          "Tx715 .r7499 1998",
+          "Tx715 .r75 1997",
+          "641.5973",
+          "Food conservation",
+          "Law",
+          "Collections",
+          "Janice Bluestein Longone Culinary Archive",
+          "Cooking (salad dressing)",
+          "Cooking, american",
+          "Cooking"
+        ]
+      },
+      {
+        "author_key": [
+          "OL2725454A",
+          "OL7913111A",
+          "OL7913112A"
+        ],
+        "author_name": [
+          "Barbara O'Neill",
+          "Shane Winfield",
+          "Andrew Genn"
+        ],
+        "cover_i": 13271436,
+        "first_publish_year": 2014,
+        "key": "/works/OL20768475W",
+        "language": [
+          "eng"
+        ],
+        "title": "Self Heal by Design",
+        "subject": [
+          "Health",
+          "Cooking"
+        ]
+      },
+      {
+        "author_key": [
+          "OL539266A"
+        ],
+        "author_name": [
+          "Michael Pollan"
+        ],
+        "cover_i": 2960867,
+        "first_publish_year": 2008,
+        "key": "/works/OL3296482W",
+        "language": [
+          "chi",
+          "srp",
+          "eng"
+        ],
+        "title": "In Defense of Food",
+        "subject": [
+          "Nutrition",
+          "nyt:paperback_nonfiction=2009-10-25",
+          "Food habits",
+          "New York Times bestseller",
+          "Food",
+          "Research",
+          "Cooking & Food",
+          "Medical",
+          "Nonfiction",
+          "Sociology",
+          "Natural foods",
+          "Large type books",
+          "Analysis",
+          "Diet Fads",
+          "Nahrungsaufnahme",
+          "Speise",
+          "Ernährung",
+          "Food and drink",
+          "Nutrition and dietetics",
+          "Voedingsgewoonten",
+          "Ernährungserziehung",
+          "Zivilisationskrankheit",
+          "Ernährungsgewohnheit",
+          "Nutritional Physiological Phenomena",
+          "Feeding Behavior"
+        ]
+      },
+      {
+        "author_key": [
+          "OL224488A",
+          "OL2650239A",
+          "OL7702396A"
+        ],
+        "author_name": [
+          "Sarah R. Labensky",
+          "Alan M. Hause",
+          "Priscilla A. Martel"
+        ],
+        "cover_i": 92630,
+        "first_publish_year": 1994,
+        "key": "/works/OL1874827W",
+        "language": [
+          "eng"
+        ],
+        "title": "On Cooking",
+        "subject": [
+          "Recipes",
+          "Culinary",
+          "Cooking Techniques",
+          "Education",
+          "Cookery",
+          "Cooking",
+          "Cooking fundamentals & reference",
+          "General & miscellaneous cooking",
+          "Study guides",
+          "Study Aids"
+        ]
+      },
+      {
+        "author_key": [
+          "OL543322A"
+        ],
+        "author_name": [
+          "Anthony Bourdain"
+        ],
+        "cover_i": 843879,
+        "first_publish_year": 2000,
+        "key": "/works/OL3348011W",
+        "language": [
+          "spa",
+          "swe",
+          "por",
+          "eng"
+        ],
+        "title": "Kitchen Confidential",
+        "subject": [
+          "Cooks",
+          "Cocineros",
+          "History",
+          "New York Times bestseller",
+          "Biografía",
+          "nyt:e-book_nonfiction=2011-10-08",
+          "Biography",
+          "Restaurants",
+          "Restaurateurs",
+          "Anecdotes",
+          "Large type books",
+          "Cooks, biography",
+          "New york (n.y.), biography",
+          "Gastronomy",
+          "New York Times reviewed",
+          "Biografi",
+          "Kockar"
+        ]
+      },
+      {
+        "author_key": [
+          "OL317784A",
+          "OL1399044A",
+          "OL4876553A"
+        ],
+        "author_name": [
+          "William F. Powell",
+          "William Powell",
+          "William Powell"
+        ],
+        "cover_i": 740051,
+        "first_publish_year": 1971,
+        "key": "/works/OL2347897W",
+        "language": [
+          "eng"
+        ],
+        "title": "The Anarchist Cookbook",
+        "subject": [
+          "Anarchism",
+          "Cookery (Hashish)",
+          "Drug abuse",
+          "Explosives",
+          "Firearms",
+          "Cooking (Hashish)",
+          "Drug addiction",
+          "Substance-Related Disorders",
+          "Explosive Agents",
+          "Anarchisme",
+          "Toxicomanie",
+          "Explosifs",
+          "Armes à feu",
+          "Explosive",
+          "Small arms",
+          "Explosieven (chemie)",
+          "Drugs"
+        ]
+      },
+      {
+        "author_key": [
+          "OL840964A"
+        ],
+        "author_name": [
+          "Okakura Kakuzō"
+        ],
+        "cover_i": 8245415,
+        "first_publish_year": 1900,
+        "key": "/works/OL7095112W",
+        "language": [
+          "eng",
+          "epo",
+          "ger",
+          "vie",
+          "spa",
+          "jpn",
+          "chi",
+          "gre",
+          "swe",
+          "heb",
+          "fre"
+        ],
+        "title": "The Book of Tea",
+        "subject": [
+          "Japanese tea ceremony",
+          "Social life and customs",
+          "Tea",
+          "Philosophy",
+          "Chadō",
+          "Fiction",
+          "Cooking & Food",
+          "New Age",
+          "Classic Literature",
+          "Nonfiction",
+          "Manners and customs",
+          "Theeceremonie",
+          "Japan, social life and customs",
+          "Eastern",
+          "Culture traditionnelle",
+          "Philosophie",
+          "Thé",
+          "Cérémonie japonaise du thé",
+          "Cérémonie du thé",
+          "Mœurs et coutumes",
+          "Boissons",
+          "Fonctions sociales",
+          "Maîtres du thé",
+          "Civilisation",
+          "Japan -- Social life and customs",
+          "History",
+          "Correspondence"
+        ]
+      },
+      {
+        "author_key": [
+          "OL33088A"
+        ],
+        "author_name": [
+          "Dean Koontz"
+        ],
+        "cover_i": 7075051,
+        "first_publish_year": 2003,
+        "key": "/works/OL263273W",
+        "language": [
+          "fre",
+          "spa",
+          "eng",
+          "ger",
+          "tur"
+        ],
+        "title": "Odd Thomas",
+        "subject": [
+          "Cooks",
+          "Mediums",
+          "Murderers",
+          "Fiction",
+          "Paranormal fiction",
+          "Fiction, horror",
+          "Fiction, psychological",
+          "Deserts",
+          "Young men"
+        ]
+      },
+      {
+        "author_key": [
+          "OL539266A",
+          "OL92896A",
+          "OL9608312A"
+        ],
+        "author_name": [
+          "Michael Pollan",
+          "Richie Chevat",
+          "Raul Nagore"
+        ],
+        "cover_i": 8596706,
+        "first_publish_year": 2006,
+        "key": "/works/OL3296483W",
+        "language": [
+          "eng",
+          "spa",
+          "rum",
+          "heb"
+        ],
+        "title": "Omnivore's Dilemma. A Natural History of Four Meals",
+        "subject": [
+          "foodies",
+          "feral pigs",
+          "wild mushrooms",
+          "abalone",
+          "salads",
+          "leaf vegetables",
+          "sourdough",
+          "wild yeast",
+          "cherries",
+          "Whole Foods Market",
+          "omnivores",
+          "food chains",
+          "organic food",
+          "American cuisine",
+          "Food habits",
+          "nyt:paperback_nonfiction=2008-10-04",
+          "New York Times bestseller",
+          "Food preferences",
+          "Evolution",
+          "Agriculture",
+          "Habitudes alimentaires",
+          "Feeding Behavior",
+          "Ernährungsgewohnheit",
+          "Préférences alimentaires",
+          "Évolution",
+          "Ernährungsökologie",
+          "Eating customs",
+          "Nahrungskette",
+          "Large type books",
+          "History",
+          "HEALTH & FITNESS",
+          "Diet & Nutrition",
+          "Nutrition",
+          "SOCIAL SCIENCE",
+          "Agriculture & Food",
+          "Essgewohnheit",
+          "Kochen",
+          "COOKING / History",
+          "HEALTH & FITNESS / Diet & Nutrition / Nutrition",
+          "SOCIAL SCIENCE / Agriculture & Food",
+          "Maaltijden",
+          "Eetcultuur",
+          "Hábitos alimentares",
+          "Gt2850 .p65 2006",
+          "Gt 2850 p65 2006",
+          "394.1/2",
+          "Juvenile literature",
+          "Food supply",
+          "Juvenile Nonfiction",
+          "Nature",
+          "Nonfiction",
+          "Ecology",
+          "Food",
+          "Food industry and trade",
+          "Aliments",
+          "Foods",
+          "Feeding habits",
+          "Matkultur",
+          "Livsmedelskonsumtion",
+          "Préférences alimentaires",
+          "Alimentos -- Preferencias",
+          "COOKING -- History",
+          "HEALTH & FITNESS -- Diet & Nutrition -- Nutrition",
+          "SOCIAL SCIENCE -- Anthropology",
+          "Hábitos alimenticios",
+          "Hunting",
+          "Biological Evolution",
+          "Food chains (Ecology)",
+          "Cooking"
+        ]
+      },
+      {
+        "author_key": [
+          "OL227170A"
+        ],
+        "author_name": [
+          "Mark Bittman"
+        ],
+        "cover_i": 307073,
+        "first_publish_year": 1998,
+        "key": "/works/OL1897582W",
+        "language": [
+          "eng"
+        ],
+        "title": "How to Cook Everything",
+        "subject": [
+          "Cookery",
+          "Cooking & Food",
+          "Nonfiction",
+          "Cooking",
+          "Cookbooks",
+          "Quick and easy cooking",
+          "Vegetarian cooking",
+          "Menus"
+        ]
+      },
+      {
+        "author_key": [
+          "OL21831A"
+        ],
+        "author_name": [
+          "William Faulkner"
+        ],
+        "cover_i": 8292212,
+        "first_publish_year": 1929,
+        "key": "/works/OL82870W",
+        "language": [
+          "eng",
+          "rum",
+          "vie",
+          "spa",
+          "jpn",
+          "chi",
+          "lit",
+          "per",
+          "rus",
+          "est",
+          "fre",
+          "geo"
+        ],
+        "title": "The Sound and the Fury",
+        "subject": [
+          "American Manuscripts",
+          "Death",
+          "Brothers and sisters",
+          "Aristocracy (Social class)",
+          "Burial",
+          "Manuscripts",
+          "Facsimiles",
+          "Fiction",
+          "Family",
+          "People with mental disabilities",
+          "Social life and customs",
+          "African American women cooks",
+          "Illegitimate children",
+          "Vietnamese language books",
+          "Domestic fiction",
+          "Families",
+          "Yoknapatawpha County (Imaginary place)",
+          "Caddy Compson (Fictitious character)",
+          "Sound and the fury (Faulkner, William)",
+          "Aufsatzsammlung",
+          "American fiction (fictional works by one author)",
+          "Mississippi, fiction",
+          "Compson, caddy (fictitious character), fiction",
+          "Brothers and sisters, fiction",
+          "Yoknapatawpha county (imaginary place), fiction",
+          "Fiction, psychological",
+          "African americans, fiction",
+          "Large type books",
+          "American fiction",
+          "Translations into Persian",
+          "Siblings",
+          "Cooks",
+          "Classical literature",
+          "Ancient Literature",
+          "Familles",
+          "Romans, nouvelles",
+          "Cuisinières noires américaines",
+          "Frères et sœurs",
+          "Personnes ayant une déficience intellectuelle",
+          "Cuisiniers",
+          "Littérature ancienne",
+          "Amerikanisches Englisch",
+          "Siblings, fiction",
+          "Master and servant",
+          "Patronos y empleados",
+          "Ficción",
+          "Retrasados mentales",
+          "Hermanos y hermanas",
+          "Literary",
+          "Faulkner, william , 1897-1962",
+          "People with mental disabilities--fiction",
+          "African american women cooks--fiction",
+          "Aristocracy (social class)--fiction",
+          "Illegitimate children--fiction",
+          "Brothers and sisters--fiction",
+          "Ps3511.a86 s7 1994",
+          "813/.52",
+          "Ps3511.a86 s7 1990",
+          "Ps 3511.a86 s7 1990",
+          "Long Now Manual for Civilization"
+        ]
+      },
+      {
+        "author_key": [
+          "OL1422119A",
+          "OL11737951A"
+        ],
+        "author_name": [
+          "Eric Schlosser",
+          "Eric Schlosser"
+        ],
+        "cover_i": 8392930,
+        "first_publish_year": 2001,
+        "key": "/works/OL5801795W",
+        "language": [
+          "heb",
+          "ger",
+          "jpn",
+          "spa",
+          "eng",
+          "fre"
+        ],
+        "title": "Fast Food Nation",
+        "subject": [
+          "current events",
+          "McDonald's",
+          "social science",
+          "popular culture",
+          "feeding behavior",
+          "foods",
+          "trade marks",
+          "food industry",
+          "health hazards",
+          "food safety",
+          "Voedingsgewoonten",
+          "Fastfood",
+          "Health & Fitness",
+          "Media Studies",
+          "Industria y comercio",
+          "Restaurantes de comida rápida",
+          "Cookery",
+          "Cooking & Food",
+          "Nonfiction",
+          "Alimentos",
+          "Cuisine américaine",
+          "Fast food restaurants",
+          "Food industry and trade",
+          "Alimentos de conveniencia",
+          "Convenience foods",
+          "Food habits",
+          "Diet",
+          "Ernährungsgewohnheit",
+          "Ess- und Trinksitte",
+          "Ernährung",
+          "Fast Food",
+          "Lebensmittelindustrie",
+          "Lebensmittelfälschung",
+          "Convienience foods",
+          "Large type books",
+          "Comida de preparación rápida",
+          "Comida basura",
+          "Industria alimentaria",
+          "History",
+          "United states, social life and customs",
+          "Restaurants, united states",
+          "Restaurants-minute",
+          "Aliments",
+          "Industrie et commerce",
+          "Aliments précuisinés",
+          "New York Times reviewed",
+          "Diet in disease",
+          "Habitudes alimentaires",
+          "Cuisine",
+          "Régimes alimentaires",
+          "Recipes",
+          "Customs & Traditions",
+          "Agribusiness",
+          "Labor",
+          "Fast food restaurants--united states",
+          "Food industry and trade--united states",
+          "Convenience foods--united states",
+          "Fast foods",
+          "Diet, western",
+          "Business & economics--industries--agribusiness",
+          "Business & economics--labor",
+          "Social science--popular culture",
+          "Snabbmatsrestauranger",
+          "Snabbmat",
+          "Fast food restaurants--history",
+          "Fast food restaurants--united states--history",
+          "Tx945.3 .s355 2012",
+          "338.1/973",
+          "Bus077000 bus070120 hea017000 his054000 his036060",
+          "Western Diet",
+          "BUSINESS & ECONOMICS",
+          "Industries",
+          "American Cooking",
+          "Nutritive Value",
+          "Quality",
+          "Sociology",
+          "Food",
+          "Social aspects",
+          "Politics",
+          "Health",
+          "Cooking"
+        ]
+      },
+      {
+        "author_key": [
+          "OL7442975A"
+        ],
+        "author_name": [
+          "Samin Nosrat"
+        ],
+        "cover_i": 8315567,
+        "first_publish_year": 2017,
+        "key": "/works/OL18147901W",
+        "language": [
+          "eng",
+          "spa"
+        ],
+        "title": "Salt, Fat, Acid, Heat",
+        "subject": [
+          "Cooking",
+          "regional & ethnic cooking",
+          "cooking methods",
+          "reference",
+          "nyt:advice-how-to-and-miscellaneous=2017-05-14",
+          "New York Times bestseller"
+        ]
+      },
+      {
+        "author_key": [
+          "OL188320A"
+        ],
+        "author_name": [
+          "Marcia Brown"
+        ],
+        "cover_i": 429038,
+        "first_publish_year": 1947,
+        "key": "/works/OL1672346W",
+        "language": [
+          "fre",
+          "chi",
+          "eng",
+          "spa"
+        ],
+        "title": "Stone soup",
+        "subject": [
+          "Folklore",
+          "Soups",
+          "Spanish language",
+          "Picture books",
+          "Vocabulary",
+          "Readers",
+          "Juvenile fiction",
+          "Fiction",
+          "Novela juvenil",
+          "Juvenile literature",
+          "History",
+          "Children's fiction",
+          "Folklore, france",
+          "Soldiers, fiction",
+          "soup",
+          "neighbors",
+          "Caldecott Honor",
+          "Europe, fiction",
+          "collectionID:caldecotthonor40",
+          "France, fiction",
+          "Food, fiction",
+          "Short stories",
+          "Cooking, fiction",
+          "Caldecott Medal",
+          "award:Caldecott_award",
+          "lexile:550",
+          "lexile_range:501-600",
+          "lexile_code:AD",
+          "age:min:3",
+          "age:max:8",
+          "grade:min:Preschool",
+          "grade:max:3"
+        ]
+      },
+      {
+        "author_key": [
+          "OL21506A"
+        ],
+        "author_name": [
+          "Charles Fort"
+        ],
+        "cover_i": 825884,
+        "first_publish_year": 1919,
+        "key": "/works/OL66059W",
+        "language": [
+          "eng",
+          "por",
+          "spa",
+          "fre"
+        ],
+        "title": "The book of the damned",
+        "subject": [
+          "Miscellanea",
+          "Meteorology",
+          "Astronomy",
+          "Curiosities and wonders",
+          "Religion",
+          "Life on other planets",
+          "Unidentified flying objects",
+          "Science",
+          "Fiction, science fiction, general",
+          "Meteorology, miscellanea",
+          "Astronomy, miscellanea",
+          "Science, miscellanea",
+          "Brazilian Cooking"
+        ]
+      },
+      {
+        "author_key": [
+          "OL770821A"
+        ],
+        "author_name": [
+          "Harold McGee"
+        ],
+        "cover_i": 14231,
+        "first_publish_year": 1984,
+        "key": "/works/OL4110479W",
+        "language": [
+          "eng"
+        ],
+        "title": "On food and cooking",
+        "subject": [
+          "Cookery",
+          "Food",
+          "Cookbooks",
+          "Cuisine",
+          "Aliments",
+          "Cooking",
+          "Cooking, american",
+          "CHR 1984",
+          "PRO Aresty, Esther B. (donor) (inscription, Oct. 11, 1990)",
+          "PRO Feinberg, Wendy (autograph, Oct. 11, 1990)",
+          "PRO Feinberg, Don (inscription)",
+          "PRO Malgieri, Nick (donor) (Malgieri Collection copy)",
+          "Tx651 .m27 2004",
+          "Wb 400 m271 2004",
+          "641.5",
+          "General",
+          "Essays",
+          "Reference",
+          "Professional, career & trade -> culinary & hospitality -> general culinary & hospitality",
+          "Professional, career & trade -> culinary & hospitality -> food writing & reference",
+          "Professional, career & trade -> culinary & hospitality -> cooking",
+          "Physical & earth sciences -> science -> general",
+          "Food Analysis"
+        ]
+      }
+    ]
+  }
+}

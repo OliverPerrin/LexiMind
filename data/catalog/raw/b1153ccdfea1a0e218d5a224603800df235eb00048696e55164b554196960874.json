@@ -1,0 +1,264 @@
+{
+  "url": "https://openlibrary.org/works/OL81629W.json",
+  "retrievedAt": "2026-12-06T00:09:57.868451+00:00",
+  "sha256": "6783d16d373c0439fd940cc9cab866705f46d7efc1fc9390d09516decd088a7b",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The Green Mile is a 1996 serial novel by American writer Stephen King. It tells the story of death row supervisor Paul Edgecombe's encounter with John Coffey, an unusual inmate who displays inexplicable healing and empathetic abilities. The serial novel was originally released in six volumes before being republished as a single-volume work. The book is an example of magical realism.\r\n\r\nThe Green Mile won the Bram Stoker Award for Best Novel in 1996. In 1997, The Green Mile was nominated as Best Novel for the British Fantasy Award and the Locus Award. In 2003 the book was listed on the BBC's The Big Read poll of the UK's \"best-loved novel\".\r\n\r\n---\r\n\r\nContains:\r\n\r\n1. [The Two Dead Girls](https://openlibrary.org/works/OL149165W/The_Two_Dead_Girls)\r\n2. [The Mouse on the Mile](https://openlibrary.org/works/OL149147W/The_Mouse_on_the_Mile)\r\n3. [Coffey's Hands](https://openlibrary.org/works/OL149107W/Coffey's_Hands)\r\n4. [The Bad Death of Eduard Delacroix](https://openlibrary.org/works/OL15861106W/The_Bad_Death_of_Eduard_Delacroix)\r\n5. [Night Journey](https://openlibrary.org/works/OL16252000W/Night_Journey)\r\n6. [Coffey on the Mile](https://openlibrary.org/works/OL15136222W/Coffey_on_the_Mile)"
+    },
+    "links": [
+      {
+        "title": "stephenking.com/library/novel/green_mile_the_complete_serial_novel_the.html",
+        "url": "https://stephenking.com/library/novel/green_mile_the_complete_serial_novel_the.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "VIAF ID: 277555674 (Work)",
+        "url": "http://viaf.org/viaf/277555674",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Green Mile (novel) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Green_Mile_(novel)",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Great Stephen King Reread: The Green Mile | Tor.com",
+        "url": "https://www.tor.com/2015/06/19/the-great-stephen-king-reread-the-green-mile/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Green Mile",
+    "covers": [
+      9334567,
+      9431334,
+      -1,
+      10385110,
+      10485173,
+      10565752,
+      10448073,
+      10580594,
+      10580595,
+      10908118,
+      10872917,
+      11456735,
+      12108261,
+      6795062,
+      13158665,
+      13774828,
+      12370877,
+      12934716
+    ],
+    "subject_places": [
+      "United States",
+      "Briar Ridge",
+      "Georgia Pines",
+      "Cold Mountain Penitentiary",
+      "E Block",
+      "Green Mile",
+      "Death Row"
+    ],
+    "subjects": [
+      "fiction",
+      "death row inmates",
+      "prisons",
+      "Executions and executioners",
+      "jails",
+      "prison officials and employees",
+      "American Horror tales",
+      "Serialized fiction",
+      "Murderers",
+      "Horror tales",
+      "Penitentiary",
+      "Paranormal fiction",
+      "Prisoners",
+      "death row",
+      "Prison wardens",
+      "African American healers",
+      "serialised fiction",
+      "serial",
+      "First-person narrative",
+      "nursing homes",
+      "Cajuns",
+      "arsonists",
+      "Native Americans",
+      "insurance fraud",
+      "psychiatric hospitals",
+      "electrodes",
+      "electric chairs",
+      "electric current",
+      "psychics",
+      "urinary tract infections",
+      "empathy",
+      "straitjackets",
+      "solitary confinement",
+      "catatonia",
+      "Open Library Staff Picks",
+      "Cuentos de terror",
+      "Ficción",
+      "Prisiones",
+      "Chang pian xiao shuo",
+      "Coffey, john (fictitious character), fiction",
+      "Fiction, horror",
+      "Georgia, fiction",
+      "John Coffey (Fictitious character)",
+      "Fiction, thrillers, suspense",
+      "Mice",
+      "Miracles",
+      "Rape",
+      "Sisters",
+      "Mystery and detective stories",
+      "Suspense fiction",
+      "Horror fiction",
+      "Supernatural",
+      "Mystery",
+      "Murder",
+      "Horror"
+    ],
+    "subject_people": [
+      "Bowser",
+      "Mr. Jingles",
+      "Sir Galahad",
+      "Steamboat Willie",
+      "Christopher",
+      "Danielle",
+      "Hermione",
+      "Lionel",
+      "Tessa",
+      "Curtis Anderson",
+      "Jane Austen",
+      "Kent Avery",
+      "Battle",
+      "Arlen Bitterbuck",
+      "Hank Bitterman",
+      "Will Bonney",
+      "Sam Broderick Catlett",
+      "John Coffey",
+      "Elaine Connelly",
+      "Cray",
+      "Homer Cribus",
+      "Mrs. Cribus",
+      "Jeff David",
+      "Eduard Delacroix",
+      "Roy Delfines",
+      "Cora Detterick Howard Detterick Kathe Detterick",
+      "Klaus Detterick",
+      "Marjorie Detterick",
+      "Bill Dodge",
+      "Brad Dolan",
+      "Pastor Donaldson",
+      "Duplissey",
+      "Janice Edgecombe",
+      "Paul Edgecombe",
+      "Paul Edgecombe Sr.",
+      "Arthur Flanders",
+      "Toot-Toot Gibbons",
+      "Arden Hammersmith",
+      "Burt Hammersmith",
+      "Caleb Hammersmith",
+      "Cynthia Hammersmith",
+      "Miss Hannah",
+      "Dr. Haverstrom",
+      "Sam Hollis",
+      "Herbert Hoover",
+      "Brutus Howell",
+      "Chuck Howland",
+      "Mrs. Javits",
+      "Magnusson",
+      "Elmer Manfred",
+      "Bobo Marchant",
+      "Beverly McCall",
+      "Lester McCall",
+      "Rob McGee",
+      "Hal Moores",
+      "Melinda Moores",
+      "Clarence Mulford",
+      "George Peterson",
+      "Eve Price",
+      "Anthony Ray",
+      "Ringgold",
+      "Robinette",
+      "Roosevelt",
+      "Betsy Ross",
+      "Dr. Sadler",
+      "Brother Schuster",
+      "Daphne Shurtleff",
+      "Dean Stanton",
+      "Harry Terwilliger",
+      "Hack Van Hay",
+      "Percy Wetmore",
+      "Rolfe Wettermark",
+      "Mrs. Wharton",
+      "William Wharton",
+      "Richard Widmark"
+    ],
+    "key": "/works/OL81629W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL19981A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "This happened in 1932, when the state penitentiary was still at Cold Mountain.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_times": [
+      "1932"
+    ],
+    "first_publish_date": "March 27, 1998",
+    "cover_edition": {
+      "key": "/books/OL8910659M"
+    },
+    "number_of_editions": 1,
+    "genres": [
+      "/tags/OL171T",
+      "/tags/OL175T",
+      "/tags/OL180T"
+    ],
+    "identifiers": {
+      "goodreads": [
+        "11566"
+      ],
+      "librarything": [
+        "29698"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 90,
+    "revision": 90,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T04:57:55.334864"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:16:36.029194"
+    }
+  }
+}

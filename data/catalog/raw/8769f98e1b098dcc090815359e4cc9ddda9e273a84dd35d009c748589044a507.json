@@ -1,0 +1,179 @@
+{
+  "url": "https://openlibrary.org/works/OL66513W.json",
+  "retrievedAt": "2026-12-06T00:10:37.572681+00:00",
+  "sha256": "6fbd6ff81355ed1ff973f4d18a3e15f9300d094cbc641cb3b27ad4a72f57775c",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Emma, by Jane Austen, is a novel about youthful hubris and the perils of misconstrued romance. The novel was first published in December 1815. As in her other novels, Austen explores the concerns and difficulties of genteel women living in Georgian-Regency England; she also creates a lively comedy of manners among her characters. Before she began the novel, Austen wrote, \"I am going to take a heroine whom no one but myself will much like.\" In the very first sentence she introduces the title character as \"Emma Woodhouse, handsome, clever, and rich.\" Emma, however, is also rather spoiled, headstrong, and self-satisfied; she greatly overestimates her own matchmaking abilities; she is blind to the dangers of meddling in other people's lives; and her imagination and perceptions often lead her astray."
+    },
+    "title": "Emma",
+    "covers": [
+      9278312,
+      -1,
+      13748222
+    ],
+    "subject_places": [
+      "England",
+      "Ying guo"
+    ],
+    "subjects": [
+      "Social life and customs",
+      "Mate selection",
+      "Fiction",
+      "Fathers and daughters",
+      "open_syllabus_project",
+      "Historical Fiction",
+      "Female friendship",
+      "Young women",
+      "Classic Literature",
+      "Love stories, English",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Manners and customs",
+      "British and irish fiction (fictional works by one author)",
+      "England, fiction",
+      "Woodhouse, emma (fictitious character), fiction",
+      "Young women, fiction",
+      "Great britain, social life and customs, fiction",
+      "Austen, jane, 1775-1817",
+      "Fathers and daughters, fiction",
+      "Fiction, coming of age",
+      "Fiction, humorous",
+      "Friendship, fiction",
+      "English literature",
+      "Fiction, romance, general",
+      "Large type books",
+      "Emma Woodhouse (Fictitious character)",
+      "Romance fiction",
+      "English fiction",
+      "Fiction, humorous, general",
+      "FICTION / Classics",
+      "FICTION / Historical",
+      "FICTION / Literary",
+      "Love stories",
+      "Humorous fiction",
+      "English literature, history and criticism, 19th century",
+      "Friendship",
+      "England",
+      "Courtship",
+      "Juvenile fiction",
+      "Children's stories",
+      "English literature, outlines, syllabi, etc.",
+      "Man-woman relationships, fiction",
+      "General",
+      "Humorous stories",
+      "England -- Fiction",
+      "Young women -- Fiction",
+      "Fathers and daughters -- Fiction",
+      "Bildungsromans",
+      "Mate selection -- Fiction",
+      "Female friendship -- Fiction",
+      "Readers",
+      "Literature and fiction (general)",
+      "Blind, books and reading",
+      "English language, juvenile literature",
+      "Pères et filles",
+      "Romans, nouvelles",
+      "Amitié féminine",
+      "Choix du conjoint",
+      "Jeunes femmes",
+      "Romance",
+      "Humorous",
+      "Zhang pian xiao shuo",
+      "Fiction, general",
+      "Young women--fiction",
+      "Fathers and daughters--fiction",
+      "Female friendship--fiction",
+      "Pr4034 .e5 2001",
+      "823/.7",
+      "Austen, jane , 1775-1817",
+      "Woodhouse, emma",
+      "Mate selection--fiction",
+      "Young women--england--fiction",
+      "Pr4034 .e5 2012",
+      "Children's fiction",
+      "Classics",
+      "Historical",
+      "Literary",
+      "Contemporary women",
+      "English & college success -> english -> fiction",
+      "Long Now Manual for Civilization",
+      "Otcové a dcery",
+      "Přátelství",
+      "Zamilovanost",
+      "Humoristický román",
+      "Upper class",
+      "Man-woman relationships",
+      "Classes supérieures",
+      "Relations entre hommes et femmes",
+      "Amours",
+      "Mœurs et coutumes",
+      "English Love stories",
+      "collection:Name",
+      "English Romance fiction"
+    ],
+    "subject_people": [
+      "Jane Austen (1775-1817)"
+    ],
+    "key": "/works/OL66513W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL21594A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "19th century",
+      "Jindai"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "A Review of Jane Austen’s Emma",
+        "url": "https://love-books-review.com/blog/emma-by-jane-austen/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Amazon.com",
+        "url": "https://www.amazon.com/dp/B0G1BJT5JP/?tag=internetarchi-20",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL170T",
+      "/tags/OL174T",
+      "/tags/OL177T",
+      "/tags/OL172T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 131,
+    "revision": 131,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-16T02:23:26.818127"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-25T13:46:28.733356"
+    }
+  }
+}

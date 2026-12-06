@@ -1,0 +1,65 @@
+{
+  "url": "https://openlibrary.org/works/OL19747970W.json",
+  "retrievedAt": "2026-12-06T00:20:32.197032+00:00",
+  "sha256": "458947cfa196710907f8304cb3bedbc76a73f9f39e7c44073de5e223ee1ed784",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "\"The #1 New York Times bestselling author of It Ends with Us--whose writing is \"emotionally wrenching and utterly original\" (Sarah Shepard, New York Times bestselling author of the Pretty Little Liars series)--delivers a tour de force novel about a troubled marriage and the one old forgotten promise that might be able to save it. Quinn and Graham's perfect love is threatened by their imperfect marriage. The memories, mistakes, and secrets that they have built up over the years are now tearing them apart. The one thing that could save them might also be the very thing that pushes their marriage beyond the point of repair. All Your Perfects is a profound novel about a damaged couple whose potential future hinges on promises made in the past. This is a heartbreaking page-turner that asks: Can a resounding love with a perfect beginning survive a lifetime between two imperfect people?\"--"
+    },
+    "covers": [
+      10317914,
+      -1
+    ],
+    "key": "/works/OL19747970W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL7315784A"
+        }
+      }
+    ],
+    "title": "All your perfects",
+    "subjects": [
+      "Fiction",
+      "Married people",
+      "Marriage",
+      "Secrecy",
+      "Fiction, romance, contemporary",
+      "Fiction, family life, general",
+      "Fiction, psychological",
+      "Married people, fiction",
+      "Marriage, fiction",
+      "Man-woman relationships, fiction",
+      "Fiction, family life",
+      "nyt:trade-fiction-paperback=2022-05-08",
+      "New York Times bestseller",
+      "Dramma",
+      "Romance"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "genres": [
+      "/tags/OL177T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 10,
+    "revision": 10,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-05-24T08:34:12.987455"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:20:55.058812"
+    }
+  }
+}

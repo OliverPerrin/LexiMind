@@ -1,0 +1,66 @@
+{
+  "url": "https://openlibrary.org/works/OL4110479W.json",
+  "retrievedAt": "2026-12-06T00:14:57.348563+00:00",
+  "sha256": "406fba4d8a08d7cc001525c637ac8e75c6b73ee3586f28d4d4156abe045f1f20",
+  "data": {
+    "subjects": [
+      "Cookery",
+      "Food",
+      "Cookbooks",
+      "Cuisine",
+      "Aliments",
+      "Cooking",
+      "Cooking, american",
+      "CHR 1984",
+      "PRO Aresty, Esther B. (donor) (inscription, Oct. 11, 1990)",
+      "PRO Feinberg, Wendy (autograph, Oct. 11, 1990)",
+      "PRO Feinberg, Don (inscription)",
+      "PRO Malgieri, Nick (donor) (Malgieri Collection copy)",
+      "Tx651 .m27 2004",
+      "Wb 400 m271 2004",
+      "641.5",
+      "General",
+      "Essays",
+      "Reference",
+      "Professional, career & trade -> culinary & hospitality -> general culinary & hospitality",
+      "Professional, career & trade -> culinary & hospitality -> food writing & reference",
+      "Professional, career & trade -> culinary & hospitality -> cooking",
+      "Physical & earth sciences -> science -> general",
+      "Food Analysis"
+    ],
+    "key": "/works/OL4110479W",
+    "title": "On food and cooking",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL770821A"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      14231,
+      8585399,
+      12043384
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Harold McGee's On Food and Cooking is a kitchen classic. Hailed by Time magazine as \"a minor masterpiece\" when it first appeared in 1984, On Food and Cooking is the bible to which food lovers and professional chefs worldwide turn for an understanding of where our foods come from, what exactly they're made of, and how cooking transforms them into something new and delicious. Now, for its twentieth anniversary, Harold McGee has prepared a new, fully revised and updated edition of On Food and Cooking. He has rewritten the text almost completely, expanded it by two-thirds, and commissioned more than 100 new illustrations. As compulsively readable and engaging as ever, the new On Food and Cooking provides countless eye-opening insights into food, its preparation, and its enjoyment. On Food and Cooking pioneered the translation of technical food science into cook-friendly kitchen science and helped give birth to the inventive culinary movement known as \"molecular gastronomy.\" Though other books have now been written about kitchen science, On Food and Cooking remains unmatched in the accuracy, clarity, and thoroughness of its explanations, and the intriguing way in which it blends science with the historical evolution of foods and cooking techniques. Among the major themes addressed throughout this new edition are: Traditional and modern methods of food production and their influences on food quality, the great diversity of methods by which people in different places and times have prepared the same ingredients, tips for selecting the best ingredients and preparing them successfully, the particular substances that give foods their flavors and that give us pleasure, and our evolving knowledge of the health benefits and risks of foods. On Food and Cooking is an invaluable and monumental compendium of basic information about ingredients, cooking methods, and the pleasures of eating. It will delight and fascinate anyone who has ever cooked, savored, or wondered about food."
+    },
+    "latest_revision": 14,
+    "revision": 14,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T05:22:36.598010"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-02-07T17:25:38.945174"
+    }
+  }
+}

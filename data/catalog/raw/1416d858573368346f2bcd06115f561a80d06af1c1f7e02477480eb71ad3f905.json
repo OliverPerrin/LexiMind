@@ -1,0 +1,88 @@
+{
+  "url": "https://openlibrary.org/works/OL23535656W.json",
+  "retrievedAt": "2026-12-06T00:10:03.390704+00:00",
+  "sha256": "c247f1f9c1934b7f20d49aeb89f944736f918be9270ab196496971acdcc56e2e",
+  "data": {
+    "title": "Culpa mía",
+    "covers": [
+      10512957,
+      14426427,
+      11415792,
+      13183987,
+      14421835,
+      14420890,
+      12329204,
+      14059711
+    ],
+    "key": "/works/OL23535656W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7963911A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "romance",
+      "forbidden love",
+      "enemies-to-lovers",
+      "stepbrother",
+      "stepsister",
+      "Redemption",
+      "Abuse",
+      "Trauma",
+      "Forgiveness",
+      "Healing",
+      "Young Adult",
+      "Mystery",
+      "Drama"
+    ],
+    "description": "Fast-paced and sizzling with a forbidden enemies-to-lovers romance, My Fault is the first book in Mercedes Ron's Culpable trilogy. This suspenseful YA series untangles the threads of love, trauma, and secrets, perfect for fans of Ugly Love and After.\r\n\r\nSeventeen-year-old Noah Morgan loves her quiet, normal life in Toronto. But when her mother returns from a cruise unexpectedly married to a billionaire and announces they are moving to L.A., Noah is suddenly shoved out of her comfort zone and into a glittering world of illegal street races, lavish pool parties, and spoiled rich kids.\r\n\r\nAnd her new stepbrother Nicholas is the most spoiled of them all. Arrogant, aloof, and viciously attractive, Nick is everything she hates, especially when she learns his bad boy persona isn't just a façade. She's spent her life running from danger, and Nick is danger incarnate. Yet neither of them can prevent the powerful attraction that flares between them—enough to turn their worlds upside-down and tempt them beyond all reason.\r\n\r\nBut Noah's past may be even more dangerous than their forbidden romance. And if he wants her, Nick will have to decide if he's willing to risk everything.",
+    "subject_people": [
+      "Noah",
+      "Nicholas",
+      "reafella",
+      "Jenna"
+    ],
+    "subject_places": [
+      "Spain"
+    ],
+    "subject_times": [
+      "2023"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL333535L"
+        },
+        "position": "1"
+      }
+    ],
+    "genres": [
+      "/tags/OL177T",
+      "/tags/OL167T",
+      "/tags/OL175T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 19,
+    "revision": 19,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2020-11-18T12:08:55.150780"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:00:17.815649"
+    }
+  }
+}

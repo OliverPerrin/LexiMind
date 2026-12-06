@@ -1,0 +1,115 @@
+{
+  "url": "https://openlibrary.org/works/OL16151508W.json",
+  "retrievedAt": "2026-12-06T00:20:41.731993+00:00",
+  "sha256": "c03f22b3a709d788bdc8b66633ff2dcd9dfd034897da4d6ba1409ff814909b01",
+  "data": {
+    "description": "A mysterious island. An abandoned orphanage. A strange collection of peculiar photographs. It all waits to be discovered in Miss Peregrine's Home for Peculiar Children, and unforgettable novel that mixes fiction and photography in a thrilling reading experience. As our story opens, a horrific family tragedy sets sixteen-year-old Jacob journeying to a remote island off the coast of Wales, where he discovers the crumbling ruins of Miss Peregrine's Home for Peculiar Children. As Jacob explores its decaying bedrooms and hallways, it becomes clear that Miss Peregrine's children were more than just peculiar. They may have been dangerous. They may have been quarantined on a deserted island for good reason. And somehow - impossible though it seems - they may still be alive. (Book cover)",
+    "title": "Miss Peregrine's Home for Peculiar Children",
+    "covers": [
+      14416577,
+      12370552,
+      8457142,
+      6984039,
+      11791148,
+      8314268,
+      9368248,
+      10153144,
+      10857016,
+      12393442
+    ],
+    "subject_places": [
+      "Wales"
+    ],
+    "subjects": [
+      "Orphanages",
+      "Graphic novels",
+      "Supernatural",
+      "Grandfathers",
+      "Teenage boys",
+      "Islands",
+      "Juvenile fiction",
+      "Mystery and detective stories",
+      "Fiction",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Detective and mystery stories",
+      "Exceptional children",
+      "Fantasy",
+      "Mystery fiction",
+      "Horror",
+      "Comic books, strips",
+      "nyt:chapter-books=2011-06-26",
+      "New York Times bestseller",
+      "Children's fiction",
+      "Orphanages, fiction",
+      "Wales, fiction",
+      "Fantasy fiction",
+      "Supernatural, fiction",
+      "Grandparents, fiction",
+      "Children's stories, American",
+      "Large type books",
+      "Science Fiction",
+      "nyt:young-adult-paperback=2015-08-30",
+      "series:Miss_Peregrine's_Peculiar_Children",
+      "Time travel",
+      "Young adult fiction"
+    ],
+    "subject_people": [
+      "Jacob",
+      "Miss Peregrine"
+    ],
+    "key": "/works/OL16151508W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL5372995A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "The Guardian review",
+        "url": "https://www.theguardian.com/childrens-books-site/2015/oct/23/miss-peregrines-home-for-peculiar-children-ransom-riggs-review",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "\"Taverna dos Livros\" review",
+        "url": "https://tavernadoslivros.com.br/resenha-do-livro-o-lar-da-srta-peregrine-para-criancas-peculiares",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL175T",
+      "/tags/OL169T",
+      "/tags/OL171T",
+      "/tags/OL179T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 30,
+    "revision": 30,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2011-10-22T08:58:46.962325"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:38:01.474402"
+    }
+  }
+}

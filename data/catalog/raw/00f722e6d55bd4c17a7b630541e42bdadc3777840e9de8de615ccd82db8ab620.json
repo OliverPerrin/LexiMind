@@ -1,0 +1,150 @@
+{
+  "url": "https://openlibrary.org/works/OL810991W.json",
+  "retrievedAt": "2026-12-06T00:14:13.063679+00:00",
+  "sha256": "b9dd58a92c49e433804da052180113ec816dc552dea16c05c84f7a0a87619afc",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "John Milton's Paradise Lost is one of the greatest epic poems in the English language. It tells the story of the Fall of Man, a tale of immense drama and excitement, of rebellion and treachery, of innocence pitted against corruption, in which God and Satan fight a bitter battle for control of mankind's destiny. The struggle rages across three worlds - heaven, hell, and earth - as Satan and his band of rebel angels plot their revenge against God. At the center of the conflict are Adam and Eve, who are motivated by all too human temptations but whose ultimate downfall is unyielding love.\r\n\r\nMarked by Milton's characteristic erudition, Paradise Lost is a work epic both in scale and, notoriously, in ambition. For nearly 350 years, it has held generation upon generation of audiences in rapt attention, and its profound influence can be seen in almost every corner of Western culture."
+    },
+    "title": "Paradise Lost",
+    "covers": [
+      5992814,
+      14642,
+      7364324,
+      14641,
+      252450,
+      102947,
+      119077,
+      1287450,
+      118085,
+      14581,
+      1619802,
+      1468703,
+      6068440
+    ],
+    "subject_places": [
+      "Earth",
+      "Hell"
+    ],
+    "subjects": [
+      "Bible",
+      "Biography",
+      "Criticism and interpretation",
+      "Devil",
+      "Early works to 1800",
+      "English Christian poetry",
+      "English Epic poetry",
+      "English poetry",
+      "Fall of man",
+      "Fall of man in literature",
+      "Fall of man.",
+      "First editions",
+      "German poetry",
+      "History and criticism",
+      "History of Biblical events",
+      "Illustrations",
+      "Latin poetry",
+      "Poetry",
+      "Portraits",
+      "Temptation",
+      "Translations from English",
+      "Translations into English",
+      "Translations into German",
+      "Translations into Hungarian",
+      "Translations into Latin",
+      "Translations into Russian",
+      "Histoire et critique",
+      "POESIAS INGLESAS",
+      "CRITICA E. INTERPRETACION",
+      "Poésie épique anglaise",
+      "Poésie anglaise",
+      "Critique et interprétation",
+      "Biographie",
+      "Sin, Original, in literature",
+      "Long Now Manual for Civilization",
+      "Adam (Biblical figure)",
+      "Eve (Biblical figure)",
+      "Paradise lost",
+      "Poetry as Topic",
+      "Paradise lost (Milton, John)",
+      "Modern Literature",
+      "Poetry (poetic works by one author)",
+      "Classical literature",
+      "Milton, john, 1608-1674, paradise lost",
+      "Bible, commentaries, o. t. pentateuch",
+      "Bible, history of biblical events, poetry",
+      "Religion",
+      "Mathematics, study and teaching",
+      "Chute de l'homme",
+      "Poésie",
+      "English, Irish, Scottish, Welsh",
+      "Adam",
+      "Eve",
+      "Fall of man--poetry",
+      "Pr3560.a2 k37 2005",
+      "821/.4",
+      "General",
+      "Lit000000",
+      "Cs.engls.liter",
+      "Large type books",
+      "English Poets",
+      "Private press books",
+      "Specimens"
+    ],
+    "subject_people": [
+      "Adam (Biblical figure)",
+      "Doré Gustave (1832-1883)",
+      "Eve (Biblical figure)",
+      "Jesus Christ",
+      "John Milton (1608-1674)",
+      "Samson (Biblical judge)"
+    ],
+    "key": "/works/OL810991W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL68333A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "pages": "313",
+        "excerpt": "The world was all before them, where to choose\r\nTheir place of rest, and Providence their guide :\r\nThey, hand in hand, with wandering steps and slow,\r\nThrough Eden took their solitary way."
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_times": [
+      "Early modern, 1500-1700"
+    ],
+    "identifiers": {
+      "librarything": [
+        "4897"
+      ],
+      "wikidata": [
+        "Q28754"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 64,
+    "revision": 64,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T04:37:41.572304"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T16:33:56.815596"
+    }
+  }
+}

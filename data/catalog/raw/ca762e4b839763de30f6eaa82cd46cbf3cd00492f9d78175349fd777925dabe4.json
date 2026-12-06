@@ -1,0 +1,180 @@
+{
+  "url": "https://openlibrary.org/works/OL627084W.json",
+  "retrievedAt": "2026-12-06T00:10:40.902707+00:00",
+  "sha256": "1ef1f80790c90db9555e851792c116c630cee8886a35710ec92fa2d70dca5de2",
+  "data": {
+    "links": [
+      {
+        "title": "Lolita - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lolita",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "SparkNotes: Lolita",
+        "url": "https://www.sparknotes.com/lit/lolita/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Lolita by Vladimir Nabokov – review",
+        "url": "https://www.theguardian.com/childrens-books-site/2016/mar/01/lolita-vladimir-nabokov-review",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Lo, the Poor Nymphet",
+        "url": "https://www.newyorker.com/magazine/1958/11/08/lo-the-poor-nymphet",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Lolita, by Vladimir Nabokov",
+        "url": "https://www.theatlantic.com/magazine/archive/1958/09/lolita-by-vladimir-nabokov/304639/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Lolita",
+    "covers": [
+      12984540,
+      13164723,
+      13524656,
+      13829372,
+      13829373,
+      15007988,
+      15007994,
+      15007985,
+      12999011
+    ],
+    "subjects": [
+      "fiction",
+      "coming-of-age",
+      "Girls in fiction",
+      "Girls",
+      "Drama",
+      "Middle-aged men",
+      "Russian fiction",
+      "Middle-aged men in fiction",
+      "Long Now Manual for Civilization",
+      "Stepfathers",
+      "Stepdaughters",
+      "Man-woman relationships, fiction",
+      "Hombres",
+      "Relaciones hombre-mujer",
+      "Muchachas",
+      "Edad madura",
+      "Ficción",
+      "Pedophilia",
+      "Love",
+      "Teenage girls",
+      "Translations into English",
+      "Teenagers",
+      "Sexual behavior",
+      "Child molesters",
+      "Large type books",
+      "American fiction (fictional works by one author)",
+      "Fiction, romance, general",
+      "Fiction, erotica, general",
+      "Young women, fiction",
+      "collectionID:EanesChallenge",
+      "Murderers",
+      "Hommes d'âge moyen",
+      "Romans, nouvelles",
+      "Filles",
+      "Kommentar",
+      "Sex addiction",
+      "Abhängigkeit",
+      "Sexuelle Attraktion",
+      "Stieftochter",
+      "Stiefvater",
+      "collectionID:bannedbooks",
+      "Continental european fiction (fictional works by one author)",
+      "Художественная литература -- США -- Американская литература -- 2-ая пол. 20 в. -- Романы",
+      "Fiction in english",
+      "Erotica",
+      "Literary collections",
+      "Middle-aged men--fiction",
+      "Girls--fiction",
+      "Ps3527.a15 l6 1992",
+      "813/.54",
+      "Fetishism (Sexual behavior)",
+      "Sexual ethics",
+      "Pédophilie",
+      "Fétichisme (Psychanalyse)",
+      "Morale sexuelle",
+      "collection:Name",
+      "Paraphilias",
+      "Middle aged men",
+      "Feature films",
+      "Films for the hearing impaired",
+      "Paraphilic Disorders",
+      "Umschulungswerkstätten für Siedler und Auswanderer",
+      "Classic fiction",
+      "Love stories",
+      "Erotic fiction",
+      "Novela",
+      "Literary Fiction",
+      "Romance fiction"
+    ],
+    "subject_people": [
+      "Lolita Haze",
+      "Humbert Humbert",
+      "Clare Quilty",
+      "Charlotte Haze"
+    ],
+    "key": "/works/OL627084W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL48139A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "Lolita, light of my life, fire of my loins.",
+        "comment": "first sentence"
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_times": [
+      "20th century"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Lolita is a 1955 novel written by Russian-American novelist Vladimir Nabokov. The novel is notable for its controversial subject: the protagonist and unreliable narrator, a middle-aged literature professor under the pseudonym Humbert Humbert, is obsessed with a 12-year-old girl, Dolores Haze, whom he sexually molests after he becomes her stepfather. \"Lolita\" is his private nickname for Dolores. The novel was originally written in English and first published in Paris in 1955 by Olympia Press. Later it was translated into Russian by Nabokov himself and published in New York City in 1967 by Phaedra Publishers.\r\n\r\n---\r\n\r\nAlso contained in:\r\n\r\n- [Собрание сочинений русского периода в пяти томах: Смех в темноте / Lolita](https://openlibrary.org/works/OL22529308W)\r\n- [Novels 1955-1962](https://openlibrary.org/works/OL20643775W/Novels_1955-1962)\r\n- [Works: Ada / Lolita](https://openlibrary.org/works/OL17687842W/Ada_Lolita)"
+    },
+    "genres": [
+      "/tags/OL168T",
+      "/tags/OL177T",
+      "/tags/OL174T",
+      "/tags/OL167T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 119,
+    "revision": 119,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T06:42:59.747386"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:07:13.274491"
+    }
+  }
+}

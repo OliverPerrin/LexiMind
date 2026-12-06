@@ -1,0 +1,187 @@
+{
+  "url": "https://openlibrary.org/works/OL492658W.json",
+  "retrievedAt": "2026-12-06T00:09:02.658818+00:00",
+  "sha256": "1ccb184b4b9d9d2570f04dd748afe887caa9249c012386840047d1522e61b8de",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Twelve-year-old Percy Jackson is on the most dangerous quest of his life.  With the help of a satyr and a daughter of Athena, Percy must journey across the United States to catch a thief who has stolen the original weapon of mass destruction—Zeus’ master bolt.  Along the way, he must face a host of mythological enemies determined to stop him.  Most of all, he must come to terms with a father he has never known, and an Oracle that has warned him of betrayal by a friend."
+    },
+    "title": "The Lightning Thief",
+    "covers": [
+      7239831,
+      7006347,
+      166916,
+      541299,
+      6302681,
+      7804355,
+      8468802,
+      8966702,
+      10135615,
+      10251556,
+      10307219,
+      10464889,
+      10464888,
+      544940,
+      6304213,
+      6619282,
+      7357496,
+      8371192,
+      8588147,
+      8785583,
+      8371203,
+      10525258,
+      10833136,
+      10833142,
+      10833145,
+      11152434,
+      7274672,
+      8705121,
+      8765204,
+      10716125,
+      12172683,
+      7341710,
+      8107620,
+      8575127,
+      8667591,
+      8747799,
+      10507217,
+      10540115,
+      12112283,
+      12202520,
+      13913620,
+      13443637,
+      15093351
+    ],
+    "subject_places": [
+      "Manhattan",
+      "Long Island",
+      "New York",
+      "Las Vegas",
+      "Los Angeles"
+    ],
+    "subjects": [
+      "Serie:Percy_Jackson_and_the_Olympians",
+      "Fiction",
+      "Greek Mythology",
+      "Juvenile fiction",
+      "Camps",
+      "Friendship",
+      "Fantasy fiction",
+      "Fantasy",
+      "New York Times bestseller",
+      "nyt:series_books=2007-07-21",
+      "Mythology, Greek",
+      "Identity",
+      "Adaptations",
+      "Greek Gods",
+      "Cartoons and comics",
+      "Children's fiction",
+      "Camps, fiction",
+      "Gods, fiction",
+      "Action & Adventure",
+      "Fantasy & Magic",
+      "Legends, Myths, Fables",
+      "Gods and goddesses",
+      "Literature and fiction, juvenile",
+      "Child and youth fiction",
+      "Science fiction, fantasy, horror",
+      "New York Times reviewed",
+      "Colonies de vacances",
+      "Amitié",
+      "Amistad",
+      "Ficción juvenil",
+      "Campamentos",
+      "Mitología griega",
+      "Children's books",
+      "Dieux grecs",
+      "Novela juvenil",
+      "Adventure and adventurers, fiction",
+      "Fathers and sons",
+      "Poseidon (Greek deity)",
+      "Hades (Greek deity)",
+      "Zeus (Greek deity)",
+      "Young adult fiction"
+    ],
+    "subject_people": [
+      "Percy Jackson",
+      "Poseidon (Greek deity)",
+      "Zeus (Greek deity)",
+      "Hades (Greek deity)"
+    ],
+    "key": "/works/OL492658W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL30765A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "Modern Times",
+      "21st-Century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "Percy Jackson & The Olympians: The lightning thief (2010) (movie)",
+        "url": "http://www.imdb.com/title/tt0814255",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/2009/05/31/books/review/Devereaux-t.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327417L"
+        },
+        "position": "1"
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL169T"
+      },
+      {
+        "key": "/tags/OL176T"
+      },
+      {
+        "key": "/tags/OL163T"
+      },
+      {
+        "key": "/tags/OL164T"
+      },
+      {
+        "key": "/tags/OL175T"
+      }
+    ],
+    "latest_revision": 82,
+    "revision": 82,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T03:33:16.906643"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:37:27.811488"
+    }
+  }
+}

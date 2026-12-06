@@ -1,0 +1,122 @@
+{
+  "url": "https://openlibrary.org/works/OL1673205W.json",
+  "retrievedAt": "2026-12-06T00:20:37.734621+00:00",
+  "sha256": "2c00e23616cfb412b33cdcb0917986658f9538be4959f2d4bd1c030b4722267b",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The Godfather is a crime novel by American author Mario Puzo. Originally published in 1969 by G. P. Putnam's Sons, the novel details the story of a fictional Mafia family in New York City (and Long Beach, New York), headed by Vito Corleone. Puzo's dedication for The Godfather is \"For Anthony Cleri\". The novel's epigraph is by the French author Honoré de Balzac: \"Behind every great fortune there is a crime.\" The novel covers the years 1945 to 1955 and includes the back story of Vito Corleone from early childhood to adulthood.\r\n\r\n\r\n----------\r\nAlso contained in:\r\n\r\n - [The Godfather / The Fortunate Pilgrim](https://openlibrary.org/works/OL7920005W)\r\n - [The Godfather / The Last Don](https://openlibrary.org/works/OL1673242W)"
+    },
+    "title": "The Godfather",
+    "key": "/works/OL1673205W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL188486A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      6507069,
+      -1
+    ],
+    "first_publish_date": "October 5, 2004",
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Amerigo Bonasera sat in New York Criminal Court Number 3 and waited for justice; vengeance on the men who had so cruelly hurt his daughter, who had tried to dishonor her."
+    },
+    "links": [
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Godfather_(novel)",
+        "title": "The Godfather (novel) - Wikipedia",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "https://www.theguardian.com/childrens-books-site/2014/feb/09/review-the-godfather-mario-puzo",
+        "title": "The Godfather by Mario Puzo - review",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_places": [
+      "New York",
+      "United States",
+      "New York Criminal Court Number 3",
+      "Las Vegas",
+      "New York (N.Y.)",
+      "New York (State)"
+    ],
+    "subject_people": [
+      "Corleone family",
+      "Amerigo Bonasera",
+      "Vito Corleone",
+      "Santino Corleone",
+      "Frederico Corleone",
+      "Michael Corleone",
+      "Constanzia Corleone",
+      "Thomas Hagen",
+      "Johnny Fontane",
+      "Kay Adams",
+      "Peter Clemenza",
+      "Salvatore TessioLuca Brasi",
+      "Albert Neri",
+      "Rocco Lampone",
+      "Carlo Rizzi"
+    ],
+    "subjects": [
+      "Detective and mystery stories",
+      "Organized crime",
+      "Criminals",
+      "Italian Americans",
+      "Mafia",
+      "Fiction",
+      "Criminals in fiction",
+      "Drama",
+      "Italian Americans in fiction",
+      "Mafia in fiction",
+      "Organized crime in fiction",
+      "Romance",
+      "Corleone family (Fictitious characters)",
+      "English fiction",
+      "Crime, fiction",
+      "Criminals, fiction",
+      "Italian americans, fiction",
+      "New york (n.y.), fiction",
+      "Fiction, mystery & detective, general",
+      "Corleone family (Personajes literarios)",
+      "Novela",
+      "Crimen organizado",
+      "German language (Texts)",
+      "Chinese books (Simplified characters)",
+      "Crime"
+    ],
+    "lc_classifications": [
+      "PS'3566'U9'G64"
+    ],
+    "genres": [
+      "/tags/OL175T",
+      "/tags/OL167T",
+      "/tags/OL177T",
+      "/tags/OL166T"
+    ],
+    "latest_revision": 15,
+    "revision": 15,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:06:25.969357"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-08-30T14:09:11.506157"
+    }
+  }
+}

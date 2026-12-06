@@ -1,0 +1,86 @@
+{
+  "url": "https://openlibrary.org/works/OL157040W.json",
+  "retrievedAt": "2026-12-06T00:20:36.593056+00:00",
+  "sha256": "6463ca7e9af5821e48b7f857ce0b62595e55460a898064e8abf8cfa77c1dbc85",
+  "data": {
+    "title": "Forbidden knowledge",
+    "covers": [
+      8295312
+    ],
+    "first_publish_date": "1996",
+    "key": "/works/OL157040W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL25231A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "dewey_number": [
+      "809/.9338"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Sex in literature",
+      "Literature and morals",
+      "Knowledge, Theory of, in literature",
+      "Sexo en literatura",
+      "Literatura y moral",
+      "Literatuurtheorie",
+      "Teoría del conocimiento en literatura",
+      "Moraal",
+      "Erkenntnistheorie",
+      "Knowledge",
+      "Morals",
+      "Sexualität",
+      "Literatur",
+      "Ethical aspects",
+      "Literature",
+      "Theory of knowledge in literature",
+      "Religious aspects",
+      "Intellectual life",
+      "Literature and science",
+      "Science and civilization",
+      "New York Times reviewed",
+      "Detective and mystery stories, history and criticism",
+      "Children's literature, history and criticism"
+    ],
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/1996/10/27/books/the-song-of-the-sirens.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Forbidden Knowledge boldly traces the tragic arc of Western literature and culture as it explores the notion of \"forbidden knowledge,\" from the sexual innocence of Adam and Eve to the awe-inspiring discoveries of modern scientists who have created the atomic bomb and recombinant DNA. The result is a dire portrait of human presumption and of a culture that has abandoned all limits in the quest for knowledge and experience.\r\n\r\nThe harrowing imagery that Shattuck presents is matched only by his faith that we can understand our grievous loss of innocence by reexamining our greatest myths and stories of the last two thousand years. In lively, lucid prose Shattuck explores our uncertain fate through such myths as that of Prometheus and a wide range of literary works, including Milton's Paradise Lost, the writings of the Marquis de Sade, Mary Shelley's Frankenstein, Melville's Billy Budd, and the poetry of Emily Dickinson.\r\n\r\nParents and teachers should be aware that Chapter VII does not make appropriate reading for children and minors.\r\n\r\nIn this seminal work, Shattuck breaks new ground in opening up a crucial subject never before accorded this full-scale treatment. Forbidden Knowledge impels us to a renewed effort to think judiciously about morality and the sacred during a decade of radical skepticism. Forbidden Knowledge represents the capstone of Roger Shattuck's career as one of America's most original and gifted thinkers."
+    },
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL175T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 17,
+    "revision": 17,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T02:12:01.181578"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-12T19:42:36.526195"
+    }
+  }
+}

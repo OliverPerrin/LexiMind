@@ -1,0 +1,60 @@
+{
+  "url": "https://openlibrary.org/works/OL1897582W.json",
+  "retrievedAt": "2026-12-06T00:14:50.683093+00:00",
+  "sha256": "d6c2676522b5baa35cd01ca804ca119a9cb3ac5a09e33ed2dc50c7757998c021",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "From Wikipedia: How To Cook Everything (John Wiley & Sons, 1998, ISBN 0-02-861010-5) is a general cooking reference written by New York Times food writer Mark Bittman and aimed at United States home cooks. It is the flagship volume of a series of books that include several narrow-subject books about matters such as convenience cooking and vegetarian cuisine, as well as a second volume, How To Cook Everything: Vegetarian, published in 2007, and a second edition with a reduced emphasis on professional techniques in October 2008."
+    },
+    "title": "How to Cook Everything",
+    "covers": [
+      307073,
+      873055,
+      520630
+    ],
+    "first_publish_date": "1998",
+    "key": "/works/OL1897582W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL227170A"
+        }
+      }
+    ],
+    "dewey_number": [
+      "641.5"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Cookery",
+      "Cooking & Food",
+      "Nonfiction",
+      "Cooking",
+      "Cookbooks",
+      "Quick and easy cooking",
+      "Vegetarian cooking",
+      "Menus"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 17,
+    "revision": 17,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:32:17.323303"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-13T10:41:14.546483"
+    }
+  }
+}

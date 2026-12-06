@@ -1,0 +1,116 @@
+{
+  "url": "https://openlibrary.org/works/OL66946W.json",
+  "retrievedAt": "2026-12-06T00:12:34.230440+00:00",
+  "sha256": "c2afbed467f2bd1ab48184404b3d5315fa3a6d4c8bbda6db2d51f810b882a809",
+  "data": {
+    "description": "This book chronicles the unforgettable account of one of the most severe child abuse cases in California history. It is the story of Dave Pelzer, who was brutally beaten and starved by his emotionally unstable, alcoholic mother: a mother who played tortuous, unpredictable games--games that left him nearly dead. He had to learn how to play his mother's games in order to survive because she no longer considered him a son, but a slave; and no longer a boy, but an \"it.\"\r\n\r\nDave's bed was an old army cot in the basement, and his clothes were torn and raunchy. When his mother allowed him the luxury of food, it was nothing more than spoiled scraps that even the dogs refused to eat. The outside world knew nothing of his living nightmare. He had nothing or no one to turn to, but his dreams kept him alive--dreams of someone taking care of him, loving him and calling him their son.",
+    "title": "A child called \"it\"",
+    "covers": [
+      14559604
+    ],
+    "subject_places": [
+      "California",
+      "Daly City",
+      "United States",
+      "Californie",
+      "Daly City (Calif.)"
+    ],
+    "subjects": [
+      "Biography",
+      "Abused children",
+      "Foster home care",
+      "Abusive mothers",
+      "Family violence",
+      "Family relationships",
+      "Children of alcoholics",
+      "Biografía",
+      "Violencia en la familia",
+      "Hogares adoptivos",
+      "Madres abusivas",
+      "Relaciones familiares",
+      "Hijos de alcohólicos",
+      "Niños maltratados",
+      "Personal narratives",
+      "Child abuse",
+      "Child of Impaired Parents",
+      "Spanish: Adult Nonfiction",
+      "Spirituality - General",
+      "Religion",
+      "Biography / Autobiography",
+      "Daly City",
+      "Abuse - General",
+      "Specific Groups - Special Needs",
+      "Self-Help / Abuse",
+      "California",
+      "California, biography",
+      "Dave Pelzer",
+      "Barnmisshandel",
+      "United states, biography",
+      "Kindesmisshandlung",
+      "Family",
+      "Families",
+      "Pelzer, David J",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Large type books",
+      "Enfants d'alcooliques",
+      "Biographies",
+      "Mères violentes",
+      "Relations familiales",
+      "Violence familiale",
+      "Enfants",
+      "Violence envers",
+      "SELF-HELP",
+      "Abuse",
+      "FAMILY & RELATIONSHIPS",
+      "Dysfunctional families",
+      "Domestic Violence"
+    ],
+    "subject_people": [
+      "David J. Pelzer",
+      "Dave Pelzer"
+    ],
+    "key": "/works/OL66946W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL28674A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "March 5, 1973, Daly City, California-I'm late."
+    },
+    "first_publish_date": "September 1, 1995",
+    "excerpts": [
+      {
+        "excerpt": "March 5, 1973, Daly City, California-I'm late."
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 28,
+    "revision": 28,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-16T03:55:45.673224"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T23:46:21.369898"
+    }
+  }
+}

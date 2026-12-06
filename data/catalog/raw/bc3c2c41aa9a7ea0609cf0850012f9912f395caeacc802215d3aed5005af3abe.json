@@ -1,0 +1,173 @@
+{
+  "url": "https://openlibrary.org/works/OL52987W.json",
+  "retrievedAt": "2026-12-06T00:12:07.699873+00:00",
+  "sha256": "c9b53f68b42cc7152897546c90e8e051f644e863e444ffc444c27b78094b5513",
+  "data": {
+    "title": "The Very Hungry Caterpillar",
+    "subjects": [
+      "Children's fiction",
+      "Caterpillars, fiction",
+      "Toy and movable books",
+      "Fiction",
+      "Caterpillars",
+      "German language materials",
+      "Italian language materials",
+      "Specimens",
+      "Translations into Chinese",
+      "Chinese language edition",
+      "Caterpillar",
+      "Translations into Vietnamese",
+      "Metamorphosis",
+      "Spanish language materials",
+      "Children's stories, American",
+      "Open Library Staff Picks",
+      "Children's stories, English",
+      "Butterflies",
+      "Juvenile",
+      "Juvenile fiction",
+      "Board books",
+      "Translations into Urdu",
+      "Children's stories, Chinese",
+      "Libros de juguete y movibles",
+      "Muestras",
+      "Orugas",
+      "Especímenes",
+      "Novela juvenil",
+      "Libros de juguete y móviles",
+      "Butterflies, fiction",
+      "Picture books for children",
+      "Flowers, fiction",
+      "Fiction..",
+      "Littérature de jeunesse anglaise",
+      "Chenilles",
+      "Caterpillers",
+      "Papillons",
+      "Metamorphis",
+      "Ouvrages illustrés",
+      "Métamorphose",
+      "nyt:picture-books=2009-04-05",
+      "New York Times bestseller",
+      "Metamorfosis (Biología)",
+      "Mariposas",
+      "Ficción juvenil",
+      "Bilingual",
+      "Child and youth fiction",
+      "Picture books",
+      "Animals",
+      "Children's stories",
+      "Pictorial works",
+      "Touch",
+      "Textured books",
+      "Histoires pour enfants",
+      "Livres tout carton",
+      "Toucher",
+      "Livres tactiles",
+      "Children's Books/Baby-Preschool",
+      "Ouvrages pour la jeunesse",
+      "Children's stories, Kyrgyz",
+      "JUVENILE FICTION / Animals / Insects, Spiders",
+      "JUVENILE FICTION / Classics",
+      "JUVENILE FICTION / Concepts",
+      "Espagnol (Langue)"
+    ],
+    "key": "/works/OL52987W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL34330A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      7835968,
+      3267602,
+      105565,
+      2183464,
+      260054,
+      1199640,
+      5383260,
+      6681609,
+      8353393,
+      8353392,
+      259377,
+      108879,
+      260147,
+      259990,
+      7593278,
+      7740881,
+      7770432,
+      7835970,
+      8824619,
+      9079300,
+      10708931,
+      10868064,
+      7475006,
+      9032697,
+      10135057,
+      10554521,
+      10957179,
+      11045897,
+      11196681,
+      11201899,
+      12307629,
+      12351712,
+      2243417,
+      13171103,
+      14214361,
+      13772401,
+      13776530,
+      14194000,
+      14194001,
+      14194014,
+      14194025,
+      14194026,
+      14194046,
+      14194047,
+      14194112,
+      14194113,
+      14194114,
+      14194115,
+      14194122,
+      14194123,
+      14194120,
+      14194121,
+      7280517,
+      10363132
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "One sunny day, a caterpillar pops out of an egg. He is very hungry and begins searching for food.  He eats his way through ten very sweet pages and gets a tummy ache before finally finding a good, healthy leaf, which makes him sleepy. Then something really amazing happens. But you will have to read it your self to find out what!"
+    },
+    "identifiers": {
+      "goodreads": [
+        "1885405"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL169T"
+      }
+    ],
+    "latest_revision": 21,
+    "revision": 21,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T17:17:53.713360"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T01:22:46.901061"
+    }
+  }
+}

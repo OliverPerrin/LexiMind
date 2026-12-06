@@ -1,0 +1,83 @@
+{
+  "url": "https://openlibrary.org/works/OL9897484W.json",
+  "retrievedAt": "2026-12-06T00:12:25.388206+00:00",
+  "sha256": "a3c68df5cf307bbbdfd677852c3392017fba6f465e4ebce113c4b1a5aafc9b0c",
+  "data": {
+    "subjects": [
+      "Animal sounds",
+      "Sound effects books",
+      "Toy and movable books",
+      "Specimens",
+      "Board books",
+      "Juvenile literature",
+      "Pictorial works",
+      "Picture books for children",
+      "Juvenile fiction",
+      "Fiction",
+      "Babies",
+      "Infants",
+      "Animals",
+      "Stories without words",
+      "Games",
+      "Domestic animals",
+      "Imagination",
+      "Counting",
+      "Sound",
+      "Dogs",
+      "Textured books",
+      "Masks",
+      "Mother and child",
+      "Children: Kindergarten",
+      "Geometry",
+      "Shapes",
+      "Toddlers",
+      "Food",
+      "Baths",
+      "Bears",
+      "Stories in rhyme",
+      "Colors",
+      "Parent and child",
+      "Father and child",
+      "Dogs, pictorial works",
+      "Dogs, juvenile literature"
+    ],
+    "key": "/works/OL9897484W",
+    "title": "Begin Smart",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL3879458A"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      3064968
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL163T"
+      }
+    ],
+    "latest_revision": 29,
+    "revision": 29,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-11T01:42:30.394018"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-20T05:46:00.765356"
+    }
+  }
+}

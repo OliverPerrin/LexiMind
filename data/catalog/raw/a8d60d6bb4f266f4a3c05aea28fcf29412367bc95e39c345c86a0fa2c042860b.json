@@ -1,0 +1,112 @@
+{
+  "url": "https://openlibrary.org/works/OL45846W.json",
+  "retrievedAt": "2026-12-06T00:11:26.866265+00:00",
+  "sha256": "a083ccce803860db7594752d2513990c901cf9321e3281e5a7b4fbefa072d1f3",
+  "data": {
+    "title": "Matilda",
+    "key": "/works/OL45846W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL34184A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "Matilda applies her untapped mental powers to rid the school of the evil, child-hating headmistress, Miss Trunchbull, and restore her nice teacher, Miss Honey, to financial security."
+    },
+    "covers": [
+      12889769
+    ],
+    "location": "/works/OL45890W",
+    "subjects": [
+      "juvenile fiction",
+      "Schools",
+      "Girls",
+      "Spanish language",
+      "Translations from English",
+      "Fiction",
+      "Humorous stories",
+      "Écoles",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Filles",
+      "Muchachas",
+      "Novela juvenil",
+      "Escuelas",
+      "Materiales en español",
+      "Cuentos humorísticos",
+      "Spanish language materials",
+      "Romans, nouvelles",
+      "Récits humoristiques",
+      "Tong hua",
+      "Children's fiction",
+      "Schools, fiction",
+      "Child and youth fiction",
+      "Revenge",
+      "Schools--fiction",
+      "Revenge--fiction",
+      "School",
+      "Child genius",
+      "Humorous",
+      "Trickiness",
+      "Mistreatment",
+      "Teachers",
+      "Open library staff picks",
+      "Children",
+      "Ficción juvenil",
+      "Child abuse",
+      "Parent and child",
+      "Witches",
+      "Gifted children",
+      "Large type books",
+      "Literature and fiction, juvenile",
+      "Parent and child, fiction",
+      "Teachers, fiction",
+      "Teacher-student relationships",
+      "Psychokinesis",
+      "English humorous stories",
+      "Magic",
+      "Psychokinesis - fiction",
+      "Gifted children - fiction",
+      "Family relations - fiction",
+      "School stories",
+      "English literature",
+      "Dutch literature",
+      "Humurous stories",
+      "Fantasy fiction",
+      "collection:Name"
+    ],
+    "subject_places": [
+      "Ying guo"
+    ],
+    "subject_times": [
+      "Xiandai"
+    ],
+    "genres": [
+      "/tags/OL172T",
+      "/tags/OL169T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 37,
+    "revision": 37,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T11:34:21.437031"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T21:31:34.707213"
+    }
+  }
+}

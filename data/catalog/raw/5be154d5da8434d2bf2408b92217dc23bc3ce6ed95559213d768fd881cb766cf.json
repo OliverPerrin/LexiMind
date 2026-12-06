@@ -1,0 +1,59 @@
+{
+  "url": "https://openlibrary.org/works/OL3151202W.json",
+  "retrievedAt": "2026-12-06T00:15:35.486405+00:00",
+  "sha256": "e1e1c25817850a1aa803f7cf45c17358838b3450cd04207cb2fdf7d79570b3d6",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The personal story of Lyle Menendez is based on a four-and-a-half-year intimate correspondence with the author and covers the murders of Jose and Kitty Menendez by Lyle and his brother Erik and the court trials that ended in hung juries."
+    },
+    "title": "The private diary of Lyle Menendez",
+    "covers": [
+      547734
+    ],
+    "subject_places": [
+      "Beverly Hills",
+      "California"
+    ],
+    "first_publish_date": "1995",
+    "subject_people": [
+      "Lyle Menendez (1968-)",
+      "Erik Menendez (1971-)"
+    ],
+    "key": "/works/OL3151202W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL501274A"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Case studies",
+      "Murder",
+      "Parricide",
+      "Criminals",
+      "Biography",
+      "True Crime"
+    ],
+    "genres": [
+      "/tags/OL166T"
+    ],
+    "latest_revision": 8,
+    "revision": 8,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T02:25:54.801047"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-08-30T03:55:06.902229"
+    }
+  }
+}

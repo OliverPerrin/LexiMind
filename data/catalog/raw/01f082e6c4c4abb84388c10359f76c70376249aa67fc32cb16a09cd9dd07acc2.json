@@ -1,0 +1,169 @@
+{
+  "url": "https://openlibrary.org/works/OL36287W.json",
+  "retrievedAt": "2026-12-06T00:10:28.774437+00:00",
+  "sha256": "de9e76bf183e898388cd1e1cdb16970601d6649e5ee79684455dea6b0a232fd4",
+  "data": {
+    "title": "Le Comte de Monte-Cristo",
+    "key": "/works/OL36287W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL18236A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      14566393,
+      2140955,
+      10500500,
+      10516768,
+      11544629,
+      13125164,
+      1276547,
+      3335296,
+      7723794,
+      9320408,
+      11388669,
+      12339229,
+      12546859,
+      13499699,
+      13674298,
+      13697183,
+      13857192,
+      14058606,
+      14058605,
+      14083359,
+      14083360,
+      14298151,
+      14298152,
+      14298153,
+      14298154,
+      12307817
+    ],
+    "subjects": [
+      "France -- History -- 19th century -- Fiction",
+      "France",
+      "Fiction",
+      "France in fiction",
+      "History",
+      "Adventure and adventurers in fiction",
+      "Readers",
+      "French language",
+      "Adventure and adventurers",
+      "Translations into Yiddish",
+      "Pirates in fiction",
+      "Pirates",
+      "Adventure stories",
+      "Revenge in fiction",
+      "Revenge",
+      "False arrest",
+      "Social life and customs",
+      "Sailors",
+      "False arrest in fiction",
+      "Historical fiction",
+      "Sailors in fiction",
+      "Language study",
+      "French",
+      "Friendship",
+      "Betrayal",
+      "French literature",
+      "Translations into Tagalog",
+      "French literature, study and teaching",
+      "Classic",
+      "romance",
+      "Adventure and adventurers, fiction",
+      "France, history, 1799-1914, fiction",
+      "France, fiction",
+      "Fiction, action & adventure",
+      "Fiction, historical, general",
+      "French language materials",
+      "Historia",
+      "Venganza",
+      "Novela",
+      "Novela histórica",
+      "Loyalty",
+      "Zhang pian xiao shuo",
+      "Continental european fiction (fictional works by one author)",
+      "French fiction",
+      "Translations into Polish",
+      "Fiction, romance, historical, general",
+      "Translations into Chinese",
+      "Chinese fiction",
+      "Translations from French",
+      "Fiction, general",
+      "Judeo-Arabic literature",
+      "Action & Adventure - General",
+      "Historical - General",
+      "Spanish: Grades 3-4",
+      "Literary Criticism & Collections / General",
+      "Tales",
+      "Escapes",
+      "Prisons",
+      "Prisoners",
+      "Franse fiksie",
+      "False imprisonment",
+      "Adventure",
+      "Long Now Manual for Civilization",
+      "Love",
+      "Suspense",
+      "Drama"
+    ],
+    "subject_places": [
+      "France",
+      "Marsailles",
+      "Europe",
+      "Francia"
+    ],
+    "subject_people": [
+      "Alexandre Dumas (1802-1870)",
+      "The Count of Monte Cristo"
+    ],
+    "subject_times": [
+      "19th century",
+      "1700's- 1800's",
+      "Siglo XIX",
+      "1815"
+    ],
+    "first_publish_date": "June 24, 2001",
+    "description": {
+      "type": "/type/text",
+      "value": "\"Farewell, all sentiments that uplift the heart! I have acted as Providence, rewarding the good. Now, let God the Avenger take my place, that I may punish the wicked!\"\r\n\r\nThe year is 1815. Edmond Dantès, a ship’s officer, is preparing to marry the beautiful Mercédès. Through the machinations of the envious accountant Danglars and the jealousy of his romantic rival, Fernand, Dantès is arrested as an enemy of the state. Fearing that his own reputation might be compromised, the deputy public prosecutor, Villefort, has him imprisoned for life in the Château d’If—without a trial. The wretched young man nearly loses his mind from grief; his life is saved by a fellow prisoner in the adjacent cell, the Abbé Faria, who offers him friendship, hope, and, ultimately, a map to a staggering treasure. Following a dramatic escape from prison, Dantès orchestrates his revenge against those who wronged him, assuming the identity of the mysterious and fabulously wealthy Count of Monte Cristo."
+    },
+    "genres": [
+      "/tags/OL164T",
+      "/tags/OL170T",
+      "/tags/OL177T",
+      "/tags/OL180T",
+      "/tags/OL167T"
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q191838"
+      ],
+      "goodreads": [
+        "391568"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 49,
+    "revision": 49,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T08:08:05.006376"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-25T13:46:40.093811"
+    }
+  }
+}

@@ -15,9 +15,23 @@ python3 scripts/build_book_catalog.py --offline
 python3 -m pytest tests/test_catalog -q
 ```
 
-The catalogue uses bounded subject searches and contains 120 works, 96 source
-descriptions, and 16 mapped genres. It is a small discovery selection, not a
+The catalogue uses bounded subject searches and contains 501 works, 486 source
+descriptions, and 26 mapped genres. It is a discovery selection, not a
 balanced research dataset or a comprehensive catalogue.
+
+Most works (381) come from the popularity selection: for each of 49 subjects in
+`POPULAR_SUBJECTS`, the 20 works Open Library ranks highest by reading-log count
+(`sort=readinglog`). It runs after the subject and modern selections, so it never
+replaces their records and cannot readmit a work their reviews decided. A popular
+work needs a cover; its year is the Open Library search year, without the
+publication review the modern additions have. Popularity on Open Library reflects
+that site's readers and includes adult romance and self-published titles.
+
+Every work also carries `readers`, its Open Library reading-log count (want to
+read, currently reading, already read), from cached batch lookups listed under
+`readerCounts` in the manifest. The lookups cover every candidate work, admitted
+or not, so a later review decision rebuilds offline. The count is a dated
+popularity signal, not a rating.
 
 The [modern review](modern_publication_review.json) pins six bounded 2000–2025
 searches, work-response hashes, 18 inclusions and four exclusions. Every original
@@ -34,8 +48,10 @@ catalogue. Community records may still contain errors; source links remain
 visible so users can inspect them.
 
 `selection_review.json` records source-hash-pinned exclusions: one duplicate work,
-five works with unresolved author/contributor attribution, and two uninformative descriptions
-withheld from display. The raw responses remain intact. A changed source hash
+31 works with unresolved author/contributor attribution (26 of them from the
+popularity selection, mostly translators or duplicate author records listed as
+authors), two editorial exclusions from the popularity selection, and two
+uninformative descriptions withheld from display. The raw responses remain intact. A changed source hash
 aborts the build pending fresh review. Corrupt cache hashes, invalid source
 timestamps, duplicate title/author identities, and malformed search responses
 also abort before publication; ordinary missing work metadata is recorded as an
@@ -44,12 +60,17 @@ explicit rejection.
 Descriptions are preserved, not model-generated. Some Open Library records use
 Markdown or contain short descriptions; absent descriptions remain empty.
 Genre filters are deterministic mappings from explicit Open Library subjects;
-the original subjects remain available. Mood labels are empty because no
+the original subjects remain available. Two labels give way to more specific
+evidence on the same record: a work mapped to a fiction genre drops nonfiction
+labels such as History or Psychology, and a work mapped to Young adult, Romance,
+Thriller, Horror, or Dystopian leaves Children's books. Two author records with
+one identical name are shown as one credit. Mood labels are empty because no
 validated editorial mood source is available. The old social-media emotion
 model is not treated as a literary atmosphere classifier.
 
-Work IDs identify works, not editions. Existing `firstPublished` values come from
-the matching search record; nonpositive years are withheld. The 18 modern additions
+Work IDs identify works, not editions. `firstPublished` values for the subject
+and popularity selections come from the matching search record and can be wrong
+for a recent work; nonpositive years are withheld. The 18 modern additions
 have separate source-linked original-publication reviews and `firstPublishedSource`
 attribution. Edition/reprint dates are not used as proof that a work is modern. Covers represent an available edition, not necessarily the first
 edition. ISBNs remain empty until edition records can be represented separately.

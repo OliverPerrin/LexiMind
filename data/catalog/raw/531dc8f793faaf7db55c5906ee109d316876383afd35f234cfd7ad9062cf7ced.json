@@ -1,0 +1,67 @@
+{
+  "url": "https://openlibrary.org/works/OL66059W.json",
+  "retrievedAt": "2026-12-06T00:14:56.249742+00:00",
+  "sha256": "4041d8e70c39b4b35a274377d95c9c8ae965e48dc3c5e970770885bbe46557b7",
+  "data": {
+    "subjects": [
+      "Miscellanea",
+      "Meteorology",
+      "Astronomy",
+      "Curiosities and wonders",
+      "Religion",
+      "Life on other planets",
+      "Unidentified flying objects",
+      "Science",
+      "Fiction, science fiction, general",
+      "Meteorology, miscellanea",
+      "Astronomy, miscellanea",
+      "Science, miscellanea",
+      "Brazilian Cooking"
+    ],
+    "key": "/works/OL66059W",
+    "title": "The book of the damned",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL21506A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      825884,
+      7317379,
+      10920349,
+      14886705,
+      3334226
+    ],
+    "first_publish_date": "1995",
+    "dewey_number": [
+      "001.94"
+    ],
+    "description": "The Book of the Damned was the first published nonfiction work of the author Charles Fort (first edition 1919). Dealing with various types of anomalous phenomena including UFOs, strange falls of both organic and inorganic materials from the sky, odd weather patterns, the possible existence of creatures generally held to be mythological, disappearances of people under strange circumstances, and many other phenomena, the book is historically considered to be the first written in the specific field of anomalistics.",
+    "identifiers": {
+      "wikidata": [
+        "Q7719328"
+      ]
+    },
+    "genres": [
+      "/tags/OL179T"
+    ],
+    "latest_revision": 18,
+    "revision": 18,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-16T02:23:26.818127"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-08-30T09:28:05.049130"
+    }
+  }
+}

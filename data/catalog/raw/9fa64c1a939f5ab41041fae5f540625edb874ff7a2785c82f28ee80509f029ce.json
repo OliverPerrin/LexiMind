@@ -1,0 +1,195 @@
+{
+  "url": "https://openlibrary.org/works/OL40873W.json",
+  "retrievedAt": "2026-12-06T00:09:44.611272+00:00",
+  "sha256": "92c3d9e1f0da6b1fad0083732f320704232bb594c5568da6392eaec16aa051c4",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Cormac McCarthy's tenth novel, The Road, is his most harrowing yet deeply personal work. Some unnamed catastrophe has scourged the world to a burnt-out cinder, inhabited by the last remnants of mankind and a very few surviving dogs and fungi. The sky is perpetually shrouded by dust and toxic particulates; the seasons are merely varied intensities of cold and dampness. Bands of cannibals roam the roads and inhabit what few dwellings remain intact in the woods.\r\n\r\nThrough this nightmarish residue of America a haggard father and his young son attempt to flee the oncoming Appalachian winter and head towards the southern coast along carefully chosen back roads. Mummified corpses are their only benign companions, sitting in doorways and automobiles, variously impaled or displayed on pikes and tables and in cake bells, or they rise in frozen poses of horror and agony out of congealed asphalt. The boy and his father hope to avoid the marauders, reach a milder climate, and perhaps locate some remnants of civilization still worthy of that name. They possess only what they can scavenge to eat, and the rags they wear and the heat of their own bodies are all the shelter they have. A pistol with only a few bullets is their only defense besides flight. Before them the father pushes a shopping cart filled with blankets, cans of food and a few other assets, like jars of lamp oil or gasoline siphoned from the tanks of abandoned vehicles—the cart is equipped with a bicycle mirror so that they will not be surprised from behind.\r\n\r\nThrough encounters with other survivors brutal, desperate or pathetic, the father and son are both hardened and sustained by their will, their hard-won survivalist savvy, and most of all by their love for each other. They struggle over mountains, navigate perilous roads and forests reduced to ash and cinders, endure killing cold and freezing rainfall. Passing through charred ghost towns and ransacking abandoned markets for meager provisions, the pair battle to remain hopeful. They seek the most rudimentary sort of salvation. However, in The Road, such redemption as might be permitted by their circumstances depends on the boy’s ability to sustain his own instincts for compassion and empathy in opposition to his father’s insistence upon their mutual self-interest and survival at all physical and moral costs.\r\n\r\nThe Road was the winner of the 2006 Pulitzer Prize for Literature.\r\n([source][1])\r\n\r\n\r\n  [1]: https://www.cormacmccarthy.com/works/the-road/"
+    },
+    "links": [
+      {
+        "title": "The Road - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Road",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Compassion vs. Cruelty: Why You Should Read “The Road” by Cormac McCarthy",
+        "url": "https://mystudentvoices.com/compassion-vs-cruelty-why-you-should-read-the-road-by-cormac-mccarthy-e57ec099f4f2",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The road to hell",
+        "url": "https://www.theguardian.com/books/2006/nov/04/featuresreviews.guardianreview4",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "THE ROAD BY CORMAC MCCARTHY Review by The Quarterly Conversation",
+        "url": "http://quarterlyconversation.com/the-road-by-cormac-mccarthy-review",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Road by Cormac McCarthy Reviewed by Ted Gioia",
+        "url": "http://www.thenewcanon.com/The_Road.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Road - Shmoop",
+        "url": "https://www.shmoop.com/the-road-mccarthy/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Road. CormacMcCarthy.com",
+        "url": "https://www.cormacmccarthy.com/works/the-road/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/2006/09/25/books/25masl.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Road",
+    "covers": [
+      198120,
+      8373710,
+      9351315,
+      10097205,
+      12287487,
+      13569688,
+      10660317,
+      12227233,
+      12794428,
+      13502173,
+      13989831,
+      13989830,
+      14844146,
+      14581244
+    ],
+    "subject_places": [
+      "United States",
+      "the South",
+      "Appalachia"
+    ],
+    "subjects": [
+      "Fiction",
+      "Dystopia",
+      "Adventure",
+      "post-apocalyptic fiction",
+      "extinction event",
+      "Open Library Staff Picks",
+      "Fathers and sons",
+      "Survival skills",
+      "Regression (Civilization)",
+      "Voyages and travels",
+      "Robinsonades",
+      "Apocalyptic fiction",
+      "Novels",
+      "Apocalypse",
+      "Long Now Manual for Civilization",
+      "Description and travel",
+      "Survival",
+      "Father-son relationship",
+      "Road fiction",
+      "Fathers and sons--Fiction",
+      "Voyages and travels--Fiction",
+      "Regression (Civilization)--Fiction",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 6",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Hunger",
+      "Civilization",
+      "Ethics",
+      "Disasters",
+      "Travel",
+      "Fathers and sons, fiction",
+      "Fiction, dystopian",
+      "Fiction, science fiction, general",
+      "American fiction (fictional works by one author)",
+      "Large type books",
+      "nyt:mass-market-paperback=2008-12-07",
+      "New York Times bestseller",
+      "New York Times reviewed",
+      "Fathers And Sons_Fiction; Fiction_Dystopian; Fiction_Science Fiction_General; American Fiction (Fict",
+      "Fiction, general",
+      "Fiction, horror",
+      "Literary Fiction"
+    ],
+    "subject_people": [
+      "The boy",
+      "the man"
+    ],
+    "key": "/works/OL40873W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL28104A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "When he woke in the woods in the dark and the cold of the night he'd reach out to touch the child sleeping beside him.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "identifiers": {
+      "librarything": [
+        "1222607"
+      ],
+      "wikidata": [
+        "Q1140295"
+      ]
+    },
+    "genres": [
+      "/tags/OL164T",
+      "/tags/OL174T",
+      "/tags/OL179T",
+      "/tags/OL171T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 58,
+    "revision": 58,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T08:15:47.909262"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T02:35:55.157511"
+    }
+  }
+}

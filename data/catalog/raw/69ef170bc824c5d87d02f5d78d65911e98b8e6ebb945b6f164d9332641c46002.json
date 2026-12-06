@@ -1,0 +1,219 @@
+{
+  "url": "https://openlibrary.org/works/OL61982W.json",
+  "retrievedAt": "2026-12-06T00:14:05.255496+00:00",
+  "sha256": "1e6b5d9c32707225672f4f47db716f8422eba3941307630437252c87db069ee1",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The Odyssey (/ˈɒdəsi/; Greek: Ὀδύσσεια, Odýsseia) is one of two major ancient Greek epic poems attributed to Homer. It is, in part, a sequel to the Iliad, the other work ascribed to Homer. The poem is fundamental to the modern Western canon, and is the second oldest extant work of Western literature, the Iliad being the oldest. Scholars believe it was composed near the end of the 8th century BC, somewhere in Ionia, the Greek coastal region of Anatolia. - [Wikipedia][1]\r\n\r\n  [1]: https://en.wikipedia.org/wiki/Odyssey"
+    },
+    "links": [
+      {
+        "title": "Wikipedia entry",
+        "url": "http://en.wikipedia.org/wiki/Odyssey",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Ὀδύσσεια",
+    "covers": [
+      9045853,
+      6514653,
+      6546118,
+      3353503,
+      1260433,
+      743236,
+      4913536,
+      907993,
+      2762026,
+      5240424,
+      246520,
+      117335,
+      759401,
+      567488,
+      104318,
+      6755279,
+      7908243,
+      7908286,
+      8551415,
+      8701599,
+      8829733,
+      9150044,
+      10165849,
+      10331235
+    ],
+    "subject_places": [
+      "Belluno",
+      "Italy",
+      "Troy (Extinct city)",
+      "Turkey"
+    ],
+    "subjects": [
+      "great_books_of_the_western_world",
+      "Poetry",
+      "Fiction",
+      "Classical literature",
+      "Open Library Staff Picks",
+      "Juvenile literature",
+      "Horses",
+      "Mythology, Greek, in literature",
+      "Diseases",
+      "Greek Mythology",
+      "great_books",
+      "Literatura grega clássica",
+      "Classic Literature",
+      "Homer",
+      "Greek Epic poetry",
+      "Hymns, Greek (Classical)",
+      "Greek poetry",
+      "Epic poetry",
+      "Greek Epic poety",
+      "Odysseus (Greekmythology)",
+      "History and criticism",
+      "Early works to 1800",
+      "Poesía",
+      "Poesia épica",
+      "Poesía épica griega",
+      "Greek literature",
+      "Long Now Manual for Civilization",
+      "Poésie",
+      "Trojan War -- Poetry",
+      "Trojan War. fast (OCoLC)fst01157294",
+      "Epen",
+      "Klassieke oudheid",
+      "Grieks",
+      "Poésie épique grecque",
+      "Mythology",
+      "Poetry as Topic",
+      "Greek World",
+      "Greek poetry, history and criticism",
+      "Poetry (poetic works by one author)",
+      "Continental european drama (dramatic works by one author)",
+      "Children's poetry",
+      "Mythology, classical",
+      "Drama (dramatic works by one author)",
+      "In literature",
+      "Mythology, juvenile literature",
+      "Literature",
+      "open_syllabus_project",
+      "Drama",
+      "Children's fiction",
+      "Greece, fiction",
+      "La Guerra de Troya",
+      "Mitología, Griega",
+      "Continental european fiction (fictional works by one author)",
+      "Greek language, readers",
+      "Translations into English",
+      "Greek literature, translations into english",
+      "Fiction (fictional works by one author)",
+      "Classical Epic poetry",
+      "Classical literature, translations into english",
+      "Ancient, Classical & Medieval",
+      "Translations",
+      "Odysseus (Classical mythology.)",
+      "Ancient & Classical",
+      "Epic",
+      "Achilles (greek mythology) -- poetry",
+      "Epic poetry, greek -- translations into english",
+      "Ulysse (mythologie grecque)",
+      "Greek poetry, translations into english",
+      "Odysseus (greek mythology), juvenile literature",
+      "Odysseus",
+      "Epic poetry, greek",
+      "Epic poetry, greek--translations into english",
+      "Pa4025.a5 s5",
+      "700=aacr2",
+      "Pa4025.a5 f5 1998",
+      "883/.01",
+      "Pa4025 .a5 h766o 1998",
+      "General",
+      "Pa4022 .p19 1992",
+      "Pa4025.a6 g37 1994",
+      "Pa4025.a5 f34 2006",
+      "Homère (08.?-08.? av. j.-c.)",
+      "Homère , (08.?-08.? av. j.-c.)",
+      "Épopées grecques--traductions anglaises",
+      "Mythologie grecque",
+      "Pa4025.a5 m74 1995",
+      "18.43",
+      "Classics",
+      "Pa4022 .p9 1980",
+      "Pa4021 .a2 1991",
+      "Greek language",
+      "Readers",
+      "Trojan War",
+      "Commerce",
+      "Lingüística",
+      "Ensayos",
+      "Funcionalismo (Lingüística)",
+      "Achilles (Greek mythology)",
+      "Translations into Italian",
+      "Educational tests and measurements",
+      "Cities and towns",
+      "Growth",
+      "Library",
+      "Personal copy",
+      "Water resources development",
+      "Translations into Ukrainian",
+      "POETRY / Ancient, Classical & Medieval",
+      "Translations into Greek (Modern)",
+      "Translations into German",
+      "Translations into Latin",
+      "Classical Mythology",
+      "Odysseus (Greek mythology)",
+      "Mythology, Greek"
+    ],
+    "subject_people": [
+      "Homer",
+      "Odysseus (Greek mythology)",
+      "Odysseus King of Ithaca (Mythological character)",
+      "Achilles (Greek mythology)",
+      "Calypso (Greek mythology)",
+      "Achille (Mythologie grecque)",
+      "Ulysse (Mythologie grecque)",
+      "Penelope (Greek mythology)",
+      "Greeks",
+      "Greek Gods"
+    ],
+    "key": "/works/OL61982W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL18404A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_publish_date": "January 1999",
+    "subject_times": [
+      "Trojan War",
+      "Guerre de Troie"
+    ],
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL176T",
+      "/tags/OL167T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 179,
+    "revision": 179,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-16T00:31:43.557423"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:18:22.809995"
+    }
+  }
+}

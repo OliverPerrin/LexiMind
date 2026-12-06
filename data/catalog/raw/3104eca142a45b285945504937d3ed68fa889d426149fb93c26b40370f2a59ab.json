@@ -1,0 +1,78 @@
+{
+  "url": "https://openlibrary.org/works/OL25515697W.json",
+  "retrievedAt": "2026-12-06T00:08:29.918578+00:00",
+  "sha256": "3109d911d5b2b284e4dae15ec9120ac6124749e9af158f12438544ad75b216c5",
+  "data": {
+    "type": {
+      "key": "/type/work"
+    },
+    "title": "Twisted Games",
+    "subjects": [
+      "Romance",
+      "new adult romance",
+      "forbidden love",
+      "bodyguard romance",
+      "dark romance",
+      "enemies to lovers",
+      "slow burn",
+      "angst",
+      "steamy",
+      "Fiction, romance, general",
+      "Fiction, general",
+      "Serie:Twisted",
+      "anthology",
+      "Anthologie",
+      "book_set",
+      "Romantic Suspense",
+      "Contemporary Romance"
+    ],
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL9180803A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "key": "/works/OL25515697W",
+    "covers": [
+      12821465,
+      12821461,
+      13732099
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "She can never be his…but he’s taking her anyway.\r\n\r\nStoic, broody, and arrogant, elite bodyguard Rhys Larsen has two rules: 1) Protect his clients at all costs 2) Do not become emotionally involved. Ever.\r\n\r\nHe has never once been tempted to break those rules…until her.\r\n\r\nBridget von Ascheberg. A princess with a stubborn streak that matches his own and a hidden fire that reduces his rules to ash. She’s nothing he expected and everything he never knew he needed.\r\n\r\nDay by day, inch by inch, she breaks down his defenses until he’s faced with a truth he can no longer deny: he swore an oath to protect her, but all he wants is to ruin her. Take her.\r\n\r\nBecause she’s his.\r\n\r\nHis princess.\r\n\r\nHis forbidden fruit.\r\n\r\nHis every depraved fantasy.\r\n\r\n***\r\n\r\nRegal, strong-willed, and bound by the chains of duty, Princess Bridget dreams of the freedom to live and love as she chooses.\r\n\r\nBut when her brother abdicates, she’s suddenly faced with the prospect of a loveless, politically expedient marriage and a throne she never wanted.\r\n\r\nAnd as she navigates the intricacies—and treacheries—of her new role, she must also hide her desire for a man she can’t have.\r\n\r\nHer bodyguard.\r\n\r\nHer protector.\r\n\r\nHer ultimate ruin.\r\n\r\n\r\nUnexpected and forbidden, theirs is a love that could destroy a kingdom…and doom them both.\r\n\r\n\r\nTwisted Games is a contemporary royal bodyguard romance. It’s book two of the Twisted series but can be read as a standalone.\r\n\r\nWarning: This book contains a possessive hero, explicit content, and profanity."
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327005L"
+        },
+        "position": "2"
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL177T"
+      }
+    ],
+    "latest_revision": 22,
+    "revision": 22,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2021-10-01T03:59:02.759592"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:28:10.526999"
+    }
+  }
+}

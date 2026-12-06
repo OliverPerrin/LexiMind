@@ -71,6 +71,10 @@ export function validateCatalog(input: unknown): Book[] {
       !object(publicationSource) || !text(publicationSource.name) ||
       !httpsUrl(publicationSource.url) || entry.firstPublished === null
     )) throw new Error(`Invalid original-publication evidence: ${entry.id}`);
+    const readers = entry.readers;
+    if (readers !== undefined && !(typeof readers === "number" && Number.isInteger(readers) && readers >= 0)) {
+      throw new Error(`Invalid reader count: ${entry.id}`);
+    }
     ids.add(entry.id);
     // Unknown source fields/hashes stay in the archive, reducing the browser payload.
     return {
@@ -81,6 +85,7 @@ export function validateCatalog(input: unknown): Book[] {
       ...(object(publicationSource) ? { firstPublishedSource: {
         name: publicationSource.name as string, url: publicationSource.url as string,
       } } : {}),
+      ...(typeof readers === "number" ? { readers } : {}),
       source: { name: "Open Library", url: source.url as string, retrievedAt: source.retrievedAt },
       identifiers: { openLibraryWork: identifiers.openLibraryWork, isbns: [...identifiers.isbns] },
     };

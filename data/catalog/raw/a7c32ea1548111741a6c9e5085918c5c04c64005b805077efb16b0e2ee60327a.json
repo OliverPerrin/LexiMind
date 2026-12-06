@@ -1,0 +1,225 @@
+{
+  "url": "https://openlibrary.org/works/OL24156W.json",
+  "retrievedAt": "2026-12-06T00:11:20.208498+00:00",
+  "sha256": "54959dbd06e2f154e929f679e36557415ddd32a015edd93713b5306153cf3634",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Mr. Gabriel Utterson is a serious, austere lawyer living a humdrum life in Victorian London. Yet there is a strange clause in his friend, Dr. Henry Jekyll's will: should he disappear for more than 3 months, everything will be inherited by Hyde. But after Edward Hyde's darker nature is revealed one dark winters night, Mr. Utterson begins to investigate the connection between the two men, and finds the dark secret binding them closer then he could have ever thought imaginable.\r\n\r\nAdapted countless times in film, some times in video game form, and referenced countless times in popular culture, here is the story that started it all: The Strange Case of Dr. Jekyll & Mr. Hyde!"
+    },
+    "title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+    "covers": [
+      295773,
+      7887036,
+      8223387,
+      10767433,
+      9388457,
+      8011159,
+      10555762,
+      2273488,
+      10592503,
+      402513,
+      10655581,
+      3107277,
+      7188956,
+      7372161,
+      6857488,
+      8021798,
+      8022086,
+      8022831,
+      8102618,
+      8329292,
+      8332408,
+      8805140,
+      8971299,
+      10304449,
+      10406768,
+      10411220,
+      10558878,
+      10571895,
+      10636646,
+      10701511,
+      10780392,
+      10780393,
+      10810277,
+      11028848,
+      11169180,
+      11330537,
+      12605029,
+      12362000,
+      12514817,
+      12665986,
+      12692251,
+      11610807,
+      12621821
+    ],
+    "subject_places": [
+      "London (England)",
+      "England",
+      "London",
+      "Londres (Inglaterra)",
+      "Londrés (Inglaterra)",
+      "Inglaterra",
+      "Londres"
+    ],
+    "first_publish_date": "1875",
+    "key": "/works/OL24156W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL25963A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "19th century",
+      "16e siècle"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Fiction",
+      "Physicians",
+      "Physicians in fiction",
+      "Multiple personality in fiction",
+      "Multiple personality",
+      "Self-experimentation in medicine in fiction",
+      "Self-experimentation in medicine",
+      "Ficción",
+      "Médicos",
+      "Novela de terror",
+      "Personalidad múltiple",
+      "Supernatural in fiction",
+      "Supernatural",
+      "Horror stories",
+      "Horror fiction",
+      "Conduct of life",
+      "London (England)",
+      "Science Fiction & Fantasy",
+      "England in fiction",
+      "Scottish Horror tales",
+      "Mystery and detective stories",
+      "Horror",
+      "Classic Literature",
+      "Open Library Staff Picks",
+      "open_syllabus_project",
+      "Conduct of life in fiction",
+      "Juvenile fiction",
+      "History and criticism",
+      "Horror tales",
+      "English fiction",
+      "Social conditions",
+      "Good and evil",
+      "Strange case of Dr. Jekyll and Mr. Hyde (Stevenson, Robert Louis)",
+      "Paranormal fiction",
+      "Allegories",
+      "British and irish fiction (fictional works by one author)",
+      "Jekyll, doctor (fictitious character), fiction",
+      "Physicians, fiction",
+      "England, fiction",
+      "London (england), fiction",
+      "Fiction, horror",
+      "Fiction, psychological",
+      "Fiction, short stories (single author)",
+      "Children's fiction",
+      "Supernatural, fiction",
+      "Good and evil, fiction",
+      "English literature",
+      "Military, medieval",
+      "History",
+      "Frankenstein (fictitious character), fiction",
+      "Geneva (switzerland), fiction",
+      "Scientists, fiction",
+      "English Horror tales",
+      "Short stories",
+      "Children: Grades 4-6",
+      "Bien y mal",
+      "Novela",
+      "Graphic novels",
+      "Comic books, strips, etc.",
+      "Psychological fiction",
+      "Monsters",
+      "Science fiction",
+      "Inglés (Lengua)",
+      "Lecturas adaptadas",
+      "Textos para extranjeros",
+      "English",
+      "Modern Literature",
+      "Medicine, fiction",
+      "British and irish drama (dramatic works by one author)",
+      "Adaptations",
+      "Comic books, strips",
+      "Comics & graphic novels, horror",
+      "Comics & graphic novels, literary",
+      "Russian language materials",
+      "Poésie française",
+      "Anthologies",
+      "Gothic fiction (Literary genre), English",
+      "Médecins",
+      "Romans, nouvelles",
+      "Personnalité multiple",
+      "Récits d'horreur",
+      "Murderers",
+      "Spanish language materials",
+      "Asesinos",
+      "Novela juvenil",
+      "Cuentos de terror",
+      "Self-experiment in medicine",
+      "Long Now Manual for Civilization",
+      "London (England) -- Fiction",
+      "Physicians -- Fiction",
+      "Self-experimentation in medicine -- Fiction",
+      "Multiple personality -- Fiction",
+      "Fiction, thrillers, suspense"
+    ],
+    "subject_people": [
+      "Gabriel John Utterson",
+      "Dr Henry Jekyll",
+      "Edward Hyde",
+      "Dr Lanyon",
+      "Richard Enfield",
+      "Henry Jekyll (Fictitious character)",
+      "Edward Hyde (Fictitious character)",
+      "Sir Danvers Carew (fictitious)"
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Mr. Utterson the lawyer was a man of a rugged countenance that was never lighted by a smile; cold, scanty and embarrassed in discourse; backward in sentiment; lean, long, dusty, dreary and yet somehow lovable."
+    },
+    "links": [
+      {
+        "title": "Booksdata.org",
+        "url": "https://worldcat.booksdata.org/book/BD00055545/the-strange-case-of-dr-jekyll-and-mr-hyde-and-other-tales-of-terror-robert-louis-stevenson-9780141439730",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL171T",
+      "/tags/OL179T",
+      "/tags/OL175T",
+      "/tags/OL174T",
+      "/tags/OL180T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 24,
+    "revision": 24,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-08T22:45:44.848463"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T09:50:22.924717"
+    }
+  }
+}

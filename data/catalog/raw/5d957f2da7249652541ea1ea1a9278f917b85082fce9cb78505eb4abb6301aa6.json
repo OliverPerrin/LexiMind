@@ -1,0 +1,205 @@
+{
+  "url": "https://openlibrary.org/works/OL76833W.json",
+  "retrievedAt": "2026-12-06T00:10:07.792818+00:00",
+  "sha256": "da9f95b82974f7cc56026f7e85a6533584ba2db9f042a898b71471130e7b890d",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Angels & Demons is a 2000 bestselling mystery-thriller novel written by American author Dan Brown and published by Pocket Books and then by Corgi Books. The novel introduces the character Robert Langdon, who recurs as the protagonist of Brown's subsequent novels. Angels & Demons shares many stylistic literary elements with its sequels, such as conspiracies of secret societies, a single-day time frame, and the Catholic Church. Ancient history, architecture, and symbology are also heavily referenced throughout the book.\r\n\r\n\r\n----------\r\nContains:\r\n[Angels & Demons [1/2]](https://openlibrary.org/works/OL34545389W)\r\n[Angels & Demons [1/2]](https://openlibrary.org/works/OL36748095W)\r\n[Angels & Demons [1/3]](https://openlibrary.org/works/OL17742693W)\r\n\r\nContained in:\r\n[Angels & Demons / The Da Vinci Code](https://openlibrary.org/works/OL15290520W)"
+    },
+    "links": [
+      {
+        "url": "http://danbrown.com/angels-demons/",
+        "title": "Angels & Demons | Dan Brown",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Angels & Demons - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Angels_%26_Demons",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "https://www.publishersweekly.com/978-0-671-02735-3",
+        "title": "Fiction Book Review: Angels & Demons by Dan Brown, Author Atria ...",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Angels & Demons",
+    "covers": [
+      11408459,
+      10493475,
+      12603093,
+      13524348,
+      13674413,
+      13729122
+    ],
+    "subject_places": [
+      "Vatican City",
+      "Rome",
+      "Italy",
+      "Vaticano",
+      "Switzerland",
+      "Vatican",
+      "CERN",
+      "Castel Sant'Angelo",
+      "St. Peter's Square",
+      "Tiber River",
+      "College of Cardinals",
+      "Rome (Italy)"
+    ],
+    "subjects": [
+      "heparin",
+      "ambigrams",
+      "antimatter",
+      "Freemasons",
+      "Swiss Guard",
+      "Murder",
+      "Investigation",
+      "Women scientists",
+      "College teachers",
+      "Terrorism",
+      "Catholic Church",
+      "Fiction",
+      "Action and adventure fiction",
+      "papacy",
+      "signs and symbols",
+      "secret societies",
+      "anti-Catholicism",
+      "Illuminati",
+      "vendetta",
+      "crimes against physicists",
+      "religious educators",
+      "popes",
+      "election",
+      "Anticatolicismo",
+      "Cryptographers",
+      "Papas",
+      "Physicists",
+      "Símbolos",
+      "Educadores religiosos",
+      "Vendeta",
+      "Sociedades secretas",
+      "Físicos",
+      "Crimes against",
+      "Elección",
+      "Adventure stories",
+      "Delitos contra",
+      "Sante sede",
+      "Novela de suspense",
+      "Ficción",
+      "Adventure fiction",
+      "Signos y símbolos",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Detective and mystery stories",
+      "American fiction",
+      "Verschwörung",
+      "Appreciation",
+      "Geheimbund",
+      "Art appreciation",
+      "FICTION / Thrillers / General",
+      "FICTION / Thrillers / Suspense",
+      "Fiction, suspense",
+      "Vatican city, fiction",
+      "Langdon, robert (fictitious character), fiction",
+      "Fiction, thrillers, general",
+      "Educators",
+      "American literature",
+      "Langdon, Robert (Personnage fictif)",
+      "Romans",
+      "Sociétés secrètes",
+      "Papes",
+      "Église catholique",
+      "Illuminés",
+      "Élection",
+      "Roman policier américain",
+      "Large type books",
+      "nyt:mass-market-paperback=2009-02-22",
+      "New York Times bestseller",
+      "Fiction, thrillers, suspense",
+      "Translations into Serbian",
+      "Motion pictures, united states",
+      "Papauté",
+      "Romans, nouvelles",
+      "American drama",
+      "collectionid:dbrl",
+      "Thrillers",
+      "Fictional works",
+      "Suspense fiction",
+      "Suspense"
+    ],
+    "subject_people": [
+      "Robert Langdon",
+      "Vittoria Vetra",
+      "Leonardo Vetra",
+      "Saint Peter",
+      "Camerlengo Carlo Ventresca",
+      "Saverio Mortati",
+      "Ernesto Olivetti",
+      "Captain Rocher",
+      "Hassassin",
+      "Maximilian Kohler",
+      "Gunther Glick",
+      "Lieutenant Chartrand",
+      "Cardinal Ebner",
+      "Cardinal Lamassé",
+      "Cardinal Guidera",
+      "Cardinal Baggia",
+      "Chinita Macri",
+      "Robert Langdon (Fictitious character)"
+    ],
+    "key": "/works/OL76833W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL39307A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "author": {
+          "key": "/people/seabelis"
+        },
+        "comment": "first sentence",
+        "excerpt": "Physicist Leonardo Vetra smelled burning flesh, and he knew it was his own."
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "genres": [
+      "/tags/OL164T",
+      "/tags/OL180T",
+      "/tags/OL175T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 92,
+    "revision": 92,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-16T10:23:53.515424"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T05:39:17.438843"
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "url": "https://openlibrary.org/works/OL273184W.json",
+  "retrievedAt": "2026-12-06T00:12:58.508464+00:00",
+  "sha256": "784d145af67a95efef9b5499b5322e65243288ab056bab5993fa72a30341d430",
+  "data": {
+    "first_publish_date": "May 3, 2005",
+    "key": "/works/OL273184W",
+    "title": "The Intelligent Investor",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL69672A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      36434,
+      22146,
+      34538,
+      6404280,
+      22147,
+      -1,
+      29117,
+      10328222,
+      3160670,
+      13161822,
+      8060906,
+      9168569,
+      13270364,
+      12192541,
+      8006105
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "This classic text is annotated to update Graham's timeless wisdom for today's market conditions... \r\n\r\nThe greatest investment advisor of the twentieth century, Benjamin Graham, taught and inspired people worldwide. Graham's philosophy of \"value investing\" -- which shields investors from substantial error and teaches them to develop long-term strategies -- has made *The Intelligent Investor* the stock market bible ever since its original publication in 1949.\r\n\r\nOver the years, market developments have proven the wisdom of Graham's strategies. While preserving the integrity of Graham's original text, this revised edition includes updated commentary by noted financial journalist Jason Zweig, whose perspective incorporates the realities of today's market, draws parallels between Graham's examples and today's financial headlines, and gives readers a more thorough understanding of how to apply Graham's principles.\r\n\r\nVital and indispensable, this HarperBusiness Essentials edition of *The Intelligent Investor* is the most important book you will ever read on how to reach your financial goals."
+    },
+    "dewey_number": [
+      "332.670973"
+    ],
+    "subject_times": [
+      "1949"
+    ],
+    "subjects": [
+      "Securities",
+      "Investments",
+      "investing",
+      "value investing",
+      "stock market",
+      "personal finance",
+      "security analysis",
+      "Graham's number",
+      "security selection",
+      "margin of safety",
+      "Mr. MarketBenjamin Graham",
+      "Warren Buffett",
+      "Seth Klarman",
+      "Joel Greenblatt",
+      "Mohnish Pabrai",
+      "Charlie Munger",
+      "Peter Lynch",
+      "Philip Fisher",
+      "David Gardner",
+      "Carl Icahnlong-term investing",
+      "undervalued stocks",
+      "patient investing",
+      "Nonfiction",
+      "Valeurs mobilières",
+      "Investimentos",
+      "Investissements",
+      "Painting",
+      "History",
+      "Investeringen",
+      "Portfolio-analyse",
+      "Mr. Market",
+      "Hg4521 .g665 2003",
+      "332.67/8",
+      "Bo rse",
+      "Aktienanlage",
+      "Kapitalanlage",
+      "Wertpapieranlage",
+      "Kabushikisōba",
+      "Finance",
+      "Business"
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "What do we mean by \"investor\"?"
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 21,
+    "revision": 21,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-25T03:20:45.475525"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-12-02T04:25:27.840503"
+    }
+  }
+}

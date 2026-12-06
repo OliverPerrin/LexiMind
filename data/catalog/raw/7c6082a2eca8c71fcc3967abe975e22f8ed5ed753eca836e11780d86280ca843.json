@@ -1,0 +1,122 @@
+{
+  "url": "https://openlibrary.org/works/OL45885W.json",
+  "retrievedAt": "2026-12-06T00:11:34.567795+00:00",
+  "sha256": "7032aca42bb6aff7b79c8ec8cd1cee3ec8c4277712aa4f1d0cf9f342b5d61c9a",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "This book is a great book for all ages. It is a fantasy/adventure book.The BFG stands for 'Big Friendly Giant'. He isn't like other giants, instead of going out to different countries to eat children he catches dreams. When he find's a little orphan girl watching him, he kidnaps her because he doesn't want anyone to find out that he was there, but when they arrive at giant's land they become friends and set off into the world to save all the children from the hungry giants."
+    },
+    "title": "The BFG",
+    "covers": [
+      9176033
+    ],
+    "subject_places": [
+      "England",
+      "Ying guo",
+      "Unknown World"
+    ],
+    "subjects": [
+      "Open Library Staff Picks",
+      "Roald Dahl",
+      "Tweens",
+      "Teens",
+      "Teenagers",
+      "YA",
+      "Juvenile",
+      "Fiction",
+      "Fantasy",
+      "Make-believe",
+      "Literature",
+      "Chapters",
+      "Chapter Book",
+      "Books",
+      "Story",
+      "Stories",
+      "Humor",
+      "Funny",
+      "Adventure",
+      "Friendly",
+      "Giants",
+      "Orphans",
+      "Kidnapping",
+      "Dreamcatcher",
+      "Children's fiction",
+      "Giants, fiction",
+      "Orphans, fiction",
+      "Humorous stories",
+      "Juvenile works",
+      "Children's stories",
+      "Juvenile fiction",
+      "Magie",
+      "Humour",
+      "Friendship",
+      "Rescues",
+      "Translations into Chinese",
+      "Tong hua",
+      "Tales",
+      "Literature and fiction, juvenile",
+      "Reuzen",
+      "Jeugdboeken ; verhalen",
+      "Children's stories, English",
+      "nyt:childrens-middle-grade-paperback=2016-06-26",
+      "New York Times bestseller",
+      "Gigante",
+      "Novela juvenil",
+      "Huéfanos",
+      "Bien y mal",
+      "Fantasy & Magic",
+      "Spanish language materials",
+      "Child and youth fiction",
+      "Juvenile drama",
+      "Children's plays, English",
+      "Young Adult"
+    ],
+    "subject_people": [
+      "The BFG",
+      "Sophie",
+      "(Fictitious characters) British",
+      "The Queen of England",
+      "Mr. Tibbs"
+    ],
+    "key": "/works/OL45885W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL34184A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_times": [
+      "Xian dai"
+    ],
+    "location": "/works/OL45885W",
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL174T",
+      "/tags/OL172T",
+      "/tags/OL164T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 73,
+    "revision": 73,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T11:34:21.437031"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T02:20:31.500142"
+    }
+  }
+}

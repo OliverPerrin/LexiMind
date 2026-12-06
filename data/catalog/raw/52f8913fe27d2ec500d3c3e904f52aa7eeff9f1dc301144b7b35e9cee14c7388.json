@@ -1,0 +1,141 @@
+{
+  "url": "https://openlibrary.org/works/OL2629977W.json",
+  "retrievedAt": "2026-12-06T00:13:25.450396+00:00",
+  "sha256": "2fa148e8a6caed3954430a36882f9788ba99059f6311ff25822b884fb56fd5ab",
+  "data": {
+    "key": "/works/OL2629977W",
+    "title": "The 7 Habits of Highly Effective People",
+    "first_publish_date": "June 2001",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL383159A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      10079937,
+      10858579,
+      2129975,
+      513288,
+      7239071,
+      7348927,
+      6632059,
+      6193158,
+      1385844,
+      929653,
+      9195821,
+      9195831,
+      1056186,
+      392161,
+      7348926,
+      6879281,
+      7101521,
+      8672563,
+      8179279,
+      8566857,
+      8612374,
+      8738107,
+      8756228,
+      8763945,
+      8784259,
+      9321181,
+      10478305,
+      10357721,
+      10531715,
+      10836458
+    ],
+    "subjects": [
+      "Success- Psychological aspects",
+      "Character",
+      "Success",
+      "Psychological aspects",
+      "Aspectos psicológicos",
+      "Carácter",
+      "Exito",
+      "Psychological aspects of Success",
+      "Self-actualization",
+      "Self-management",
+      "Éxito",
+      "Achievement",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 12",
+      "Miniature books",
+      "Specimens",
+      "Success, psychological aspects",
+      "Motivational",
+      "Cheng gong fa",
+      "Self-actualization (Psychology)",
+      "Psychologie du travail",
+      "Ethique",
+      "Déontologie professionnelle",
+      "Développement personnel",
+      "Successful people",
+      "Logro",
+      "Exito en los negocios",
+      "Autoadministración (Psicología)",
+      "Leadership",
+      "Personality",
+      "Self-evaluation",
+      "Efficiency",
+      "Comportement social",
+      "Aspects psychologiques",
+      "Compétences",
+      "Attitudes",
+      "Ontwikkelingspsychologie",
+      "Management",
+      "Leidinggeven",
+      "Zelfontwikkeling",
+      "Effectiviteit",
+      "Psychology",
+      "Erfolg",
+      "Führungskraft",
+      "Karriereplanung",
+      "Lebensführung",
+      "Ratgeber",
+      "Selbsterziehung",
+      "Caractère",
+      "Succès",
+      "Guides, manuels",
+      "Success--psychological aspects",
+      "Bf637.s8 c68 1989",
+      "Bf 637.s8 c873 1989",
+      "158",
+      "Family",
+      "Child rearing",
+      "Conduct of life",
+      "Business"
+    ],
+    "dewey_number": [
+      "158"
+    ],
+    "lc_classifications": [
+      "BF'637'S8'C68'1989"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "*New York Times bestseller—over 40 million copies sold*\r\n*The #1 Most Influential Business Book of the Twentieth Century*\r\n\r\nOne of the most inspiring and impactful books ever written, The 7 Habits of Highly Effective People has captivated readers for nearly three decades. It has transformed the lives of presidents and CEOs, educators and parents—millions of people of all ages and occupations. Now, this 30th anniversary edition of the timeless classic commemorates the wisdom of the 7 Habits with modern additions from Sean Covey.\r\n\r\nThe 7 Habits have become famous and are integrated into everyday thinking by millions and millions of people. Why? Because they work!\r\n\r\nWith Sean Covey’s added takeaways on how the habits can be used in our modern age, the wisdom of the 7 Habits will be refreshed for a new generation of leaders."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 33,
+    "revision": 33,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T00:07:26.667749"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:23.453257"
+    }
+  }
+}

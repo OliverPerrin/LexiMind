@@ -1,0 +1,129 @@
+{
+  "url": "https://openlibrary.org/works/OL492647W.json",
+  "retrievedAt": "2026-12-06T00:20:04.494553+00:00",
+  "sha256": "86901489a12a4bef877cb2303b05c376210e5fd08e13d979c178333ad164c902",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "When Percy Jackson gets an urgent distress call from his friend Grover, he immediately prepares for battle.  He knows he will need his powerful demigod allies at his side, his trusty bronze sword Riptide, and…a ride from his mom.\r\n\r\nThe demigods rush to the rescue to find that Grover has made an important discovery: two powerful half-bloods whose parentage is unknown.  But that’s not all that awaits them.  The titan lord Kronos has devised his most treacherous plot yet, and the young heroes have just fallen prey.\r\n\r\nThey’re not the only ones in danger.  An ancient monster has arisen—one rumored to be so powerful it could destroy Olympus—and Artemis, the only goddess who might know how to track it, is missing.  Now Percy and his friends, along with the Hunters of Artemis, have only a week to find the kidnapped goddess and solve the mystery of the monster she was hunting.  Along the way, they must face their most dangerous challenge yet: the chilling prophecy of the titan’s curse."
+    },
+    "title": "The Titan's Curse",
+    "covers": [
+      14601475,
+      2815296,
+      7677834,
+      10408814,
+      1474616,
+      1817678,
+      6441738,
+      6310069,
+      10525423,
+      12372733,
+      12920928,
+      10716117,
+      8514726,
+      7274680,
+      7401817,
+      -1,
+      12202519,
+      12204519,
+      13706299,
+      14171440,
+      14171441,
+      14171442,
+      14171443
+    ],
+    "subject_places": [
+      "New York",
+      "Long Island",
+      "New York City",
+      "Nevada",
+      "Washington D.C.",
+      "Mount Olympus"
+    ],
+    "subjects": [
+      "Serie:Percy_Jackson_and_the_Olympians",
+      "nyt:series_books=2007-07-21",
+      "New York Times bestseller",
+      "Fictitious Character",
+      "Fiction",
+      "Greek Mythology",
+      "Juvenile fiction",
+      "Titans (Mythology)",
+      "Monsters",
+      "Mythical Animals",
+      "Fantasy",
+      "Investigation",
+      "Missing persons",
+      "Legends, Myths, Fables",
+      "Gods, fiction",
+      "Mythical animals in fiction",
+      "Monsters in fiction",
+      "Greek mythology in fiction",
+      "Animals, mythical, fiction",
+      "Animales fabulosos",
+      "Children's fiction",
+      "Young adult fiction"
+    ],
+    "key": "/works/OL492647W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL30765A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "Modern Times",
+      "21st-Century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_people": [
+      "Kronos",
+      "Percy Jackson",
+      "Poseidon",
+      "Zeus",
+      "Athena",
+      "Artemis (Greek deity)"
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q1140036"
+      ],
+      "librarything": [
+        "2294891"
+      ]
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327417L"
+        },
+        "position": "3"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 50,
+    "revision": 50,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T03:33:16.906643"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:37:27.811488"
+    }
+  }
+}

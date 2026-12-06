@@ -1,0 +1,101 @@
+{
+  "url": "https://openlibrary.org/works/OL3126628W.json",
+  "retrievedAt": "2026-12-06T00:16:25.253340+00:00",
+  "sha256": "eedf16d30223f48a7887171cfe9924dda1113c0093b9ffb5e97c05a6778a3112",
+  "data": {
+    "first_publish_date": "1995",
+    "description": {
+      "type": "/type/text",
+      "value": "The relationship between Freddie Mercury and Jim Hutton evolved over several months in 1984 and 1985. Even when they first slept together Hutton had no idea who Mercury was, and when the star told him his name it meant nothing to him. Hutton worked as a barber at the Savoy Hotel and retained his job and his lodgings in Sutton, Surrey, for two years after moving in with Mercury, and then worked as his gardener. He was never fully assimilated into Mercury's jet-setting lifestyle, nor did he want to be, but from 1985 until Mercury's death in 1991 he was closer to him than anyone and knew all Mercury's closest friends: the other members of Queen, Elton John, David Bowie, Phil Collins to name a few. Ever present at the countless Sunday lunch gatherings and opulent parties, Hutton has a wealth of anecdotes about as well as a deep understanding of, Mercury's life. He also nursed Mercury through his terminal illness, often held him throughout the night in his final weeks, and was with him as he died. No one can tell the story of the last few years of Mercury's private life - the ecstasies and the agonies - more accurately or honestly than Jim Hutton."
+    },
+    "title": "Mercury and me",
+    "covers": [
+      14426429,
+      486713,
+      8559053,
+      3347475
+    ],
+    "subject_places": [
+      "England",
+      "Great Britain",
+      "Germany",
+      "Munich",
+      "London"
+    ],
+    "lc_classifications": [
+      "ML420.M389 H87 1995"
+    ],
+    "subject_people": [
+      "Jim Hutton (1949-)",
+      "Freddie Mercury (1946-1991)",
+      "Jim Hutton"
+    ],
+    "key": "/works/OL3126628W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL493842A"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL3298606A"
+        }
+      }
+    ],
+    "subject_times": [
+      "1991",
+      "1983-1991"
+    ],
+    "subjects": [
+      "Rock musicians",
+      "Biography",
+      "Queen",
+      "Gay men",
+      "AIDS (Disease)",
+      "Patients",
+      "Rockmuziek",
+      "Musici",
+      "Queen (Musical group)",
+      "Rock musicians, biography",
+      "Rock musicians, great britain",
+      "Fiction, general",
+      "General",
+      "Historical - General",
+      "Biography & Autobiography",
+      "Music/Songbooks",
+      "1949-",
+      "Hutton, Jim,",
+      "Mercury, Freddie",
+      "Spanish: Adult Nonfiction"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "dewey_number": [
+      "782.42166092",
+      "B"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 12,
+    "revision": 12,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T02:15:04.993544"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T10:22:20.321537"
+    }
+  }
+}

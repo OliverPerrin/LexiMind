@@ -1,0 +1,121 @@
+{
+  "url": "https://openlibrary.org/works/OL16607146W.json",
+  "retrievedAt": "2026-12-06T00:11:57.839617+00:00",
+  "sha256": "5fde07a89addd3f9800fae5eb1cd2af643b72ee47801b1f05d28358ea91b6070",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Lethal. Loyal. Legendary.\r\n\r\nEnter the world of Throne of Glass with the first book in the #1 bestselling series by Sarah J. Maas.\r\n\r\nIn a land without magic, an assassin is summoned to the castle. She has no love for the vicious king who rules from his throne of glass, but she has not come to kill him. She has come to win her freedom. If she defeats twenty-three murderers, thieves, and warriors in a competition, she will be released from prison to serve as the King’s Champion.\r\n\r\nHer name is Celaena Sardothien.\r\n\r\nThe Crown Prince will provoke her. The Captain of the Guard will protect her. And a princess from a faraway country will befriend her. But something rotten dwells in the castle, and it’s there to kill. When her competitors start dying mysteriously, one by one, Celaena’s fight for freedom becomes a fight for survival—and a desperate quest to root out the evil before it destroys her world."
+    },
+    "covers": [
+      13312488,
+      7254705,
+      8782609,
+      8464898,
+      10639658,
+      12312640,
+      12586231,
+      8174281,
+      9030475,
+      12202532,
+      10220837,
+      8105140,
+      10653572,
+      10533557,
+      14845027,
+      15091963
+    ],
+    "key": "/works/OL16607146W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7115219A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "Throne of Glass",
+    "subjects": [
+      "Assassins",
+      "Princes",
+      "Courts and courtiers",
+      "Prisoners",
+      "Fiction",
+      "Fantasy",
+      "Court and courtiers",
+      "Juvenile fiction",
+      "Fantasy fiction",
+      "Children's fiction",
+      "Criminals, fiction",
+      "Princes, fiction",
+      "Courts and courtiers, fiction",
+      "Contests",
+      "Murder",
+      "Investigation",
+      "Triangles (Interpersonal relations)",
+      "Fantasy & Magic",
+      "Action & Adventure",
+      "General",
+      "Love & Romance",
+      "Romans, nouvelles",
+      "Cour et courtisans",
+      "Prisonniers",
+      "Roman fantastique",
+      "Roman adolescent anglais",
+      "Concours et compétitions",
+      "Amours",
+      "Assassin",
+      "killer",
+      "king",
+      "princess",
+      "prince",
+      "Young adult fiction",
+      "collectionID:EanesChallenge",
+      "[series:Throne_of_Glass]",
+      "nyt:trade-fiction-paperback=2024-06-02",
+      "New York Times bestseller"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_places": [
+      "kingdom outside"
+    ],
+    "subject_people": [
+      "The assassin",
+      "Celaena. The prince",
+      "Dorian. The Guard"
+    ],
+    "subject_times": [
+      "A fantasy version of the dark ages"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL334582L"
+        },
+        "position": "1"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 35,
+    "revision": 35,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2012-04-25T09:48:38.192850"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:05.640121"
+    }
+  }
+}

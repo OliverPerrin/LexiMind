@@ -1,0 +1,73 @@
+{
+  "url": "https://openlibrary.org/works/OL28952677W.json",
+  "retrievedAt": "2026-12-06T00:08:47.607730+00:00",
+  "sha256": "4d4ab0e122a7ca2eab50542aece6a6ab78fb2794f8a001be2a06793c1339d9c4",
+  "data": {
+    "type": {
+      "key": "/type/work"
+    },
+    "title": "Icebreaker",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2992103A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "key": "/works/OL28952677W",
+    "covers": [
+      13180728
+    ],
+    "subjects": [
+      "Figure skating",
+      "Hockey",
+      "Romance",
+      "enemies to lovers",
+      "rivals to lovers",
+      "second chance romance",
+      "coming-of-age",
+      "perseverance",
+      "Dreams",
+      "Sports",
+      "Young Adult",
+      "Friendship",
+      "Love",
+      "Family"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "**A TikTok sensation! Sparks fly when a competitive figure skater and hockey team captain are forced to share a rink.**\r\n\r\nAnastasia Allen has worked her entire life for a shot at Team USA. It looks like everything is going according to plan when she gets a full scholarship to the University of California, Maple Hills and lands a place on their competitive figure skating team.\r\n\r\nNothing will stand in her way, not even the captain of the hockey team, Nate Hawkins.\r\n\r\nNate is focus as team captain is on keeping his team on the ice. Which is tricky when a facilities mishap means they are forced to share a rink with the figure skating team including Anastasia, who clearly can't stand him.\r\n\r\nBut when Anastasia's skating partner faces an uncertain future, she may have to look to Nate to take her shot.\r\n\r\nSparks fly, but Anastasia isn't worried because she could never like a hockey player, right?"
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL330994L"
+        },
+        "position": "1"
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL177T"
+      }
+    ],
+    "latest_revision": 29,
+    "revision": 29,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2022-10-02T22:18:20.538899"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T04:28:55.592495"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "url": "https://openlibrary.org/works/OL17508740W.json",
+  "retrievedAt": "2026-12-06T00:12:04.396562+00:00",
+  "sha256": "9ecbe85d457b142003f4bd060aa856c4b98ffacb75ec2d9c47c764a54ffbacc8",
+  "data": {
+    "subjects": [
+      "Children's fiction",
+      "Friendship, fiction",
+      "Love, fiction",
+      "Interpersonal relations, fiction",
+      "Seashore, fiction",
+      "Vacations, fiction",
+      "Summer, fiction"
+    ],
+    "key": "/works/OL17508740W",
+    "title": "The Summer I Turned Pretty Trilogy",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1425972A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      7719210,
+      -1,
+      13854395,
+      14286271
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Belly has always lived for the summertime, because summer means all her favorite things: swimming, the beach, and the Fischer boys, Conrad and Jeremiah. For as long as she can remember, she's shared her summers with the brothers at Cousins Beach. And for as long as she can remember, she's been in love with Conrad. Then one summer it seems like he might have feelings for her too -- but so does Jeremiah. As the summer seasons pass, Belly has to choose between two brothers who love her ... and she'll have to break one of their hearts."
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL331001L"
+        },
+        "position": "1-3"
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL177T"
+      }
+    ],
+    "latest_revision": 18,
+    "revision": 18,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2016-10-14T15:30:30.445417"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T17:48:29.783247"
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "url": "https://openlibrary.org/works/OL49488W.json",
+  "retrievedAt": "2026-12-06T00:16:13.117059+00:00",
+  "sha256": "ebfd6d5639fec32d851c61d4f281ebdf97e52c4dfd1c0d3001c75395271db745",
+  "data": {
+    "subjects": [
+      "New York Times bestseller",
+      "nyt:mass_market_paperback=2011-07-30",
+      "military education",
+      "prize:nebula",
+      "hegemony",
+      "space warfare",
+      "child soldiers",
+      "The Ender Quintet",
+      "science fiction",
+      "automation",
+      "data processing",
+      "Military art and science",
+      "Hermanos",
+      "Maniobras de guerra",
+      "Brothers and sisters",
+      "Open Library Staff Picks",
+      "Genetic engineering",
+      "Fiction",
+      "Hugo Award Winner",
+      "award:hugo_award=novel",
+      "Ficción",
+      "Ciencia-ficción",
+      "award:hugo_award=1986",
+      "War games",
+      "Long Now Manual for Civilization",
+      "American Science fiction",
+      "Children's stories, American",
+      "Artificial intelligence",
+      "Ender Wiggin (Fictitious character)",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Wiggin, ender (fictitious character), fiction",
+      "Battle school (imaginary place), fiction",
+      "Fiction, science fiction, hard science fiction",
+      "Brothers and sisters, fiction",
+      "Science-Fiction-Literatur",
+      "Krieg",
+      "Amerikanisches Englisch",
+      "Außerirdische Intelligenz",
+      "award:nebula_award=novel",
+      "Peter Wiggin (Fictitious character)",
+      "Siblings, fiction",
+      "Bean (Fictitious character : Card)",
+      "End of the world",
+      "Aliens"
+    ],
+    "key": "/works/OL49488W",
+    "title": "Ender's Game",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL25161A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      -1,
+      12996033,
+      11110942,
+      12333026
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Ender's Game is a 1985 military science fiction novel by American author Orson Scott Card. Set at an unspecified date in Earth's future, the novel presents an imperiled humankind after two conflicts with the Formics, an insectoid alien species they dub the \"buggers\". In preparation for an anticipated third invasion, children, including the novel's protagonist, Andrew \"Ender\" Wiggin, are trained from a very young age by putting them through increasingly difficult games, including some in zero gravity, where Ender's tactical genius is revealed.\r\n\r\nThe book originated as a short story of the same name, published in the August 1977 issue of Analog Science Fiction and Fact. The novel was published on January 15, 1985. Later, by elaborating on characters and plotlines depicted in the novel, Card was able to write additional books in the Ender's Game series. Card also released an updated version of Ender's Game in 1991, changing some political facts to reflect the times more accurately (e.g., to include the recent collapse of the Soviet Union and the end of the Cold War). The novel has been translated into 34 languages.\r\n\r\nReception of the book has been mostly positive. It has become suggested reading for many military organizations, including the United States Marine Corps. Ender's Game was recognized as \"best novel\" by the 1985 Nebula Award\\[3\\] and the 1986 Hugo Award\\[4\\] in the genres of science fiction and fantasy. Its four sequels—Speaker for the Dead (1986), Xenocide (1991), Children of the Mind (1996), and Ender in Exile (2008)—follow Ender's subsequent travels to many different worlds in the galaxy. In addition, the later novella A War of Gifts (2007) and novel Ender's Shadow (1999), plus other novels in the Shadow saga, take place during the same time period as the original.\r\n\r\n---\r\n\r\nContained in:\r\n[Ender's War](https://openlibrary.org/works/OL49619W)\r\nSee also:\r\n\r\n- [Ender's Game: 1/2](https://openlibrary.org/works/OL19647657W/Ender's_Game._1_2)"
+    },
+    "links": [
+      {
+        "title": "Ender's Game by Orson Scott Card (author's site)",
+        "url": "http://www.hatrack.com/osc/books/endersgame/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Ender's Game - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ender%27s_Game",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Ender's Game by Orson Scott Card - review | Books | The Guardian",
+        "url": "https://www.theguardian.com/books/2012/may/14/enders-game-scott-card-review",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Orson Scott Card Talks Ender's Game in Rare Interview | WIRED",
+        "url": "https://www.wired.com/2013/10/cardqa/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Ender's Game Book Review (commonsensemedia.org)",
+        "url": "https://www.commonsensemedia.org/book-reviews/enders-game",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "A Primer on Orson Scott Card and the Ender’s Game Controversy - Vulture",
+        "url": "http://www.vulture.com/2013/10/primer-orson-scott-card-enders-game-controversy.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q816016",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "VIAF ID: 178950173",
+        "url": "https://viaf.org/viaf/178950173",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/2067",
+        "url": "https://thegreatestbooks.org/items/2067",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_places": [
+      "Terre",
+      "Earth",
+      "Battle School"
+    ],
+    "subject_people": [
+      "Peter Wiggin",
+      "Valentine Wiggin",
+      "Ender Wiggin",
+      "Andrew Wiggin",
+      "Hyrum Graff",
+      "Bean",
+      "Julian Delphiki",
+      "buggers",
+      "Ender Wiggin (Fictitious character)"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "I've watched through his eyes, I've listened through his ears, and I tell you he's the one.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL179T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 30,
+    "revision": 30,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T02:07:55.772657"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T22:11:33.915474"
+    }
+  }
+}

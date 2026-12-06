@@ -1,0 +1,143 @@
+{
+  "url": "https://openlibrary.org/works/OL476641W.json",
+  "retrievedAt": "2026-12-06T00:12:19.857008+00:00",
+  "sha256": "075b5d378bf34e567aee1999c1c8f64d499b325c5da2025353bb5cfd59e9856b",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "A.A. Milne's Pooh stories need no introduction; they have been loved by generations of children and their parents ever since they were first published in 1926.\r\n\r\nIn his autobiography, Milne wrote: 'The animals in the stories came for the most part from the nursery. My collaborator [his wife] had already given them individual voices, their owner by constant affection had given them the twist in their features which denotes character, and Shepard drew them, as one might say, from the living model.'\r\n\r\n\r\n----------\r\n\r\n\r\nContains:\r\n\r\n - In Which We Are Introduced to [Winnie the Pooh and Some Bees][2] and the Stories Begin\r\n - In Which [Pooh Goes Visiting and Gets into a Tight Place][3] \r\n - In Which [Pooh and Piglet Go Hunting and Nearly Catch a Woozle][4]\r\n - In Which [Eeyore Loses a Tail and Pooh Finds One][5]\r\n - In Which [Piglet Meets a Heffalump][6]\r\n - In Which [Eeyore has a Birthday and Gets Two Presents][7]\r\n - In Which [Kanga and Baby Roo Come to the Forest and Piglet has a Bath][8]\r\n - In Which [Christopher Robin Leads an Expotition to the North Pole][1]\r\n - In Which [Piglet is Entirely Surrounded by Water][9]\r\n - In Which [Christopher Robin Gives Pooh a Party][10] and We Say Goodbye\r\n\r\n----------\r\nAlso contained in:\r\n\r\n - [Winnie-the-Pooh / The House at Pooh Corner][11]\r\n\r\n\r\n  [1]: https://openlibrary.org/works/OL476425W/Christopher_Robin_Leads_an_Expotition_to_the_North_Pole\r\n  [2]: https://openlibrary.org/works/OL476696W\r\n  [3]: https://openlibrary.org/works/OL476823W/\r\n  [4]: https://openlibrary.org/works/OL476746W/\r\n  [5]: https://openlibrary.org/works/OL476804W/\r\n  [6]: https://openlibrary.org/works/OL476831W/\r\n  [7]: https://openlibrary.org/works/OL476821W/\r\n  [8]: https://openlibrary.org/works/OL476826W/\r\n  [9]: https://openlibrary.org/works/OL15658624W\r\n  [10]: https://openlibrary.org/works/OL476803W\r\n  [11]: https://openlibrary.org/works/OL15742938W/"
+    },
+    "links": [
+      {
+        "title": "Winnie-the-Pooh - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Winnie-the-Pooh",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/1990/09/23/books/trapped-by-a-stuffed-bear.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Winnie-the-Pooh",
+    "covers": [
+      8610816,
+      270024,
+      755196,
+      6889908,
+      8870784,
+      10358144,
+      -1,
+      6793167,
+      1027342,
+      10477828,
+      269993,
+      755292,
+      9115043,
+      9015492
+    ],
+    "subject_places": [
+      "Hundred Acre Wood"
+    ],
+    "subjects": [
+      "Fiction",
+      "Juvenile audience",
+      "Juvenile",
+      "Toy and movable books",
+      "Teddy bears",
+      "Rain and rainfall",
+      "Animals",
+      "Board books",
+      "Pigs",
+      "Swine",
+      "Toys",
+      "Children's stories",
+      "Picture books for children",
+      "Juvenile works",
+      "stuffed animals",
+      "rain",
+      "rainfall",
+      "Easy books",
+      "Humorous stories",
+      "kangaroos",
+      "Tail",
+      "lost and found possessions",
+      "Series",
+      "Readers",
+      "bees",
+      "Children's fiction",
+      "Latin language materials",
+      "Initial teaching alphabet",
+      "German language",
+      "Rebuses",
+      "German language materials",
+      "English literature",
+      "Ficción juvenil",
+      "Amistad",
+      "New York Times reviewed",
+      "Child and youth fiction",
+      "English",
+      "Translations into Yiddish",
+      "Juvenile fiction",
+      "Bears",
+      "Water",
+      "Imagination",
+      "Rabbits",
+      "Friendship",
+      "Juvenile literature"
+    ],
+    "subject_people": [
+      "Winnie-the-Pooh",
+      "Piglet",
+      "Kanga",
+      "Roo",
+      "Christopher Robin",
+      "Eeyore",
+      "Edward Bear",
+      "Owl",
+      "Rabbit",
+      "Winnie-the-Pooh (Fictitious character)"
+    ],
+    "location": "/works/OL15828906W",
+    "key": "/works/OL476641W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL29881A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "Here is Edward Bear, coming downstairs now, bump, bump, bump, on the back of his head, behind Christopher Robin.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "genres": [
+      "/tags/OL172T"
+    ],
+    "latest_revision": 119,
+    "revision": 119,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T03:05:59.833948"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T09:13:23.570347"
+    }
+  }
+}

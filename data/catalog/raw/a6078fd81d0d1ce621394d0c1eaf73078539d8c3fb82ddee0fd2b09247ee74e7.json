@@ -1,0 +1,66 @@
+{
+  "url": "https://openlibrary.org/works/OL24178205W.json",
+  "retrievedAt": "2026-12-06T00:08:48.971789+00:00",
+  "sha256": "a1e99c4417784dde48a35f22b4b33bbf97d9966266337f5dd6f8ba25ac8f2e1d",
+  "data": {
+    "type": {
+      "key": "/type/work"
+    },
+    "title": "The Love Hypothesis",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL9096427A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "covers": [
+      10601402,
+      14302434
+    ],
+    "key": "/works/OL24178205W",
+    "subjects": [
+      "American literature",
+      "New York Times bestseller",
+      "Romantic fiction",
+      "rom-com",
+      "romance",
+      "College Life",
+      "Women authors",
+      "women in STEM",
+      "Contemporary Romance",
+      "Contemporary",
+      "Fiction",
+      "Adult",
+      "New Adult",
+      "Young adults"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "The Instant New York Times Best Seller and TikTok Sensation!\r\n\r\nAs seen on The View!\r\n\r\nA BuzzFeed Best Summer Read of 2021\r\n\r\nWhen a fake relationship between scientists meets the irresistible force of attraction, it throws one woman's carefully calculated theories on love into chaos.\r\n\r\nAs a third-year PhD candidate, Olive Smith doesn't believe in lasting romantic relationships—but her best friend does, and that's what got her into this situation. Convincing Anh that Olive is dating and well on her way to a happily ever after was always going to take more than hand-wavy Jedi mind tricks: Scientists require proof. So, like any self-respecting biologist, Olive panics and kisses the first man she sees.\r\n\r\nThat man is none other than Adam Carlsen, a young hotshot professor—and well-known ass. Which is why Olive is positively floored when Stanford's reigning lab tyrant agrees to keep her charade a secret and be her fake boyfriend. But when a big science conference goes haywire, putting Olive's career on the Bunsen burner, Adam surprises her again with his unyielding support and even more unyielding...six-pack abs.\r\n\r\nSuddenly their little experiment feels dangerously close to combustion. And Olive discovers that the only thing more complicated than a hypothesis on love is putting her own heart under the microscope."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL177T"
+      }
+    ],
+    "latest_revision": 31,
+    "revision": 31,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2021-02-03T16:27:43.225277"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:11.434719"
+    }
+  }
+}

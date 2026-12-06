@@ -1,0 +1,175 @@
+{
+  "url": "https://openlibrary.org/works/OL4321141W.json",
+  "retrievedAt": "2026-12-06T00:10:05.559576+00:00",
+  "sha256": "1cca44981f3adc4259a86860f0c15dd09ba22ab3069ed22e09cda290d14223a8",
+  "data": {
+    "description": "Under the influence of their charismatic classics professor, a group of clever, eccentric misfits at an elite New England college discover a way of thinking and living that is a world away from the humdrum existence of their contemporaries. But when they go beyond the boundaries of normal morality they slip gradually from obsession to corruption and betrayal, and at last - inexorably - into evil.",
+    "title": "The Secret History",
+    "covers": [
+      744854,
+      6952968,
+      11417952,
+      6953317,
+      11882638,
+      12623250,
+      12792141,
+      12802444,
+      13710170,
+      1006569,
+      11618596,
+      13158112,
+      13744484,
+      980397,
+      8255047,
+      -1,
+      14489136,
+      7943470,
+      12121086,
+      10406885
+    ],
+    "subject_places": [
+      "Vermont"
+    ],
+    "subjects": [
+      "Fiction",
+      "College students",
+      "Teacher-student relationships",
+      "Classicists",
+      "Murder",
+      "Murderers",
+      "Detective and mystery stories",
+      "Fiction, psychological",
+      "College teachers, fiction",
+      "Vermont, fiction",
+      "American literature",
+      "Richard Papen (Fictitious character)",
+      "College stories",
+      "Psychological fiction",
+      "nyt:trade-fiction-paperback=2013-12-01",
+      "New York Times bestseller",
+      "Estudiantes universitarios",
+      "Novela",
+      "Asesinato",
+      "General",
+      "Spanish language materials",
+      "Materiales en español",
+      "Étudiants",
+      "Romans, nouvelles",
+      "Spécialistes de lettres classiques",
+      "Meurtriers",
+      "Roman policier",
+      "Relations maitres-eleves",
+      "Meurtre",
+      "Etudiants",
+      "Dark Academia",
+      "Mystery",
+      "Classics",
+      "Thriller",
+      "Contemporary",
+      "Literary Fiction",
+      "Mystery Thriller",
+      "Adult"
+    ],
+    "key": "/works/OL4321141W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL841112A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "excerpts": [
+      {
+        "pages": "1",
+        "excerpt": "The snow in the mountains was melting and Bunny had been dead for several weeks before we came to understand the gravity of our situation.",
+        "comment": "The opening line.",
+        "author": {
+          "key": "/people/jj_jjames"
+        }
+      },
+      {
+        "pages": "7",
+        "excerpt": "Does such a thing as ‘the fatal flaw’, that showy dark crack running down the middle of a life, exist outside of literature? I used to think it didn’t. Now I think it does. And I think that mine is this: a morbid longing for the picturesque at all costs.",
+        "comment": "The opening of the first chapter.",
+        "author": {
+          "key": "/people/jj_jjames"
+        }
+      },
+      {
+        "pages": "29",
+        "excerpt": "I was charmed by his conversation, and despite its illusion of being rather modern and digressive (to me, the hallmark of the modern mind is that it loves to wander from its subject) I now see that he was leading me by circumlocution to the same points again and again. For if the modern mind is whimsical and discursive, the classical mind is narrow, unhesitating, relentless. It is not a quality of intelligence that one encounters frequently these days. But though I can digress with the best of them, I am nothing in my soul if not obsessive.",
+        "comment": "A characterization of Richard, Julian, and Henry.",
+        "author": {
+          "key": "/people/jj_jjames"
+        }
+      },
+      {
+        "pages": "376",
+        "excerpt": "An old shoe was lying on the asphalt in front of the loading dock, where the ambulance had been only minutes before. It wasn’t Bunny’s shoe. I don’t know whose it was or how it got there. It was just an old tennis shoe lying on its side. I don’t why I remember that now, or why it made such an impact on me.",
+        "comment": "A reflection by Richard on Bunny's murder.",
+        "author": {
+          "key": "/people/jj_jjames"
+        }
+      },
+      {
+        "pages": "511",
+        "excerpt": "\"There is nothing wrong with the love of Beauty. But Beauty - unless she is wed to something more meaningful - is always superficial. It is not that your Julian chooses solely to concentrate on certain, exalted things; it is that he chooses to ignore others equally as important.\"",
+        "comment": "Georges Laforgue on Julian Morrow.",
+        "author": {
+          "key": "/people/jj_jjames"
+        }
+      },
+      {
+        "pages": "553",
+        "excerpt": "\"Well, you know what Julian would say,\" said Francis. \"There are such things as ghosts. People everywhere have always known that. And we believe in them every bit as much as Homer did. Only now, we call them by different names. Memory. The unconscious.\"",
+        "comment": "Francis, talking with Richard and Camilla, in the epilogue.",
+        "author": {
+          "key": "/people/jj_jjames"
+        }
+      }
+    ],
+    "subject_times": [
+      "1982"
+    ],
+    "subject_people": [
+      "Richard Papen",
+      "Henry Winter",
+      "Bunny Corcoran",
+      "Francis Abernathy",
+      "Charles Macaulay",
+      "Camilla Macaulay",
+      "Julian Morrow"
+    ],
+    "identifiers": {
+      "librarything": [
+        "7221"
+      ]
+    },
+    "genres": [
+      "/tags/OL175T",
+      "/tags/OL174T",
+      "/tags/OL180T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 26,
+    "revision": 26,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T05:59:48.647702"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T05:14:32.058078"
+    }
+  }
+}

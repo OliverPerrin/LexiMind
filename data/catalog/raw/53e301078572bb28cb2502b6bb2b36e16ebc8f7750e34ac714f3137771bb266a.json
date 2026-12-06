@@ -1,0 +1,91 @@
+{
+  "url": "https://openlibrary.org/works/OL19791590W.json",
+  "retrievedAt": "2026-12-06T00:12:49.655817+00:00",
+  "sha256": "2e7df835c0baa7e3534b64d52f091f4094979fb1ae3188b3d777ba9dfabd3e46",
+  "data": {
+    "subjects": [
+      "Psychotherapists",
+      "Biography",
+      "Therapist and patient",
+      "PSYCHOLOGY",
+      "Psychotherapy BIOGRAPHY & AUTOBIOGRAPHY",
+      "SELF-HELP",
+      "Personal Growth",
+      "Happiness",
+      "FAMILY & RELATIONSHIPS",
+      "Love & Romance",
+      "Biography & Memoir",
+      "Nonfiction",
+      "Psychotherapist and patient",
+      "Women, united states, biography",
+      "nyt:combined-print-and-e-book-nonfiction=2019-04-21",
+      "New York Times bestseller",
+      "New York Times reviewed",
+      "Health",
+      "Psychotherapy",
+      "Patients",
+      "PSYCHOLOGY / Psychotherapy / General",
+      "BIOGRAPHY & AUTOBIOGRAPHY / Personal Memoirs",
+      "SELF-HELP / Personal Growth / Happiness",
+      "FAMILY & RELATIONSHIPS / Love & Romance",
+      "Internal medicine",
+      "Physician-Patient Relations",
+      "Personal memoirs"
+    ],
+    "key": "/works/OL19791590W",
+    "title": "Maybe You Should Talk to Someone",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2702107A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      8596019,
+      8779558,
+      10239205,
+      10673407,
+      12212161,
+      12506804,
+      12027366
+    ],
+    "links": [
+      {
+        "url": "https://www.nytimes.com/2019/04/16/books/review/lori-gottlieb-maybe-you-should-talk-to-someone.html",
+        "title": "New York Times review",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_people": [
+      "Lori Gottlieb"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "From a New York Times best-selling author, psychotherapist, and national advice columnist, a hilarious, thought-provoking, and surprising new book that takes us behind the scenes of a therapist’s world—where her patients are looking for answers (and so is she).\r\n\r\nOne day, Lori Gottlieb is a therapist who helps patients in her Los Angeles practice. The next, a crisis causes her world to come crashing down. Enter Wendell, the quirky but seasoned therapist in whose of­fice she suddenly lands. With his balding head, cardigan, and khakis, he seems to have come straight from Therapist Central Casting. Yet he will turn out to be anything but.\r\n\r\nAs Gottlieb explores the inner chambers of her patients’ lives — a self-absorbed Hollywood producer, a young newlywed diagnosed with a terminal illness, a senior citizen threatening to end her life on her birthday if nothing gets better, and a twenty-something who can’t stop hooking up with the wrong guys — she finds that the questions they are struggling with are the very ones she is now bringing to Wendell.\r\n\r\nWith startling wisdom and humor, Gottlieb invites us into her world as both clinician and patient, examining the truths and fictions we tell ourselves and others as we teeter on the tightrope between love and desire, meaning and mortality, guilt and redemption, terror and courage, hope and change.\r\n\r\nMaybe You Should Talk to Someone is rev­olutionary in its candor, offering a deeply per­sonal yet universal tour of our hearts and minds and providing the rarest of gifts: a boldly reveal­ing portrait of what it means to be human, and a disarmingly funny and illuminating account of our own mysterious lives and our power to transform them.\r\n([source](https://www.hmhbooks.com/shop/books/maybe-you-should-talk-to-someone/9781328663047))"
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 19,
+    "revision": 19,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-06-11T18:14:02.028998"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:09:56.970723"
+    }
+  }
+}

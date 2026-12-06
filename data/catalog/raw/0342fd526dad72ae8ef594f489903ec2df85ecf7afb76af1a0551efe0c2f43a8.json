@@ -1,0 +1,117 @@
+{
+  "url": "https://openlibrary.org/works/OL71042W.json",
+  "retrievedAt": "2026-12-06T00:20:21.107678+00:00",
+  "sha256": "142b7f66cdb851e82ec9bcd2ec89f32face884ffbd25a819f05df623e234e896",
+  "data": {
+    "title": "The Magician's Nephew",
+    "covers": [
+      1072931,
+      7129,
+      6533993,
+      -1,
+      10248043
+    ],
+    "key": "/works/OL71042W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL31574A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "Digory let out a scream. “What's happened to Polly?” “Congratulate me, my dear boy,” said Uncle Andrew, rubbing his hands. “My experiment has succeeded. The little girl's gone – vanished – right out of this world.” When Digory and Polly discover Uncle Andrew's secret workshop, they are tricked into touching some magic rings that take them right out of this world. But even Uncle Andrew doesn't realise the wonders that lie ahead as they discover the gateway to the magical land of Narnia, where many thrilling adventures await them."
+    },
+    "subject_places": [
+      "London",
+      "Narnia",
+      "Charn"
+    ],
+    "subjects": [
+      "Fantasy",
+      "Juvenile fiction",
+      "Cartoons and comics",
+      "Fiction",
+      "Fairy tales",
+      "Narnia (Imaginary place)",
+      "Reading list",
+      "Magic",
+      "Romance norte americano",
+      "Fantasy fiction",
+      "Armstrong Elementary",
+      "4th grade",
+      "3rd and 4th grades",
+      "St. Marks",
+      "Witches",
+      "Good and evil",
+      "Imaginary Voyages",
+      "Translations from English",
+      "Children's stories, German",
+      "Children: Grades 2-3",
+      "Children: Grades 4-6",
+      "Children's fiction",
+      "Magic, fiction",
+      "Narnia (imaginary place), fiction",
+      "Child and youth fiction",
+      "Science fiction, fantasy, horror",
+      "Adventure and adventurers, fiction",
+      "Friendship, fiction",
+      "Witches, fiction",
+      "Literature and fiction, juvenile",
+      "Fiction, fantasy, general",
+      "Fiction, general",
+      "Magicians",
+      "Christian fiction",
+      "Adventure stories"
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "This is a story about something that happened long ago when your grandfather was a child."
+    },
+    "first_publish_date": "October 2, 2000",
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327423L"
+        },
+        "position": "6"
+      }
+    ],
+    "excerpts": [
+      {
+        "pages": "3",
+        "excerpt": "This is a story about something that happened long ago when your grandfather was a child.",
+        "comment": "First sentence",
+        "author": {
+          "key": "/people/therin07"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL164T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 19,
+    "revision": 19,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-16T06:47:05.979819"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-18T10:14:42.411827"
+    }
+  }
+}

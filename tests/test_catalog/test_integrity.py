@@ -46,6 +46,9 @@ def book():
         ("coverUrl", "https://covers.openlibrary.org.evil.example/b/id/123-L.jpg"),
         ("coverUrl", "javascript:alert(1)"),
         ("sourceContentHash", "not-a-hash"),
+        ("readers", -1),
+        ("readers", True),
+        ("readers", 1.5),
         ("descriptionSource", "https://openlibrary.org/works/OL999W"),
     ],
 )

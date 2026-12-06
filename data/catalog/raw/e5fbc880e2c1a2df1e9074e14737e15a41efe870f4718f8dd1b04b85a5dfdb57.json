@@ -1,0 +1,241 @@
+{
+  "url": "https://openlibrary.org/works/OL2056818W.json",
+  "retrievedAt": "2026-12-06T00:12:41.930655+00:00",
+  "sha256": "010028b989b6a68e202c77de52063acdf8264b2bc1b89082a92266e36eeba76a",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "A story of a Jewish survivor of Hitler's Europe and his son, a cartoonist who tries to come to terms with his father's story and history itself."
+    },
+    "subtitle": "A Survivor's Tale",
+    "title": "Maus I",
+    "covers": [
+      10210168,
+      9243283,
+      3344648,
+      1014297,
+      389888,
+      4700344,
+      11495626,
+      -1,
+      14020797,
+      13342592,
+      417357,
+      971001,
+      9105391,
+      10203728,
+      9248756,
+      12319690,
+      417358,
+      13762066
+    ],
+    "subject_places": [
+      "Europe",
+      "Germany",
+      "Poland",
+      "USA",
+      "France",
+      "United States",
+      "États-Unis",
+      "Pologne",
+      "Nazi Germany"
+    ],
+    "first_publish_date": "August 12, 1986",
+    "key": "/works/OL2056818W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL250856A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "New York Times bestseller",
+      "nyt:paperback_graphic_books=2011-09-17",
+      "graphic novel",
+      "history",
+      "Nazi",
+      "Art Spiegelman",
+      "concetration camp",
+      "ww2",
+      "Holocaust survivors",
+      "Comics & graphic novels, nonfiction, biography & memoir",
+      "Holocaust, jewish (1939-1945)",
+      "Comics & graphic novels, general",
+      "Comic books, strips",
+      "Biography",
+      "Graphic novels",
+      "Holocaust, Jewish (1939-1945) fast (OCoLC)fst00958866",
+      "Holocaust survivors, United States",
+      "Holocaust, Jewish (1939-1945), Poland, Biography",
+      "Children of Holocaust survivors, United States, Biography",
+      "New York Times reviewed",
+      "Survivants de l'Holocauste",
+      "Biographies",
+      "Judenvernichtung",
+      "Medicine",
+      "Fiction",
+      "Bandes dessinées",
+      "Holocauste, 1939-1945",
+      "Enfants de survivants de l'Holocauste",
+      "collectionID:MausBan",
+      "Banned books",
+      "Maus (Comic strip)",
+      "Comic books, strips, etcspiegelman, art",
+      "Comic books, strips, etcspiegelman, vladek",
+      "Holocaust, jewish (1939-1945)--biography--comic books, strips, etc",
+      "Holocaust, jewish (1939-1945)--poland--biography--comic books, strips, etc",
+      "Holocaust survivors--biography--comic books, strips, etc",
+      "Holocaust survivors--united states--biography--comic books, strips, etc",
+      "Children of holocaust survivors--biography--comic books, strips, etc",
+      "Children of holocaust survivors--united states--biography--comic books, strips, etc",
+      "D810.j4 s643 1992x",
+      "World War, 1939-1945",
+      "Jewish Personal narratives",
+      "Holocaust",
+      "World War II",
+      "Jews",
+      "Comic",
+      "Überlebender",
+      "Engelsk skönlitteratur",
+      "Förintelsen",
+      "Biografi",
+      "Tecknade serier",
+      "Förintelsens överlevande",
+      "Holocaust, Jewish (1939-1945) fast (OCoLC)fst00958866 (uri) http://id.worldcat.org/fast/fst00958866",
+      "World War (1939-1945) fast (OCoLC)fst01180924 (uri) http://id.worldcat.org/fast/fst01180924",
+      "Pariser Friedenskonferenz 1919-1920 Paris Polish Delegation gnd",
+      "Metropolitan Museum of Art",
+      "Long Now Manual for Civilization",
+      "Fathers and sons",
+      "Nazis",
+      "Cartoons and comics",
+      "Survivors",
+      "History, 20th Century",
+      "Parent-Child Relations",
+      "Holocaust, jewish (1939-1945), personal narratives",
+      "Comics & graphic novels, nonfiction, general",
+      "World war, 1939-1945, personal narratives, jewish",
+      "nyt:hardcover-graphic-books=2012-08-19",
+      "Comicbooks, strips",
+      "Collections from individual artists",
+      "American strip cartoons",
+      "open_syllabus_project",
+      "Juifs",
+      "Poland",
+      "United States",
+      "Comics & graphic novels, horror",
+      "Comics & graphic novels, literary",
+      "Comics & graphic novels, religious",
+      "collectionID:bannedbooks",
+      "Cartoons",
+      "Autobiography",
+      "Children of Holocaust survivors",
+      "Concentration camps"
+    ],
+    "subject_people": [
+      "art spiegelman",
+      "Vladek Spiegelman",
+      "Art Spiegelman (1948)",
+      "Art Spiegelman (1948-)"
+    ],
+    "subject_times": [
+      "1945",
+      "WW2",
+      "WWII",
+      "World War 2",
+      "World War II",
+      "Holocaust",
+      "20th century",
+      "Second World War"
+    ],
+    "dewey_number": [
+      "940.53"
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "I went out to see my Father in Rego Park."
+    },
+    "excerpts": [
+      {
+        "excerpt": "I went out to see my Father in Rego Park."
+      }
+    ],
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/1997/12/07/books/art-view-the-art-of-r-crumb-or-at-least-work-by-him.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/2011/12/04/books/review/the-making-of-maus.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/1986/11/10/books/books-of-the-times-589186.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/1986/12/07/books/revelation-rays-and-pain-stars.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "lc_classifications": [
+      "D810.J4"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL329667L"
+        },
+        "position": "1"
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      },
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL167T"
+      },
+      {
+        "key": "/tags/OL170T"
+      },
+      {
+        "key": "/tags/OL181T"
+      }
+    ],
+    "latest_revision": 42,
+    "revision": 42,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:48:18.776212"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T00:38:00.901157"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "url": "https://openlibrary.org/works/OL27733867W.json",
+  "retrievedAt": "2026-12-06T00:08:44.718366+00:00",
+  "sha256": "19a418bfa6a4a3af96e06312f0ca8374efc4f9cedea3be941d1bb938434e23a5",
+  "data": {
+    "title": "It Starts with Us",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7315784A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "key": "/works/OL27733867W",
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      12749873,
+      14426413,
+      12920899,
+      13191448,
+      13270009,
+      13157687
+    ],
+    "subjects": [
+      "Contemporary",
+      "Romance",
+      "Friendship",
+      "Fiction",
+      "Contemporary Romance",
+      "Adult",
+      "collectionid:nyt2020s",
+      "American literature",
+      "second chance romance",
+      "forbidden love",
+      "self-discovery",
+      "Redemption",
+      "New Adult",
+      "Domestic Violence",
+      "Forgiveness",
+      "Healing",
+      "Chick lit",
+      "Family",
+      "Young adult fiction"
+    ],
+    "subject_people": [
+      "Colleen Hoover",
+      "Lily",
+      "Ryle",
+      "Atlas"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "**Before It Ends with Us, it started with Atlas. Colleen Hoover tells fan favorite Atlas’s side of the story and shares what comes next in this long-anticipated sequel to the “glorious and touching” (USA TODAY) #1 New York Times bestseller It Ends with Us.**\r\n\r\nLily and her ex-husband, Ryle, have just settled into a civil coparenting rhythm when she suddenly bumps into her first love, Atlas, again. After nearly two years separated, she is elated that for once, time is on their side, and she immediately says yes when Atlas asks her on a date.\r\n\r\nBut her excitement is quickly hampered by the knowledge that, though they are no longer married, Ryle is still very much a part of her life—and Atlas Corrigan is the one man he will hate being in his ex-wife and daughter’s life.\r\n\r\nSwitching between the perspectives of Lily and Atlas, It Starts with Us picks up right where the epilogue for the “gripping, pulse-pounding” (Sarah Pekkanen, author of Perfect Neighbors) bestselling phenomenon It Ends with Us left off. Revealing more about Atlas’s past and following Lily as she embraces a second chance at true love while navigating a jealous ex-husband, it proves that “no one delivers an emotional read like Colleen Hoover” (Anna Todd, New York Times bestselling author)."
+    },
+    "subject_places": [
+      "Boston"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL330996L"
+        },
+        "position": "2"
+      }
+    ],
+    "genres": [
+      "/tags/OL177T"
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q114732771"
+      ],
+      "librarything": [
+        "27768101"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 62,
+    "revision": 62,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2022-05-06T15:17:33.922619"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:37:27.811488"
+    }
+  }
+}

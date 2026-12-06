@@ -1,0 +1,102 @@
+{
+  "url": "https://openlibrary.org/works/OL27297240W.json",
+  "retrievedAt": "2026-12-06T00:07:45.101502+00:00",
+  "sha256": "0f385a04ec01acafea076e5992282f32e5572637f12f351961bd11d616fa4b4b",
+  "data": {
+    "type": {
+      "key": "/type/work"
+    },
+    "title": "Hunting Adeline",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL10218224A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "key": "/works/OL27297240W",
+    "subjects": [
+      "Fiction",
+      "dark romance",
+      "abduction",
+      "dual pov",
+      "angst",
+      "tortured heroine",
+      "sexual abuse",
+      "possessive hero",
+      "scars",
+      "blood play",
+      "alpha male",
+      "trafficking",
+      "Romance",
+      "Dark",
+      "Spicy",
+      "Smut",
+      "Thriller",
+      "Stalker",
+      "Horror",
+      "Rape",
+      "Slavery",
+      "Contemporary"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "The final installment to the Cat and Mouse Duet...\r\n\r\nThe Diamond:\r\n\r\nDeath walks alongside me, But the reaper is no match for me. I'm trapped in a world full of monsters dressed as men, and those who aren't as they seem.\r\nThey won't keep me forever.\r\nI no longer recognize the person I've become, And I'm fighting to find my way back to the beast who hunts me in the night. They call me a diamond, But they've only created an angel of death.\r\n\r\nThe Hunter:\r\n\r\nI was born a predator, With ruthlessness ingrained in my bones. When what's mine is stolen from me in the night, Like a diamond hidden within a fortress,\r\nI find that I can no longer contain the beast. Blood will paint the ground as I tear apart this world to find her. And bring her back to where she belongs. No one will escape my wrath, Especially not those who have betrayed me."
+    },
+    "subject_people": [
+      "Zade",
+      "Adeline"
+    ],
+    "covers": [
+      14614757
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL330244L"
+        },
+        "position": "2"
+      }
+    ],
+    "identifiers": {
+      "librarything": [
+        "27544697"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL163T"
+      },
+      {
+        "key": "/tags/OL167T"
+      },
+      {
+        "key": "/tags/OL171T"
+      },
+      {
+        "key": "/tags/OL175T"
+      },
+      {
+        "key": "/tags/OL180T"
+      }
+    ],
+    "latest_revision": 18,
+    "revision": 18,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2022-02-12T10:38:54.071295"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T03:15:41.740516"
+    }
+  }
+}

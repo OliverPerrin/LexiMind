@@ -1,0 +1,80 @@
+{
+  "url": "https://openlibrary.org/works/OL18016709W.json",
+  "retrievedAt": "2026-12-06T00:20:27.775222+00:00",
+  "sha256": "8aeb6a71e80f617b97422408932b6c729d2d8f870dbcfdf25f283a8a12b634cf",
+  "data": {
+    "title": "Fire & Blood",
+    "key": "/works/OL18016709W",
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      12063529,
+      -1
+    ],
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL234664A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "description": "The first volume of a definitive two-part history of the Targaryens in Westeros is set centuries before the events of \"A Game of Thrones\" and answers key questions about the dynasty's origins, conflicts and relationships with dragons.",
+    "subjects": [
+      "Fiction, fantasy, epic",
+      "Seven kingdoms (imaginary place), fiction",
+      "Kings and rulers",
+      "Magic",
+      "Monarchy",
+      "Fiction",
+      "Imaginary places",
+      "Imaginary wars and battles",
+      "Dragons",
+      "Good and evil",
+      "nyt:combined-print-and-e-book-fiction=2018-12-09",
+      "New York Times bestseller",
+      "Westeros (Imaginary place)",
+      "Medieval Kings and rulers",
+      "Succession",
+      "Royal houses",
+      "Knights and knighthood",
+      "Epic fiction",
+      "FICTION / Fantasy / Epic",
+      "FICTION / Action & Adventure",
+      "FICTION / Fantasy / Dragons & Mythical Creatures",
+      "nyt:mass-market-monthly=2022-08-07",
+      "Regime change",
+      "Game of thrones (Television program)"
+    ],
+    "subject_people": [
+      "Aegon I",
+      "Aegon III"
+    ],
+    "subject_places": [
+      "Westeros"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL169T"
+      }
+    ],
+    "latest_revision": 11,
+    "revision": 11,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2018-12-03T13:40:04.541562"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-15T14:19:51.898147"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "url": "https://openlibrary.org/works/OL35623W.json",
+  "retrievedAt": "2026-12-06T00:09:53.430978+00:00",
+  "sha256": "441e57d7761c4761ce4778414ca72f797ca759b354075e4c064413d152e4f6f9",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "In 2025, with the world descending into madness and anarchy, one woman begins a fateful journey toward a better future.\r\n\r\nLauren Olamina and her family live in one of the only safe neighborhoods remaining on the outskirts of Los Angeles. Behind the walls of their defended enclave, Lauren’s father, a preacher, and a handful of other citizens try to salvage what remains of a culture that has been destroyed by drugs, disease, war, and chronic water shortages. While her father tries to lead people on the righteous path, Lauren struggles with hyperempathy, a condition that makes her extraordinarily sensitive to the pain of others.\r\n\r\nWhen fire destroys their compound, Lauren’s family is killed and she is forced out into a world that is fraught with danger. With a handful of other refugees, Lauren must make her way north to safety, along the way conceiving a revolutionary idea that may mean salvation for all mankind."
+    },
+    "title": "Parable of the Sower",
+    "covers": [
+      10466266,
+      8281190,
+      8757605,
+      8768819,
+      9358527,
+      10632742,
+      14297270,
+      14297269,
+      3110086
+    ],
+    "subject_places": [
+      "Southern California",
+      "California"
+    ],
+    "first_publish_date": "1993",
+    "key": "/works/OL35623W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL30802A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "2025",
+      "Future Setting"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Fiction",
+      "Twenty-first century",
+      "African Americans",
+      "Science fiction",
+      "Audiobooks",
+      "General",
+      "Fiction, science fiction, general",
+      "California, fiction",
+      "African americans, fiction",
+      "American literature",
+      "nyt:trade-fiction-paperback=2020-09-13",
+      "New York Times bestseller",
+      "Fiction, dystopian",
+      "Comics & graphic novels, science fiction",
+      "Dystopias",
+      "African American women",
+      "Psychic ability",
+      "Faith",
+      "Literary",
+      "Survival",
+      "Comic books, strips",
+      "Black Teenage girls",
+      "Environmental disasters",
+      "Graphic novels",
+      "COMICS & GRAPHIC NOVELS / Historical Fiction",
+      "COMICS & GRAPHIC NOVELS / Science Fiction",
+      "Dystopian",
+      "African American",
+      "Women",
+      "Apocalyptic & Post-Apocalyptic",
+      "African americans--fiction",
+      "Twenty-first century--fiction",
+      "Ps3552.u827 p37 2000",
+      "813/.54",
+      "21.39 graphic arts: other",
+      "Adaptations"
+    ],
+    "links": [
+      {
+        "title": "BookBrainz",
+        "url": "https://bookbrainz.org/work/48709adb-af1f-41da-a411-d9a0d4b4c1cc",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "MusicBrainz",
+        "url": "https://musicbrainz.org/work/6859d1ee-83e2-4536-b395-823a92677c90",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL179T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 45,
+    "revision": 45,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T07:53:00.378256"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:20:55.058812"
+    }
+  }
+}

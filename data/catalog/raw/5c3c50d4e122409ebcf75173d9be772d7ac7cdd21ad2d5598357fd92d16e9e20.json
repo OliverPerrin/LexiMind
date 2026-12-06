@@ -1,0 +1,113 @@
+{
+  "url": "https://openlibrary.org/works/OL3524935W.json",
+  "retrievedAt": "2026-12-06T00:15:33.272676+00:00",
+  "sha256": "6a84f63f52e4933e4ca89861fa1951ffe3337e91576e11ad8aee408b94f93f2f",
+  "data": {
+    "key": "/works/OL3524935W",
+    "title": "Midnight in the Garden of Good and Evil",
+    "first_publish_date": "August 3, 1999",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL590331A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "Read John Berendt's Midnight in the Garden of Good and Evil in Large Print. All Random House Large Print editions are published in a 16-point typefaceShots rang out in Savannah's grandest mansion in the misty,early morning hours of May 2, 1981.  Was it murder or self-defense?  For nearly a decade, the shooting and its aftermath reverberated throughout this hauntingly beautiful city of moss-hung oaks and shaded squares.  John Berendt's sharply observed, suspenseful, and witty narrative reads like a thoroughly engrossing novel, and yet it is a work of nonfiction.  Berendt skillfully interweaves a hugely entertaining first-person account of life in this isolated remnant of the Old South with the unpredictable twists and turns of a landmark murder case.It is a spellbinding story peopled by a gallery of remarkable characters: the well-bred society ladies of the Married Woman's Card Club; the turbulent young redneck gigolo; the hapless recluse who owns a bottle of poison so powerful it could kill every man, woman, and child in Savannah; the aging and profane Southern belle who is the \"soul of pampered self-absorption\"; the uproariously funny black drag queen; the acerbic and arrogant antiques dealer; the sweet-talking, piano-playing con artist; young blacks dancing the minuet at the black debutante ball; and Minerva, the voodoo priestess who works her magic in the graveyard at midnight.  These and other Savannahians act as a Greek chorus, with Berendt revealing the alliances, hostilities, and intrigues that thrive in a town where everyone knows everyone else.  Midnight in the Garden of Good and Evil: A Savannah Story  is a sublime and seductive reading experience.  Brilliantly conceived and masterfully written, this enormously engaging portrait of a most beguiling Southern city is certain to become a modern classic.From the Trade Paperback edition."
+    },
+    "covers": [
+      8231883,
+      8061519,
+      421240,
+      5375546,
+      419727,
+      979786,
+      8583200,
+      8127285,
+      9150352
+    ],
+    "subject_places": [
+      "Savannah (Ga.)",
+      "Savannah",
+      "Georgia",
+      "mei guo"
+    ],
+    "subject_people": [
+      "Jim Williams (d. 1990)",
+      "Jim Williams (-1990)"
+    ],
+    "dewey_number": [
+      "975.8/724"
+    ],
+    "subjects": [
+      "Social life and customs",
+      "Trials (Murder)",
+      "True Crime",
+      "Nonfiction",
+      "History",
+      "Celebrities",
+      "Description and travel",
+      "Tours",
+      "Travel",
+      "Williams, Jim, d. 1990",
+      "Williams, Jim,",
+      "Trials, united states",
+      "Savannah (ga.), history",
+      "Murder, georgia",
+      "Georgia, social life and customs",
+      "Large type books",
+      "Manners and customs",
+      "Chang pian xiao shuo",
+      "LGBTQ mystery",
+      "Lambda Literary Awards",
+      "Lambda Literary Award Winner",
+      "Homicide",
+      "Savannah (Ga.)",
+      "Guidebooks",
+      "Trials (Homicide)",
+      "Ferro-Grumley Award for Literary Excellence (Men) Winner",
+      "LGBTQ true crime"
+    ],
+    "lc_classifications": [
+      "F294.S2"
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "He was tall,about fifty, with darkly handsome, almost sinister features: a neatly trimmed mustache, hair turning silver at the temples, and eyes so black they were like the tinted windows of a sleek limousine-he could see out, but you couldn't see in."
+    },
+    "excerpts": [
+      {
+        "excerpt": "He was tall,about fifty, with darkly handsome, almost sinister features: a neatly trimmed mustache, hair turning silver at the temples, and eyes so black they were like the tinted windows of a sleek limousine-he could see out, but you couldn't see in."
+      }
+    ],
+    "subject_times": [
+      "xian dai"
+    ],
+    "genres": [
+      "/tags/OL166T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 16,
+    "revision": 16,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T03:46:23.757356"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-22T10:18:37.822922"
+    }
+  }
+}

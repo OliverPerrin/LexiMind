@@ -1,0 +1,208 @@
+{
+  "url": "https://openlibrary.org/works/OL16444438W.json",
+  "retrievedAt": "2026-12-06T00:08:58.621390+00:00",
+  "sha256": "1366de12e2f89fa4475aa78f95e45266b43c6441004d08cd53c2805fee34f080",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Despite the tumor-shrinking medical miracle that has bought her a few years, Hazel has never been anything but terminal, her final chapter inscribed upon diagnosis. But when a gorgeous plot twist named Augustus Waters suddenly appears at Cancer Kid Support Group, Hazel's story is about to be completely rewritten.\r\n([source][1])\r\n\r\n\r\n  [1]: http://www.johngreenbooks.com/the-fault-in-our-stars"
+    },
+    "links": [
+      {
+        "title": "The Fault in Our Stars - John Green",
+        "url": "http://www.johngreenbooks.com/the-fault-in-our-stars",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Fault in Our Stars - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Fault_in_Our_Stars",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Fault in Our Stars Book Review",
+        "url": "https://www.commonsensemedia.org/book-reviews/the-fault-in-our-stars",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Fault in Our Stars",
+    "covers": [
+      7418786,
+      8345124,
+      -1,
+      8665140,
+      10141490,
+      10427985,
+      10544024,
+      10544023,
+      8738774,
+      10897850,
+      10925260,
+      12014795,
+      12550461,
+      12123644,
+      11158450,
+      10791828,
+      10560964,
+      8078024,
+      12758513,
+      10703315,
+      10703314,
+      10864335,
+      12325173,
+      12388032,
+      12565112,
+      13176044,
+      13298496,
+      14057504,
+      12333346,
+      13012724,
+      13523699,
+      13611781,
+      13611782,
+      13611780
+    ],
+    "subject_places": [
+      "Indianapolis",
+      "Amsterdam",
+      "Anne Frank House",
+      "Bloomington"
+    ],
+    "subjects": [
+      "Cancer—Fiction",
+      "Terminally ill—Fiction",
+      "Love—Fiction",
+      "Cancer",
+      "Fiction",
+      "Terminally ill",
+      "Love",
+      "Children's fiction",
+      "Cancer, fiction",
+      "Love, fiction",
+      "Cancer in adolescence",
+      "Terminally ill children",
+      "Young women",
+      "Conduct of life",
+      "Friendship",
+      "Sick",
+      "Physicians",
+      "Youth",
+      "Death",
+      "Cancéreux",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Enfants malades en phase terminale",
+      "Histoires d'amour",
+      "Roman pour la jeunesse",
+      "Chez l'enfant",
+      "Self-help groups",
+      "Man-woman relationships",
+      "Teenage girls",
+      "Spanish language materials",
+      "Relaciones humanas",
+      "Interpersonal relations",
+      "Ficción juvenil",
+      "Cancer in children",
+      "Niños moribundos",
+      "Niños",
+      "Cáncer",
+      "Relaciones hombre-mujer",
+      "Juvenile fiction",
+      "Ficción",
+      "Patients",
+      "Cancer chez l'adolescent",
+      "Malades en phase terminale",
+      "Amour",
+      "Jeunes femmes",
+      "Morale pratique",
+      "Amitié",
+      "Médecins",
+      "Jeunesse",
+      "Mort",
+      "Love stories",
+      "Juvenile works",
+      "Romance fiction",
+      "Osteosarcoma",
+      "Eye cancer",
+      "Nyt:chapter_books=2012-01-07",
+      "Enfermos terminales",
+      "Ficcion juvenil",
+      "Adolescent",
+      "Romance",
+      "Self-esteem & self-reliance",
+      "Neoplasms",
+      "Social themes",
+      "Amerikanisches englisch",
+      "Friends",
+      "Death & dying",
+      "Large type books",
+      "Sick young adult fiction",
+      "Interpersonal relations--young adult fiction",
+      "Cancer--young adult fiction",
+      "Fictional works",
+      "Psychology",
+      "17.91 literature from and for special groups",
+      "18.06 anglo-american literature",
+      "Romans, nouvelles",
+      "Thyroid Neoplasms",
+      "Attitude to Death",
+      "New York Times bestseller",
+      "Young adult fiction"
+    ],
+    "subject_people": [
+      "Hazel Grace Lancaster",
+      "Augustus (Gus) Waters",
+      "Isaac (boy with a glass eye)",
+      "Philip (Hazel's oxygen concentrator)"
+    ],
+    "key": "/works/OL16444438W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL5046634A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL7980821A"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL167T"
+      },
+      {
+        "key": "/tags/OL177T"
+      }
+    ],
+    "latest_revision": 82,
+    "revision": 82,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2012-01-04T19:12:10.301596"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:37:32.215129"
+    }
+  }
+}

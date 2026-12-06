@@ -1,0 +1,143 @@
+{
+  "url": "https://openlibrary.org/works/OL14908941W.json",
+  "retrievedAt": "2026-12-06T00:09:43.537828+00:00",
+  "sha256": "e0ccf7df1867afda16c08162a4ba505276922ee36e8827bb3f050d0b8cfdaf2d",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The last book in the Hunger Games Series.  This book is filled with excitement and action regarding the ongoing war with the capital."
+    },
+    "title": "Mockingjay",
+    "covers": [
+      12646459,
+      13122059,
+      14844213
+    ],
+    "subjects": [
+      "New York Times bestseller",
+      "Sci-fi",
+      "Young Adult",
+      "nyt:series_books=2010-08-21",
+      "Science fiction",
+      "Interpersonal relations",
+      "Television programs",
+      "Insurgency",
+      "Survival",
+      "Contests",
+      "Fiction",
+      "Large type books",
+      "Survival skills",
+      "Young adult fiction",
+      "Juvenile fiction",
+      "Revenge",
+      "Children's stories",
+      "Survival Stories",
+      "Dystopian",
+      "Self-Esteem & Self-Reliance",
+      "Action & Adventure",
+      "Social Themes",
+      "Television game shows",
+      "Dystopias",
+      "Girls",
+      "Courage",
+      "Children's fiction",
+      "Television, fiction",
+      "Contests, fiction",
+      "Survival, fiction",
+      "Interpersonal relations, fiction",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Katniss Everdeen (Fictitious character)",
+      "Reality television programs",
+      "nyt:series-books=2010-09-12",
+      "New York Times reviewed",
+      "Telerealites",
+      "Romans",
+      "Dystopies",
+      "Science-fiction",
+      "Dictature",
+      "Television-verite",
+      "Concours et competitions",
+      "Habiletes de survie",
+      "Spanish language materials",
+      "Révoltes",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Habiletés de survie",
+      "Supervivencia",
+      "Novela juvenil",
+      "Televisión",
+      "Programas",
+      "Relaciones humanas",
+      "Novela joven",
+      "Spanish language",
+      "Reading materials",
+      "Téléréalité",
+      "Insurgency -- Juvenile fiction",
+      "Survival -- Juvenile fiction",
+      "Television programs -- Juvenile fiction",
+      "Interpersonal relations -- Juvenile fiction",
+      "Contests -- Juvenile fiction",
+      "Insurgency -- Fiction",
+      "Survival skills -- Fiction",
+      "Television programs -- Fiction",
+      "Interpersonal relations -- Fiction",
+      "Contests -- Fiction",
+      "Serie:The_Hunger_Games"
+    ],
+    "key": "/works/OL14908941W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1394359A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "Future",
+      "Dystopia"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_places": [
+      "USA"
+    ],
+    "subject_people": [
+      "Katnis"
+    ],
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/2010/09/12/books/review/Roiphe-t.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL179T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 50,
+    "revision": 50,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2010-03-12T06:32:34.321350"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:34:19.011237"
+    }
+  }
+}

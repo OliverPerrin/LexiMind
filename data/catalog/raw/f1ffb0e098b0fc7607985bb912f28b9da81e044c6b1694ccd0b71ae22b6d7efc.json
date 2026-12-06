@@ -1,0 +1,203 @@
+{
+  "url": "https://openlibrary.org/works/OL891786W.json",
+  "retrievedAt": "2026-12-06T00:10:26.560152+00:00",
+  "sha256": "030edb40c07967bb91820a5b8b0116629e30dce2ba49acb9e5ee9e2ae27b33bc",
+  "data": {
+    "title": "Things Fall Apart",
+    "key": "/works/OL891786W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL78910A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "Things Fall Apart is the debut novel by Nigerian author Chinua Achebe, first published in 1958. It depicts pre-colonial life in the southeastern part of Nigeria and the arrival of Europeans during the late 19th century. It is seen as the archetypal modern African novel in English, and one of the first to receive global critical acclaim. It is a staple book in schools throughout Africa and is widely read and studied in English-speaking countries around the world. The novel was first published in the UK in 1962 by William Heinemann Ltd, and became the first work published in Heinemann's African Writers Series.\r\n\r\nThe novel follows the life of Okonkwo, an Igbo (\"Ibo\" in the novel) man and local wrestling champion in the fictional Nigerian clan of Umuofia. The work is split into three parts, with the first describing his family, personal history, and the customs and society of the Igbo, and the second and third sections introducing the influence of European colonialism and Christian missionaries on Okonkwo, his family, and the wider Igbo community.\r\n\r\nThings Fall Apart was followed by a sequel, No Longer at Ease (1960), originally written as the second part of a larger work along with Arrow of God (1964). Achebe states that his two later novels A Man of the People (1966) and Anthills of the Savannah (1987), while not featuring Okonkwo's descendants, are spiritual successors to the previous novels in chronicling African history.\r\n\r\n\r\n----------\r\nContained in:\r\n[African Trilogy](https://openlibrary.org/works/OL891766W)"
+    },
+    "links": [
+      {
+        "title": "VIAF ID: 177467671 (Work)",
+        "url": "http://viaf.org/viaf/177467671",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Things Fall Apart - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Things_Fall_Apart",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "SparkNotes: Things Fall Apart",
+        "url": "https://www.sparknotes.com/lit/things/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Chinua Achebe’s Things Fall Apart 60 years on and the power of Africa’s universal English",
+        "url": "https://qz.com/africa/1480548/chinua-achebes-things-fall-apart-at-60-and-african-english/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Things Fall Apart by Chinua Achebe",
+        "url": "https://www.theguardian.com/books/2010/jan/31/things-fall-apart-achebe-review",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "shmoop.com/things-fall-apart",
+        "url": "https://www.shmoop.com/things-fall-apart/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Things Fall Apart | Summary, Themes, & Facts | Britannica.com",
+        "url": "https://www.britannica.com/topic/Things-Fall-Apart",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "covers": [
+      12816943,
+      8372035,
+      8372036,
+      2160517,
+      9410176,
+      11007348,
+      10148782,
+      12645678
+    ],
+    "subject_places": [
+      "Umuofia",
+      "Nigeria",
+      "Mbanta"
+    ],
+    "subjects": [
+      "20th century literature",
+      "Christianity",
+      "masculinity",
+      "British colonialism",
+      "LANGUAGE & LITERARY STUDIES",
+      "literature",
+      "Race relations",
+      "Men",
+      "British",
+      "Fiction",
+      "African fiction",
+      "Nigerian fiction",
+      "colonization",
+      "historical fiction",
+      "Ficción",
+      "Hombres",
+      "Missionaries",
+      "Novela histórica",
+      "Readers (Adult)",
+      "Relaciones raciales",
+      "Social life and customs",
+      "Tribes",
+      "open_syllabus_project",
+      "Long Now Manual for Civilization",
+      "African literature",
+      "audiobooks",
+      "Igbo (African people)",
+      "Classics",
+      "Juvenile Fiction",
+      "Children: Young Adult (Gr. 10-12)",
+      "Skönlitteratur",
+      "Briten",
+      "Missionärer",
+      "Igbo (folk)",
+      "FICTION / Political",
+      "Kolonialismus",
+      "FICTION / Literary",
+      "Fiction (fictional works by one author)",
+      "Nigeria, fiction",
+      "Fiction, general",
+      "Romans",
+      "Hommes",
+      "Relations raciales",
+      "Britanniques",
+      "Fiction, historical, general",
+      "Criticism and interpretation",
+      "Readers (Secondary)",
+      "History",
+      "Wrestlers",
+      "Igbo (african people)--fiction",
+      "Wrestlers--nigeria--fiction",
+      "823",
+      "Literary",
+      "Political",
+      "Historical",
+      "English & college success -> english -> fiction",
+      "English literature",
+      "Ibo (Peuple d'Afrique)",
+      "Romans, nouvelles",
+      "Contemporary Fiction",
+      "Cultural Heritage"
+    ],
+    "subject_people": [
+      "Chinua Achebe",
+      "Igbo (African people)",
+      "Igbo",
+      "Okonkwo",
+      "Nwoye",
+      "Ezinma",
+      "Ikemefuna",
+      "Mr. Brown",
+      "James Smith",
+      "Uchendu",
+      "The District Commissioner",
+      "Unoka",
+      "Obierika",
+      "Ekwefi",
+      "Enoch",
+      "Ogbuefi Ezeudu",
+      "Chielo",
+      "Akunna",
+      "Nwakibie",
+      "Mr. Kiaga",
+      "Okagbue Uyanwa",
+      "Maduka",
+      "Obiageli",
+      "Ojiugo"
+    ],
+    "subject_times": [
+      "late 19th century"
+    ],
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL170T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 25,
+    "revision": 25,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T06:47:49.076810"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T22:31:40.141689"
+    }
+  }
+}

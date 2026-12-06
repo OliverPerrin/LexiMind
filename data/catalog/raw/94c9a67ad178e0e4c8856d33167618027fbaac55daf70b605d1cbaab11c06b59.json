@@ -1,0 +1,167 @@
+{
+  "url": "https://openlibrary.org/works/OL1052133W.json",
+  "retrievedAt": "2026-12-06T00:10:44.236418+00:00",
+  "sha256": "50307689aba5cce82d2c8108e5e55b7d13726523fbc5077be6dcec67a91c51af",
+  "data": {
+    "title": "The God of Small Things",
+    "key": "/works/OL1052133W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL104867A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "The God of Small Things is the debut novel of Indian writer Arundhati Roy. It is a story about the childhood experiences of fraternal twins whose lives are destroyed by the \"Love Laws\" that lay down \"who should be loved, and how. And how much.\" The book explores how the small things affect people's behavior and their lives. The book also reflects its irony against casteism, which is a major discrimination that prevails in India. It won the Booker Prize in 1997."
+    },
+    "links": [
+      {
+        "title": "Booksdata.org",
+        "url": "https://indianbooks.booksdata.org/book/BD00055048/the-god-of-small-things-winner-of-the-booker-prize-1997-english-fiction-novel-by-award-winning-a-arundhati-roy-9789794614020",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "covers": [
+      10513792,
+      8595666,
+      10585974,
+      8595667,
+      10068773,
+      10157091,
+      10903833,
+      8124459,
+      11245165,
+      11687483,
+      13957740
+    ],
+    "subject_places": [
+      "India",
+      "Inde",
+      "Kerala",
+      "Ayemenem",
+      "Calcutta",
+      "England",
+      "America"
+    ],
+    "subjects": [
+      "Literary Fiction",
+      "Women's Fiction",
+      "dalit",
+      "Catholicism",
+      "fraternal twins",
+      "Psychological fiction",
+      "Domestic fiction",
+      "award:man_booker_prize=1997",
+      "Fiction",
+      "Romance",
+      "Twins",
+      "Gemelos",
+      "Twins in fiction",
+      "Literatura de expressão inglesa",
+      "Romans",
+      "Downing",
+      "Cousins",
+      "Romans, nouvelles",
+      "Man Booker Prize Winner",
+      "Classes sociales",
+      "India in fiction",
+      "Literatura indiana",
+      "Social classes",
+      "Roman indien (de l'Inde) de langue anglaise",
+      "Jumeaux",
+      "Family",
+      "Social classes in fiction",
+      "Ficción",
+      "Clases sociales",
+      "open_syllabus_project",
+      "Literatura de expressäao inglesa",
+      "Medicine in Literature",
+      "Large type books",
+      "French language",
+      "Littérature de l'Inde (anglaise)",
+      "Roman de l'Inde (anglais)",
+      "Literatura india (Inglés)",
+      "India, fiction",
+      "Fiction, psychological",
+      "Twins, fiction",
+      "Fiction, family life",
+      "Fiction, family life, general",
+      "English literature",
+      "Fiction, general"
+    ],
+    "subject_people": [
+      "Esthappen",
+      "Rahel",
+      "Ammu Ipe",
+      "Mammachi",
+      "Handel",
+      "Chacko",
+      "Navomi Ipe",
+      "Pappachi",
+      "Margaret",
+      "Father Mulligan",
+      "Sophie",
+      "Velutha",
+      "Estha",
+      "collectionID:ConroeChallenge"
+    ],
+    "subject_times": [
+      "20e siècle",
+      "1969",
+      "1993"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "May in Ayemenem is a hot, brooding month.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "first_publish_date": "1997",
+    "lc_classifications": [
+      "PR9499.3.R59 G63 1997"
+    ],
+    "dewey_number": [
+      "823"
+    ],
+    "identifiers": {
+      "librarything": [
+        "2961"
+      ],
+      "wikidata": [
+        "Q378786"
+      ]
+    },
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL177T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 11,
+    "revision": 11,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T20:15:47.678257"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:20:43.536096"
+    }
+  }
+}

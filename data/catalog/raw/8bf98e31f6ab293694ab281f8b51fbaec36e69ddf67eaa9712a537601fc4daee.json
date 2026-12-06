@@ -1,0 +1,89 @@
+{
+  "url": "https://openlibrary.org/works/OL2683364W.json",
+  "retrievedAt": "2026-12-06T00:14:19.677776+00:00",
+  "sha256": "9a3e73707aa59a9bc5ba569177077b1aa371508e45db8fa7b0f29daafcf33480",
+  "data": {
+    "first_publish_date": "1963",
+    "description": {
+      "type": "/type/text",
+      "value": "**From Amazon.com:**\r\n\r\nA national bestseller when it first appeared in 1963, *The Fire Next Time* galvanized the nation and gave passionate voice to the emerging civil rights movement. At once a powerful evocation of James Baldwin's early life in Harlem and a disturbing examination of the consequences of racial injustice, the book is an intensely personal and provocative document. It consists of two \"letters,\" written on the occasion of the centennial of the Emancipation Proclamation, that exhort Americans, both black and white, to attack the terrible legacy of racism. Described by The New York Times Book Review as \"sermon, ultimatum, confession, deposition, testament, and chronicle...all presented in searing, brilliant prose,\" The Fire Next Time stands as a classic of our literature."
+    },
+    "title": "The fire next time",
+    "covers": [
+      2980395,
+      97232,
+      6500539,
+      12084295,
+      8877271,
+      12273703,
+      13800610,
+      14848114
+    ],
+    "subject_places": [
+      "United States",
+      "États-Unis"
+    ],
+    "lc_classifications": [
+      "E185.61.B195"
+    ],
+    "key": "/works/OL2683364W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL391839A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "dewey_number": [
+      "305.896073"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Race relations",
+      "Black Muslims",
+      "African Americans",
+      "Afro-Americans",
+      "Muslims",
+      "Political activity",
+      "United States",
+      "United states, race relations",
+      "Musulmans",
+      "Race (Question sociale)",
+      "États-Unis",
+      "Nègres (Rédacteurs)",
+      "Religion",
+      "Fiction, general",
+      "Large type books",
+      "History and criticism",
+      "African American authors",
+      "Study and teaching (Secondary)",
+      "Islam",
+      "American essays",
+      "African american history - social aspects",
+      "United states - ethnic & race relations",
+      "African americans - general & miscellaneous",
+      "Social sciences - general & miscellaneous",
+      "African americans - social conditions",
+      "Essays",
+      "African americans, social conditions",
+      "Civil rights",
+      "History",
+      "Pictorial works"
+    ],
+    "latest_revision": 38,
+    "revision": 38,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T00:13:18.769523"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:20:17.458451"
+    }
+  }
+}

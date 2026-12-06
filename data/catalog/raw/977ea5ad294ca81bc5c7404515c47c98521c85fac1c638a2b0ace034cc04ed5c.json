@@ -1,0 +1,261 @@
+{
+  "url": "https://openlibrary.org/works/OL76837W.json",
+  "retrievedAt": "2026-12-06T00:07:53.204830+00:00",
+  "sha256": "c8f0a7b1f5f5e9f730a233922493392b4f311cb03f33ebd0a5775044d1ca56af",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The Da Vinci Code is a 2003 mystery thriller novel by Dan Brown. It is Brown's second novel to include the character Robert Langdon: the first was his 2000 novel Angels & Demons. The Da Vinci Code follows \"symbologist\" Robert Langdon and cryptologist Sophie Neveu after a murder in the Louvre Museum in Paris causes them to become involved in a battle between the Priory of Sion and Opus Dei over the possibility of Jesus Christ and Mary Magdalene having had a child together.\r\n\r\n\r\n----------\r\nSee also:\r\n[The Da Vinci Code [1/2]](https://openlibrary.org/works/OL24164822W)\r\n[The Da Vinci Code [2/2]](https://openlibrary.org/works/OL24210437W)\r\n\r\n\t\t\r\nContained in:\r\n[Angels & Demons / The Da Vinci Code](https://openlibrary.org/works/OL15290520W)"
+    },
+    "links": [
+      {
+        "title": "The Da Vinci Code | Dan Brown",
+        "url": "http://danbrown.com/the-davinci-code/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Da Vinci Code - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Da_Vinci_Code",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Signs for the times",
+        "url": "https://www.theguardian.com/books/2003/jul/26/featuresreviews.guardianreview17",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Dan Brown says his hit 'The Da Vinci Code,' taught him about success ...",
+        "url": "https://www.businessinsider.com/dan-brown-the-da-vinci-code-lesson-success-2018-12",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/2003/12/07/books/art.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/1410",
+        "url": "https://thegreatestbooks.org/items/1410",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Da Vinci Code",
+    "covers": [
+      9255229,
+      8769903,
+      -1,
+      10187337,
+      10316848,
+      9365926,
+      10520478,
+      8178170,
+      10870779,
+      10722517,
+      11330097,
+      11123420,
+      11515818,
+      11653272,
+      11707021,
+      12031548,
+      12073292,
+      12275458,
+      12275600,
+      12302732,
+      6731379,
+      12392539,
+      12625815,
+      12747016,
+      12446995,
+      13192710,
+      13495536,
+      13769179,
+      13882727,
+      12070008,
+      13446293,
+      14157214,
+      14157215,
+      13313015,
+      12325207,
+      13718210,
+      14605623,
+      15160625
+    ],
+    "subject_places": [
+      "Paris (France)",
+      "London (UK)",
+      "Paris",
+      "Musée du Louvre",
+      "London",
+      "France",
+      "Harvard University",
+      "Depository Bank of Zurich",
+      "Vatican",
+      "Opus Dei Center",
+      "Rosslyn Chapel",
+      "La Pyramide Inversée",
+      "Westminster Abbey",
+      "Britain"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "The Priory of Sion —a European secret society founded in 1099—is a real organization.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "first_publish_date": "2004",
+    "subject_people": [
+      "Robert Langdon",
+      "Sophie Neveu",
+      "Isaac Newton",
+      "Botticelli",
+      "Victor Hugo",
+      "Opus Dei",
+      "Mary Magdalene",
+      "Jacques Saunière",
+      "Bezu Fache",
+      "Silas",
+      "Manuel Aringarosa",
+      "Sister Sandrine",
+      "André Vernet",
+      "Leigh Teabing",
+      "Rémy Legaludec",
+      "Jérôme Collet",
+      "Marie Chauvel Saint-Clair",
+      "Pamela Gettum",
+      "Jesus Christus",
+      "Maria Magdalena Heilige, Biblische Person",
+      "Maria Magdalena"
+    ],
+    "key": "/works/OL76837W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL39307A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "2000s"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Suspense & Thriller",
+      "Spiritual Fiction",
+      "hieros gamos",
+      "Priory of Sion",
+      "Holy Grail",
+      "Vitruvian Man",
+      "Fibonacci sequence",
+      "safe deposit boxes",
+      "mystery & suspense",
+      "Templars",
+      "Manuscripts",
+      "Last Supper in art",
+      "Symbolism in architecture",
+      "adventure fiction",
+      "Catholics",
+      "International thriller",
+      "Code and cipher stories",
+      "Mystery fiction",
+      "crimes against art museum curators",
+      "art appreciation",
+      "Historical Mystery & Detective Fiction",
+      "Religious fiction",
+      "Mystery",
+      "Aventures",
+      "Religious articles",
+      "Crimes against",
+      "Romans",
+      "Appreciation",
+      "Occultisme",
+      "Art museum curators",
+      "Sociedades secretas",
+      "Grial",
+      "Ficción",
+      "Robert Langdon (Fictitious character)",
+      "Novela",
+      "Powiesc amerykanska",
+      "T¿umaczenia polskie",
+      "Polish language materials",
+      "Secret societies",
+      "Cryptographers",
+      "Fiction",
+      "Grail",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Detective and mystery stories",
+      "Cryptography",
+      "American fiction",
+      "Leonardo, da vinci, 1452-1519, fiction",
+      "Paris (france), fiction",
+      "Fiction, mystery & detective, general",
+      "Langdon, robert (fictitious character), fiction",
+      "Fiction, thrillers",
+      "Fiction, thrillers, general",
+      "Large type books",
+      "Fiction, suspense",
+      "Museumsdirektor",
+      "Bruderschaft",
+      "Mord",
+      "Manuscritos",
+      "Criptografía",
+      "Belletristische Darstellung",
+      "Maria Magdalena",
+      "New York Times reviewed",
+      "Religious",
+      "General",
+      "England, fiction",
+      "Fiction, thrillers, suspense",
+      "Chang pian xiao shuo",
+      "collectionid:dbrl",
+      "Puzzles",
+      "Thrillers",
+      "Fictional works",
+      "Suspense fiction",
+      "Suspense"
+    ],
+    "genres": [
+      "/tags/OL175T",
+      "/tags/OL180T",
+      "/tags/OL164T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 140,
+    "revision": 140,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-16T10:23:53.515424"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T05:39:17.438843"
+    }
+  }
+}

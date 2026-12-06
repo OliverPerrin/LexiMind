@@ -1,0 +1,85 @@
+{
+  "url": "https://openlibrary.org/works/OL55806W.json",
+  "retrievedAt": "2026-12-06T00:13:25.113468+00:00",
+  "sha256": "b8082fc3b056f6e74cbdc857e5ff4787b4c988f26022ec44f5bd982b85dd70be",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Examines the connection between the mental dynamics of thinking in relation to one's quality of life while offering simple techniques designed to create new, more innovative thought processes and stimulate creativity, in a revised and expanded edition of the best-selling work."
+    },
+    "covers": [
+      6553019,
+      460640,
+      8819256,
+      2292524,
+      2982060,
+      8566635,
+      368835,
+      2982050,
+      10423210,
+      12125438,
+      12195272,
+      14108177,
+      12588744,
+      12861002,
+      13562673,
+      13836697,
+      9336088,
+      4988348,
+      12363898
+    ],
+    "key": "/works/OL55806W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL31176A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "The Power of Your Subconscious Mind",
+    "subjects": [
+      "Self-Help",
+      "Psychology",
+      "Nonfiction",
+      "Personal Development"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_publish_date": "1973",
+    "links": [
+      {
+        "title": "Amazon.com",
+        "url": "https://www.amazon.com/gp/product/B01BT0ISGM?tag=internetarchi-20",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Booksdata.org",
+        "url": "https://naseemhussain.booksdata.org/book/BD00054732/the-power-of-your-subconscious-mind-dr-joseph-murphy-9789352206865",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 26,
+    "revision": 26,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T20:00:51.726213"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:18.012570"
+    }
+  }
+}

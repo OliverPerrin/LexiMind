@@ -1,0 +1,52 @@
+{
+  "url": "https://openlibrary.org/works/OL42975424W.json",
+  "retrievedAt": "2026-12-06T00:09:06.224954+00:00",
+  "sha256": "186ddbcd97a599e30ca46e7af602ef6adb86578be2291fbb8639982f4b7c9aa4",
+  "data": {
+    "title": "Can We Be Strangers Again?",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL15344594A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "key": "/works/OL42975424W",
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "In the electric haze of college life, three friends are bound by laughter, late-night talks and unspoken promises. But when two of them cross the line from friendship into love, everything changes. Betrayal shatters their world, leaving one friend to pick up the pieces while navigating her own complicated feelings. As friendships fracture and love grows tangled, hearts are broken, and choices become irreversible. Caught between the ache of lost friendship and the bittersweet pull of love, Dev must decide if he’s willing to risk everything—again."
+    },
+    "subjects": [
+      "Young adult fiction"
+    ],
+    "covers": [
+      15073759
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL177T"
+      }
+    ],
+    "latest_revision": 7,
+    "revision": 7,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2025-04-24T13:56:47.662272"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:18.012570"
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "url": "https://openlibrary.org/works/OL59133W.json",
+  "retrievedAt": "2026-12-06T00:12:12.200467+00:00",
+  "sha256": "eed4916be0866fa57b7c30c1dea4d00ceaee45ce770771933139f9858069b39c",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Children see a variety of animals, each one a different color, and a teacher looking at them."
+    },
+    "covers": [
+      12624136,
+      580274,
+      579199,
+      1520111,
+      2640550,
+      579766,
+      7521104,
+      7572756,
+      7600035,
+      11514414,
+      10733620,
+      104608,
+      8889019,
+      580838,
+      579020,
+      9370114,
+      10285733,
+      12515059,
+      10530267,
+      10829065,
+      381566,
+      7769608,
+      7728606,
+      10530268,
+      10530269,
+      2183468,
+      8599327,
+      12385140,
+      12906604,
+      13854860
+    ],
+    "key": "/works/OL59133W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL28506A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL34330A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "Brown Bear, Brown Bear, What Do You See?",
+    "subjects": [
+      "Fiction",
+      "Children's Books/Baby-Preschool",
+      "Animals",
+      "Color",
+      "Juvenile fiction",
+      "Stories in rhyme",
+      "Colors",
+      "Ficción juvenil",
+      "Vietnamese language materials",
+      "Spanish language materials",
+      "Japanese language",
+      "Colores",
+      "Bilingual",
+      "Animales",
+      "Rhyme",
+      "Storytelling",
+      "Bears",
+      "Children's fiction",
+      "Color, fiction",
+      "Animals, fiction",
+      "Bilingual books, spanish-english",
+      "Bears, fiction",
+      "Senses and sensation, fiction",
+      "Color -- Fiction",
+      "Animals -- Fiction",
+      "Animals, habits and behavior, fiction",
+      "Chinese language materials",
+      "Pictorial works",
+      "Materiales bilingües en español",
+      "Toy and movable books",
+      "Juvenile literature",
+      "Panjabi language materials",
+      "Color, juvenile literature",
+      "Animals, pictorial works",
+      "Animals, juvenile literature",
+      "Indians of north america, medicine",
+      "Color -- Juvenile fiction",
+      "Animals -- Juvenile fiction",
+      "Spanish language materials -- Bilingual",
+      "Color -- Ficción juvenil",
+      "Animales -- Ficción juvenil",
+      "Couleur",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Somali language",
+      "Texts",
+      "Juvenile poetry",
+      "Yoruba language",
+      "Board books",
+      "Picture books"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_publish_date": "1984",
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Brown Bear, Brown Bear, What do you see?"
+    },
+    "excerpts": [
+      {
+        "excerpt": "Brown Bear, Brown Bear, What do you see?"
+      },
+      {
+        "excerpt": "Oso pardo, oso pardo, que ves ahi?"
+      }
+    ],
+    "location": "/works/OL3387835W",
+    "latest_revision": 38,
+    "revision": 38,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T22:46:15.529792"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:11:27.793474"
+    }
+  }
+}

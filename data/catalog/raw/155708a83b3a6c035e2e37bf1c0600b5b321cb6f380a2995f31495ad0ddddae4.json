@@ -1,0 +1,111 @@
+{
+  "url": "https://openlibrary.org/works/OL1966485W.json",
+  "retrievedAt": "2026-12-06T00:15:53.216976+00:00",
+  "sha256": "b3fd5eadf4d1e1ea5c0f32a69acfca388d3a015b6f6ff98ae03a8f572129412b",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Publication Date: January 16, 2008\r\nA preeminent scientist—and the world's most prominent atheist—asserts the irrationality of belief in God and the grievous harm religion has inflicted on society, from the Crusades to 9/11.\r\n\r\nWith rigor and wit, Dawkins examines God in all his forms, from the sex-obsessed tyrant of the Old Testament to the more benign (but still illogical) Celestial Watchmaker favored by some Enlightenment thinkers. He eviscerates the major arguments for religion and demonstrates the supreme improbability of a supreme being. He shows how religion fuels war, foments bigotry, and abuses children, buttressing his points with historical and contemporary evidence. _The God Delusion_ makes a compelling case that belief in God is not just wrong but potentially deadly. It also offers exhilarating insight into the advantages of atheism to the individual and society, not the least of which is a clearer, truer appreciation of the universe's wonders than any faith could ever muster."
+    },
+    "title": "The God Delusion",
+    "covers": [
+      386467,
+      8231555,
+      8231543,
+      6456880,
+      395117,
+      8066809,
+      8397827,
+      8643982,
+      9426333,
+      9426334,
+      10758981,
+      12268642,
+      10455195
+    ],
+    "first_publish_date": "2006",
+    "subject_people": [
+      "Richard Dawkins"
+    ],
+    "key": "/works/OL1966485W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL236174A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "religion",
+      "nihilism",
+      "open_syllabus_project",
+      "Controversial literature",
+      "Areligiosität",
+      "Athéisme",
+      "Religiekritiek",
+      "Atheismus",
+      "Philosophy",
+      "Secular",
+      "Indoctrination",
+      "Ouvrages de controverse",
+      "Religious Philosophies",
+      "Proof",
+      "New York Times reviewed",
+      "Evolution",
+      "Religionskritik",
+      "Biological Evolution",
+      "Ateism",
+      "Gud",
+      "Teori, filosofi",
+      "Gott",
+      "Din",
+      "Ateizm",
+      "Tanr♯ł",
+      "Dinsizlik",
+      "reason",
+      "Gottesfrage",
+      "Bl2775.3 .d39 2006b",
+      "211.8",
+      "Religion--controversial literature",
+      "Bl2775.3 .d39 2006",
+      "211/.8",
+      "Atheism",
+      "Abuse",
+      "Propaganda",
+      "God",
+      "War",
+      "Religion and science",
+      "Bible"
+    ],
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/2006/10/22/books/review/Holt.t.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 30,
+    "revision": 30,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:38:20.966423"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:25:07.946894"
+    }
+  }
+}

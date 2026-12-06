@@ -1,0 +1,46 @@
+{
+  "url": "https://openlibrary.org/works/OL38388117W.json",
+  "retrievedAt": "2026-12-06T00:16:07.691212+00:00",
+  "sha256": "d3871710dda6045f9ca57666613540bc4f245cf1ce66de5cbce6f00a546559f5",
+  "data": {
+    "type": {
+      "key": "/type/work"
+    },
+    "title": "Sustain Me",
+    "subjects": [
+      "Health",
+      "Mind and body"
+    ],
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2725454A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "key": "/works/OL38388117W",
+    "description": {
+      "type": "/type/text",
+      "value": "Health. Nature cure"
+    },
+    "subtitle": "A Handbook of Natural Remedies",
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 3,
+    "revision": 3,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2024-06-21T18:59:03.965159"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-13T14:21:31.551528"
+    }
+  }
+}

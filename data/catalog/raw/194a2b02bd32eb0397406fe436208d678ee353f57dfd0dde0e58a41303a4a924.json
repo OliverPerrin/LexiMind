@@ -1,0 +1,147 @@
+{
+  "url": "https://openlibrary.org/works/OL17714701W.json",
+  "retrievedAt": "2026-12-06T00:09:12.633897+00:00",
+  "sha256": "f302f8547125c1ebac99eb857f486c633ef0d95600ecf47c7a7760bde4275adc",
+  "data": {
+    "description": "The Hate U Give is a 2017 young adult novel by Angie Thomas. It is Thomas's debut novel, expanded from a short story she wrote in college in reaction to the police shooting of Oscar Grant. The book is narrated by Starr Carter, a 16-year-old black girl from a poor neighborhood who attends an elite private school in a predominantly white, affluent part of the city. Starr becomes entangled in a national news story after she witnesses a white police officer shoot and kill her childhood friend, Khalil. She speaks up about the shooting in increasingly public ways, and social tensions culminate in a riot after a grand jury decides not to indict the police officer for the shooting.\r\n\r\nThe Hate U Give was published on February 28, 2017, by HarperCollins imprint Balzer + Bray, which had won a bidding war for the rights to the novel. The book was a commercial success, debuting at number one on The New York Times young adult best-seller list, where it remained for 50 weeks. It won several awards and received critical praise for Thomas's writing and timely subject matter. In writing the novel, Thomas attempted to expand readers' understanding of the Black Lives Matter movement as well as difficulties faced by black Americans who employ code switching. These themes, as well as the vulgar language, attracted some controversy and caused the book to be one of the most challenged books of 2017 and 2018 according to the American Library Association.",
+    "links": [
+      {
+        "title": "The Inspiration Behind The Hate U Give (epicreads.com)",
+        "url": "http://www.epicreads.com/blog/the-hate-u-give-inspiration/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Here’s Why The Hate U Give is the Most Important Book You’ll Read This Year (epicreads.com)",
+        "url": "http://www.epicreads.com/blog/read-the-hate-u-give/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Hate U Give - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Hate_U_Give",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "National Book Foundation",
+        "url": "http://www.nationalbook.org/nba2017-ypl-thomas-the-hate-u-give.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "angiethomas.com/the-hate-u-give",
+        "url": "https://angiethomas.com/the-hate-u-give/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Hate U Give",
+    "covers": [
+      11521588,
+      -1
+    ],
+    "subject_places": [
+      "United States",
+      "Garden Heights"
+    ],
+    "subjects": [
+      "black lives matter",
+      "Fiction",
+      "National Book Awards Longlist",
+      "Race relations",
+      "African American teenagers",
+      "Police shootings",
+      "Witnesses",
+      "Police-community relations",
+      "Juvenile fiction",
+      "People & Places",
+      "United States",
+      "African American",
+      "Social Themes",
+      "Emotions & Feelings",
+      "Prejudice & Racism",
+      "social issues",
+      "teen",
+      "Children's fiction",
+      "African americans, fiction",
+      "Race relations, fiction",
+      "nyt:young-adult-hardcover=2017-03-19",
+      "New York Times bestseller",
+      "collectionID:EanesChallenge",
+      "YOUNG ADULT FICTION / People & Places / United States / African American",
+      "YOUNG ADULT FICTION / Social Themes / Emotions & Feelings",
+      "YOUNG ADULT FICTION / Social Themes / Prejudice & Racism",
+      "collectionID:bannedbooks",
+      "Young Adult",
+      "Racism",
+      "Young adult fiction"
+    ],
+    "subject_people": [
+      "Starr Carter",
+      "Khalil",
+      "Sekani Carter",
+      "Hailey Grant",
+      "Maya Young"
+    ],
+    "key": "/works/OL17714701W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7370073A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL13535039A"
+        }
+      }
+    ],
+    "subject_times": [
+      "21st century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "excerpts": [
+      {
+        "excerpt": "I shouldn't have come to this party.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL166T"
+      }
+    ],
+    "latest_revision": 64,
+    "revision": 64,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2017-05-20T04:56:48.777009"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:38:06.009573"
+    }
+  }
+}

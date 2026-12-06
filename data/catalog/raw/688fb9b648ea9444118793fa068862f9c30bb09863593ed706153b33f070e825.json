@@ -1,0 +1,58 @@
+{
+  "url": "https://openlibrary.org/works/OL16332124W.json",
+  "retrievedAt": "2026-12-06T00:15:34.389707+00:00",
+  "sha256": "ccd200b45279261c826dc8e139836889e2760218ce07c5b05790343e5c1797ad",
+  "data": {
+    "title": "My life with a criminal",
+    "key": "/works/OL16332124W",
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      2304824
+    ],
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL5845577A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subjects": [
+      "criminal",
+      "Redemption",
+      "Forgiveness",
+      "Betrayal",
+      "Memoir",
+      "Crime",
+      "Love",
+      "Family",
+      "True Crime"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "The late 1690 and early 70s may be remembered as the years of the great bank and other armed robberies in Kenya. This is the true story of one of the participants in some of those robberies, John Kiriamiti. In raw and candid language, Kiriamiti tells the story of how he dropped out of secondary school when he was only fifteen years old, and for a time became a novice pickpocket, before graduating into crimes like car-breaking and ultimately into violent robbery. This spell-binding story takes the reader into the underworld of crime, and it depicts graphically the criminal s struggle for survival against the forces of law. John Kiriamiti was imprisoned on 6 January 1971, after being convicted on a charge of committing robbery at Naivasha on 4 November 1970. Kiriamiti left Naivasha Maximum Security Prison in August 1984, just five months after the publication of this novel and those following which were a sensation with Kenyan youth in the late 1980s and '90s."
+    },
+    "genres": [
+      "/tags/OL166T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 15,
+    "revision": 15,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2011-12-19T14:59:27.278355"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:51:36.162255"
+    }
+  }
+}

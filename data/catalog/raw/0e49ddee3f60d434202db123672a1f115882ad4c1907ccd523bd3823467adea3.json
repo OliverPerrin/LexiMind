@@ -1,0 +1,147 @@
+{
+  "url": "https://openlibrary.org/works/OL26460746W.json",
+  "retrievedAt": "2026-12-06T00:12:16.550420+00:00",
+  "sha256": "610c78b192f745c03993a710946f5ac466b2988825195866fa0562f189d8c2b3",
+  "data": {
+    "type": {
+      "key": "/type/work"
+    },
+    "title": "The Tale of Peter Rabbit",
+    "subjects": [
+      "Rabbits, fiction",
+      "Children's fiction",
+      "Senses and sensation, fiction",
+      "Adventure and adventurers, fiction",
+      "Pictorial works",
+      "Juvenile fiction",
+      "Rabbits",
+      "Children's stories, English",
+      "Peter rabbit (fictitious character), fiction",
+      "Toy and movable books",
+      "Fiction",
+      "Specimens",
+      "Miniature books",
+      "Italian language materials",
+      "Peter Rabbit (Fictitious character)",
+      "Animals",
+      "Sound effects books",
+      "Juvenile literature",
+      "Readers",
+      "Spanish language materials",
+      "Short stories",
+      "Ficción juvenil",
+      "Children's stories",
+      "French language materials",
+      "Welsh language",
+      "Conejos",
+      "Picture books for children",
+      "Brothers and sisters",
+      "Gardens",
+      "Obedience",
+      "Gardens, fiction",
+      "Farmers",
+      "Board books",
+      "Picture books",
+      "Pop-up books",
+      "JUVENILE FICTION / Animals / Rabbits",
+      "JUVENILE FICTION / Classics",
+      "JUVENILE FICTION / Nature & the Natural World / Environment",
+      "Peter Rabbit (Fictional character)",
+      "Literature and fiction, juvenile",
+      "Children's stories, Japanese",
+      "Translations from English",
+      "Rabbits -- Fiction.",
+      "Children's stories, Japanese -- Translations from English.",
+      "Children's stories, English.",
+      "French language",
+      "Français (Langue)",
+      "Animals, fiction",
+      "Peter Rabbit (Fictitious character) -- Pictorial works -- Juvenile fiction",
+      "Benjamin Bunny (Fictitious character) -- Pictorial works -- Juvenile fiction",
+      "Benjamin Bunny (Fictitious character)",
+      "Rabbits -- Pictorial works -- Juvenile fiction",
+      "Accelerated Reader"
+    ],
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL32541A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "key": "/works/OL26460746W",
+    "covers": [
+      2557658,
+      1359578,
+      2557503,
+      459468,
+      6998425,
+      8236965,
+      4853687,
+      8236966,
+      289591,
+      165512,
+      3176484,
+      1235876,
+      6832393,
+      1255421,
+      2626784,
+      2557670,
+      9044362,
+      10223764,
+      459423,
+      1359639,
+      9179044,
+      6302810,
+      2973878,
+      6567902,
+      7826860,
+      6987162,
+      -1,
+      320845,
+      459445,
+      6879315,
+      6886236,
+      459390,
+      1359506,
+      2557698,
+      1359547,
+      2557606,
+      459404,
+      8292892,
+      3344996,
+      3077593,
+      5065270,
+      10223056
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "One of the best known and loved children's stories is the story of naughty Peter Rabbit and his misadventures as he is chased around a garden."
+    },
+    "subject_people": [
+      "Peter Rabbit",
+      "Peter Rabbit (Fictitious character)"
+    ],
+    "first_publish_date": "1934",
+    "lc_classifications": [
+      "PZ7.P85 Tap"
+    ],
+    "location": "/works/OL21603722W",
+    "genres": [
+      "/tags/OL164T"
+    ],
+    "latest_revision": 13,
+    "revision": 13,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2021-12-25T01:51:20.712696"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T23:31:55.803219"
+    }
+  }
+}

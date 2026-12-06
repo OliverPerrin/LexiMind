@@ -1,0 +1,148 @@
+{
+  "url": "https://openlibrary.org/works/OL41495W.json",
+  "retrievedAt": "2026-12-06T00:14:34.114935+00:00",
+  "sha256": "09cad06341237aa388bdc7ef48384c501e6209bf3e98f5629b3a9764fa0d8418",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "A Wrinkle in Time is a science fiction fantasy novel by American writer Madeleine L'Engle, first published in 1962. It is about Meg And Charles Walence. Their father, who was working on a interesting project called a tesseract, goes missing! Then they meet a boy and some strange women. This story won a Newbery Medal, Sequoyah Book Award and Lewis Carroll Shelf Award For this amazing story! It also has a movie! I Hope you all enjoy!"
+    },
+    "covers": [
+      8709146,
+      8840465,
+      7883940,
+      7285359,
+      7273067,
+      6424934,
+      5297585,
+      166881,
+      7993350,
+      8423750,
+      8734463,
+      8737958,
+      10295112,
+      10464314,
+      11122512,
+      11356913,
+      3107114,
+      8773395,
+      7380122,
+      8716518,
+      8720826,
+      8737701,
+      9305181,
+      6296693,
+      10418968,
+      12333866,
+      281224,
+      589551,
+      7465651,
+      8737924,
+      9456884,
+      10077278,
+      11433847,
+      4628923,
+      8085477,
+      8536170,
+      8556151,
+      8738497,
+      10171245,
+      10213906,
+      8683480,
+      8732056,
+      13129862,
+      13568635,
+      12235590,
+      12355699
+    ],
+    "key": "/works/OL41495W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL28188A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "A Wrinkle in Time",
+    "subjects": [
+      "Love",
+      "Newbery Medal",
+      "Open Library Staff Picks",
+      "Juvenile fiction",
+      "Space and time",
+      "Fiction",
+      "Science fiction",
+      "Friendship in adolesce",
+      "Time travel",
+      "Murry family (Fictitious character)",
+      "Brothers and sisters",
+      "Extraterrestrial beings",
+      "Friendship",
+      "Science Fiction, Fantasy, & Magic",
+      "Classics",
+      "Spanish: Young Adult (Gr. 10-12)",
+      "Juvenile Fiction - Classics",
+      "Văn học Mĩ",
+      "Tiểu thuyết",
+      "Missing persons",
+      "Gifted children",
+      "Families",
+      "Family life",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Children's fiction",
+      "Fantasy fiction",
+      "Murry family (fictitious character), fiction",
+      "Fathers and daughters, fiction",
+      "Friendship, fiction",
+      "Murry family (Fictitious characters)",
+      "Adventure and adventurers, fiction",
+      "American fiction",
+      "Moral and ethical aspects",
+      "Responsibility",
+      "Decision making",
+      "Good and evil",
+      "A wrinkle in time",
+      "Espacio y tiempo",
+      "Novela",
+      "Viaje en el tiempo",
+      "Poopnce",
+      "award:Newbery_award",
+      "lexile:740",
+      "lexile_range:701-800",
+      "Newbery medal books",
+      "Sci-Fi"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "genres": [
+      "/tags/OL179T",
+      "/tags/OL174T",
+      "/tags/OL169T",
+      "/tags/OL164T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 77,
+    "revision": 77,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T08:15:47.909262"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T21:36:08.937284"
+    }
+  }
+}

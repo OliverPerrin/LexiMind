@@ -1,0 +1,275 @@
+{
+  "url": "https://openlibrary.org/works/OL82586W.json",
+  "retrievedAt": "2026-12-06T00:09:22.545795+00:00",
+  "sha256": "15fba86ba6f5228e519900959655220717d58023bef5ade7143ec18a8d434245",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Harry Potter is leaving Privet Drive for the last time. But as he climbs into the sidecar of Hagrid’s motorbike and they take to the skies, he knows Lord Voldemort and the Death Eaters will not be far behind.\r\n\r\nThe protective charm that has kept him safe until now is broken. But the Dark Lord is breathing fear into everything he loves. And he knows he can’t keep hiding.\r\n\r\nTo stop Voldemort, Harry knows he must find the remaining Horcruxes and destroy them.\r\n\r\nHe will have to face his enemy in one final battle.\r\n\r\n([source](https://www.jkrowling.com/book/harry-potter-deathly-hallows/))\r\n\r\n---\r\n\r\nSee also:\r\n\r\n- [Harry Potter and the Deathly Hallows: 2/2](https://openlibrary.org/works/OL17922343W/Harry_Potter_and_the_Deathly_Hallows_Chapters_20-36)"
+    },
+    "links": [
+      {
+        "title": "Harry Potter and the Deathly Hallows - J.K. Rowling (jkrowling.com)",
+        "url": "https://www.jkrowling.com/book/harry-potter-deathly-hallows/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Harry Potter and the Deathly Hallows - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Harry Potter and the Deathly Hallows by JK Rowling review – a send-off fit for a wizard (theguardian.com)",
+        "url": "https://www.theguardian.com/books/2007/jul/28/booksforchildrenandteenagers.jkjoannekathleenrowling",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Boy Who Lived (nytimes.com)",
+        "url": "https://www.nytimes.com/2007/08/12/books/review/Hitchens-t.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "News JK Rowling reveals the heartbreaking inspiration for the Deathly Hallows symbol in Harry Potter (independent.co.uk)",
+        "url": "https://www.independent.co.uk/arts-entertainment/films/news/jk-rowling-deathly-hallows-symbol-harry-potter-inspiration-mason-a8025626.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/2007/07/19/books/19potter.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "http://query.nytimes.com/gst/fullpage.html?res=9A02E6DF1630F931A2575BC0A9619C8B63",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/2007/08/12/books/review/Hitchens-t.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Harry Potter and the Deathly Hallows",
+    "covers": [
+      15158660
+    ],
+    "subject_places": [
+      "England",
+      "Scottland",
+      "Ireland",
+      "Wales",
+      "Hogwarts School of Witchcraft and Wizardry",
+      "Godric's Hollow",
+      "london",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary place)"
+    ],
+    "subjects": [
+      "the Elder Wand",
+      "dementors",
+      "Juvenile literature",
+      "Juvenile works",
+      "Death",
+      "Fiction",
+      "Wizards",
+      "New York Times bestseller",
+      "nyt:series_books=2006-09-16",
+      "Schools",
+      "Magic",
+      "Magia",
+      "Ficción juvenil",
+      "Novela fantástica",
+      "Magos",
+      "Escuelas",
+      "Juvenile fiction",
+      "dark magic",
+      "Coming of age",
+      "heroics",
+      "foster homes",
+      "boarding school",
+      "wizardry",
+      "kids",
+      "Magie",
+      "Magiciens",
+      "Roman pour la jeunesse",
+      "Mort",
+      "Sorcellerie",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Internats",
+      "Fantasy fiction",
+      "Roman fantastique",
+      "Ecoles",
+      "Boarding schools",
+      "Sorciers",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary place) -- Juvenile fiction",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary place)",
+      "Harry Potter (Fictitious character)",
+      "Potter, Harry (Fictitious character) -- Juvenile fiction",
+      "Wizards -- Fiction",
+      "Magic -- Fiction",
+      "Schools -- Fiction",
+      "Magos -- Ficción juvenil",
+      "Magia -- Ficción juvenil",
+      "Escuelas -- Ficción juvenil",
+      "England -- Fiction",
+      "Inglaterra -- Ficción juvenil",
+      "Hermione Granger (Fictitious character)",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary organization)",
+      "Ron Weasley (Fictitious character)",
+      "School stories",
+      "Family",
+      "Orphans & Foster Homes",
+      "Social Themes",
+      "Fantasy & Magic",
+      "Bildungsromans",
+      "Witches",
+      "Friendship",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Potter, harry (fictitious character), fiction",
+      "Wizards, fiction",
+      "Hogwarts school of witchcraft and wizardry (imaginary organization), fiction",
+      "England, fiction",
+      "Schools, fiction",
+      "Magic, fiction",
+      "Children's fiction",
+      "English literature",
+      "Fiction, fantasy, general",
+      "Méchanceté",
+      "Quête (Littérature)",
+      "Potter, Harry (Personnage fictif)",
+      "Large type books",
+      "New York Times reviewed",
+      "Poudlard (Organisation imaginaire)",
+      "Écoles",
+      "Illusion (performing art)",
+      "Schools (institutions)",
+      "Schools (buildings)",
+      "Child and youth fiction",
+      "death eater",
+      "ron",
+      "Severus Snape (Fictitious character)",
+      "Children's literature",
+      "Good and evil",
+      "Witchcraft",
+      "Orphans",
+      "Children's books",
+      "Fictional works",
+      "Action",
+      "War",
+      "Young Adult",
+      "Children",
+      "Adventure",
+      "Mystery",
+      "Fantasy"
+    ],
+    "subject_people": [
+      "Harry Potter",
+      "Gregorovitch",
+      "Greyback",
+      "Gellert Grindelwald",
+      "Griphook",
+      "Godric Gryffindor",
+      "Hagrid",
+      "Kreacher",
+      "Lord Voldemort",
+      "Luna Lovegood",
+      "Lupin",
+      "Muggle-borns",
+      "Neville Longbottom",
+      "Severus Snape",
+      "Fred Weasley",
+      "Ginny Weasley",
+      "Doge",
+      "Draco Malfoy",
+      "Ariana Dumbledore",
+      "Bathilda Bagshot",
+      "Bellatrix Lestrange",
+      "Mrs. Cattermole",
+      "The Dark Lord",
+      "Death Eaters",
+      "Aberforth",
+      "Voldemort",
+      "Albus Dumbledore",
+      "Ron Weasley",
+      "Hermione Granger",
+      "The Weasleys",
+      "The Potters",
+      "Hermine Granger",
+      "Ron Weasly",
+      "Harry Potter (Fictitious character)"
+    ],
+    "key": "/works/OL82586W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL23919A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "The two men appeared out of nowhere, a few yards apart in the narrow, moonlit lane.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_times": [
+      "1987-"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL326110L"
+        },
+        "position": "7"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL163T",
+      "/tags/OL164T",
+      "/tags/OL175T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 135,
+    "revision": 135,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T07:07:29.461716"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:34:44.943166"
+    }
+  }
+}
