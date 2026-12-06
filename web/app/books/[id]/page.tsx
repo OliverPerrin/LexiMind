@@ -5,6 +5,8 @@ import { books, getBook } from "@/lib/catalog";
 import { recommendBooks } from "@/lib/recommendations";
 import { BookCover } from "@/components/book-cover";
 import { Icon } from "@/components/icons";
+import { LogoMark, Wordmark } from "@/components/logo";
+import { SiteHeader } from "@/components/site-header";
 
 type Props = { params: Promise<{ id: string }> };
 export const dynamicParams = false;
@@ -32,18 +34,12 @@ export default async function BookPage({ params }: Props) {
       <a className="skip-link" href="#book-details">
         Skip to book details
       </a>
-      <header className="site-header page-width">
-        <Link href="/" className="brand" aria-label="LexiMind home">
-          <span className="brand-mark">
-            <Icon name="book" />
-          </span>
-          LexiMind<span className="brand-period">.</span>
-        </Link>
-        <Link href="/" className="text-link">
+      <SiteHeader>
+        <Link href="/" className="text-link header-back">
           Back to discovery
           <Icon name="arrow" />
         </Link>
-      </header>
+      </SiteHeader>
       <main className="page-width book-page">
         <nav className="book-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">The library</Link>
@@ -51,12 +47,17 @@ export default async function BookPage({ params }: Props) {
           <span>{book.title}</span>
         </nav>
         <article className="full-book" id="book-details">
+          {book.coverUrl && (
+            <div
+              className="cover-glow"
+              aria-hidden="true"
+              style={{ backgroundImage: `url(${book.coverUrl})` }}
+            />
+          )}
           <div className="full-book-cover">
             <BookCover book={book} eager />
-            <p>A new chapter awaits.</p>
           </div>
           <div className="full-book-copy">
-            <p className="eyebrow">BETWEEN THESE PAGES</p>
             <h1>{book.title}</h1>
             <p className="full-book-author">
               {book.authors.join(", ")}
@@ -161,7 +162,6 @@ export default async function BookPage({ params }: Props) {
         </article>
         {related.length > 0 && (
           <section className="related-books" aria-labelledby="related-heading">
-            <p className="eyebrow">KEEP THE STORY GOING</p>
             <h2 id="related-heading">A few more doors to open.</h2>
             <div className="book-grid">
               {related.map(({ book: other, reasons }) => (
@@ -176,9 +176,6 @@ export default async function BookPage({ params }: Props) {
                     </Link>
                   </div>
                   <div className="card-copy">
-                    <p className="book-genre">
-                      {other.genres[0] ?? "From the library"}
-                    </p>
                     <h3>
                       <Link href={`/books/${other.id}`}>{other.title}</Link>
                     </h3>
@@ -192,7 +189,10 @@ export default async function BookPage({ params }: Props) {
         )}
       </main>
       <footer className="site-footer page-width">
-        <span className="footer-brand">LexiMind.</span>
+        <span className="footer-brand">
+          <LogoMark size={22} />
+          <Wordmark />
+        </span>
         <p>An independent project for curious readers.</p>
         <Link href="/about">
           Sources &amp; the story behind it

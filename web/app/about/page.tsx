@@ -1,30 +1,25 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Icon } from "@/components/icons";
+import { LogoMark, Wordmark } from "@/components/logo";
+import { SiteHeader } from "@/components/site-header";
 
 export const metadata: Metadata = { title: "The project — LexiMind" };
 
 export default function About() {
   return (
     <>
-      <header className="site-header page-width">
-        <Link href="/" className="brand" aria-label="LexiMind home">
-          <span className="brand-mark">
-            <Icon name="book" />
-          </span>
-          LexiMind<span className="brand-period">.</span>
-        </Link>
-        <Link href="/" className="text-link">
+      <SiteHeader>
+        <Link href="/" className="text-link header-back">
           Back to discovery
           <Icon name="arrow" />
         </Link>
-      </header>
+      </SiteHeader>
       <main className="page-width about-main">
-        <p className="eyebrow">AN INDEPENDENT PROJECT FOR CURIOUS READERS</p>
         <h1>
           Good books.
           <br />
-          <em>Open possibilities.</em>
+          Open possibilities.
         </h1>
         <p className="about-lede">
           LexiMind is a small place to discover books through the things that
@@ -88,7 +83,10 @@ export default function About() {
         </Link>
       </main>
       <footer className="site-footer page-width">
-        <span className="footer-brand">LexiMind.</span>
+        <span className="footer-brand">
+          <LogoMark size={22} />
+          <Wordmark />
+        </span>
         <p>A little curiosity goes a long way.</p>
       </footer>
     </>

@@ -48,7 +48,6 @@ export const BookCard = memo(function BookCard({
         </button>
       </div>
       <div className="card-copy">
-        <p className="book-genre">{book.genres[0] ?? "From the library"}</p>
         <h3>
           <button onClick={() => onOpen(book)}>{book.title}</button>
         </h3>
