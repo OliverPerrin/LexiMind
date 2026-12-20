@@ -39,6 +39,10 @@ LexiMind is two things in one repository:
 
 The website does not depend on the model. It runs without a GPU, an API key or a database.
 
+### Background
+
+LexiMind started from me just learning how to implement a basic transformer. It progressed into a product I thought was cool, and by December 2025 I had pushed a research direction onto it. All the code from November 2025 until March 2026 was written from scratch by me. Agents got good enough to help around April 2026. Now the majority of the code is written by agents, but the backbone is still my code, written by hand.
+
 ### Quick start
 
 Requires Node.js 24.
