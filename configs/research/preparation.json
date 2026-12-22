@@ -170,11 +170,11 @@
       "evidence": [
         {
           "path": "research/preparation/annotation_packet.json",
-          "bytes": 43674,
-          "sha256": "563d29dfb8e9cd7fca83993476a4130dd9a5225b187550bbc6e097a67471c0a5"
+          "bytes": 174874,
+          "sha256": "86657bd2b0cf2c64abd8086d945b02c500e59dc9009ccf80d5da4e07f7715d66"
         }
       ],
-      "note": "120 source-linked work references; packet remains empty with no queries, human judgments or gold."
+      "note": "501 source-linked work references, regenerated 2026-12-21 for the expanded catalogue; packet remains empty with no queries, human judgments or gold. The cross-source overlap review still covers only the original 120 works."
     },
     "runtime_preparation": {
       "status": "m5_and_rtx4070_synthetic_book_lora_engineering_verified_reviewed_data_pending",

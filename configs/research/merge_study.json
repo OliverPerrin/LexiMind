@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "study_id": "merge-budget-v1",
+  "schema_version": 2,
+  "study_id": "merge-budget-v2",
   "question": "Once the cost of training the experts is counted, do specialists merged with task arithmetic or TIES match one jointly trained LoRA adapter on book genre, topic and narrative-emotion classification?",
   "data": {
     "archive": "data/research_candidates/bgc/41e6d70c2db2b4ec8dd644be7d08371f8f879c6d698732a829c9a24a42f38d7c/blurbgenrecollectionen.zip",
@@ -8,7 +8,7 @@
     "assignments": "data/research_candidates/bgc/41e6d70c2db2b4ec8dd644be7d08371f8f879c6d698732a829c9a24a42f38d7c/groups-v1/assignments.jsonl",
     "components": "data/research_candidates/book-partitions-v1/components.jsonl",
     "mapping": "research/preparation/book_field_mapping.json",
-    "cache": "data/research_candidates/merge-study-v1",
+    "cache": "data/research_candidates/merge-study-v2",
     "expected_rows": {
       "train": 58889,
       "dev": 14630,
@@ -26,23 +26,40 @@
         "test": 0.2
       },
       "labels": "Each annotator's free-text emotion, mapped by the provider to one of eight NRC categories (NRC_TopEmotion); the target is the annotator distribution per passage and character."
+    },
+    "rows_sha256": {
+      "bgc": {
+        "dev_report": "13d54279cc79f563a5220529fe9c753a8f02eab8200c7118cf73faadbaeb4f8d",
+        "dev_select": "d31702befc44bc75454507f4f652d86d9f2405e3bafd45c3a730d09ba03005a4",
+        "test": "4eeb8f2c395840f13a9b7e360b9cd70bcdeeea818a399dc04389bcfd9367cee0",
+        "train": "d58afb0e09b61408ac0b9fc2ab89eac5836ff72a911f52c858a7a66336f1f8c8"
+      },
+      "cr4": {
+        "dev_report": "dee87c9ae7671ecfabcd1dd6f2fa7fa8437d9127a21dcec21b92ae0951e67579",
+        "dev_select": "227d3ff18e5121394a7442ea91438be8b3e702688e0dae228c27f3418e18fa00",
+        "test": "c9d5888a170b7340e7d27133c70298cc732a89e056a279d58b8e21b0dff92aef",
+        "train": "fe05b776888aae43b13e015535297c6a1db78226a369b3ec6cf3adba23d95aba"
+      }
     }
   },
   "tasks": {
     "genre": {
       "source": "bgc",
       "facet": "genre",
-      "type": "multi_label"
+      "type": "multi_label",
+      "primary_metric": "macro_ap"
     },
     "topic": {
       "source": "bgc",
       "facet": "topic",
-      "type": "multi_label"
+      "type": "multi_label",
+      "primary_metric": "macro_ap"
     },
     "emotion": {
       "source": "cr4",
       "column": "NRC_TopEmotion",
       "type": "distribution",
+      "primary_metric": "macro_f1",
       "labels": [
         "anger",
         "anticipation",
@@ -56,7 +73,7 @@
     }
   },
   "model": {
-    "max_length": 256,
+    "max_length": 512,
     "lora": {
       "rank": 16,
       "alpha": 32,
@@ -78,43 +95,60 @@
   },
   "training": {
     "batch_size": 32,
+    "microbatch": 8,
     "lr": 0.0005,
     "weight_decay": 0.0,
     "warmup_fraction": 0.06,
-    "max_grad_norm": 1.0
+    "max_grad_norm": 1.0,
+    "loss": "Per-example negative log-likelihood, summed over a task's labels and over the tasks a batch supervises. Averaging over labels would shrink genre and topic gradients on the shared adapter to 1/22 and 1/39 of emotion's."
   },
   "budget": {
     "unit": "examples processed: updates x batch 32",
-    "specialist_updates": 3680,
+    "specialist_updates": {
+      "full": 3680,
+      "quarter": 920
+    },
     "joint_updates": "specialist_updates x number of tasks",
     "joint_batch_pattern": [
       "bgc",
       "bgc",
       "cr4"
     ],
-    "note": "A joint BGC batch supervises genre and topic in one pass; specialists each get specialist_updates."
+    "matched_label_pattern": [
+      "bgc",
+      "cr4"
+    ],
+    "note": "A joint BGC batch supervises genre and topic in one pass, so the joint arm sees each BGC label set twice as often as a specialist at equal compute. The matched-label joint run gives every task exactly its specialist's label exposure, at two thirds of the compute."
   },
   "merge": {
-    "selection": "mean over tasks of dev_select macro-AP (genre, topic) and macro-F1 (emotion)",
+    "selection": "mean over tasks of the dev_select primary metric",
     "task_arithmetic": {
-      "density": 1.0,
+      "densities": [
+        1.0
+      ],
       "scales": [
+        0.2,
         0.4,
         0.6,
         0.8,
-        1.0
+        1.0,
+        1.2
       ]
     },
     "ties": {
-      "density": 0.2,
+      "densities": [
+        0.2,
+        0.5
+      ],
       "scales": [
-        0.8,
+        0.5,
         1.0,
-        1.2,
-        1.5
+        1.5,
+        2.0
       ]
     }
   },
+  "pilot_seed": 7,
   "seeds": [
     17,
     29,
@@ -142,6 +176,8 @@
   "evaluation": {
     "selection_split": "dev_select",
     "report_split": "dev_report",
+    "margin": 0.02,
+    "decision": "On each task's primary metric, a merge matches the joint adapter when the 95% interval of (merge - joint) lies above -margin. The merge matches overall only if it does so on all three tasks. The test split decides; dev_report is provisional.",
     "threshold_grid": [
       0.05,
       0.1,

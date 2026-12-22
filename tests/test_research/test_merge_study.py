@@ -1,18 +1,35 @@
-"""Merge-study metrics and bootstrap contracts on synthetic predictions."""
+"""Merge-study metrics, statistics and a whole miniature study on a tiny random model."""
+
+import json
+from copy import deepcopy
+from types import SimpleNamespace
 
 import numpy as np
 import pytest
+import torch
 from sklearn.metrics import average_precision_score, f1_score
 
+from src.models.encoder import TransformerEncoder
+from src.models.multitask import MultiTaskModel
+from src.research import merge_study
 from src.research.merge_study import (
+    CONFIG,
     _dev_half,
-    _schedule,
     distribution_metrics,
+    estimate,
+    evaluate,
     group_weights,
+    lexical,
+    load,
     metrics,
+    plan,
+    prepare,
+    report,
     select_threshold,
-    summarize,
+    sweep,
     targets,
+    task_loss,
+    verdict,
 )
 
 
@@ -53,7 +70,7 @@ def test_bootstrap_weights_duplicate_rows_like_a_resample(predictions):
         assert observed[name][0] == pytest.approx(expected[name][0])
 
 
-def test_threshold_selection_and_seed_summary(predictions):
+def test_threshold_selection_maximizes_micro_f1(predictions):
     probs, truth = predictions
     threshold = select_threshold(probs, truth, [0.3, 0.5, 0.7])
     scores = {
@@ -61,15 +78,32 @@ def test_threshold_selection_and_seed_summary(predictions):
         for t in (0.3, 0.5, 0.7)
     }
     assert threshold == max(scores, key=scores.get)
-    weights = group_weights([str(i) for i in range(len(truth))], 50, seed=0)
-    first, second = metrics(probs, truth, 0.5, weights), metrics(probs**2, truth, 0.5, weights)
-    summary = summarize([first, second], baseline=second)
-    assert summary["micro_f1"]["seeds"] == [first["micro_f1"][0], second["micro_f1"][0]]
-    assert summary["micro_f1"]["mean"] == pytest.approx(
-        (first["micro_f1"][0] + second["micro_f1"][0]) / 2
-    )
-    low, high = summary["macro_ap"]["ci95"]
-    assert low <= summary["macro_ap"]["mean"] <= high
+
+
+def test_intervals_include_seed_variance():
+    rng = np.random.default_rng(0)
+    resamples = rng.normal(0, 0.01, 2000)
+
+    def seed(point):
+        return np.r_[point, point + resamples]
+
+    single = estimate([seed(0.5)])
+    assert single["mean"] == 0.5 and "seed_sd" not in single
+    assert np.subtract(*single["ci95"][::-1]) == pytest.approx(2 * 1.96 * 0.01, rel=0.05)
+    agreeing = estimate([seed(0.5)] * 5)
+    assert np.subtract(*agreeing["ci95"][::-1]) == pytest.approx(2 * 2.776 * 0.01, rel=0.05)
+    spread = estimate([seed(value) for value in (0.46, 0.48, 0.5, 0.52, 0.54)])
+    assert spread["seed_sd"] == pytest.approx(np.std([0.46, 0.48, 0.5, 0.52, 0.54], ddof=1))
+    expected = 2 * 2.776 * np.sqrt(0.01**2 + spread["seed_sd"] ** 2 / 5)
+    assert np.subtract(*spread["ci95"][::-1]) == pytest.approx(expected, rel=0.05)
+
+
+def test_verdicts_follow_the_margin():
+    assert verdict([0.001, 0.03], 0.02) == "better"
+    assert verdict([-0.015, 0.03], 0.02) == "matches"
+    assert verdict([-0.019, -0.001], 0.02) == "matches"
+    assert verdict([-0.05, -0.001], 0.02) == "worse"
+    assert verdict([-0.05, 0.03], 0.02) == "inconclusive"
 
 
 def test_targets_and_dev_halves_are_deterministic():
@@ -103,9 +137,182 @@ def test_distribution_metrics_score_unique_majorities_and_agreement():
     assert targets([{"emotion": [3, 0, 1]}], "emotion", ["a", "b", "c"]).tolist() == [[3, 0, 1]]
 
 
-def test_joint_schedule_follows_the_fixed_source_pattern():
-    config = {"budget": {"joint_batch_pattern": ["bgc", "bgc", "cr4"]}}
-    assert _schedule(config, ["bgc", "cr4"], 7) == ["bgc", "bgc", "cr4"] * 2 + ["bgc"]
-    assert _schedule(config, ["cr4"], 3) == ["cr4"] * 3
-    with pytest.raises(ValueError):
-        _schedule({"budget": {"joint_batch_pattern": ["bgc"]}}, ["bgc", "cr4"], 3)
+def test_multi_label_loss_is_a_sum_so_label_count_does_not_shrink_gradients():
+    logits = torch.zeros(4, 23, requires_grad=True)
+    truth = torch.zeros(4, 23)
+    truth[:, 0] = 1
+    loss = task_loss("multi_label", logits, truth)
+    mean = torch.nn.functional.binary_cross_entropy_with_logits(logits, truth)
+    assert loss.item() == pytest.approx(23 * mean.item())
+    counts = torch.tensor([[3.0, 1.0], [0.0, 2.0]])
+    soft = task_loss("distribution", torch.zeros(2, 2), counts)
+    assert soft.item() == pytest.approx(np.log(2))
+
+
+def test_plan_matches_the_budget_and_the_label_exposure():
+    config = json.loads(CONFIG.read_text())
+    primary, secondary = plan(config, "primary"), plan(config, "secondary")
+    assert list(primary) == [
+        f"full/{arm}" for arm in ("genre", "topic", "emotion", "joint", "task_arithmetic", "ties")
+    ]
+    specialists = [primary[f"full/{task}"]["updates"] for task in config["tasks"]]
+    assert primary["full/joint"]["updates"] == sum(specialists)
+    assert secondary["quarter/joint"]["updates"] * 4 == primary["full/joint"]["updates"]
+    # Every task sees as many labelled batches in the matched joint run as in its specialist.
+    matched = secondary["full/joint_matched_labels"]
+    assert sorted(matched["pattern"]) == ["bgc", "cr4"]
+    assert matched["updates"] // len(matched["pattern"]) == specialists[0]
+
+
+WORDS = {"genre": ("dragon", "murder"), "topic": ("recipe", "war"), "emotion": ("tears", "laugh")}
+
+
+class StubTokenizer:
+    pad_token_id = 0
+
+    def _tokenizer(self, texts, truncation, max_length):
+        vocabulary = [word for pair in WORDS.values() for word in pair]
+        known = {word: 2 + i for i, word in enumerate(vocabulary)}
+        return {"input_ids": [[known.get(w, 1) for w in t.split()][:max_length] for t in texts]}
+
+
+def _synthetic(task_names, source, labels):
+    rng = np.random.default_rng(5)
+    rows = {}
+    for split, size in (("train", 48), ("dev_select", 24), ("dev_report", 24), ("test", 24)):
+        rows[split] = []
+        for i in range(size):
+            words = ["filler"] * int(rng.integers(1, 5))
+            row = {"id": f"{source}:{split}:{i}", "group": f"{source}:{split}:{i // 2}"}
+            for task in task_names:
+                present = [bool(rng.integers(2)) for _ in WORDS[task]]
+                words += [word for word, on in zip(WORDS[task], present, strict=True) if on]
+                if source == "bgc":
+                    row[task] = [label for label, on in zip(labels, present, strict=True) if on]
+                else:
+                    row[task] = [1 + 2 * present[0], 1 + 2 * present[1]]
+            rows[split].append(row | {"text": " ".join(words)})
+    return rows, {task: list(labels) for task in task_names}
+
+
+@pytest.fixture
+def study(tmp_path, monkeypatch):
+    """The real protocol shrunk to two seeds, tiny budgets, synthetic rows and a tiny encoder."""
+    config = json.loads(CONFIG.read_text())
+    config["data"] = {"cache": str(tmp_path / "cache")}
+    config["tasks"]["emotion"]["labels"] = ["a", "b"]
+    config["model"]["lora"]["rank"] = 2
+    config["training"] |= {"batch_size": 4, "microbatch": 2, "lr": 0.02}
+    config["budget"]["specialist_updates"] = {"full": 8, "quarter": 2}
+    config["merge"]["ties"] = {"densities": [0.5], "scales": [0.5, 1.0]}
+    config["merge"]["task_arithmetic"]["scales"] = [0.5, 1.0]
+    config["seeds"] = [17, 29]
+    config["lexical"] |= {"C_grid": [1, 4], "min_df": 1}
+    config["evaluation"] |= {"bootstrap_resamples": 40, "min_label_support": 1}
+    monkeypatch.setattr(
+        merge_study, "_bgc_rows", lambda *_: _synthetic(("genre", "topic"), "bgc", ("a", "b"))
+    )
+    monkeypatch.setattr(
+        merge_study, "_cr4_rows", lambda *_: _synthetic(("emotion",), "cr4", ("a", "b"))
+    )
+    cfg = SimpleNamespace(model=SimpleNamespace(d_model=16, num_encoder_layers=1))
+    monkeypatch.setattr(
+        merge_study, "_runtime", lambda *_: (cfg, torch.device("cpu"), None, StubTokenizer())
+    )
+
+    def tiny(*_, **__):
+        with torch.random.fork_rng(devices=[]):
+            torch.manual_seed(0)
+            encoder = TransformerEncoder(16, 16, 1, 2, 32, dropout=0.0, max_len=32, pad_token_id=0)
+        return MultiTaskModel(encoder=encoder)
+
+    monkeypatch.setattr("src.training.utils.build_native_model", tiny)
+    prepare(config)
+    return config, tmp_path / "study"
+
+
+def test_miniature_study_resumes_reloads_and_reports_paired_contrasts(study, monkeypatch):
+    config, output = study
+    lexical(config, output)
+    sweep(config, output, [7, 17, 29], "primary", "cpu")
+    sweep(config, output, [17, 29], "secondary", "cpu")
+    runs = sorted(path.parent for path in output.rglob("run.json"))
+    assert len(runs) == 1 + 3 * 6 + 2 * 7 and not list(output.rglob("*.partial"))
+
+    # A repeated sweep trains nothing, and only the missing run is redone after an interruption.
+    trained = []
+    original = merge_study.train
+    monkeypatch.setattr(
+        merge_study, "train", lambda *a, **k: trained.append(a[1]) or original(*a, **k)
+    )
+    interrupted = output / "seed-17/full/genre"
+    before = np.load(interrupted / "dev_report.npz")["genre"]
+    interrupted.rename(interrupted.with_name("genre.partial"))
+    sweep(config, output, [7, 17, 29], "primary", "cpu")
+    assert trained == ["full/genre"]
+    assert np.array_equal(before, np.load(interrupted / "dev_report.npz")["genre"])
+
+    # Reloaded adapters, rebuilt merges and refitted baselines reproduce the saved predictions.
+    saved = {run: dict(np.load(run / "dev_report.npz")) for run in runs}
+    for run in runs:
+        (run / "dev_report.npz").unlink()
+    evaluate(config, output, "dev_report", "cpu")
+    for run, arrays in saved.items():
+        again = np.load(run / "dev_report.npz")
+        for task, values in arrays.items():
+            np.testing.assert_allclose(again[task], values, atol=1e-6)
+
+    summary = report(config, output)
+    assert summary["seeds"] == [17, 29] and not summary["pilot"]
+    costs = summary["costs"]
+    assert costs["full/joint"]["examples"] == costs["full/ties"]["examples"] == 3 * 8 * 4
+    assert costs["full/ties"]["selection_examples"] == 2 * (24 + 24)
+    assert costs["full/joint"]["examples_by_source"] == {"bgc": 64, "cr4": 32}
+    for task, entry in summary["tasks"].items():
+        metric, arms = entry["primary_metric"], entry["arms"]
+        assert arms["full/ties"]["seeds_run"] == [17, 29]
+        paired = entry["contrasts"]["full/ties - full/joint"]
+        assert paired[metric]["seeds"] == pytest.approx(
+            np.subtract(arms["full/ties"][metric]["seeds"], arms["full/joint"][metric]["seeds"])
+        )
+        assert f"quarter/joint - quarter/{task}" in entry["contrasts"]
+        assert "full/joint_matched_labels - full/joint" in entry["contrasts"]
+        assert "full/joint - lexical" in entry["contrasts"]
+    assert set(summary["answer"]) == {
+        f"{budget}/{method} - {budget}/joint"
+        for budget in ("full", "quarter")
+        for method in ("task_arithmetic", "ties")
+    }
+    assert not any(value["final"] for value in summary["answer"].values())  # Not the test split.
+
+
+def test_batched_predictions_return_in_row_order(study):
+    config, _ = study
+    cfg, device, _, tokenizer = merge_study._runtime(config, "cpu", None)
+    vocab = {task: ["a", "b"] for task in config["tasks"]}
+    model = merge_study.build_base(config, cfg, tokenizer, None, 17, vocab)
+    ids = [[2, 1, 1, 1, 1, 1, 1, 1, 1], [3], [4, 1, 1, 1, 1], [5, 5], [2, 3, 4], [6]]
+    batched = merge_study.predict(config, model, ids, ["genre", "emotion"], 0, device, 3)
+    for task, values in batched.items():
+        alone = [
+            merge_study.predict(config, model, [row], [task], 0, device, 1)[task] for row in ids
+        ]
+        np.testing.assert_allclose(values, np.concatenate(alone), atol=1e-5)
+        assert len(np.unique(values[:, 0].round(6))) == len(ids)  # Rows are distinguishable.
+
+
+def test_sealed_test_split_and_changed_protocols_are_refused(study):
+    config, output = study
+    with pytest.raises(ValueError, match="sealed"):
+        load(config, "bgc", "test")
+    lexical(config, output)
+    changed = deepcopy(config)
+    changed["lexical"]["C_grid"] = [2]
+    with pytest.raises(ValueError, match="different protocol"):
+        report(changed, output)
+    with pytest.raises(ValueError, match="Seeds"):
+        sweep(config, output, [3], "primary", "cpu")
+    # Unsealing is a protocol edit, and existing runs then predict the split without retraining.
+    config["evaluation"]["test_sealed"] = False
+    evaluate(config, output, "test", "cpu")
+    assert (output / "lexical/test.npz").exists()

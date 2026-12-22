@@ -13,8 +13,8 @@
       "id": "preparation_status",
       "scope": "common",
       "path": "configs/research/preparation.json",
-      "bytes": 14175,
-      "sha256": "4a9189477a9057a13d13838ec0291659ae6bd8c11daa0033681f5b4718a13d2d"
+      "bytes": 14301,
+      "sha256": "f7394a7f8e704d838fce9242c9afcfa1fafe55f3259f8ed6e4ca9222399768d1"
     },
     {
       "id": "research_visual_archive",
@@ -27,8 +27,8 @@
       "id": "research_index",
       "scope": "common",
       "path": "docs/research/README.md",
-      "bytes": 8638,
-      "sha256": "63450387fe88eb2fde47cf5a031407e9603ed7cb501ef11e4b270022002d7f7b"
+      "bytes": 12464,
+      "sha256": "56061622a3acc5466a76b1c6bbe98d08b3cb64483218ba704d88b28a6278b7a3"
     },
     {
       "id": "study_decisions",
@@ -853,15 +853,15 @@
       "id": "annotation_packet",
       "scope": "book_study",
       "path": "research/preparation/annotation_packet.json",
-      "bytes": 43674,
-      "sha256": "563d29dfb8e9cd7fca83993476a4130dd9a5225b187550bbc6e097a67471c0a5"
+      "bytes": 174874,
+      "sha256": "86657bd2b0cf2c64abd8086d945b02c500e59dc9009ccf80d5da4e07f7715d66"
     },
     {
       "id": "catalogue_contract",
       "scope": "book_study",
       "path": "src/catalog/openlibrary.py",
-      "bytes": 21317,
-      "sha256": "2519d563e33a6e95360652778f64e7b13e20402fa9287c7dc96d1b38200bec58"
+      "bytes": 23626,
+      "sha256": "cfcbc80372ee0256f34b60f0c4b7cb359d462b4d3bf1c2ba6b1dde1e1e2fbadd"
     },
     {
       "id": "annotation_contract",
@@ -875,7 +875,7 @@
       "scope": "book_study",
       "path": "docs/research/annotation_preparation.md",
       "bytes": 9354,
-      "sha256": "97ee0e6bb81d78c1d9b4314ea9793a2d639d77bbb8750b3b3e3540ff9261fa01"
+      "sha256": "d4cefbc4a448b8d08538a0cfdd7b089d5cb4a808ec22623b46382e4e3913850b"
     },
     {
       "id": "mood_rubric",

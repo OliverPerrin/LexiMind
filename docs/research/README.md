@@ -40,45 +40,98 @@ and implemented in [`src/research/merge_study.py`](../../src/research/merge_stud
   `dev_report` is used for development reporting. The test split stays sealed
   until the final run.
 - **Labels and metrics.** BGC publisher labels are treated as complete, so an
-  absent label is a negative. We report micro-F1, macro-F1 and macro average
-  precision. Emotion reports accuracy and macro-F1 against the unique majority
-  label, plus annotator agreement: the share of annotators who chose the predicted
-  category.
-  Labels with fewer than 5 positives in the evaluated split are left out of the
-  averages and listed. Each task uses one decision threshold, chosen on
-  `dev_select` by micro-F1. The mapped 15/23-label vocabularies differ from BGC's
-  146 raw categories, so numbers are not directly comparable with published BGC
-  results.
+  absent label is a negative. The primary metric is macro average precision for
+  genre and topic, and macro-F1 against the unique majority label for emotion.
+  We also report micro-F1 and macro-F1 for genre and topic, and accuracy and
+  annotator agreement (the share of annotators who chose the predicted category)
+  for emotion. Labels with fewer than 5 positives in the evaluated split are left
+  out of the averages and listed. Each genre or topic run uses one decision
+  threshold, chosen on `dev_select` by micro-F1. The mapped 15/23-label
+  vocabularies differ from BGC's 146 raw categories, so numbers are not directly
+  comparable with published BGC results.
 - **Model.** The from-scratch FLAN-T5-base encoder (`src/models/`) loaded with
-  pinned weights. LoRA rank 16, alpha 32, sits on every attention and feed-forward
-  projection; each task has a mean-pooled linear head trained with sigmoid
-  cross-entropy. Every arm of a seed starts from an identical base and heads,
-  which merging requires.
+  pinned weights, reading up to 512 tokens. LoRA rank 16, alpha 32, sits on every
+  attention and feed-forward projection; each task has a mean-pooled linear head.
+  Every arm of a seed starts from an identical base and heads, which merging
+  requires.
+- **Loss.** Per-example negative log-likelihood, summed over a task's labels:
+  sigmoid cross-entropy for genre and topic, soft cross-entropy for emotion. A
+  joint BGC batch adds its genre and topic losses.
 - **Budget.** Examples processed (updates × batch 32). Each specialist gets 3,680
   updates (two BGC epochs). The joint adapter gets their total, 11,040 updates,
-  drawing two BGC batches for every CR4 batch; each BGC batch supervises genre and
-  topic in one pass. Merges reuse the specialists and choose a scale on
-  `dev_select`, by mean macro-AP (genre, topic) and macro-F1 (emotion). Task
-  arithmetic searches 0.4–1.0; TIES keeps the top 20% of each delta and searches
-  0.8–1.5. Each search is reported as selection cost.
+  drawing two BGC batches for every CR4 batch. A joint BGC batch supervises genre
+  and topic in one pass, so at equal compute the joint arm sees each book's labels
+  twice as often as a specialist does. That is a real advantage of joint training,
+  and the matched-label run below measures how much of the result it explains.
+- **Merging.** Merges reuse the specialists and pick their settings on `dev_select`
+  by the mean primary metric. Task arithmetic searches six scales from 0.2 to 1.2.
+  TIES searches four scales from 0.5 to 2.0 at densities 0.2 and 0.5. The examples
+  read during each search are reported next to the training cost.
+- **Decision rule.** A merge matches the joint adapter on a task when the 95%
+  interval of (merge − joint) on the primary metric lies above −0.02. It matches
+  overall only if it does so on all three tasks. The test split decides; anything on
+  `dev_report` is provisional.
 - **Uncertainty.** Five seeds (17, 29, 41, 53, 67) and 1,000 bootstrap resamples
-  over book groups. Intervals cover the seed-averaged metric; seed spread is
-  reported separately.
+  over book or document groups. Arms are compared on the same seeds and resamples.
+  Each interval combines the bootstrap variance with the variance between seeds,
+  using a t quantile with four degrees of freedom.
 - **Baseline.** TF-IDF unigrams and bigrams with one-vs-rest logistic regression.
-  C is tuned on `dev_select` macro-AP over 1–4,096; it peaks inside the grid at 256.
+  C is tuned on the `dev_select` primary metric over 1–4,096.
+
+### Secondary runs
+
+These come after all five primary seeds and answer the two obvious objections.
+
+- **A quarter of the budget** (920 updates per specialist, 2,760 joint). How long
+  experts train changes how well they merge, and the literature disagrees on the
+  direction (see [Related work](#related-work)). One budget could favour either side.
+- **Joint with matched labels** (7,360 updates, alternating BGC and CR4). Every task
+  sees exactly as many labelled examples as its specialist, at two thirds of the
+  compute.
+
+### Changes made before any neural run finished
+
+The protocol was revised on 21 December 2026. No neural run had completed under
+the October version, so no result influenced these changes. Gradient ratios were
+measured on 96 training examples per source.
+
+| October version | Problem | Now |
+| --- | --- | --- |
+| Genre and topic losses averaged over labels | At initialisation, emotion's gradient on the shared adapter was 22× genre's and 39× topic's. One Adam state would have followed emotion, handicapping the joint arm | Losses summed over labels; the ratios fall to about 1.5× and 1.7× |
+| 256-token limit | Cut 38% of book texts, while TF-IDF read them whole | 512 tokens; 5% of books are cut. Sorting each batch by length keeps the cost close to the old limit |
+| Report compared each arm with TF-IDF only | Never computed merge − joint, the actual question | Paired contrasts and the decision rule above |
+| Intervals covered new books only | Ignored seed noise, which reached 6.9 points in the earlier pilots | Seed variance included |
+| No way to score a finished run on another split | The test split would have needed full retraining | `evaluate` reloads the saved adapters |
+
+## Related work
+
+Two recent papers study how long experts should train before merging, and disagree.
+[Horoi et al.](https://arxiv.org/abs/2506.14126) find that merges of T5 and CLIP
+experts peak early and degrade with longer training, TIES included.
+[Kozodoi et al.](https://arxiv.org/abs/2607.11997) find that TIES merges of QLoRA
+experts peak well past the experts' own optimum, while simple averaging degrades.
+[Zhang and Zhou](https://arxiv.org/abs/2505.22934) report merged LoRA models scoring
+18 to 33 points below the separate experts on GLUE. None of the three compares
+against joint training at the same total cost.
+[Georgakilas et al.](https://arxiv.org/abs/2607.24465) match compute between two ways
+of training experts for vision models, but not against joint training. This was a
+targeted search in December 2026, not a systematic review.
 
 ## Status
 
 | Step | State |
 | --- | --- |
 | 1. Duplicate-aware data and closed-world labels | Done |
-| 2. Fair single-task baseline: does LoRA beat tuned TF-IDF? | TF-IDF done; a seed-17 neural validation is running on the M5 |
-| 3. CR4 emotion task and the four arms | Implemented and smoke-tested end to end; five seeds wait for the RTX 4070 |
-| 4. Final test-split run and write-up | After the five-seed runs |
+| 2. Tuned TF-IDF baseline | Done |
+| 3. The four arms, secondary runs and report | Implemented; the revised code passes a miniature end-to-end study in the tests |
+| 4. Pilot on seed 7 | Waiting for the RTX 4070 |
+| 5. Five primary seeds, then the secondary runs | After the pilot |
+| 6. Final test-split run and write-up | Last |
 
-The five-seed specialists also answer step 2, since each is a single-task LoRA
-model at the study budget. Roughly 1.5 hours per seed on the RTX 4070, extrapolated
-from the earlier pilots' throughput; this recipe hasn't been timed there yet.
+**No neural run has finished yet**, so nothing here shows whether LoRA beats TF-IDF
+or whether merging works. The pilot uses a seed outside the study. It measures time
+and memory on the 4070 and checks that each specialist beats TF-IDF on `dev_select`.
+The training recipe may change after the pilot, but not once the five seeds start.
 
 ## Results so far (`dev_report`)
 
@@ -94,34 +147,34 @@ from the earlier pilots' throughput; this recipe hasn't been timed there yet.
 Brackets are 95% group bootstrap intervals. Erotica has 2 `dev_report`
 positives and is excluded from genre averages. For emotion, always predicting the
 most common majority label would score about 0.26 accuracy. Lexical C peaks
-inside its grid: 256 for genre and topic, 4 for emotion.
+inside its grid: 256 for genre and topic, 4 for emotion. The December revision
+changed neither the rows nor this baseline.
 
 ## Commands
 
 ```sh
-python scripts/research.py merge-study prepare          # rebuild splits from the pinned BGC archive
-python scripts/research.py merge-study lexical --output outputs/merge-study/lexical
+python scripts/research.py merge-study prepare                          # rebuild and verify the pinned rows
+python scripts/research.py merge-study lexical outputs/merge-study/v2   # CPU only
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
-for seed in 17 29 41 53 67; do
-  for task in genre topic emotion all; do
-    python scripts/research.py merge-study train --tasks $task --seed $seed --device cuda \
-      --output outputs/merge-study/$task-$seed
-  done
-  for method in task_arithmetic ties; do
-    python scripts/research.py merge-study merge --method $method --device cuda \
-      --output outputs/merge-study/$method-$seed outputs/merge-study/{genre,topic,emotion}-$seed
-  done
-done
-python scripts/research.py merge-study report outputs/merge-study/*/ \
+python scripts/research.py merge-study run outputs/merge-study/v2 --device cuda --seeds 7
+python scripts/research.py merge-study run outputs/merge-study/v2 --device cuda
+python scripts/research.py merge-study run outputs/merge-study/v2 --device cuda --stage secondary
+python scripts/research.py merge-study report outputs/merge-study/v2 \
   --output research/results/merge_study.json
 ```
 
-`--tasks all` trains the joint adapter. On the M5, add `--microbatch 4`.
-It accumulates gradients within the protocol batch of 32 and fits the repo's 35%
-MPS memory cap; one 3,680-update run takes about 2.6 hours there. The BGC archive
-and partition overlay come from `python scripts/research.py bgc-groups` and
-`book-partitions`. The CR4 file is downloaded from the URL in the protocol, which
-also pins its MD5.
+`run` skips finished runs, so it can be stopped at any time and restarted with the
+same command; only the run in progress is lost. Every run records its commit, its
+protocol and its data hashes, and the report refuses runs made under another
+protocol. The report leaves the pilot seed out of the study averages.
+
+For the final step, set `test_sealed` to `false` in the protocol and commit that
+change. Then run `merge-study evaluate outputs/merge-study/v2 --device cuda` and
+`merge-study report` with `--split test`.
+
+`prepare` needs the BGC archive and partition overlay, which come from
+`python scripts/research.py bgc-groups` and `book-partitions`, and the CR4 file from
+the URL in the protocol, which also pins its MD5.
 
 ## Earlier pilots, September–October 2026
 
