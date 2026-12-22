@@ -1,0 +1,223 @@
+{
+  "url": "https://openlibrary.org/works/OL82548W.json",
+  "retrievedAt": "2026-12-06T00:09:26.980162+00:00",
+  "sha256": "73b52d518a5af973703228c6a9b7e0af46743a32b7980c27ea9dab9fa5c8736d",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "After the Dementors’ attack on his cousin Dudley, Harry knows he is about to become Voldemort’s next target.\r\n\r\nAlthough many are denying the Dark Lord’s return, Harry is not alone, and a secret order is gathering at Grimmauld Place to fight against the Dark forces.\r\n\r\nMeanwhile, Voldemort’s savage assaults on Harry’s mind are growing stronger every day.\r\n\r\nHe must allow Professor Snape to teach him to protect himself before he runs out of time.\r\n([source](https://www.jkrowling.com/book/harry-potter-order-phoenix/))\r\n\r\n---\r\n\r\nThis work has also been published in multiple volumes. See:\r\n\r\n- [Harry Potter and the Order of the Phoenix: III](https://openlibrary.org/works/OL17937113W/Harry_Potter_and_the_Order_of_the_Phoenix_Chapters_17-23)\r\n- [Harry Potter and the Order of the Phoenix: IV](https://openlibrary.org/works/OL17915213W/Harry_Potter_and_the_Order_of_the_Phoenix_Chapters_24-30)"
+    },
+    "links": [
+      {
+        "title": "Harry Potter and the Order of the Phoenix - J. K. Rowling (jkrowling.com)",
+        "url": "https://www.jkrowling.com/book/harry-potter-order-phoenix/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Harry Potter and the Order of the Phoenix - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Amazon",
+        "url": "https://amzn.eu/d/2Mw7y3V",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Harry Potter and the Order of the Phoenix",
+    "covers": [
+      15158666
+    ],
+    "subject_places": [
+      "England",
+      "Hogwarts Schools of Witchcraft and Wizardry",
+      "Grimmauld Place",
+      "Privet Drive",
+      "Angleterre"
+    ],
+    "first_publish_date": "2003",
+    "subject_people": [
+      "Harry Potter",
+      "Albus Dumbledore",
+      "Hagrid",
+      "Ron Weasley",
+      "Hermione Granger",
+      "Lord Voldemort",
+      "Severus Snape",
+      "Dudley Dursley",
+      "Hermine Granger",
+      "Ron Weasly",
+      "Harry Potter (Fictitious character)",
+      "Hermione Granger (Fictitious character)",
+      "Ron Weasley (Fictitious character)"
+    ],
+    "key": "/works/OL82548W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL23919A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "The hottest day of the summer so far was drawing to a close and a drowsy silence lay over the large, square houses of Privet Drive.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Children's Books/Ages 9-12 Fiction",
+      "Witches and warlocks",
+      "Juvenile audience",
+      "Juvenile works",
+      "Magic",
+      "Fantasy fiction",
+      "Juvenile fiction",
+      "Fiction",
+      "Fantasy",
+      "Friendship",
+      "Children's stories",
+      "Juvenile literature",
+      "Magia",
+      "Novela juvenil",
+      "Traducciones al español",
+      "Escuelas",
+      "Novela inglesa",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Magiciens",
+      "Magic in fiction",
+      "England in fiction",
+      "Schools in fiction",
+      "Écoles",
+      "Schools",
+      "Sorcières",
+      "Wizards in fiction",
+      "Translations from English",
+      "Coming of age",
+      "New York Times bestseller",
+      "Open Library Staff Picks",
+      "nyt:series_books=2006-09-16",
+      "School stories",
+      "Family",
+      "Orphans & Foster Homes",
+      "Social Themes",
+      "Fantasy & Magic",
+      "Boarding schools",
+      "Magie",
+      "{acute}Ecoles",
+      "Sorciaeres",
+      "Roman pour la jeunesse",
+      "Romans",
+      "Witches",
+      "Sorciers",
+      "Potter, Harry (Personnage fictif)",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary place)",
+      "Harry Potter (Fictitious character)",
+      "Potter, Harry (Fictitious character)",
+      "English Fantasy fiction",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary organization)",
+      "Arabic language materials",
+      "Magos",
+      "Ficción juvenil",
+      "Novela fantástica",
+      "England",
+      "Wizards",
+      "Witchcraft",
+      "Severus Snape (Fictitious character)",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 12",
+      "Lebensrettung",
+      "Conduct of life",
+      "Internat",
+      "Junge",
+      "Weissagung",
+      "Existenzkampf",
+      "Fabeltiere",
+      "Boarding school students",
+      "Military aspects",
+      "Parapsychology",
+      "Das Böse",
+      "Magier",
+      "Lebensgefahr",
+      "Schüler",
+      "Freundschaft",
+      "Rollentausch",
+      "Jugendgruppe",
+      "Youth",
+      "Telepathie",
+      "Das Gute",
+      "Dueling",
+      "Teacher-student relationships",
+      "Außenseiter",
+      "Imaginärer Schauplatz",
+      "Hate",
+      "Potter, harry (fictitious character), fiction",
+      "Hogwarts school of witchcraft and wizardry (imaginary organization), fiction",
+      "Wizards, fiction",
+      "Children's fiction",
+      "Magic, fiction",
+      "Schools, fiction",
+      "England, fiction",
+      "English literature",
+      "Hermione Granger (Fictitious character)",
+      "Ron Weasley (Fictitious character)",
+      "Schools - Fiction",
+      "Coming of age - Fiction",
+      "Magic - Fiction",
+      "Fiction, fantasy, general",
+      "Adventure and adventurers, fiction",
+      "Friendship, fiction",
+      "Poudlard (Organisation imaginaire)",
+      "Spanish language",
+      "Reading materials",
+      "Romans, nouvelles",
+      "Hogwarts Schools of Witchcraft and Wizardry (Imaginary Place)",
+      "Eventyrlige fortællinger",
+      "Troldmænd",
+      "Magi",
+      "Joung adults"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL326110L"
+        },
+        "position": "5"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL164T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 72,
+    "revision": 72,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T07:07:29.461716"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:18.012570"
+    }
+  }
+}

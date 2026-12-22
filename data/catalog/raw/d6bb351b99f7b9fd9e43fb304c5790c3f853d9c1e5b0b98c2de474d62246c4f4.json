@@ -1,0 +1,123 @@
+{
+  "url": "https://openlibrary.org/works/OL15980243W.json",
+  "retrievedAt": "2026-12-06T00:20:07.824201+00:00",
+  "sha256": "08edf99c1a0722514f6c9aa8be63a852b7c0bfa826ecef159c8d3e1d3a7986c0",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Percy is confused. When he awoke from his long sleep, he didn't know much more than his name. His brain fuzz is lingering, even after the wolf Lupa told him he is a demigod and trained him to fight with the pen/sword in his pocket. Somehow Percy manages to make it to a camp for half-bloods, despite the fact that he has to keep killing monsters along the way. But the camp doesn't ring any bells with him. The only thing he can recall from his past is another name: Annabeth.\r\n\r\nHazel is supposed to be dead. When she lived before, she didn't do a very good job of it. Sure, she was an obedient daughter, even when her mother was possessed by greed. But that was the problem-when the Voice took over her mother and commanded Hazel to use her \"gift\" for an evil purpose, Hazel couldn't say no. Now, because of her mistake, the future of the world is at risk. Hazel wishes she could ride away from it all on the stallion that appears in her dreams.\r\n\r\nFrank is a klutz. His grandmother says he is descended from heroes and can be anything he wants to be, but he doesn't see it. He doesn't even know who his father is. He keeps hoping Apollo will claim him, because the only thing he is good at is archery-although not good enough to win camp war games. His bulky physique makes him feel like an ox, especially in front of Hazel, his closest friend at camp. He trusts her completely-enough to share his secret he holds close to his heart.\r\n\r\nBeginning at the \"other\" camp for half-bloods and extending as far as the land beyond the gods, this breathtaking second installment in the Heroes of Olympus series introduces new demigods, revives fearsome monsters, and features other remarkable creatures, all destined to play a part in the Prophecy of Seven."
+    },
+    "title": "The Son of Neptune",
+    "covers": [
+      13012024,
+      6937186,
+      7234314,
+      7637942,
+      7786298,
+      8572341,
+      8739586,
+      8740615,
+      10710083,
+      11758147,
+      8258617,
+      13707049
+    ],
+    "subject_places": [
+      "Alaska",
+      "California",
+      "Canada",
+      "San Francisco"
+    ],
+    "subjects": [
+      "Serie:The_Heroes_of_Olympus",
+      "Amnesiacs",
+      "Greek Mythology",
+      "Juvenile fiction",
+      "Roman Mythology",
+      "Fiction",
+      "Prophecies",
+      "nyt:chapter_books=2011-10-01",
+      "New York Times bestseller",
+      "Prophecy",
+      "Camps",
+      "Monsters",
+      "Children's fiction",
+      "Camps, fiction",
+      "Monsters, fiction",
+      "Fantasy fiction",
+      "Fantasy",
+      "Mitología clásica",
+      "Dioses griegos",
+      "Ficción juvenil",
+      "Mitología griega",
+      "Monstruos",
+      "Campamentos",
+      "Profecías"
+    ],
+    "subject_people": [
+      "Percy Jackson",
+      "Annabeth Chase",
+      "Thalia Grace",
+      "Frank",
+      "Hazel",
+      "Mars",
+      "Reyna",
+      "Hera (Greek deity)",
+      "Gaia (Greek deity)",
+      "Hades (Greek deity)"
+    ],
+    "key": "/works/OL15980243W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL30765A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "2011",
+      "Ancient Rome",
+      "Ancient Greece"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "identifiers": {
+      "wikidata": [
+        "Q1277076"
+      ],
+      "librarything": [
+        "10993313"
+      ]
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL334593L"
+        },
+        "position": "2"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 40,
+    "revision": 40,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2011-07-29T04:40:53.486277"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:05.640121"
+    }
+  }
+}

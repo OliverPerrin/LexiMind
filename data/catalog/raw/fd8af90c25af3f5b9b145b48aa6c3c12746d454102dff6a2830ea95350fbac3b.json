@@ -1,0 +1,62 @@
+{
+  "url": "https://openlibrary.org/works/OL20033244W.json",
+  "retrievedAt": "2026-12-06T00:13:48.676906+00:00",
+  "sha256": "4d20776635afb8450d1aa6fc91d380ee75b54b1946009cc06ea008ec68dccd8c",
+  "data": {
+    "subjects": [
+      "Conduct of life",
+      "Egoism",
+      "Success",
+      "Ambition",
+      "Self-actualization (psychology)",
+      "Business",
+      "Egoísmo",
+      "Conducta (Ética)",
+      "Ambición",
+      "Éxito",
+      "Negocios",
+      "Ego (Psychology)"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Many of us insist the main impediment to a full, successful life is the outside world. In fact, the most common enemy lies within: our ego. Early in our careers, it impedes learning and the cultivation of talent. With success, it can blind us to our faults and sow future problems. In failure, it magnifies each blow and makes recovery more difficult. At every stage, ego holds us back. Ego Is the Enemy draws on a vast array of stories and examples, from literature to philosophy to history. We meet fascinating figures such as George Marshall, Jackie Robinson, Katharine Graham, Bill Belichick, and Eleanor Roosevelt, who all reached the highest levels of power and success by conquering their own egos. Their strategies and tactics can be ours as well. In an era that glorifies social media, reality TV, and other forms of shameless self-promotion, the battle against ego must be fought on many fronts. Armed with the lessons in this book, as Holiday writes, \"you will be less invested in the story you tell about your own specialness, and as a result, you will be liberated to accomplish the world-changing work you've set out to achieve.\"--"
+    },
+    "key": "/works/OL20033244W",
+    "title": "Ego is the Enemy",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7099653A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      12447129,
+      12525465,
+      12118933,
+      12476172,
+      13501408
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 15,
+    "revision": 15,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-07-19T14:41:01.227958"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T01:22:17.203407"
+    }
+  }
+}

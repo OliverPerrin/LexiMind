@@ -1,0 +1,83 @@
+{
+  "url": "https://openlibrary.org/works/OL27245843W.json",
+  "retrievedAt": "2026-12-06T00:08:59.593029+00:00",
+  "sha256": "3e2c22289dcc187a37b30012d20be85aa0457a239016a2e45248e529e43a7187",
+  "data": {
+    "type": {
+      "key": "/type/work"
+    },
+    "title": "Twisted Hate",
+    "subjects": [
+      "Romance",
+      "enemies to lovers",
+      "office romance",
+      "forbidden love",
+      "angst",
+      "steamy romance",
+      "alpha male",
+      "strong female lead",
+      "slow burn",
+      "Fiction, romance, general",
+      "Fiction, general",
+      "Serie:Twisted",
+      "New Adult",
+      "Contemporary Romance"
+    ],
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL9180803A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "key": "/works/OL27245843W",
+    "covers": [
+      12928487,
+      13870257
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "He hates her...almost as much as he wants her.\r\n\r\nGorgeous, cocky, and fast on his way to becoming a hotshot doctor, Josh Chen has never met a woman he couldn’t charm—except for Jules f**king Ambrose.\r\n\r\nThe beautiful redhead has been a thorn in his side since they met, but she also consumes his thoughts in a way no woman ever has.\r\n\r\nWhen their animosity explodes into one unforgettable night, he proposes a solution that’ll get her out of his system once and for all: an enemies with benefits arrangement with simple rules.\r\n\r\nNo jealousy.\r\n\r\nNo strings attached.\r\n\r\nAnd absolutely no falling in love.\r\n\r\n**\r\n\r\nOutgoing and ambitious, Jules Ambrose is a former party girl who’s focused on one thing: passing the attorney’s bar exam.\r\n\r\nThe last thing she needs is to get involved with a doctor who puts the SUFFER in insufferable…no matter how good-looking he is.\r\n\r\nBut the more she gets to know him, the more she realizes there’s more than meets the eye to the man she’s hated for so long.\r\n\r\nHer best friend’s brother.\r\n\r\nHer nemesis.\r\n\r\nAnd her only salvation.\r\n\r\nTheirs is a match made in hell, and when the demons from their past catch up with them, they’re faced with truths that could either save them …or destroy everything they’ve worked for.\r\n\r\nTwisted Hate is a steamy enemies with benefits/enemies to lovers romance. It's book three in the Twisted series but can be read as a standalone.\r\n\r\nWarning: The story contains explicit content, mild violence, profanity, and topics that may be sensitive to some readers. Detailed list linked inside the book. Recommended for 18+."
+    },
+    "identifiers": {
+      "librarything": [
+        "26914972"
+      ]
+    },
+    "subject_people": [
+      "Josh Chen",
+      "Jules Ambrose"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327005L"
+        },
+        "position": "3"
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL177T"
+      }
+    ],
+    "latest_revision": 22,
+    "revision": 22,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2022-01-29T11:14:57.489081"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:28:10.526999"
+    }
+  }
+}

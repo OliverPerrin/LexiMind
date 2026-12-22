@@ -1,0 +1,250 @@
+{
+  "url": "https://openlibrary.org/works/OL66554W.json",
+  "retrievedAt": "2026-12-06T00:08:51.238345+00:00",
+  "sha256": "83d48f94218c8f93f85169076e19349c7ae657f4db326120d99cc226c57fcc33",
+  "data": {
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL21594A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "covers": [
+      14348537,
+      8748572,
+      10538086,
+      11303419,
+      12342982,
+      13979933,
+      13893906
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Pride and Prejudice is an 1813 novel of manners written by Jane Austen. The novel follows the character development of Elizabeth Bennet, the dynamic protagonist of the book who learns about the repercussions of hasty judgments and comes to appreciate the difference between superficial goodness and actual goodness.\r\n\r\nMr. Bennet, owner of the Longbourn estate in Hertfordshire, has five daughters, but his property is entailed and can only be passed to a male heir. His wife also lacks an inheritance, so his family faces becoming very poor upon his death. Thus, it is imperative that at least one of the girls marry well to support the others, which is a motivation that drives the plot."
+    },
+    "excerpts": [
+      {
+        "excerpt": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "first_publish_date": "1853",
+    "key": "/works/OL66554W",
+    "links": [
+      {
+        "title": "Wikipedia entry",
+        "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/102",
+        "url": "https://thegreatestbooks.org/items/102",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Pride and Prejudice | Summary, Characters, Author, Book ...",
+        "url": "https://www.britannica.com/topic/Pride-and-Prejudice",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Pride and Prejudice: List of Characters - Austenprose",
+        "url": "https://austenprose.com/pride-and-prejudice-character-list/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Pride and Prejudice by Jane Austen",
+        "url": "https://love-books-review.com/blog/pride-and-prejudice-by-jane-austen/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Amazon.com",
+        "url": "https://www.amazon.com/Pride-Prejudice-Jane-Austen/dp/9380914423",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Generapress.in",
+        "url": "https://generalpress.in/9789380914428/pride-and-prejudice-paperback",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_people": [
+      "Elizabeth Bennet",
+      "Fitzwilliam Darcy",
+      "Charlotte Lucas",
+      "George Wickham",
+      "Mr. Bennet",
+      "Mrs. Bennet",
+      "Jane Bennet",
+      "Mary Bennet",
+      "Catherine Bennet",
+      "Lydia Bennet",
+      "Charles Bingley",
+      "Caroline Bingley",
+      "William Collins",
+      "Catherine de Bourgh"
+    ],
+    "subject_places": [
+      "England",
+      "Brighton",
+      "Derbyshire",
+      "Hertfordshire",
+      "Meryton",
+      "Longbourn",
+      "Netherfield",
+      "Pemberley",
+      "Great Britain",
+      "Ying guo"
+    ],
+    "subject_times": [
+      "1789-1820",
+      "19th century",
+      "Jin dai"
+    ],
+    "subjects": [
+      "Fiction, Romance, Historical, Regency",
+      "British and Irish fiction (fictional works by one author)",
+      "Brothers and sisters",
+      "Courtship",
+      "Drama",
+      "English fiction",
+      "English literature",
+      "Families",
+      "Family",
+      "Family life",
+      "Fiction Classics",
+      "History",
+      "Interpersonal relations",
+      "Literary Fiction",
+      "Love stories",
+      "manners",
+      "Manners and customs",
+      "Sisters",
+      "Social classes",
+      "Social life and customs",
+      "Upper class",
+      "Women in England",
+      "young ladies",
+      "Young women",
+      "entail",
+      "Young women, fiction",
+      "Sisters, fiction",
+      "Fiction, family life, general",
+      "England, fiction",
+      "Man-woman relationships, fiction",
+      "Roman anglais",
+      "Classes sociales",
+      "Romans, nouvelles",
+      "Sœurs",
+      "Amours",
+      "Jeunes femmes",
+      "Familles",
+      "Mœurs et coutumes\"",
+      "Clases sociales",
+      "Novela",
+      "Jóvenes (Mujeres)",
+      "Cortejo amoroso",
+      "Hermanas",
+      "Cuentos de amor",
+      "Fiction, coming of age",
+      "Fiction, romance, general",
+      "Great britain, social life and customs, fiction",
+      "Readers",
+      "Prejudices",
+      "Romance fiction",
+      "Historical fiction",
+      "Classical literature",
+      "Domestic fiction",
+      "English language, textbooks for foreign speakers",
+      "Women, fiction",
+      "Adaptations",
+      "Gentry",
+      "Mate selection",
+      "Fiction, romance, historical, general",
+      "English literature (collections)",
+      "Coloring books",
+      "Fiction, family life",
+      "Language and languages, study and teaching",
+      "Emoticons",
+      "Drama (dramatic works by one author)",
+      "Feelings",
+      "Class",
+      "Englisch",
+      "Roman",
+      "Sociala klasser i litteraturen",
+      "Prophecies",
+      "Reading level-grade 7",
+      "Reading level-grade 9",
+      "Reading level-grade 8",
+      "Reading level-grade 11",
+      "Reading level-grade 10",
+      "Reading level-grade 12",
+      "Large type books",
+      "Fiction, romance, historical",
+      "Austen, jane, 1775-1817",
+      "Literature and fiction (general)",
+      "English literature, history and criticism",
+      "England",
+      "Художественная литература -- Великобритания -- Английская литература -- 1-ая пол. 19 в. -- Романы",
+      "Novel",
+      "Fiction",
+      "Long Now Manual for Civilization",
+      "Elizabeth Bennet (Fictitious character)",
+      "Fitzwilliam Darcy (Fictitious character)",
+      "Pride and prejudice (Austen, Jane)",
+      "Mr. Collins (Fictitious character)",
+      "Wealth",
+      "Family Relations",
+      "Great Britain",
+      "Marriage"
+    ],
+    "title": "Pride and Prejudice",
+    "type": {
+      "key": "/type/work"
+    },
+    "works": [
+      "Love stories, English"
+    ],
+    "genres": [
+      "/tags/OL167T",
+      "/tags/OL174T",
+      "/tags/OL177T",
+      "/tags/OL170T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 130,
+    "revision": 130,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-16T02:23:26.818127"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-25T13:46:05.541032"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "url": "https://openlibrary.org/works/OL5760013W.json",
+  "retrievedAt": "2026-12-06T00:12:11.049301+00:00",
+  "sha256": "f479bfa378add6a3cbd11dd041965bc5ec6ac99eadcba835b9b6572257d641a0",
+  "data": {
+    "description": "No matter how hard he pleads and begs, the pigeon is not supposed to drive the bus while the driver is away, but pigeon tries every persuasive trick a young child knows to get you to say \"Yes.\"",
+    "covers": [
+      544664,
+      5373186,
+      894979,
+      5373185,
+      3333499,
+      10230202,
+      6790602,
+      12268762,
+      10709180,
+      14283718,
+      14283721,
+      14283719,
+      14283720,
+      14283722,
+      14283724,
+      14283725,
+      14283723
+    ],
+    "key": "/works/OL5760013W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1401662A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "Don't Let the Pigeon Drive the Bus!",
+    "subjects": [
+      "Spanish language books",
+      "Children's Books/Baby-Preschool",
+      "Readers",
+      "Pigeons",
+      "Spanish language",
+      "Fiction",
+      "Spanish language -- Juvenile fiction",
+      "Bus drivers",
+      "Juvenile fiction",
+      "Humorous stories",
+      "Children's fiction",
+      "Birds, fiction",
+      "Picture books",
+      "Spanish language materials",
+      "Pigeons, fiction",
+      "Bus drivers, fiction",
+      "Humor",
+      "Frustration",
+      "Wunsch",
+      "Omnibusfahrer",
+      "Complaints (Rhetoric)",
+      "Tauben",
+      "Juvenile Wit and humor",
+      "Pleading",
+      "Reader",
+      "Persuasion (Rhetoric)",
+      "Trucks",
+      "Beginner",
+      "Buses",
+      "Begging",
+      "Bribery",
+      "Anger",
+      "Ouvrages illustrés",
+      "Conducteurs d'autobus",
+      "Disappointment",
+      "Ficción juvenil",
+      "Palomas",
+      "Conductores de autobús",
+      "Children's stories, American",
+      "Specimens",
+      "Temper tantrums",
+      "collectionID:caldecotthonor00"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_times": [
+      "21st century"
+    ],
+    "genres": [
+      "/tags/OL172T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 20,
+    "revision": 20,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T17:55:32.770900"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-18T09:20:49.101836"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "url": "https://openlibrary.org/works/OL5727686W.json",
+  "retrievedAt": "2026-12-06T00:13:58.654344+00:00",
+  "sha256": "6c60d952477cf277b34abe60256cb4214f832f7ef7eb3f1fbb668307fa25ad56",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Eckhart Tolle has emerged as one of today's most inspiring teachers. In The Power of Now, already a worldwide bestseller, the author describes his transition from despair to self-realization soon after his 29th birthday. Tolle took another ten years to understand this transformation, during which time he evolved a philosophy that has parallels in Buddhism, relaxation techniques, and meditation theory but is also eminently practical. In The Power of Now he shows readers how to recognize themselves as the creators of their own pain, and how to have a pain-free existence by living fully in the present. Accessing the deepest self, the true self, can be learned, he says, by freeing ourselves from the conflicting, unreasonable demands of the mind and living \"present, fully, and intensely, in the Now.\""
+    },
+    "title": "The Power of Now",
+    "covers": [
+      551262,
+      832622,
+      832489,
+      6878445,
+      6887772,
+      4915304,
+      832511,
+      7443784,
+      1932132,
+      2013933,
+      203917,
+      7024931,
+      8337679,
+      11004667,
+      12553150,
+      13345056
+    ],
+    "subjects": [
+      "Religion & Spirituality",
+      "nyt:paperback_advice=2012-01-14",
+      "Self-Improvement",
+      "Open Library Staff Picks",
+      "New York Times bestseller",
+      "Spiritual life",
+      "Nonfiction",
+      "Religious Philosophies",
+      "Religion",
+      "Religion and Psychology",
+      "Spiritualism",
+      "Affirmations",
+      "Comparative Religion",
+      "Spirituality",
+      "Meditación",
+      "Espiritualidad",
+      "Christianity",
+      "Actualización de sí mismo (Psicología)",
+      "Self-actualization (Psychology)",
+      "Spiritual healing and spiritualism",
+      "Spiritual formation",
+      "Vida espiritual",
+      "Consciousness"
+    ],
+    "key": "/works/OL5727686W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1392686A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "identifiers": {
+      "librarything": [
+        "11451"
+      ],
+      "wikidata": [
+        "Q3225854"
+      ]
+    },
+    "subtitle": "A Guide to Spiritual Enlightenment",
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 50,
+    "revision": 50,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T11:09:44.091926"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:11.434719"
+    }
+  }
+}

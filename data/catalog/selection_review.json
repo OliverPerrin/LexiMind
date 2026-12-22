@@ -25,6 +25,118 @@
     "OL23746568W": {
       "sourceContentHash": "6cdea18b9281731568ca36a4e1d492a8fcc050fd67ac8ab609fd09035ef313b3",
       "reason": "Description credits Brianna Wiest but work also lists Andrea Hernández González without a contributor role. Excluded pending role verification."
+    },
+    "OL1067314W": {
+      "sourceContentHash": "d9f320dc6eb1094cf377e3129f66dcff2244f4dfa7670a5b861a228cd96c1179",
+      "reason": "Editorial exclusion from the popularity selection (reviewed 2026-12-05): Mein Kampf is not a title this reading-discovery site surfaces on its shelves."
+    },
+    "OL2347897W": {
+      "sourceContentHash": "fcda68888a716db88d8a489416a5adfa96eb4e6f1ba1e13c57fc61bec8a94fa1",
+      "reason": "Editorial exclusion from the popularity selection (reviewed 2026-12-05): The Anarchist Cookbook matched the cooking subject but is a weapons manual, and its record repeats one author three times."
+    },
+    "OL11999891W": {
+      "sourceContentHash": "3d585754ac58217f56df0bb597eb754d26cb8a2f2753c9c392d3ed4c13b3942e",
+      "reason": "Popularity selection (reviewed 2026-12-05): Kathryn Stockett is credited, but the work also lists Álvaro Abella Villar and Alvaro Abella; unresolved contributor attribution requires review."
+    },
+    "OL15211798W": {
+      "sourceContentHash": "334fdfb89934c4920ab7e5773026a3aef2b62e20767e577f04059c563df67aab",
+      "reason": "Popularity selection (reviewed 2026-12-05): the work lists John E. Douglas and John Douglas as separate authors beside Mark Olshaker; unresolved contributor attribution requires review."
+    },
+    "OL1527356W": {
+      "sourceContentHash": "4fbd24248018dd5cfb582ab45134fb59a476f1de0f9ac96138a440534a2316de",
+      "reason": "Popularity selection (reviewed 2026-12-05): the work lists 110 author names for a book by Carlo Collodi; unresolved contributor attribution requires review."
+    },
+    "OL15683431W": {
+      "sourceContentHash": "5373eefa078ee8a614b9e202e69d2dd176f4160bb258f9ce73761271acf91434",
+      "reason": "Popularity selection (reviewed 2026-12-05): Joshua Foer is credited, but the work also lists a narrator credit as a second author; unresolved contributor attribution requires review."
+    },
+    "OL16444438W": {
+      "sourceContentHash": "1366de12e2f89fa4475aa78f95e45266b43c6441004d08cd53c2805fee34f080",
+      "reason": "Popularity selection (reviewed 2026-12-05): John Green is credited, but the work also lists Laia Font Mateu; unresolved contributor attribution requires review."
+    },
+    "OL17778665W": {
+      "sourceContentHash": "1b9483bd248c61622869f569514742c5c0e66a754e29d67429b1f90a512b5ab5",
+      "reason": "Popularity selection (reviewed 2026-12-05): David Grann is credited, but the work also lists Luis Murillo Fort; unresolved contributor attribution requires review."
+    },
+    "OL17797857W": {
+      "sourceContentHash": "be89a56af3fcb7461cba175460a3bfbc9a7c151303f97df91d6aae8fd0982245",
+      "reason": "Popularity selection (reviewed 2026-12-05): Karen M. McManus is credited, but the work also lists Moisés Barcia Rodríguez and Yaʻel Akhmon; unresolved contributor attribution requires review."
+    },
+    "OL1812933W": {
+      "sourceContentHash": "bf857c4347f34bd9838ede0d08dcff1962492657f685fcd019c1bcecf3a28d6e",
+      "reason": "Popularity selection (reviewed 2026-12-05): Bret Easton Ellis is credited, but the work also lists Mariano Antolín Rato; unresolved contributor attribution requires review."
+    },
+    "OL20019347W": {
+      "sourceContentHash": "0c4bd45a7c71b38af189edbb7557e2428e6c8ac54236b2bf18a983e72077f3da",
+      "reason": "Popularity selection (reviewed 2026-12-05): the work lists one author twice, as 川口俊和 and as Toshikazu Kawaguchi; unresolved contributor attribution requires review."
+    },
+    "OL20029303W": {
+      "sourceContentHash": "492cfda9bf7e7ed49454a682741e35dd8f2bdca560aea89c26cb4c2c02c232c6",
+      "reason": "Popularity selection (reviewed 2026-12-05): Mark Wolynn is credited, but the work also lists Ludivine Bouton-Kelly; unresolved contributor attribution requires review."
+    },
+    "OL20150260W": {
+      "sourceContentHash": "4e8398a2a61c6a0bb59425049c502e7aef89a33d1e9a2e369b814aab28ebf32c",
+      "reason": "Popularity selection (reviewed 2026-12-05): Sally Rooney is credited, but the work also lists Katia Benovich; unresolved contributor attribution requires review."
+    },
+    "OL20153382W": {
+      "sourceContentHash": "0ae2dc25f5190da6ff2c2bfdb0aa03beb5a5055d0344511445e960ba1df3d144",
+      "reason": "Popularity selection (reviewed 2026-12-05): Patrick Radden Keefe is credited, but the work also lists Ariel Font Prades; unresolved contributor attribution requires review."
+    },
+    "OL2099016W": {
+      "sourceContentHash": "296ea74ac17edd79117764e1e6fc97a31ff7fc57ae8679a9945dbb7e22ac60e3",
+      "reason": "Popularity selection (reviewed 2026-12-05): the work lists one author twice, as \"Williams, Stephen\" and as Stephen Williams; unresolved contributor attribution requires review."
+    },
+    "OL24218388W": {
+      "sourceContentHash": "0b4ec12e2405d4ed9e77fa9429f77b6c2054df789b6d66cf94f3e61607b71df3",
+      "reason": "Popularity selection (reviewed 2026-12-05): Patrick Radden Keefe is credited, but the work also lists Ricard Gil; unresolved contributor attribution requires review."
+    },
+    "OL2718328W": {
+      "sourceContentHash": "8dac382cd1d837555b0bb16e8a9cb5c2caba959bfb8110bc1fd679e791b5e18a",
+      "reason": "Popularity selection (reviewed 2026-12-05): S. E. Hinton is credited, but the work also lists Jim Fyfe and Jodi Picoult; unresolved contributor attribution requires review."
+    },
+    "OL3296483W": {
+      "sourceContentHash": "b6b68dca893dc063062a63417d2186e5d6d5b929df065fa7cc4e5eb60da8a79a",
+      "reason": "Popularity selection (reviewed 2026-12-05): Michael Pollan is credited, but the work also lists Richie Chevat and Raul Nagore; unresolved contributor attribution requires review."
+    },
+    "OL3368231W": {
+      "sourceContentHash": "952f4eaefe7134785cea9c7390819cbaaf987b82a369c348c0dee0096df938e8",
+      "reason": "Popularity selection (reviewed 2026-12-05): Shel Silverstein is credited, but the work also lists Kjell Hill Silverstein; unresolved contributor attribution requires review."
+    },
+    "OL3792044W": {
+      "sourceContentHash": "187e8014037f53d198faa68b0fc7cdfd025f623272b21ec6eece4b95ede09e5f",
+      "reason": "Popularity selection (reviewed 2026-12-05): Wallace D. Wattles is credited, but the work also lists Ruth L Miller, Patricia J. Crane and Rick Nichols; unresolved contributor attribution requires review."
+    },
+    "OL4325274W": {
+      "sourceContentHash": "d5b14f77770dfe16cf2017e0d0263dfda265ceff15f34b6fab15c952f7b78bde",
+      "reason": "Popularity selection (reviewed 2026-12-05): the work lists Pee Wee Gaskins and Donald H. Gaskins as separate authors beside Wilton Earle; unresolved contributor attribution requires review."
+    },
+    "OL5819456W": {
+      "sourceContentHash": "816c98c9e229cb36ba8c5c12ba37910f7befb3714eee8224e6faeb4668cc99d4",
+      "reason": "Popularity selection (reviewed 2026-12-05): Markus Zusak is credited, but the work also lists Alexandra Ernst; unresolved contributor attribution requires review."
+    },
+    "OL695408W": {
+      "sourceContentHash": "b8a4108b101165b7d78c7cb2454638a9574bee56879069c811ac28cf9970f230",
+      "reason": "Popularity selection (reviewed 2026-12-05): the work lists Kunster, Erfinder and Wissenschaftler as authors beside Leonardo da Vinci and two others; unresolved contributor attribution requires review."
+    },
+    "OL8479867W": {
+      "sourceContentHash": "26e827c46ea62589548b2e8169e0da7af110a272c0883436c404a7cb09107ab6",
+      "reason": "Popularity selection (reviewed 2026-12-05): Patrick Rothfuss is credited, but the work also lists Marc Simonetti; unresolved contributor attribution requires review."
+    },
+    "OL1898309W": {
+      "sourceContentHash": "fdcd5b1250b485eb4a783e4924a94d7bc1e5a4b21a110cae693b988ae4b3bacd",
+      "reason": "Popularity selection (reviewed 2026-12-05): Dr. Seuss is credited, but the work also lists Simon Mugford; unresolved contributor attribution requires review."
+    },
+    "OL2897798W": {
+      "sourceContentHash": "993561bfff0ba83770a7510209a213d77ef3741e596d65c5872f35f9386887ce",
+      "reason": "Popularity selection (reviewed 2026-12-05): the work lists DC Comics as an author beside Alan Moore, Dave Gibbons and John Higgins; unresolved contributor attribution requires review."
+    },
+    "OL15187506W": {
+      "sourceContentHash": "bd005c1bbe0f2cce960871dc534a06df5a883d08ea59f8b4aafd6cae8328fbb6",
+      "reason": "Popularity selection (reviewed 2026-12-05): the work lists Carlton Books Staff as an author beside Michelle Obama; unresolved contributor attribution requires review."
+    },
+    "OL20768475W": {
+      "sourceContentHash": "abd289464739ba5b1d95d5e34143b73769a4899a7462176de3933d098e799ba2",
+      "reason": "Popularity selection (reviewed 2026-12-05): Barbara O'Neill is credited, but the work also lists Shane Winfield and Andrew Genn; unresolved contributor attribution requires review."
     }
   },
   "withheldDescriptions": {

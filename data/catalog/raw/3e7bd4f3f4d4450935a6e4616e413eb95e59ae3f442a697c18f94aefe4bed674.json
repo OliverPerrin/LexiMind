@@ -1,0 +1,162 @@
+{
+  "url": "https://openlibrary.org/works/OL151798W.json",
+  "retrievedAt": "2026-12-06T00:12:14.340762+00:00",
+  "sha256": "a70a20e000bf4afae36a6b451136211dafc89268d733fcaa743b96b238d76de1",
+  "data": {
+    "covers": [
+      35556,
+      45566,
+      21815,
+      35013,
+      28515,
+      46510,
+      4976568,
+      50749,
+      444738,
+      726372,
+      6506977,
+      23597,
+      6814794,
+      873840,
+      8327132,
+      10768094,
+      8785915,
+      444484,
+      444556,
+      6767569,
+      4684593,
+      2549340,
+      8785900,
+      2631362,
+      2549334,
+      445218,
+      2549346,
+      7829409,
+      11964411,
+      444726,
+      5811833,
+      7335113,
+      10327590,
+      10670311,
+      12570390,
+      12504661,
+      14052557,
+      14052558,
+      13776647,
+      8891601,
+      9408671,
+      12298618,
+      7757818,
+      8751929,
+      8760395,
+      8982184,
+      14898257,
+      5811826
+    ],
+    "first_publish_date": "September 6, 2005",
+    "key": "/works/OL151798W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL22122A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "Goodnight Moon",
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "In the great green room There was a telephone And a red balloon And a picture of-"
+    },
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Children's fiction",
+      "Picture books",
+      "Bedtime, fiction",
+      "Rabbits, fiction",
+      "Literature and fiction, juvenile",
+      "Rabbits",
+      "Stories in rhyme",
+      "Juvenile fiction",
+      "Moon in fiction",
+      "Board books",
+      "Hora de acostarse",
+      "Fiction",
+      "Bedtime in fiction",
+      "Rabbits in fiction",
+      "Ficción juvenil",
+      "Sleep",
+      "Bedtime",
+      "Night",
+      "Libros de láminas",
+      "Picture books for children",
+      "Spanish language materials",
+      "Specimens",
+      "Bilingual",
+      "Hmong language materials",
+      "Conejos",
+      "Bedtime & Dreams",
+      "Words",
+      "Concepts",
+      "Classics",
+      "Moon, fiction",
+      "Night, fiction",
+      "Counting books",
+      "Children's literature, history and criticism",
+      "Authorship, juvenile literature",
+      "Authorship",
+      "Large type books",
+      "Toy and movable books",
+      "Short stories",
+      "Boys",
+      "Comic books, strips",
+      "Teacher-student relationships",
+      "Dreams, fiction",
+      "Novela juvenil",
+      "Libros para contar",
+      "Animals",
+      "Materiales en español",
+      "Bilingües",
+      "Sleep, fiction",
+      "Spanish: Adult Nonfiction",
+      "Audio: Juvenile",
+      "Non-classifiable"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Goodnight to each of the objects in the great green room: the chairs, a comb, and the air."
+    },
+    "subject_places": [
+      "Moon"
+    ],
+    "lc_classifications": [
+      "PZ7.B8163 Gp 1984"
+    ],
+    "dewey_number": [
+      "[E]"
+    ],
+    "location": "/works/OL151798W",
+    "genres": [
+      "/tags/OL174T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 21,
+    "revision": 21,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-19T23:22:20.267455"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:40:06.354512"
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "url": "https://openlibrary.org/works/OL11999891W.json",
+  "retrievedAt": "2026-12-06T00:10:45.343106+00:00",
+  "sha256": "3d585754ac58217f56df0bb597eb754d26cb8a2f2753c9c392d3ed4c13b3942e",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Three ordinary women are about to take one extraordinary step.\r\n\r\nTwenty-two-year-old Skeeter has just returned home after graduating from Ole Miss. She may have a degree, but it is 1962, Mississippi, and her mother will not be happy till Skeeter has a ring on her finger. Skeeter would normally find solace with her beloved maid Constantine, the woman who raised her, but Constantine has disappeared and no one will tell Skeeter where she has gone.\r\n\r\nAibileen is a black maid, a wise, regal woman raising her seventeenth white child. Something has shifted inside her after the loss of her own son, who died while his bosses looked the other way. She is devoted to the little girl she looks after, though she knows both their hearts may be broken.\r\n\r\nMinny, Aibileen's best friend, is short, fat, and perhaps the sassiest woman in Mississippi. She can cook like nobody's business, but she can't mind her tongue, so she's lost yet another job. Minny finally finds a position working for someone too new to town to know her reputation. But her new boss has secrets of her own.\r\n\r\nSeemingly as different from one another as can be, these women will nonetheless come together for a clandestine project that will put them all at risk. And why? Because they are suffocating within the lines that define their town and their times. And sometimes lines are made to be crossed.\r\n\r\nIn pitch-perfect voices, Kathryn Stockett creates three extraordinary women whose determination to start a movement of their own forever changes a town, and the way women, mothers, daughters, caregivers, friends, view one another. A deeply moving novel filled with poignancy, humor, and hope, The Help is a timeless and universal story about the lines we abide by, and the ones we don't."
+    },
+    "links": [
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Help",
+        "title": "The Help - Wikipedia",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Help by Kathryn Stockett - review",
+        "url": "https://www.theguardian.com/books/2013/sep/19/review-help-kathryn-stockett",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Help by Kathryn Stockett: review",
+        "url": "https://www.telegraph.co.uk/culture/books/bookreviews/5893499/The-Help-by-Kathryn-Stockett-review.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Help, By Kathryn Stockett: Pantomime and prejudice",
+        "url": "https://www.independent.co.uk/arts-entertainment/books/reviews/the-help-by-kathryn-stockett-6261286.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "http://www.nytimes.com/2009/02/19/books/19masl.html",
+        "title": "New York Times review",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Help",
+    "dewey_number": [
+      "813/.6"
+    ],
+    "covers": [
+      8387264,
+      6393642,
+      6946974,
+      8632335,
+      -1,
+      9334134,
+      10181699,
+      10202642,
+      10835381,
+      11276863,
+      12775598,
+      8188301,
+      8892875,
+      10723259,
+      10872543,
+      12229022,
+      12328785,
+      13731002,
+      13941790,
+      14844229,
+      11015513,
+      11242674,
+      11462196,
+      12235627,
+      12585364,
+      12842501,
+      9085196,
+      10791177
+    ],
+    "subject_places": [
+      "Jackson (Miss.)",
+      "Jackson",
+      "Mississippi",
+      "University of Mississippi",
+      "Chicago",
+      "Jackson (Mississ)",
+      "Etats-Unis"
+    ],
+    "first_publish_date": "2009",
+    "subject_people": [
+      "Eugenia Phelan",
+      "Treelore Clark",
+      "The Leefolts",
+      "Mrs. Walters",
+      "Hilly Holbrook",
+      "Aibileen Clark",
+      "Minny Jackson",
+      "Mae Mobley",
+      "Elaine Stein",
+      "Yule May",
+      "Constantine",
+      "Martin Luther King Jr. (1929-1968)",
+      "James Meredith",
+      "John F. Kennedy"
+    ],
+    "key": "/works/OL11999891W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL5176880A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL7934770A"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL10716583A"
+        }
+      }
+    ],
+    "subject_times": [
+      "1962",
+      "1960",
+      "1960-1964"
+    ],
+    "subjects": [
+      "novels",
+      "Fiction",
+      "Civil rights movements",
+      "Household employees",
+      "African American women",
+      "historical fiction",
+      "Civil Rights Movement",
+      "Literature",
+      "nyt:hardcover_fiction=2009-03-29",
+      "New York Times bestseller",
+      "Housekeepers",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 6",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Literary",
+      "Historical",
+      "Small Town & Rural",
+      "African American",
+      "NEW LIST 20091215",
+      "Fiction, historical",
+      "Mississippi, fiction",
+      "African americans, fiction",
+      "Large type books",
+      "Derechos civiles",
+      "Novela",
+      "Movimientos sociales",
+      "Afronorteamericanos",
+      "Mujeres",
+      "Historia",
+      "Spanish language materials",
+      "New York Times reviewed",
+      "Fiction, historical, general",
+      "Race relations",
+      "Social conditions",
+      "African American women household employees",
+      "Relations raciales",
+      "Roman américain",
+      "Mouvements des droits de l'homme",
+      "Noires am?ricaines",
+      "Romans, nouvelles",
+      "Traductions françaises",
+      "Polish language materials",
+      "Roman",
+      "Daughters",
+      "Mothers",
+      "Caregivers",
+      "Domestic fiction",
+      "Fictional works",
+      "Friends",
+      "Literary Fiction"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "excerpts": [
+      {
+        "comment": "first sentence.",
+        "author": {
+          "key": "/people/seabelis"
+        },
+        "excerpt": "Mae Mobley was born on a early Sunday morning in August, 1960."
+      }
+    ],
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL170T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 82,
+    "revision": 82,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-11T05:53:17.033234"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T02:35:45.933295"
+    }
+  }
+}

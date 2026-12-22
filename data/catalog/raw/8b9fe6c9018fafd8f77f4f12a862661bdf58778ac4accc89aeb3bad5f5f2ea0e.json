@@ -1,0 +1,142 @@
+{
+  "url": "https://openlibrary.org/works/OL1815443W.json",
+  "retrievedAt": "2026-12-06T00:12:52.944148+00:00",
+  "sha256": "4e1c43cd579e4bf43e4474c011f120bf32ee2ca70af30bb1894876f64e8005b5",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Biografía del líder negro americano religioso y activista que nació Malcolm Little, publicado en 1965. Escrito por Alex Haley, que había llevado a cabo extensas entrevistas grabadas con Malcolm X antes de su asesinato en 1965, el libro ganó fama como un trabajo clásico en negro experiencia americana.\r\n\r\nLa autobiografía es contada a través de la voz en primera persona de Malcolm X con contenido añadido y narrativa proporcionada por Alex Haley. Aunque a veces auto-engrandecimiento, Malcolm X habla de su extraordinaria transformación de un niño cuyo padre fue asesinado por racistas blancos, a un joven estafador y traficante de drogas en Harlem, Nueva York, a un erudito autodidacta en la cárcel, a un destacado líder y ministro de la Nación del Islam, y, finalmente, a un hombre transformado por su viaje a África y a la Meca y se marca como una amenaza por parte de los líderes de la Nación del Islam.\r\n\r\nA través de una vida de pasión y lucha, Malcolm X se convirtió en una de las figuras más influyentes del siglo 20. Aquí, el hombre que se hacía llamar \"el hombre más enojado Negro en América\" ​​relata cómo su conversión al Islam le ayudó a enfrentarse a su ira y reconocer la hermandad de toda la humanidad. Un clásico establecida de la América moderna, la autobiografía de Malcolm X fue aclamado por el New York Times como \"Extraordinaria. Una brillante, libro doloroso, importante. \"La fuerza de sus palabras, el poder de sus ideas siguen resonando más de una generación después de su aparición."
+    },
+    "links": [
+      {
+        "url": "http://www.alex-haley.com/alex_haley_malcolm_x.htm",
+        "type": {
+          "key": "/type/link"
+        },
+        "title": "Alex Haley Tribute Site"
+      },
+      {
+        "url": "http://www.alexhaley.com/",
+        "type": {
+          "key": "/type/link"
+        },
+        "title": "Alex Haley Roots Foundation"
+      }
+    ],
+    "title": "Autobiografía Malcolm X",
+    "covers": [
+      7259420,
+      207523,
+      7885134,
+      7253563,
+      13675976,
+      -1,
+      8659810,
+      14247389,
+      10681527,
+      12814781
+    ],
+    "first_publish_date": "December 1992",
+    "subject_people": [
+      "Malcolm X",
+      "Malcolm X (1925-1965)"
+    ],
+    "key": "/works/OL1815443W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL217730A"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL767553A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "would move. I am not sure why he made this decision, for he was not a frightened Negro, as most then were, and many still are today."
+    },
+    "lc_classifications": [
+      "E185.97.L5 A3"
+    ],
+    "subjects": [
+      "Mahometanos negros",
+      "Black Muslims",
+      "Open Library Staff Picks",
+      "Afro-Americans",
+      "Afronorteamericanos",
+      "African Americans",
+      "Biography",
+      "Biografía",
+      "Autobiographies",
+      "Biographies",
+      "Noirs américains",
+      "Autobiografie",
+      "X, malcolm, 1925-1965",
+      "African americans, biography",
+      "Political activists",
+      "Proofs (Printing)",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 12",
+      "African American authors",
+      "Écrivains noirs américains",
+      "Literary collections",
+      "African Continental Ancestry Group",
+      "Islam",
+      "Black nationalism",
+      "African American Muslims",
+      "African American civil rights workers",
+      "African American religious leaders",
+      "Blacks",
+      "Nation of Islam (Chicago, Ill.)",
+      "Human rights workers",
+      "Racism",
+      "History",
+      "Anti-racism",
+      "Religious aspects"
+    ],
+    "excerpts": [
+      {
+        "pages": "173",
+        "author": {
+          "key": "/people/zombierecollect"
+        },
+        "excerpt": "Bad people are always speculating—why am I as I am? To understand that of any person, his whole life, from birth must be reviewed. All of our experiences fuse into our personality. Everything that ever happened to us is an ingredient.\r\n\r\nToday, when everything I do has an urgency, I would not spend one hour in the preparation of a book which had the ambition to perhaps titillate some readers. But I am spending many hours because the full story is the best way that I know to have it seen, and understood, that I had sunk to the very bottom of the American white man's society hen—soon now, in prison—I found Allah and the religion of Islam and it completely transformed my life.",
+        "comment": "Malcolm X makes clear why he feels it is important to share his early life and struggle with substance use disorder."
+      },
+      {
+        "excerpt": "Any person who claims to have deep feelings for other human beings should think a long, long time before he votes to have other men kept behind bars—caged. I'm not saying there shouldn't be prisons, but there shouldn't be bars. Behind bars, a man never reforms.",
+        "pages": "176",
+        "author": {
+          "key": "/people/zombierecollect"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 19,
+    "revision": 19,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:25:13.494331"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:20:17.458451"
+    }
+  }
+}

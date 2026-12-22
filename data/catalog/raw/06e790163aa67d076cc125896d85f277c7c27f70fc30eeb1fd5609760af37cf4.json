@@ -1,0 +1,237 @@
+{
+  "url": "https://openlibrary.org/works/OL102749W.json",
+  "retrievedAt": "2026-12-06T00:11:18.012159+00:00",
+  "sha256": "46080bb6d4382555fc1ecbe66727a7c3066f3c851d307886a16739ebc35ba004",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "\"Command the murderous chalices! Drink ye harpooners! Drink and swear, ye men that man the deathful whaleboat's bow -- Death to Moby Dick!\" So Captain Ahab binds his crew to fulfil his obsession -- the destruction of the great white whale. Under his lordly but maniacal command the Pequod's commercial mission is perverted to one of vengeance. To Ahab, the monster that destroyed his body is not a creature, but the symbol of \"some unknown but still reasoning thing.\" Uncowed by natural disasters, ill omens, even death, Ahab urges his ship towards \"the undeliverable, nameless perils of the whale.\""
+    },
+    "title": "Moby Dick",
+    "covers": [
+      10544254,
+      8229204,
+      9341823,
+      2199528,
+      1007907,
+      10089516,
+      7726876,
+      10530031,
+      13195819,
+      10860984,
+      11098834,
+      11138515,
+      11358399,
+      11386586,
+      11420104,
+      12022194,
+      12807453,
+      12813499,
+      13022202,
+      15018624,
+      15014445,
+      15185902
+    ],
+    "subject_places": [
+      "Massachusetts",
+      "Nantucket",
+      "New Bedford",
+      "Cape Horn",
+      "Cape of Good Hope",
+      "Atlantic Ocean",
+      "Pacific Ocean",
+      "Indian Ocean"
+    ],
+    "subjects": [
+      "American Sea stories",
+      "Mentally ill",
+      "Whaling",
+      "Science Fiction & Fantasy",
+      "Whales",
+      "great_books_of_the_western_world",
+      "Translations into French",
+      "Literature",
+      "Captain Ahab (Fictitious character)",
+      "American Adventure stories",
+      "Sailors",
+      "Sea stories",
+      "Classic Literature",
+      "Whaling in literature",
+      "Open Library Staff Picks",
+      "open_syllabus_project",
+      "Fiction",
+      "Ship captains",
+      "Whaling ships",
+      "Chasse",
+      "Whales in literature",
+      "Shipwrecks",
+      "Baleines",
+      "Long Now Manual for Civilization",
+      "General",
+      "American fiction (fictional works by one author)",
+      "Ahab, captain (fictitious character), fiction",
+      "Whaling, fiction",
+      "Whales, fiction",
+      "Fiction, action & adventure",
+      "Fiction, psychological",
+      "Literature and fiction (general)",
+      "Fiction, sea stories",
+      "Fiction, fantasy, epic",
+      "Poetry (poetic works by one author)",
+      "American literature, history and criticism",
+      "Sea stories, history and criticism",
+      "Literature and fiction, action and adventure",
+      "Illustrations",
+      "Pictorial works",
+      "Drama (dramatic works by one author)",
+      "Picture-writing in literature",
+      "Readers (Primary)",
+      "Readers for new literates",
+      "Adventure and adventurers, fiction",
+      "Ballenas",
+      "Ficción",
+      "Capitanes de barcos",
+      "Enfermos mentales",
+      "Naufragios",
+      "Cuentos de mar",
+      "Novela psicológica",
+      "Romance literature",
+      "Epic literature",
+      "Adventure fiction",
+      "Allegories",
+      "Whalers (Persons)",
+      "Drama",
+      "Revenge",
+      "Prohibition",
+      "Achab (Personnage fictif)",
+      "Romans, nouvelles",
+      "Capitaines de navire",
+      "Personnes vivant avec un trouble de santé mentale",
+      "Action & Adventure",
+      "Walfang",
+      "Moby Dick (Melville, Herman)",
+      "Fiction, historical, general",
+      "Fiction, general",
+      "Moby Dick",
+      "Literatura infantil",
+      "Ahab, captain (fictitious character)",
+      "Ahab, captain (fictitious character)--fiction",
+      "Whales--fiction",
+      "Whaling--fiction",
+      "Whaling ships--fiction",
+      "Ship captains--fiction",
+      "Mentally ill--fiction",
+      "Shipwrecks--fiction",
+      "Sailors--fiction",
+      "Fate and fatalism",
+      "Symbolism",
+      "Récits de mer",
+      "Academic Literacy",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 12",
+      "Psychology",
+      "Psychological fiction",
+      "History",
+      "Swedish Artists",
+      "Human-animal relationships",
+      "Obsessive-compulsive disorder",
+      "Metaphorical tales",
+      "Fictional works"
+    ],
+    "subject_people": [
+      "Herman Melville (1819-1891)",
+      "Ishmael",
+      "Ahab",
+      "Starbuck",
+      "Stubb",
+      "Flask",
+      "Queequeg",
+      "Tashtego",
+      "Daggoo",
+      "Fedallah",
+      "Pip"
+    ],
+    "key": "/works/OL102749W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL29497A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "pages": "1",
+        "excerpt": "Call me Ishmael."
+      },
+      {
+        "excerpt": "All my means are sane, my motive and my object mad.",
+        "comment": "Chapter XLI: Moby Dick",
+        "author": {
+          "key": "/people/huginn4126"
+        }
+      },
+      {
+        "excerpt": "Consider the subtleness of the sea; how its most dreaded creatures glide under water, unapparent for the most part, and treacherously hidden beneath the loveliest tints of azure.",
+        "comment": "Chapter LVIII: Brit",
+        "author": {
+          "key": "/people/huginn4126"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "identifiers": {
+      "wikidata": [
+        "Q174596"
+      ],
+      "bookbrainz": [
+        "ea920175-d12c-40a4-8d40-135f9e2cc0c4"
+      ],
+      "musicbrainz": [
+        "fc85fbd0-18dc-4bf0-b3ff-6c77142379f7"
+      ]
+    },
+    "subject_times": [
+      "19th century"
+    ],
+    "links": [
+      {
+        "title": "Moby-Dick - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moby-Dick",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL179T",
+      "/tags/OL174T",
+      "/tags/OL164T",
+      "/tags/OL167T",
+      "/tags/OL170T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 138,
+    "revision": 138,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T18:36:50.013545"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-25T13:46:16.707576"
+    }
+  }
+}

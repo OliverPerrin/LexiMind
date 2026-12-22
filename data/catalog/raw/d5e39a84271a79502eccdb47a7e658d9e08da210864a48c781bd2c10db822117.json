@@ -1,0 +1,84 @@
+{
+  "url": "https://openlibrary.org/works/OL17864836W.json",
+  "retrievedAt": "2026-12-06T00:09:42.426146+00:00",
+  "sha256": "3d19a348026dea26b90318c7e80a3fcafd704e115e5e8c796fce9b1502bc94e2",
+  "data": {
+    "title": "Cadáver exquisito",
+    "key": "/works/OL17864836W",
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      8169547,
+      10330829,
+      12309602,
+      12773828
+    ],
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL8106910A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subjects": [
+      "Romance literature",
+      "New York Times reviewed",
+      "Fiction, dystopian",
+      "Dystopias",
+      "Dystopies",
+      "Horror",
+      "Fiction",
+      "Science Fiction",
+      "Thriller",
+      "Cannibalism"
+    ],
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/2020/08/04/books/review/tender-is-the-flesh-agustina-bazterrica.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "**Working at the local processing plant, Marcos is in the business of slaughtering humans—though no one calls them that anymore.**\r\n\r\nHis wife has left him, his father is sinking into dementia, and Marcos tries not to think too hard about how he makes a living. After all, it happened so quickly. First, it was reported that an infectious virus has made all animal meat poisonous to humans. Then governments initiated the “Transition.” Now, eating human meat—“special meat”—is legal. Marcos tries to stick to numbers, consignments, processing.\r\n\r\nThen one day he’s given a a live specimen of the finest quality. Though he’s aware that any form of personal contact is forbidden on pain of death, little by little he starts to treat her like a human being. And soon, he becomes tortured by what has been lost—and what might still be saved."
+    },
+    "identifiers": {
+      "wikidata": [
+        "Q106610620"
+      ],
+      "librarything": [
+        "22138551"
+      ],
+      "isfdb": [
+        "2746958"
+      ]
+    },
+    "genres": [
+      "/tags/OL171T",
+      "/tags/OL179T",
+      "/tags/OL180T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 12,
+    "revision": 12,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2018-05-08T13:16:43.424716"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:57:21.443171"
+    }
+  }
+}

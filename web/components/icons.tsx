@@ -11,7 +11,11 @@ type IconName =
   | "spark"
   | "check"
   | "eye"
-  | "filter";
+  | "filter"
+  | "sun"
+  | "moon"
+  | "chevron"
+  | "plus";
 const paths: Record<IconName, React.ReactNode> = {
   book: (
     <>
@@ -53,6 +57,15 @@ const paths: Record<IconName, React.ReactNode> = {
       <circle cx="12" cy="12" r="3" />
     </>
   ),
+  sun: (
+    <>
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+    </>
+  ),
+  moon: <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z" />,
+  chevron: <path d="m9 5 7 7-7 7" />,
+  plus: <path d="M12 5v14M5 12h14" />,
   filter: (
     <>
       <path d="M4 7h16M4 17h16" />

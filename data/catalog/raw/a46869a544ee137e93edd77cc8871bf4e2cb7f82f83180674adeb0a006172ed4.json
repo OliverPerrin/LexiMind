@@ -1,0 +1,218 @@
+{
+  "url": "https://openlibrary.org/works/OL5735360W.json",
+  "retrievedAt": "2026-12-06T00:09:39.093950+00:00",
+  "sha256": "34d5a3e8ee219d6a3d40773d1ee4b1b54582095bb91c1e552418b72673644f24",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Against all odds, Katniss Everdeen has won the Hunger Games. She and fellow District 12 tribute Peeta Mellark are miraculously still alive. Katniss should be relieved, happy even. After all, she has returned to her family and her longtime friend, Gale. Yet nothing is the way Katniss wishes it to be. Gale holds her at an icy distance. Peeta has turned his back on her completely. And there are whispers of a rebellion against the Capitol—a rebellion that Katniss and Peeta may have helped create. \r\n\r\nMuch to her shock, Katniss has fueled an unrest that she's afraid she cannot stop. And what scares her even more is that she's not entirely convinced she should try. As time draws near for Katniss and Peeta to visit the districts on the Capitol's cruel Victory Tour, the stakes are higher than ever. If they can't prove, without a shadow of a doubt, that they are lost in their love for each other, the consequences will be horrifying.\r\n\r\nIn Catching Fire, the second novel of the Hunger Games trilogy, Suzanne Collins continues the story of Katniss Everdeen, testing her more than ever before . . . and surprising readers at every turn."
+    },
+    "links": [
+      {
+        "url": "http://www.suzannecollinsbooks.com/catching_fire_88086.htm",
+        "title": "CATCHING FIRE - Suzanne Collins",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Catching_Fire",
+        "title": "Catching Fire - Wikipedia",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "https://www.theguardian.com/childrens-books-site/2014/aug/09/review-hunger-games-catching-fire-suzanne-collins",
+        "title": "The Hunger Games: Catching Fire by Suzanne Collins - review",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Catching Fire",
+    "covers": [
+      12646539,
+      8678801,
+      14131447,
+      14131448,
+      13759560,
+      13759564,
+      13525689,
+      13940997,
+      14080864,
+      14080865,
+      13613624
+    ],
+    "subject_places": [
+      "Panem",
+      "the Capitol",
+      "District 12",
+      "District 8",
+      "District 13",
+      "District 7",
+      "District 1",
+      "District 2",
+      "District 4"
+    ],
+    "subjects": [
+      "Action/Adventure",
+      "Fantasy",
+      "interdependence",
+      "independence",
+      "Games",
+      "Apocalyptic literature",
+      "Competition",
+      "teenage girls",
+      "Contests",
+      "Insurgency",
+      "Open Library Staff Picks",
+      "Survival",
+      "Fiction",
+      "Interpersonal relations",
+      "Television programs",
+      "Dystopias",
+      "Adventures and Adventurers",
+      "Television",
+      "Courage",
+      "Bravery",
+      "Heroism",
+      "Defiance and Talking Back",
+      "Adventure and adventurers",
+      "Girls",
+      "Blind",
+      "Books and reading",
+      "Young adult fiction",
+      "Television game shows",
+      "Dystopian",
+      "Science fiction",
+      "Survival Stories",
+      "Self-Esteem & Self-Reliance",
+      "Action & Adventure",
+      "JUVENILE FICTION",
+      "Social Themes",
+      "Survival skills",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Children's fiction",
+      "Interpersonal relations, fiction",
+      "Contests, fiction",
+      "Television, fiction",
+      "Survival, fiction",
+      "Reality television programs",
+      "Large type books",
+      "Katniss Everdeen (Fictitious character)",
+      "Spanish language materials",
+      "Supervivencia",
+      "Novela juvenil",
+      "Relaciones humanas",
+      "Insurgencia",
+      "Programas de televisión",
+      "Concursos",
+      "Distopías",
+      "Spanish language",
+      "nyt:chapter-books=2009-09-20",
+      "New York Times bestseller",
+      "Novela",
+      "Televisión",
+      "Programas",
+      "Reading materials",
+      "Phantastische Erzahlung",
+      "Phantastische Literatur",
+      "Wilderness survival",
+      "Révoltes",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Habiletés de survie",
+      "Jeux télévisés",
+      "Concours et compétitions",
+      "Dystopies",
+      "Filles",
+      "Fiction, science fiction, general",
+      "Serie:The_Hunger_Games",
+      "Insurgency -- Fiction",
+      "Juvenile works",
+      "Poverty",
+      "Sisters",
+      "Teen fiction"
+    ],
+    "subject_people": [
+      "Katniss Everdeen",
+      "Peeta Mellark",
+      "Gale Hawthorn",
+      "President Snow",
+      "Rue",
+      "Thresh",
+      "Bonnie",
+      "Twill",
+      "Haymitch",
+      "Cinna",
+      "Gloss",
+      "Enobaria",
+      "Brutus",
+      "Effie Trinket",
+      "Cashmere",
+      "the Careers",
+      "Johanna Mason",
+      "Mags",
+      "Beetee",
+      "Wiress",
+      "Finnick Odair",
+      "Peacekeepers"
+    ],
+    "key": "/works/OL5735360W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1394359A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "In the Future"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "excerpts": [
+      {
+        "excerpt": "I clasp the flask between my hands even thought the warmth from the tea has long since leached into the frozen air.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL163T"
+      },
+      {
+        "key": "/tags/OL164T"
+      },
+      {
+        "key": "/tags/OL169T"
+      }
+    ],
+    "latest_revision": 158,
+    "revision": 158,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T11:10:55.999788"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T21:50:05.422543"
+    }
+  }
+}

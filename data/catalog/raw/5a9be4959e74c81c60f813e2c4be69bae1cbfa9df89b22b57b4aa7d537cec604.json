@@ -1,0 +1,151 @@
+{
+  "url": "https://openlibrary.org/works/OL276558W.json",
+  "retrievedAt": "2026-12-06T00:13:55.305620+00:00",
+  "sha256": "31b7f7c7fac97a94a1e2e0b73cfbb684bb78cf85f031fe9bcac98083fe630f54",
+  "data": {
+    "title": "Guns, Germs, and Steel",
+    "covers": [
+      7884018,
+      12330187,
+      14250769,
+      14250771,
+      14250770,
+      14250552,
+      14250553,
+      14250554,
+      13343052
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "A suitable starting point from which to compare historical developments on the different continents is around 11,000 B.C."
+    },
+    "first_publish_date": "1998",
+    "subject_people": [
+      "Jared M. Diamond"
+    ],
+    "key": "/works/OL276558W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL540031A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "A suitable starting point from which to compare historical developments on the different continents is around 11,000 B.C."
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "prize:pulitzer=1998",
+      "Ethnology",
+      "Criticism and interpretation",
+      "Culture diffusion",
+      "Effect of environment on",
+      "Civilization",
+      "Human beings",
+      "Social evolution",
+      "History",
+      "Sociale evolutie",
+      "Cultuur",
+      "Évolution sociale",
+      "Geografia (historia)",
+      "Geologia historica",
+      "Civilisation",
+      "Influence de l'environnement",
+      "Influence sur la nature",
+      "Histoire",
+      "Diffusion culturelle",
+      "Historia",
+      "Effets de l'environnement",
+      "Ethnologie",
+      "Homme",
+      "Long Now Manual for Civilization",
+      "Biological Evolution",
+      "Verden",
+      "Social anthropology",
+      "Entwicklung",
+      "Geschichte",
+      "Etnologia (evolução;civilização;cultura)",
+      "Civilização (história)",
+      "Gesellschaft",
+      "Ciências humanas",
+      "Zivilisation",
+      "Menschheit",
+      "World",
+      "Cultural Evolution",
+      "Historie",
+      "Soziale Evolution",
+      "15.50 general world history; history of great parts of the world, peoples, civilizations: general",
+      "Natuurlijke hulpbronnen",
+      "Wereldgeschiedenis",
+      "Methods",
+      "Medical Sociology",
+      "Culturele verschillen",
+      "Social Environment",
+      "Human beings, effect of environment on",
+      "Civilization, history",
+      "Human geography",
+      "Economische ontwikkeling",
+      "Effet de l'environnement",
+      "Diffusion de la culture",
+      "Världshistoria",
+      "Internationell konkurrens",
+      "Ekonomisk geografi",
+      "Livsmedel",
+      "Växter",
+      "Husdjur",
+      "Arkeologi",
+      "World history",
+      "Economic geography",
+      "Economic history",
+      "Food production",
+      "Agriculture",
+      "Socioeconomic organization",
+      "Antropologi",
+      "Civilization--history",
+      "Human beings--effect of environment on",
+      "Sociology, medical--methods",
+      "Hm206 .d48 1997",
+      "Hm 206 d537g 1999",
+      "303.4",
+      "Social behavior",
+      "Hm206 .d48 2005",
+      "Hm206 .d48 1999"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "An epic detective story that offers a gripping expose on why the world is so unequal. Professor Jared Diamond traveled the globe for over 30 years trying to answer this question."
+    },
+    "identifiers": {
+      "librarything": [
+        "2567"
+      ],
+      "wikidata": [
+        "Q279022"
+      ]
+    },
+    "subtitle": "The Fates of Human Societies",
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 54,
+    "revision": 54,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-25T09:41:27.933522"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:20:17.458451"
+    }
+  }
+}

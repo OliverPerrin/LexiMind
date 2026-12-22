@@ -1,0 +1,153 @@
+{
+  "url": "https://openlibrary.org/works/OL17603394W.json",
+  "retrievedAt": "2026-12-06T00:11:31.277444+00:00",
+  "sha256": "f683a0ab08f577ab468b892e3c6355a98a0850e222e5dab891d680352415e800",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The pressure's really piling up on Greg Heffley. His mom thinks video games are turning his brain to mush, so she wnats her son to put down the controller and explore his \"creative side\".\r\n\r\nAs if that's not scary enough, Halloween is just around the corner and the frights are coming at Greg from every angle.\r\n\r\nWhen he discovers a bag of gummy worms, it sparks an idea. Can Greg get his mom off his back by making a movie.... and will he become rich and famous in the progress? Or will doubling down on this path just double Greg's troubles?"
+    },
+    "title": "Double Down",
+    "covers": [
+      7888937,
+      7892313,
+      -1,
+      7989124,
+      8904200,
+      10242131,
+      7892064,
+      7969922,
+      8435444,
+      11131738,
+      12334955,
+      8114994,
+      8463461,
+      12208750,
+      14203264,
+      14203265,
+      10664435,
+      8570054,
+      10664428,
+      8570166
+    ],
+    "subjects": [
+      "Motion pictures",
+      "JUVENILE FICTION",
+      "JUVENILE FICTION / Humorous Stories",
+      "Comics & Graphic Novels",
+      "Video games",
+      "Family life",
+      "Fiction",
+      "Comics & Graphic Novels - General",
+      "JUVENILE FICTION / Social Themes / Friendship",
+      "Families",
+      "Diaries",
+      "Halloween",
+      "Children's Books/Ages 9-12 Fiction",
+      "General",
+      "JUVENILE FICTION / Comics & Graphic Novels / General",
+      "Production and direction",
+      "Cloth or Hardcover",
+      "Children's fiction",
+      "Halloween, fiction",
+      "Games, fiction",
+      "Family, fiction",
+      "Diaries, fiction",
+      "Motion pictures, fiction",
+      "Schools",
+      "Friendship",
+      "Children's stories",
+      "Diary Fiction",
+      "Drama",
+      "Middle school",
+      "Diary Of A Wimpy Kid Book 11 Double Down",
+      "Family life, fiction",
+      "Literature and fiction, juvenile",
+      "Comedy",
+      "Heffley, Greg -- Juvenile fiction",
+      "Heffley, Greg",
+      "Large type books",
+      "Diaries -- Fiction",
+      "Family life -- Fiction",
+      "Motion pictures -- Production and direction -- Fiction",
+      "Halloween -- Fiction",
+      "JUVENILE FICTION -- Humorous Stories",
+      "JUVENILE FICTION -- Comics & Graphic Novels -- General",
+      "Motion pictures -- Production and direction -- Juvenile fiction",
+      "Halloween -- Juvenile fiction",
+      "Families -- Juvenile fiction",
+      "Diaries -- Juvenile fiction",
+      "Humorous stories",
+      "Translations into Chinese",
+      "Children's stories, American",
+      "Middle schools",
+      "Juvenile fiction",
+      "Children's stories, Chinese"
+    ],
+    "subject_people": [
+      "Greg",
+      "Mom",
+      "Greg Heffely",
+      "Greg Heffley",
+      "Jeff Kiney"
+    ],
+    "key": "/works/OL17603394W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2832500A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_places": [
+      "It doesn't mention anyplace im thinking its in the U.S."
+    ],
+    "subject_times": [
+      "Its set in modern times in the U.S.",
+      "Modern Day ages"
+    ],
+    "links": [
+      {
+        "title": "Diary Of A Wimpy Kid Book 11 Double Down",
+        "url": "https://archive.org/details/diary-of-a-wimpy-kid-book-11-double-down",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327630L"
+        },
+        "position": "11"
+      }
+    ],
+    "genres": [
+      "/tags/OL172T",
+      "/tags/OL167T",
+      "/tags/OL165T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 42,
+    "revision": 42,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2016-12-14T03:42:40.051883"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-28T23:40:06.127920"
+    }
+  }
+}

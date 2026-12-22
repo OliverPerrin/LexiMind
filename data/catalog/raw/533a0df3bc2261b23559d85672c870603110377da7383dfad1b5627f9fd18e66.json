@@ -1,0 +1,181 @@
+{
+  "url": "https://openlibrary.org/works/OL8165007W.json",
+  "retrievedAt": "2026-12-06T00:13:00.708045+00:00",
+  "sha256": "74d303f19faf41f3f9fce6377615cf37ba0ac9ab1938e3cbc4c04e5fceba0bcd",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "To bring your dreams and desires to fulfillment, you must be successful with money. This book shows you how to amass personal wealth by sharing the secrets of the ancient Babylonians, who were the first to discover the universal laws of prosperity.\r\n\r\nHailed as the greatest of all inspirational works on the subject of thrift, financial planning, and personal wealth, The Richest Man in Babylon is a timeless classic that holds the key to all you desire and everything you wish to accomplish. Through entertaining stories about the herdsmen, merchants, and tradesmen of ancient Babylon, George S. Clason provides concrete advice for creating, growing, and preserving wealth. Beloved by millions, this celebrated bestseller offers an understanding of, and a solution to, your personal financial problems. This is the book that holds the secrets to keeping your money and making more.\r\n\r\nFinancial principles covered in this book include:\r\nPay yourself first.\r\nDon't trust a bricklayer to buy jewels. (Don't get caught up in other people's excitement. Go seek the experts instead.)\r\nDon't put all your eggs in a single basket. (Diversify your portfolio.)\r\nControl thy expenses. (Even the richest man has a time constraint on his life. Do what you enjoy, but don't overdo it.)\r\nIncrease your ability to earn.\r\n\r\nKeeping these core principles in mind will help you through economic hard times and put you on the road to riches."
+    },
+    "covers": [
+      10491331,
+      296336,
+      2292532,
+      13226012,
+      9201757,
+      12621327,
+      10653632,
+      10848776,
+      11308576,
+      6299563,
+      12576664,
+      12175922,
+      12527426,
+      13473375,
+      3350392,
+      8874226,
+      12907574,
+      15054590,
+      15054544,
+      2295593,
+      1048104,
+      2292568,
+      12542319,
+      13708226,
+      13790522,
+      14582601,
+      3158201,
+      15142231,
+      2932538,
+      9245150,
+      10653633,
+      12814103,
+      2292579,
+      3350342,
+      7686923,
+      8801360,
+      8834948,
+      13862898,
+      763786,
+      7791894,
+      12270795,
+      12266942,
+      13796069
+    ],
+    "key": "/works/OL8165007W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2280043A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "The Richest Man in Babylon",
+    "subjects": [
+      "Business ethics",
+      "Personal Finance",
+      "Moral and ethical aspects",
+      "Wealth",
+      "Finance, Personal",
+      "Wealth, moral and ethical aspects",
+      "Financial Management",
+      "Morale des affaires",
+      "Richesse",
+      "Aspect moral",
+      "Business",
+      "Etica de los negocios",
+      "Finanzas personales",
+      "Moral and ethical aspects of Wealth",
+      "Riqueza y ética",
+      "Saving and investment",
+      "Wealth Moral and ethical aspects",
+      "Self-help techniques",
+      "Poklicna etika",
+      "Morala",
+      "prosperidad",
+      "riqueza",
+      "ahorro",
+      "inversión",
+      "educación financiera.",
+      "Ética de los negocios",
+      "Aspectos morales",
+      "Hacienda privada",
+      "Geld",
+      "Kapitalanlage",
+      "Ratgeber",
+      "Education",
+      "Success",
+      "business & Money",
+      "Self-Help",
+      "Nonfiction",
+      "Personal development",
+      "Finances",
+      "Economics",
+      "Finance",
+      "Personal Development",
+      "Ancient Civilizations",
+      "History"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_publish_date": "1955",
+    "dewey_number": [
+      "818.5"
+    ],
+    "subject_people": [
+      "George S. Clason"
+    ],
+    "subject_places": [
+      "Chicago Illinois"
+    ],
+    "subject_times": [
+      "1926-1945"
+    ],
+    "links": [
+      {
+        "title": "Amazon.com",
+        "url": "https://www.amazon.com/Richest-Man-Babylon-George-Clason/dp/938766936X/ref=sr_1_1?crid=3LP8EMROU2E1Y&dib=eyJ2IjoiMSJ9.VhjpyC1ZI2_q_iWVOXX3uRIwTV9eQQGvORufkLyE9MY.iqtzxtSUMUQ3DOoFupqA-xQ8FPeBed66mOsrdJasV20&dib_tag=se&keywords=938766936X&nsdOptOutParam=true&qid=1777543953&s=books&sprefix=938766936x%2Cstripbooks-intl-ship%2C329&sr=1-1",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Amazon.com",
+        "url": "https://www.amazon.com/gp/product/B07BB5N17S?tag=internetarchi-20",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Amazon.com",
+        "url": "https://www.amazon.com/Richest-Man-Babylon-MustReads-Paperbacks/dp/B0G6CZHN9T/ref=sr_1_1?crid=2ID2264LHSG84&dib=eyJ2IjoiMSJ9.ljqMMsyahpIjkuXrBBKJgA.hmIz7JQdCqcGuPd4OaRcV5Ap0tfm_Y7Pj4eAWpj5APs&dib_tag=se&keywords=B0G6CZHN9T&nsdOptOutParam=true&qid=1777546368&s=books&sprefix=b0g6czhn9t%2Cstripbooks-intl-ship%2C356&sr=1-1",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Amazon.com",
+        "url": "https://www.amazon.com/Richest-Babylon-hardcover-MustReads-Hardcovers/dp/B0G6CV7JP2/ref=sr_1_1?crid=3SCJ4OUE1ZM38&dib=eyJ2IjoiMSJ9.z6eNm_g4NTrNUrvalRxzkA.sgaBFopEsUwiSbS-AJ4AgrGzZlRhJ_A7coZbdoiQRGI&dib_tag=se&keywords=B0G6CV7JP2&nsdOptOutParam=true&qid=1777631207&s=books&sprefix=938766922x%2Cstripbooks-intl-ship%2C345&sr=1-1",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Amazon.com",
+        "url": "https://www.amazon.com/Richest-Man-Babylon-George-Clason-ebook/dp/B07LGGDYJT/ref=sr_1_1?crid=RXR6T0797Q8G&dib=eyJ2IjoiMSJ9.NEmvdYmVOYinIrgT8Rsd8g.sRAxAyrqRaCW9hHbSKumSdOWwFleI_ILiNFvGosqT80&dib_tag=se&keywords=9789387550094&qid=1779431476&sprefix=9789387550322%2Caps%2C393&sr=8-1",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 55,
+    "revision": 55,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T22:29:50.289398"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T09:15:47.636210"
+    }
+  }
+}

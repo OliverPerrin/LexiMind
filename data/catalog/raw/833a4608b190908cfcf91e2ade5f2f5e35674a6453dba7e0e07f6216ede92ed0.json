@@ -1,0 +1,100 @@
+{
+  "url": "https://openlibrary.org/works/OL7095112W.json",
+  "retrievedAt": "2026-12-06T00:14:47.350579+00:00",
+  "sha256": "4010dcbbaddd85b602a0056cd7a5eae7a0dec22c67156cbfd023670e662575b1",
+  "data": {
+    "description": "Tea began as a medicine and grew into a beverage. In China, in the eighth century, it entered the realm of poetry as one of the polite amusements. The fifteenth century saw Japan ennoble it into a religion of aestheticism - Teaism. Teaism is a cult founded on the adoration of the beautiful among the sordid facts of everyday existence. It inculcates purity and harmony, the mystery of mutual charity, the romanticism of the social order.",
+    "title": "The Book of Tea",
+    "covers": [
+      8245415,
+      10881089,
+      11155939,
+      12621861,
+      2687085,
+      6910532,
+      9074456,
+      11515465,
+      14887071,
+      8891134,
+      14117010,
+      14117009,
+      7369899,
+      10852442,
+      13524209,
+      13526403,
+      13659068,
+      14009734,
+      14009735,
+      13543777,
+      14106633
+    ],
+    "subject_places": [
+      "Japan"
+    ],
+    "subjects": [
+      "Japanese tea ceremony",
+      "Social life and customs",
+      "Tea",
+      "Philosophy",
+      "Chadō",
+      "Fiction",
+      "Cooking & Food",
+      "New Age",
+      "Classic Literature",
+      "Nonfiction",
+      "Manners and customs",
+      "Theeceremonie",
+      "Japan, social life and customs",
+      "Eastern",
+      "Culture traditionnelle",
+      "Philosophie",
+      "Thé",
+      "Cérémonie japonaise du thé",
+      "Cérémonie du thé",
+      "Mœurs et coutumes",
+      "Boissons",
+      "Fonctions sociales",
+      "Maîtres du thé",
+      "Civilisation",
+      "Japan -- Social life and customs",
+      "History",
+      "Correspondence"
+    ],
+    "key": "/works/OL7095112W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL840964A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_publish_date": "2001",
+    "subject_people": [
+      "Kakuzō Okakura (1862-1913)"
+    ],
+    "genres": [
+      "/tags/OL174T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 40,
+    "revision": 40,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T20:22:13.229419"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-22T10:19:38.427410"
+    }
+  }
+}

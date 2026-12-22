@@ -1,0 +1,124 @@
+{
+  "url": "https://openlibrary.org/works/OL972930W.json",
+  "retrievedAt": "2026-12-06T00:15:26.624831+00:00",
+  "sha256": "fce80c2e6fdeb9a8ed0b70fb2bed936e9aa9dea6f0f7c8cd075ba10009d1bf12",
+  "data": {
+    "title": "Paul Klee",
+    "covers": [
+      13174486,
+      8410349,
+      596038,
+      2240867,
+      1027126
+    ],
+    "subject_places": [
+      "Bern",
+      "California",
+      "Germany",
+      "San Francisco",
+      "Switzerland"
+    ],
+    "subjects": [
+      "Catalogues raisonnés",
+      "Psychology",
+      "Städtische Galerie im Lenbachhaus München",
+      "Theater in art",
+      "Art collections",
+      "Exhibitons",
+      "Öffentliche Kunstsammlung Basel",
+      "Zentrum Paul Klee",
+      "Catalogs",
+      "Criticism and interpretation",
+      "Öffentliche Kunstsammlung Basel. Kupferstichkabinett",
+      "Themes, motives",
+      "Kunstsammlung Nordrhein-Westfalen (Germany)",
+      "Nature (Aesthetics)",
+      "Private collections",
+      "Modern Painting",
+      "Exhibitions",
+      "Prints",
+      "Art",
+      "Music in art",
+      "San Francisco Museum of Modern Art",
+      "Swiss Painting",
+      "Swiss Art",
+      "Myth in art",
+      "Modern Art",
+      "Arts",
+      "OUR Brockhaus selection",
+      "Klee, paul, 1879-1940",
+      "Puppet making",
+      "Arts, switzerland",
+      "Art, exhibitions",
+      "Art, private collections",
+      "Art museums",
+      "Museums, united states",
+      "North Rhine-Westphalia (Germany). Kunstsammlung",
+      "North Rhine-Westphalia (Germany)",
+      "Artists",
+      "Biography",
+      "Hand puppets",
+      "Architecture in art",
+      "Watercolor painting",
+      "Antiques",
+      "Art, catalogs",
+      "Klee, paul , 1879-1940",
+      "Hand puppets--switzerland",
+      "Puppet making--switzerland",
+      "Hand puppets--switzerland--catalogs",
+      "Tt174.7 .k54 2006",
+      "745.59224092",
+      "Notebooks, sketchbooks",
+      "Puppets",
+      "Journeys",
+      "Travel",
+      "In art",
+      "Agricultural machinery industry",
+      "Tractors",
+      "German Painting",
+      "German Etching"
+    ],
+    "subject_people": [
+      "Bürgi Family",
+      "Carl Djerassi",
+      "Felix Klee (1907-)",
+      "Felix Klee (1907-1990)",
+      "Hanni Bürgi (1880-1938)",
+      "Heinz Berggruen",
+      "Klee family",
+      "Paul Klee (1879-1940)",
+      "Paul Klee (1879-1940,)"
+    ],
+    "key": "/works/OL972930W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL88710A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "20th century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "An emblematic figure of the early 20th century, Paul Klee participated in the expansive Avant-Garde movements in Germany and Switzerland. From the vibrant Blaue Reiter movement to Surrealism at the end of the 1930s and throughout his teaching years at the Bauhaus, he attempted to capture the organic and harmonic nature of painting by alluding to other artistic mediums such as poetry, literature, and, above all, music. While he collaborated with artists like August Macke and Alexej von Jawlensky, his most famous partnership was with the abstract expressionist, Wassily Kandinsky."
+    },
+    "latest_revision": 33,
+    "revision": 33,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T18:07:04.199911"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-02-21T03:04:37.730078"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "url": "https://openlibrary.org/works/OL6443533W.json",
+  "retrievedAt": "2026-12-06T00:15:31.061871+00:00",
+  "sha256": "f741bbe3dc33323267f0809ccde07163b154cb3f475e27c969aef6037b49e577",
+  "data": {
+    "subtitle": "My Life with Ted Bundy",
+    "description": "Elizabeth Kendall is not her real name, but she is a real person. Ted Bundy is on Death Row in a Florida prison, convicted of the murders of two young women and a twelve-year-old girl; stands convicted of an attempted kidnapping of a young woman in Utah; escaped from a Colorado prison where he was awaiting trail for murder; and is believed by some police authorities to be responsible for the death s of as many as forty young women in these and other states. Books and articles about Ted Bundy have described his charm and appeal to women, his intelligence and his promising career in politics. They have speculated about the hidden horror and the terrible mystery of what made this man a killer. No one has an answer.",
+    "title": "The Phantom Prince",
+    "covers": [
+      9032959,
+      8354639,
+      9261107
+    ],
+    "subject_places": [
+      "United States",
+      "Washington State"
+    ],
+    "subjects": [
+      "Criminals",
+      "True Crime",
+      "Women",
+      "Biography",
+      "Crime",
+      "Serial murderers",
+      "Relations with women",
+      "Friendship",
+      "Friends and associates",
+      "Serial killer"
+    ],
+    "subject_people": [
+      "Elizabeth Kendall",
+      "Ted Bundy"
+    ],
+    "key": "/works/OL6443533W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1708483A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL7271032A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "genres": [
+      "/tags/OL166T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 15,
+    "revision": 15,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T19:11:02.154667"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T21:38:45.936247"
+    }
+  }
+}

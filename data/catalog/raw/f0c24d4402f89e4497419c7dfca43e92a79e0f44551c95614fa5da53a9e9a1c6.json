@@ -1,0 +1,242 @@
+{
+  "url": "https://openlibrary.org/works/OL8721462W.json",
+  "retrievedAt": "2026-12-06T00:16:29.698162+00:00",
+  "sha256": "203ceedf0cc01278121e0a597e24ceb7b7918bc902af2e89323eb5e31c6336e1",
+  "data": {
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL24638A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Great Expectations is the thirteenth novel by Charles Dickens and his penultimate completed novel. It depicts the education of an orphan nicknamed Pip (the book is a bildungsroman; a coming-of-age story). It is Dickens' second novel, after David Copperfield, to be fully narrated in the first person. The novel was first published as a serial in Dickens's weekly periodical All the Year Round, from 1 December 1860 to August 1861. In October 1861, Chapman and Hall published the novel in three volumes.\r\n\r\nThe novel is set in Kent and London in the early to mid-19th century and contains some of Dickens's most celebrated scenes, starting in a graveyard, where the young Pip is accosted by the escaped convict Abel Magwitch. Great Expectations is full of extreme imagery – poverty, prison ships and chains, and fights to the death – and has a colourful cast of characters who have entered popular culture. These include the eccentric Miss Havisham, the beautiful but cold Estella, and Joe, the unsophisticated and kind blacksmith. Dickens's themes include wealth and poverty, love and rejection, and the eventual triumph of good over evil. Great Expectations, which is popular both with readers and literary critics, has been translated into many languages and adapted numerous times into various media."
+    },
+    "key": "/works/OL8721462W",
+    "subject_people": [
+      "Charles Dickens (1812-1870)",
+      "Philip Pirrip",
+      "Joe Gargery",
+      "Georgiana Maria Gargery",
+      "Mr Pumblechook",
+      "Miss Havisham",
+      "Estella",
+      "Matthew Pocket",
+      "Herbert Pocket",
+      "Camilla",
+      "Raymond",
+      "Georgiana",
+      "Sarah Pocket",
+      "Mrs Hubble",
+      "Mr Hubble",
+      "Biddy",
+      "Mr Jaggers",
+      "John Wemmick",
+      "Molly",
+      "Compeyson",
+      "Arthur Havisham",
+      "Dolge Orlick",
+      "Bentley Drummle",
+      "Clara Barley",
+      "Miss Skiffins",
+      "Startop"
+    ],
+    "subject_places": [
+      "England",
+      "Great Britain",
+      "United States",
+      "Canada",
+      "Italy",
+      "Kent",
+      "Barnard's Inn",
+      "London (England)",
+      "Richmond",
+      "New South Wales"
+    ],
+    "subject_times": [
+      "19th century"
+    ],
+    "subjects": [
+      "Authors",
+      "Benefactors",
+      "Bildungsromans",
+      "Boys",
+      "British and irish fiction (fictional works by one author)",
+      "Child and youth fiction",
+      "Classic Literature",
+      "Coming of age",
+      "Conduct of life",
+      "Criticism and interpretation",
+      "Description and travel",
+      "Drama",
+      "English fiction",
+      "English literature",
+      "English Manuscripts",
+      "Ex-convicts",
+      "Facsimiles",
+      "Family",
+      "Fiction",
+      "History",
+      "Industrial revolution",
+      "Inheritance and succession",
+      "Man-woman relationships",
+      "Manners and customs",
+      "Manuscripts",
+      "Newspapers",
+      "Open Library Staff Picks",
+      "open_syllabus_project",
+      "Orphans",
+      "Pirates",
+      "Politics and government",
+      "Poor children",
+      "Readers",
+      "Readers (Adult)",
+      "Readers for new literates",
+      "Revenge",
+      "Roman",
+      "Social classes",
+      "Social conditions",
+      "Social history",
+      "Social life and customs",
+      "Study guides",
+      "Working class",
+      "Young men",
+      "Adaptations",
+      "England, fiction",
+      "Dickens, charles , 1812-1870",
+      "Young men--england--fiction",
+      "Man-woman relationships, fiction",
+      "Fiction, coming of age",
+      "English drama",
+      "Texts",
+      "Fiction, general",
+      "Orphans, fiction",
+      "Manners and customs, fiction",
+      "Fiction, religious",
+      "Fiction, historical, general",
+      "English language",
+      "Reference books",
+      "Long Now Manual for Civilization",
+      "Man-woman relationship",
+      "American Experimental fiction",
+      "Specimens"
+    ],
+    "title": "Great Expectations",
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      13322313,
+      13136151,
+      13772363,
+      13499484,
+      14304618,
+      10616636,
+      13123284,
+      8769080,
+      8982357,
+      6795038,
+      2914282,
+      9659358,
+      14038025,
+      2403163,
+      13847517,
+      14471766,
+      14095278,
+      14095277,
+      10849057,
+      12120245,
+      12129317,
+      12215771,
+      12216540,
+      12260509,
+      12269066,
+      12281080,
+      12295274,
+      12296456,
+      12353117,
+      2107833,
+      12109249,
+      10223453,
+      5036688,
+      12238259,
+      12253588,
+      13454389,
+      13980175,
+      13980176,
+      14065739,
+      14065738,
+      14471765,
+      13748495,
+      13774924,
+      13959512,
+      13959513,
+      14065789,
+      14065790
+    ],
+    "links": [
+      {
+        "title": "Great Expectations | Summary, Characters, Analysis, & Facts",
+        "url": "https://www.britannica.com/topic/Great-Expectations-novel-by-Dickens",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Great Expectations: Study Guide | SparkNotes",
+        "url": "https://www.sparknotes.com/lit/greatex/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/112",
+        "url": "https://thegreatestbooks.org/items/112",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "en.wikipedia.org/wiki/Great_Expectations",
+        "url": "https://en.wikipedia.org/wiki/Great_Expectations",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Great Expectations by Charles Dickens: A Tale of Ambition, Identity, and Redemption",
+        "url": "https://love-books-review.com/blog/great-expectations-charles-dickens/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "first_publish_date": "January 1950",
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL167T",
+      "/tags/OL177T",
+      "/tags/OL170T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 145,
+    "revision": 145,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T23:11:34.031604"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-25T13:46:41.421229"
+    }
+  }
+}

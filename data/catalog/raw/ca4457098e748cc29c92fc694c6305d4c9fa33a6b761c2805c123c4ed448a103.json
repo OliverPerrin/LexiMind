@@ -1,0 +1,86 @@
+{
+  "url": "https://openlibrary.org/works/OL2392324W.json",
+  "retrievedAt": "2026-12-06T00:13:46.437925+00:00",
+  "sha256": "b8ea9d57ca0b685aa2633d1e69f1439ed42f0b0a26e25198cd68c05e9fc4d7b1",
+  "data": {
+    "title": "Eat That Frog! 21 Great Ways to Stop Procrastinating and Get More Done in Less Time",
+    "covers": [
+      847534,
+      823345,
+      831414,
+      6888282,
+      6899734,
+      8676634,
+      10124708,
+      10519190,
+      10543196,
+      13191168,
+      12351765,
+      13746949,
+      15105198
+    ],
+    "first_publish_date": "April 9, 2001",
+    "key": "/works/OL2392324W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL327356A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "\"BEFORE YOU CAN determine your \"\"frog\"\" and get on with eating it, you have to decide exactly what you want to accomplish in each area of your life.\""
+    },
+    "lc_classifications": [
+      "BF637.P76 T7318 2003"
+    ],
+    "dewey_number": [
+      "640/.43"
+    ],
+    "subjects": [
+      "Procrastination",
+      "Dilación",
+      "Time management",
+      "Berrett Koehler",
+      "Applied Psychology",
+      "Self-help techniques",
+      "Business"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "\"BEFORE YOU CAN determine your \"\"frog\"\" and get on with eating it, you have to decide exactly what you want to accomplish in each area of your life.\""
+      }
+    ],
+    "identifiers": {
+      "librarything": [
+        "77117"
+      ]
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "There just isn't enough time for everything on our to-do list—and there never will be. Successful people don't try to do everything. They learn to focus on the most important tasks and make sure those get done. They eat their frogs.\r\nThere's an old saying that if the first thing you do each morning is eat a live frog, you'll have the satisfaction of knowing you're done with the worst thing you'll have to do all day. For Tracy, eating a frog is a metaphor for tackling your most challenging task—but also the one that can have the greatest positive impact on your life. Eat That Frog! — Snapshots shows you how to organize each day so you can zero in on these critical tasks and accomplish them efficiently and effectively."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 20,
+    "revision": 20,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T23:35:15.554169"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T03:32:19.609514"
+    }
+  }
+}

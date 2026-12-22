@@ -1,0 +1,1234 @@
+"""Budget-matched joint, specialist and merged LoRA study on book classification.
+
+Question: once the cost of training the experts is counted, do specialists merged
+with task arithmetic or TIES match one jointly trained adapter? The protocol and
+fixed settings live in ``configs/research/merge_study.json``.
+
+Tasks: BGC genre and topic (multi-label; publisher labels treated as complete, so
+absent labels are negatives) and CR4 narrative emotion (a distribution over eight
+categories from the annotators' answers). Thresholds, lexical regularisation and
+merge settings are chosen on ``dev_select``; results are reported on ``dev_report``.
+The test split stays sealed until ``test_sealed`` is set to false in the protocol.
+
+    python scripts/research.py merge-study prepare
+    python scripts/research.py merge-study lexical outputs/merge-study/v2
+    python scripts/research.py merge-study run outputs/merge-study/v2 --device cuda --seeds 7
+    python scripts/research.py merge-study report outputs/merge-study/v2 --output report.json
+    python scripts/research.py merge-study evaluate outputs/merge-study/v2 --device cuda
+
+``run`` skips finished runs, so an interrupted sweep continues with the same command.
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import gzip
+import hashlib
+import json
+import shutil
+import subprocess
+import sys
+import time
+import zipfile
+from collections import Counter
+from collections.abc import Iterator
+from contextlib import contextmanager
+from pathlib import Path
+
+import numpy as np
+
+from src.utils.labels import format_book_input
+
+from .book_fields import map_source_labels
+from .book_partitions import group_overrides
+from .builders.bgc_source import MEMBERS, records
+from .builders.book_fields import jsonl_rows
+from .io import file_hash, read_json
+
+ROOT = Path(__file__).resolve().parents[2]
+CONFIG = ROOT / "configs/research/merge_study.json"
+SPLITS = ("train", "dev_select", "dev_report", "test")
+MERGES = ("task_arithmetic", "ties")
+PROTOCOL = ("tasks", "model", "training", "budget", "merge")
+EVAL_BATCH = 64
+
+
+# --------------------------------------------------------------------- data
+
+
+def _unit(group: str) -> float:
+    return int(hashlib.sha256(group.encode()).hexdigest(), 16) / 2**256
+
+
+def _dev_half(group: str) -> str:
+    return "dev_report" if int(hashlib.sha256(group.encode()).hexdigest(), 16) % 2 else "dev_select"
+
+
+def _bgc_rows(config: dict, root: Path) -> tuple[dict[str, list[dict]], dict]:
+    """Every BGC record in its duplicate-aware split, with closed-world genre/topic labels."""
+    data = config["data"]
+    archive = root / data["archive"]
+    if file_hash(archive) != data["archive_sha256"]:
+        raise ValueError("BGC archive differs from the pinned source")
+    assignments = {row["record_id"]: row for row in jsonl_rows(root / data["assignments"])}
+    overrides = group_overrides(jsonl_rows(root / data["components"]))
+    mapping = read_json(root / data["mapping"])
+    rows: dict[str, list[dict]] = {split: [] for split in SPLITS}
+    counts = {"train": 0, "dev": 0, "test": 0, "quarantine": 0}
+    with zipfile.ZipFile(archive) as source:
+        for member_split, member in MEMBERS.items():
+            with source.open(member) as stream:
+                for number, record in enumerate(records(stream), 1):
+                    assigned = assignments[f"bgc:{member_split}:{number}"]
+                    component = overrides.get(assigned["group_id"])
+                    split = component["proposed_split"] if component else assigned["proposed_split"]
+                    group = component["component_id"] if component else assigned["group_id"]
+                    if split is None:
+                        counts["quarantine"] += 1
+                        continue
+                    counts[split] += 1
+                    fields = map_source_labels(record["labels"], mapping)
+                    row = {
+                        "id": f"bgc:{member_split}:{number}",
+                        "group": group,
+                        "text": format_book_input(record["title"], record["body"]),
+                    }
+                    for task, spec in config["tasks"].items():
+                        if spec["source"] == "bgc":
+                            row[task] = fields[spec["facet"]]["positive"]
+                    rows[_dev_half(group) if split == "dev" else split].append(row)
+    if counts != data["expected_rows"]:
+        raise ValueError(f"Split counts {counts} differ from {data['expected_rows']}")
+    vocab = {
+        task: sorted(mapping["facets"][spec["facet"]]["labels"])
+        for task, spec in config["tasks"].items()
+        if spec["source"] == "bgc"
+    }
+    return rows, vocab
+
+
+def _cr4_rows(config: dict, root: Path) -> tuple[dict[str, list[dict]], dict]:
+    """One row per passage and highlighted character, grouped by linked source documents."""
+    spec = config["data"]["cr4"]
+    path = root / spec["csv"]
+    if hashlib.md5(path.read_bytes()).hexdigest() != spec["md5"]:
+        raise ValueError(f"CR4 file differs from the provider MD5; download {spec['url']}")
+    tasks = {t: s for t, s in config["tasks"].items() if s["source"] == "cr4"}
+    conditions: dict[tuple[str, str], dict] = {}
+    parent: dict[str, str] = {}
+
+    def find(node: str) -> str:
+        while parent.setdefault(node, node) != node:
+            parent[node] = parent[parent[node]]
+            node = parent[node]
+        return node
+
+    passages: dict[str, str] = {}
+    csv.field_size_limit(sys.maxsize)
+    with path.open(newline="", encoding="utf-8") as handle:
+        for record in csv.DictReader(handle):
+            if record["t0"] != "Yes":
+                continue
+            document = f"{record['workflow_name']}:{record['file_id']}"
+            key = (record["subject_ids"], record["highlighted_char"])
+            condition = conditions.setdefault(
+                key,
+                {
+                    "passage": record["passage"],
+                    "document": document,
+                    **{task: Counter() for task in tasks},
+                },
+            )
+            if condition["passage"] != record["passage"]:
+                raise ValueError(f"CR4 condition {key} has more than one passage")
+            for task, task_spec in tasks.items():
+                label = record[task_spec["column"]]
+                if label not in task_spec["labels"]:
+                    raise ValueError(f"Unexpected {task_spec['column']} value: {label!r}")
+                condition[task][label] += 1
+            # Documents that share a passage or a subject belong to one group.
+            for linked in (passages.setdefault(record["passage"], document), condition["document"]):
+                parent[find(document)] = find(linked)
+    rows: dict[str, list[dict]] = {split: [] for split in SPLITS}
+    fractions = spec["split"]
+    for (subject, character), condition in sorted(conditions.items()):
+        group = "cr4-documents:" + find(condition["document"])
+        position = _unit(group)
+        if position < fractions["train"]:
+            split = "train"
+        elif position < fractions["train"] + fractions["dev"]:
+            split = _dev_half(group)
+        else:
+            split = "test"
+        row: dict = {
+            "id": f"cr4:{subject}:{hashlib.sha256(character.encode()).hexdigest()[:12]}",
+            "group": group,
+            "text": f"Character: {character}\nPassage: {condition['passage']}",
+        }
+        for task, task_spec in tasks.items():
+            row[task] = [condition[task][label] for label in task_spec["labels"]]
+        rows[split].append(row)
+    return rows, {task: list(task_spec["labels"]) for task, task_spec in tasks.items()}
+
+
+def _support(rows: list[dict], task: str, spec: dict, labels: list[str]) -> dict:
+    if spec["type"] == "multi_label":
+        return {label: sum(label in row[task] for row in rows) for label in labels}
+    majority = Counter(labels[int(np.argmax(row[task]))] for row in rows)
+    return {label: majority[label] for label in labels}
+
+
+def prepare(config: dict, root: Path = ROOT) -> dict:
+    """Write each source's split rows and a summary with hashes and label support."""
+    cache = root / config["data"]["cache"]
+    cache.mkdir(parents=True, exist_ok=True)
+    summary: dict = {"schema_version": 3, "study_id": config["study_id"], "sources": {}}
+    vocabulary: dict[str, list[str]] = {}
+    for source, builder in (("bgc", _bgc_rows), ("cr4", _cr4_rows)):
+        rows, vocab = builder(config, root)
+        vocabulary |= vocab
+        summary["sources"][source] = {}
+        for split, values in rows.items():
+            content = "".join(
+                json.dumps(row, ensure_ascii=False, sort_keys=True) + "\n" for row in values
+            ).encode()
+            digest = hashlib.sha256(content).hexdigest()
+            expected = config["data"].get("rows_sha256", {}).get(source, {}).get(split, digest)
+            if digest != expected:
+                raise ValueError(f"{source} {split} rows differ from the pinned protocol rows")
+            (cache / f"{source}_{split}.jsonl.gz").write_bytes(gzip.compress(content, 6))
+            summary["sources"][source][split] = {
+                "rows": len(values),
+                "groups": len({row["group"] for row in values}),
+                "sha256": digest,
+                "support": {
+                    task: _support(values, task, config["tasks"][task], labels)
+                    for task, labels in vocab.items()
+                },
+            }
+    summary["vocabulary"] = vocabulary
+    (cache / "summary.json").write_text(json.dumps(summary, indent=2, sort_keys=True) + "\n")
+    return summary
+
+
+def load(config: dict, source: str, split: str, root: Path = ROOT) -> list[dict]:
+    if split == "test" and config["evaluation"]["test_sealed"]:
+        raise ValueError("The test split is sealed until the final study run")
+    cache = root / config["data"]["cache"]
+    content = gzip.decompress((cache / f"{source}_{split}.jsonl.gz").read_bytes())
+    expected = read_json(cache / "summary.json")["sources"][source][split]["sha256"]
+    if hashlib.sha256(content).hexdigest() != expected:
+        raise ValueError(f"Prepared {source} {split} rows changed; rerun prepare")
+    return [json.loads(line) for line in content.splitlines()]
+
+
+def vocabulary(config: dict, root: Path = ROOT) -> dict[str, list[str]]:
+    vocab: dict[str, list[str]] = read_json(root / config["data"]["cache"] / "summary.json")[
+        "vocabulary"
+    ]
+    return vocab
+
+
+def targets(rows: list[dict], task: str, labels: list[str]) -> np.ndarray:
+    """Boolean multi-label matrix, or annotator counts for a distribution task."""
+    if rows and len(rows[0][task]) == len(labels) and all(type(v) is int for v in rows[0][task]):
+        counts: np.ndarray = np.asarray([row[task] for row in rows], dtype=np.float64)
+        return counts
+    index = {label: i for i, label in enumerate(labels)}
+    result: np.ndarray = np.zeros((len(rows), len(labels)), dtype=bool)
+    for i, row in enumerate(rows):
+        result[i, [index[label] for label in row[task]]] = True
+    return result
+
+
+# ------------------------------------------------------------------ metrics
+
+
+def group_weights(groups: list[str], resamples: int, seed: int) -> np.ndarray:
+    """Row weights for a bootstrap over groups; row 0 is the unweighted sample."""
+    unique, inverse = np.unique(np.asarray(groups), return_inverse=True)
+    rng = np.random.default_rng(seed)
+    counts = rng.multinomial(len(unique), np.full(len(unique), 1 / len(unique)), size=resamples)
+    weights: np.ndarray = np.vstack([np.ones(len(groups)), counts[:, inverse]]).astype(np.float64)
+    return weights
+
+
+def metrics(
+    probs: np.ndarray,
+    truth: np.ndarray,
+    threshold: float,
+    weights: np.ndarray,
+    min_support: int = 1,
+) -> dict:
+    """Micro/macro-F1 and macro-AP for each weight row over labels with enough positives."""
+    supported = truth.sum(axis=0) >= min_support
+    probs, truth = probs[:, supported], truth[:, supported]
+    predicted = probs >= threshold
+    with np.errstate(all="ignore"):  # macOS Accelerate raises spurious matmul FP flags.
+        tp = weights @ (predicted & truth).astype(np.float64)
+        fp = weights @ (predicted & ~truth).astype(np.float64)
+        fn = weights @ (~predicted & truth).astype(np.float64)
+        if not (np.isfinite(tp).all() and np.isfinite(fp).all() and np.isfinite(fn).all()):
+            raise FloatingPointError("Nonfinite weighted confusion counts")
+        micro = 2 * tp.sum(1) / (2 * tp.sum(1) + fp.sum(1) + fn.sum(1))
+        macro = np.nanmean(2 * tp / (2 * tp + fp + fn), axis=1)
+        precision = []
+        for label in range(truth.shape[1]):
+            order = np.argsort(-probs[:, label], kind="stable")
+            scores, hits = probs[order, label], truth[order, label]
+            weighted = weights[:, order]
+            # Tied scores form one threshold, as in scikit-learn's average precision.
+            ends = np.r_[scores[1:] != scores[:-1], True]
+            found = np.cumsum(weighted * hits, axis=1)[:, ends]
+            seen = np.cumsum(weighted, axis=1)[:, ends]
+            gained = np.diff(found, axis=1, prepend=0)
+            at_ends = np.divide(gained * found, seen, out=np.zeros_like(seen), where=seen > 0)
+            precision.append(at_ends.sum(1) / found[:, -1])
+        average_precision = np.nanmean(np.stack(precision, axis=1), axis=1)
+    return {"micro_f1": micro, "macro_f1": macro, "macro_ap": average_precision}
+
+
+def distribution_metrics(probs: np.ndarray, counts: np.ndarray, weights: np.ndarray) -> dict:
+    """Accuracy and macro-F1 against a unique majority label, plus annotator agreement.
+
+    Agreement is the share of annotators who chose the predicted category, over all rows.
+    """
+    predicted = probs.argmax(axis=1)
+    majority = counts.argmax(axis=1)
+    unique = (counts == counts.max(axis=1, keepdims=True)).sum(axis=1) == 1
+    share = counts[np.arange(len(counts)), predicted] / counts.sum(axis=1)
+    scoped = weights * unique
+    classes = np.arange(counts.shape[1])
+    hit = (predicted[:, None] == classes) & (majority[:, None] == classes)
+    with np.errstate(all="ignore"):
+        tp = scoped @ hit.astype(np.float64)
+        fp = scoped @ ((predicted[:, None] == classes) & ~hit).astype(np.float64)
+        fn = scoped @ ((majority[:, None] == classes) & ~hit).astype(np.float64)
+        return {
+            "accuracy": scoped @ (predicted == majority).astype(np.float64) / scoped.sum(axis=1),
+            "macro_f1": np.nanmean(2 * tp / (2 * tp + fp + fn), axis=1),
+            "agreement": weights @ share / weights.sum(axis=1),
+        }
+
+
+def select_threshold(
+    probs: np.ndarray, truth: np.ndarray, grid: list[float], min_support: int = 1
+) -> float:
+    ones = np.ones((1, len(truth)))
+    scores = [metrics(probs, truth, t, ones, min_support)["micro_f1"][0] for t in grid]
+    return float(grid[int(np.argmax(scores))])
+
+
+def estimate(per_seed: list[np.ndarray]) -> dict:
+    """Seed-mean estimate with a 95% interval; each array is the sample, then its resamples.
+
+    One seed gives the group-bootstrap interval alone. With several, the standard error
+    adds the seed variance to the bootstrap variance of the seed mean, with a t quantile,
+    so an interval covers both new books and new training seeds. Contrasts pass per-seed
+    differences computed on the same resamples, which keeps them paired.
+    """
+    stacked = np.stack(per_seed)
+    points, average = stacked[:, 0], np.nanmean(stacked, axis=0)
+    mean = float(points.mean())
+    result: dict = {"mean": mean, "seeds": [float(value) for value in points]}
+    if len(points) == 1:
+        bounds = [float(np.nanpercentile(average[1:], q)) for q in (2.5, 97.5)]
+        return result | {"ci95": bounds}
+    from scipy.stats import t
+
+    seed_sd = float(points.std(ddof=1))
+    error = np.sqrt(np.nanvar(average[1:]) + seed_sd**2 / len(points))
+    half = float(t.ppf(0.975, len(points) - 1) * error)
+    return result | {"ci95": [mean - half, mean + half], "seed_sd": seed_sd}
+
+
+def verdict(interval: list[float], margin: float) -> str:
+    """How one arm compares with another, from the interval of their difference."""
+    low, high = interval
+    if low > 0:
+        return "better"
+    if low > -margin:
+        return "matches"
+    return "worse" if high < 0 else "inconclusive"
+
+
+def primary_score(config: dict, probs: dict, rows: dict, vocab: dict) -> float:
+    """Unweighted mean of the tasks' primary metrics, used to pick merge settings."""
+    scores = []
+    support = config["evaluation"]["min_label_support"]
+    for task, spec in config["tasks"].items():
+        truth = targets(rows[spec["source"]], task, vocab[task])
+        ones = np.ones((1, len(truth)))
+        if spec["type"] == "multi_label":
+            values = metrics(probs[task], truth, 0.5, ones, support)
+        else:
+            values = distribution_metrics(probs[task], truth, ones)
+        scores.append(values[spec["primary_metric"]][0])
+    return float(np.mean(scores))
+
+
+# --------------------------------------------------------------------- runs
+
+
+def protocol_digest(config: dict, kind: str, root: Path = ROOT) -> str:
+    """Identity of the settings and prepared rows a run depends on, equal across machines."""
+    parts = ("tasks", "lexical") if kind == "lexical" else PROTOCOL
+    sources = read_json(root / config["data"]["cache"] / "summary.json")["sources"]
+    rows = {s: {name: v["sha256"] for name, v in splits.items()} for s, splits in sources.items()}
+    value = {"rows": rows} | {part: config[part] for part in parts}
+    return hashlib.sha256(json.dumps(value, sort_keys=True).encode()).hexdigest()
+
+
+def _provenance(config: dict, kind: str, root: Path) -> dict:
+    def git(*command: str) -> str:
+        done = subprocess.run(["git", *command], cwd=ROOT, capture_output=True, text=True)
+        return done.stdout.strip()
+
+    return {
+        "study_id": config["study_id"],
+        "protocol_sha256": protocol_digest(config, kind, root),
+        "commit": git("rev-parse", "HEAD"),
+        "uncommitted_code": bool(git("status", "--porcelain", "--", "src", "configs", "scripts")),
+    }
+
+
+def _read_run(config: dict, path: Path, root: Path) -> dict:
+    run: dict = read_json(path / "run.json")
+    if run.get("protocol_sha256") != protocol_digest(config, run["kind"], root):
+        raise ValueError(f"{path} was made under a different protocol or data preparation")
+    return run
+
+
+@contextmanager
+def _new_run(path: Path) -> Iterator[Path]:
+    """A directory that takes its final name only once the run has finished."""
+    partial = path.with_name(path.name + ".partial")
+    if partial.exists():
+        shutil.rmtree(partial)
+    partial.mkdir(parents=True)
+    yield partial
+    partial.rename(path)
+
+
+def _save_split(path: Path, split: str, probabilities: dict) -> None:
+    np.savez_compressed(path / f"{split}.npz", **probabilities)
+
+
+def _write_run(path: Path, result: dict, probabilities: dict[str, dict]) -> None:
+    for split, arrays in probabilities.items():
+        _save_split(path, split, arrays)
+    (path / "run.json").write_text(json.dumps(result, indent=2) + "\n")
+
+
+def _run_paths(output: Path) -> list[Path]:
+    return sorted(
+        path.parent
+        for path in output.rglob("run.json")
+        if not any(part.endswith(".partial") for part in path.parts)
+    )
+
+
+# ------------------------------------------------------------------ lexical
+
+
+def _features(config: dict, source: str, splits: tuple[str, ...], root: Path):
+    from sklearn.feature_extraction.text import TfidfVectorizer
+
+    settings = config["lexical"]
+    rows = {split: load(config, source, split, root) for split in ("train", *splits)}
+    vectorizer = TfidfVectorizer(
+        sublinear_tf=True,
+        ngram_range=tuple(settings["ngram_range"]),
+        min_df=settings["min_df"],
+        max_features=settings["max_features"],
+    )
+    features = {"train": vectorizer.fit_transform([row["text"] for row in rows["train"]])}
+    for split in splits:
+        features[split] = vectorizer.transform([row["text"] for row in rows[split]])
+    return rows, features
+
+
+def _fit_lexical(spec: dict, c: float, features, truth: np.ndarray):
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.multiclass import OneVsRestClassifier
+
+    if spec["type"] == "multi_label":
+        model = OneVsRestClassifier(LogisticRegression(C=c, solver="liblinear"), n_jobs=-1)
+        return model.fit(features, truth)
+    # Annotator counts become sample weights: a soft-label cross-entropy.
+    row, label = np.nonzero(truth)
+    return LogisticRegression(C=c, max_iter=2000).fit(
+        features[row], label, sample_weight=truth[row, label]
+    )
+
+
+def lexical(config: dict, output: Path, root: Path = ROOT) -> dict:
+    """TF-IDF logistic regression per task; C is chosen on dev_select."""
+    evaluation = config["evaluation"]
+    splits = (evaluation["selection_split"], evaluation["report_split"])
+    vocab = vocabulary(config, root)
+    chosen: dict[str, float] = {}
+    probabilities: dict[str, dict] = {split: {} for split in splits}
+    with _new_run(output / "lexical") as path:
+        for source in sorted({spec["source"] for spec in config["tasks"].values()}):
+            rows, features = _features(config, source, splits, root)
+            for task, spec in config["tasks"].items():
+                if spec["source"] != source:
+                    continue
+                train, select = (
+                    targets(rows[split], task, vocab[task]) for split in ("train", splits[0])
+                )
+                ones = np.ones((1, len(select)))
+                best = None
+                for c in config["lexical"]["C_grid"]:
+                    model = _fit_lexical(spec, c, features["train"], train)
+                    probs = model.predict_proba(features[splits[0]])
+                    if spec["type"] == "multi_label":
+                        support = evaluation["min_label_support"]
+                        values = metrics(probs, select, 0.5, ones, support)
+                    else:
+                        values = distribution_metrics(probs, select, ones)
+                    score = values[spec["primary_metric"]][0]
+                    if best is None or score > best[0]:
+                        best = (score, c, model)
+                assert best is not None
+                chosen[task] = best[1]
+                for split in splits:
+                    probs = best[2].predict_proba(features[split])
+                    probabilities[split][task] = probs.astype(np.float32)
+        result = {"kind": "lexical", "arm": "lexical", "tasks": list(chosen), "C": chosen}
+        _write_run(path, result | _provenance(config, "lexical", root), probabilities)
+    return result
+
+
+def _predict_lexical(config: dict, run: dict, split: str, root: Path) -> dict[str, np.ndarray]:
+    """Refit each task at its chosen C and predict one more split."""
+    vocab = vocabulary(config, root)
+    result = {}
+    for source in sorted({config["tasks"][task]["source"] for task in run["tasks"]}):
+        rows, features = _features(config, source, (split,), root)
+        for task in run["tasks"]:
+            spec = config["tasks"][task]
+            if spec["source"] == source:
+                truth = targets(rows["train"], task, vocab[task])
+                model = _fit_lexical(spec, run["C"][task], features["train"], truth)
+                result[task] = model.predict_proba(features[split]).astype(np.float32)
+    return result
+
+
+# ------------------------------------------------------------------- neural
+
+
+def _runtime(config: dict, device: str, root: Path):
+    from hydra import compose, initialize_config_dir
+
+    from src.data.tokenization import Tokenizer, TokenizerConfig
+    from src.training.utils import prepare_training_runtime
+
+    with initialize_config_dir(config_dir=str(root / "configs"), version_base=None):
+        cfg = compose(config_name="config", overrides=["training=book_lora", f"device={device}"])
+    torch_device, snapshot = prepare_training_runtime(cfg)
+    tokenizer = Tokenizer(
+        TokenizerConfig(
+            pretrained_model_name=str(snapshot), max_length=config["model"]["max_length"]
+        )
+    )
+    return cfg, torch_device, snapshot, tokenizer
+
+
+def build_base(config: dict, cfg, tokenizer, snapshot, seed: int, vocab: dict):
+    """The pristine model and every task head, identical for all arms of one seed."""
+    import torch
+
+    from src.models.heads import ClassificationHead
+    from src.training.utils import build_native_model
+
+    model = build_native_model(cfg, tokenizer, num_emotions=0, num_topics=0, snapshot=snapshot)
+    head = config["model"]["head"]
+    with torch.random.fork_rng(devices=[]):
+        torch.manual_seed(seed)
+        for task, spec in config["tasks"].items():
+            model.add_head(
+                task,
+                ClassificationHead(
+                    cfg.model.d_model,
+                    len(vocab[task]),
+                    pooler=head["pooler"],
+                    dropout=head["dropout"],
+                    problem_type="multi_label" if spec["type"] == "multi_label" else "single_label",
+                ),
+            )
+    return model
+
+
+def attach(config: dict, cfg, model, seed: int, train_tasks: list[str]):
+    """Shared LoRA on every listed encoder projection; only ``train_tasks`` heads adapt."""
+    from src.models.adapters import LoRAConfig, attach_lora
+
+    lora = config["model"]["lora"]
+    paths = [
+        f"encoder.layers.{layer}.{'self_attn' if target.startswith('W_') else 'ffn'}.{target}"
+        for layer in range(cfg.model.num_encoder_layers)
+        for target in lora["targets"]
+    ]
+    return attach_lora(
+        model,
+        shared_projections=paths,
+        private_heads=[f"head_{task}" for task in train_tasks],
+        config=LoRAConfig(
+            rank=lora["rank"], alpha=lora["alpha"], dropout=lora["dropout"], seed=seed
+        ),
+    )
+
+
+def _encode(tokenizer, rows: list[dict], max_length: int) -> list[list[int]]:
+    ids = []
+    for begin in range(0, len(rows), 1024):
+        batch = tokenizer._tokenizer(
+            [row["text"] for row in rows[begin : begin + 1024]],
+            truncation=True,
+            max_length=max_length,
+        )
+        ids.extend(batch["input_ids"])
+    return ids
+
+
+def _batch(ids: list[list[int]], indices, pad: int, device):
+    import torch
+
+    width = -(-max(len(ids[i]) for i in indices) // 8) * 8
+    tokens = torch.full((len(indices), width), pad, dtype=torch.long)
+    for row, i in enumerate(indices):
+        tokens[row, : len(ids[i])] = torch.tensor(ids[i])
+    tokens = tokens.to(device)
+    return tokens, tokens != pad
+
+
+def predict(config, model, ids, tasks, pad, device, batch_size) -> dict[str, np.ndarray]:
+    """Sigmoid probabilities for multi-label tasks and softmax for distribution tasks."""
+    import torch
+
+    from src.models.multitask import MultiTaskModel
+
+    model.eval()
+    # Similar lengths share a batch, which cuts padding; results return in row order.
+    order = np.argsort([len(row) for row in ids], kind="stable")
+    outputs: dict[str, list] = {task: [] for task in tasks}
+    with (
+        torch.no_grad(),
+        torch.autocast(device.type, dtype=torch.bfloat16, enabled=device.type == "cuda"),
+    ):
+        for begin in range(0, len(ids), batch_size):
+            tokens, mask = _batch(ids, order[begin : begin + batch_size], pad, device)
+            encoded = model.encoder(
+                tokens, mask=MultiTaskModel._expand_attention_mask(mask, device)
+            )
+            for task in tasks:
+                logits = model.classify_encoded(task, encoded, mask).float()
+                if config["tasks"][task]["type"] == "multi_label":
+                    outputs[task].append(torch.sigmoid(logits).cpu().numpy())
+                else:
+                    outputs[task].append(torch.softmax(logits, dim=-1).cpu().numpy())
+    inverse = np.argsort(order)
+    return {task: np.concatenate(values)[inverse] for task, values in outputs.items()}
+
+
+def _predict_split(config, model, tokenizer, tasks, split, device, batch_size, root) -> dict:
+    result: dict[str, np.ndarray] = {}
+    for source in sorted({config["tasks"][task]["source"] for task in tasks}):
+        rows = load(config, source, split, root)
+        ids = _encode(tokenizer, rows, config["model"]["max_length"])
+        source_tasks = [task for task in tasks if config["tasks"][task]["source"] == source]
+        result |= predict(
+            config, model, ids, source_tasks, tokenizer.pad_token_id, device, batch_size
+        )
+    return result
+
+
+def plan(config: dict, stage: str) -> dict[str, dict]:
+    """A stage's runs in dependency order, keyed ``budget/arm``.
+
+    The primary stage is the four arms at the full budget. The secondary stage repeats
+    them at a quarter of it, since expert training length changes how well experts merge,
+    and adds a joint run whose label exposure per task equals the specialists'.
+    """
+    budget, tasks = config["budget"], list(config["tasks"])
+    runs: dict[str, dict] = {}
+    for name, updates in budget["specialist_updates"].items():
+        if (name == "full") != (stage == "primary"):
+            continue
+        for task in tasks:
+            pattern = [config["tasks"][task]["source"]]
+            runs[f"{name}/{task}"] = {"tasks": [task], "updates": updates, "pattern": pattern}
+        runs[f"{name}/joint"] = {
+            "tasks": tasks,
+            "updates": updates * len(tasks),
+            "pattern": budget["joint_batch_pattern"],
+        }
+        for method in MERGES:
+            runs[f"{name}/{method}"] = {"tasks": tasks, "method": method}
+    if stage == "secondary":
+        pattern = budget["matched_label_pattern"]
+        runs["full/joint_matched_labels"] = {
+            "tasks": tasks,
+            "updates": budget["specialist_updates"]["full"] * len(pattern),
+            "pattern": pattern,
+        }
+    return runs
+
+
+def task_loss(kind: str, logits, truth):
+    """Mean per-example negative log-likelihood, summed over the labels of a task.
+
+    A mean over labels would divide genre gradients by 15 and topic gradients by 23.
+    Joint training shares one Adam state across tasks, so emotion would then dominate it.
+    """
+    from torch.nn import functional as F
+
+    if kind == "multi_label":
+        losses = F.binary_cross_entropy_with_logits(logits, truth, reduction="none")
+        return losses.sum(dim=1).mean()
+    target = truth / truth.sum(dim=1, keepdim=True)
+    return -(target * F.log_softmax(logits, dim=-1)).sum(dim=1).mean()
+
+
+def train(
+    config: dict,
+    arm: str,
+    spec: dict,
+    seed: int,
+    device: str,
+    output: Path,
+    root: Path = ROOT,
+    microbatch: int | None = None,
+) -> dict:
+    """One adapter trained for a fixed number of updates; no checkpoint selection."""
+    import math
+
+    import torch
+
+    from src.models.multitask import MultiTaskModel
+
+    tasks, updates, pattern = spec["tasks"], spec["updates"], spec["pattern"]
+    if set(pattern) != {config["tasks"][task]["source"] for task in tasks}:
+        raise ValueError(f"The batch pattern {pattern} must cover exactly the sources of {tasks}")
+    training = config["training"]
+    batch_size, microbatch = training["batch_size"], microbatch or training["microbatch"]
+    if batch_size % microbatch:
+        raise ValueError("The microbatch must divide the protocol batch size")
+    cfg, torch_device, snapshot, tokenizer = _runtime(config, device, root)
+    vocab = vocabulary(config, root)
+    streams: dict[str, dict] = {}
+    for source in sorted(set(pattern)):
+        rows = load(config, source, "train", root)
+        source_tasks = [task for task in tasks if config["tasks"][task]["source"] == source]
+        streams[source] = {
+            "ids": _encode(tokenizer, rows, config["model"]["max_length"]),
+            "order": [],
+            "truth": {
+                task: torch.from_numpy(targets(rows, task, vocab[task])).float()
+                for task in source_tasks
+            },
+        }
+    model = build_base(config, cfg, tokenizer, snapshot, seed, vocab)
+    attach(config, cfg, model, seed, tasks)
+    model.to(torch_device)
+    parameters = [p for p in model.parameters() if p.requires_grad]
+    optimizer = torch.optim.AdamW(
+        parameters,
+        lr=training["lr"],
+        weight_decay=training["weight_decay"],
+        fused=torch_device.type == "cuda",
+    )
+    warmup = max(1, round(training["warmup_fraction"] * updates))
+    schedule = torch.optim.lr_scheduler.LambdaLR(
+        optimizer,
+        lambda step: min(
+            (step + 1) / warmup, max(0.0, (updates - step) / max(1, updates - warmup))
+        ),
+    )
+    generator = torch.Generator().manual_seed(seed)
+    batches = [pattern[step % len(pattern)] for step in range(updates)]
+    curve = []
+
+    def synchronize():
+        if torch_device.type == "cuda":
+            torch.cuda.synchronize()
+        elif torch_device.type == "mps":
+            torch.mps.synchronize()
+
+    torch.manual_seed(seed)  # Dropout draws; LoRA and head initialisation are seeded above.
+    model.train()
+    synchronize()
+    started = time.perf_counter()
+    running: dict[str, list[float]] = {task: [] for task in tasks}
+    for step, source in enumerate(batches):
+        stream = streams[source]
+        if len(stream["order"]) < batch_size:
+            stream["order"].extend(torch.randperm(len(stream["ids"]), generator=generator).tolist())
+        indices, stream["order"] = stream["order"][:batch_size], stream["order"][batch_size:]
+        # Chunks of similar length need little padding and leave the batch gradient unchanged.
+        indices.sort(key=lambda i: len(stream["ids"][i]))
+        seen = dict.fromkeys(stream["truth"], 0.0)
+        for begin in range(0, batch_size, microbatch):
+            chunk = indices[begin : begin + microbatch]
+            tokens, mask = _batch(stream["ids"], chunk, tokenizer.pad_token_id, torch_device)
+            with torch.autocast(
+                torch_device.type, dtype=torch.bfloat16, enabled=torch_device.type == "cuda"
+            ):
+                encoded = model.encoder(
+                    tokens, mask=MultiTaskModel._expand_attention_mask(mask, torch_device)
+                )
+                losses = {
+                    task: task_loss(
+                        config["tasks"][task]["type"],
+                        model.classify_encoded(task, encoded, mask).float(),
+                        truth[chunk].to(torch_device),
+                    )
+                    * (len(chunk) / batch_size)
+                    for task, truth in stream["truth"].items()
+                }
+            torch.stack(list(losses.values())).sum().backward()
+            for task, loss in losses.items():
+                seen[task] += loss.item()
+        for task, value in seen.items():
+            if not math.isfinite(value):
+                raise FloatingPointError(f"Nonfinite {task} loss at update {step}")
+            running[task].append(value)
+        torch.nn.utils.clip_grad_norm_(parameters, training["max_grad_norm"])
+        optimizer.step()
+        schedule.step()
+        optimizer.zero_grad(set_to_none=True)
+        if (step + 1) % 50 == 0 or step + 1 == updates:
+            means = {task: float(np.mean(values)) for task, values in running.items() if values}
+            curve.append({"update": step + 1, "train_loss": means})
+            running = {task: [] for task in tasks}
+            shown = "  ".join(f"{task} {value:.4f}" for task, value in means.items())
+            print(f"  update {step + 1}/{updates}  {shown}", flush=True)
+    synchronize()
+    seconds = time.perf_counter() - started
+    evaluation = config["evaluation"]
+    probabilities = {
+        split: _predict_split(
+            config, model, tokenizer, tasks, split, torch_device, EVAL_BATCH, root
+        )
+        for split in (evaluation["selection_split"], evaluation["report_split"])
+    }
+    result = {
+        "kind": "neural",
+        "arm": arm,
+        "tasks": tasks,
+        "seed": seed,
+        "updates": updates,
+        "examples": updates * batch_size,
+        "examples_by_source": {
+            source: count * batch_size for source, count in Counter(batches).items()
+        },
+        "microbatch": microbatch,
+        "train_seconds": seconds,
+        "device": torch.cuda.get_device_name(torch_device)
+        if torch_device.type == "cuda"
+        else torch_device.type,
+        "trainable_parameters": sum(p.numel() for p in parameters),
+        "curve": curve,
+        **_provenance(config, "neural", root),
+    }
+    torch.save(
+        {name: p.detach().cpu() for name, p in model.named_parameters() if p.requires_grad},
+        output / "adapter.pt",
+    )
+    _write_run(output, result, probabilities)
+    return result
+
+
+def _load_adapter(config, cfg, base, path: Path, tasks: list[str], seed: int):
+    """A copy of the base holding one finished run's adapter and heads."""
+    from copy import deepcopy
+
+    import torch
+
+    model = deepcopy(base)
+    binding = attach(config, cfg, model, seed, tasks)
+    state = torch.load(path / "adapter.pt", map_location="cpu", weights_only=True)
+    if set(state) != {name for name, p in model.named_parameters() if p.requires_grad}:
+        raise ValueError(f"{path} does not hold exactly the parameters trained for {tasks}")
+    model.load_state_dict(state, strict=False)
+    return model, binding
+
+
+def _specialist_deltas(config, cfg, base, budget: Path, seed: int) -> list:
+    from src.models.adapters import extract_effective_delta
+
+    deltas = []
+    for task in config["tasks"]:
+        model, binding = _load_adapter(config, cfg, base, budget / task, [task], seed)
+        deltas.append(extract_effective_delta(model, binding, task_id=task))
+    return deltas
+
+
+def merge(
+    config: dict,
+    arm: str,
+    method: str,
+    seed: int,
+    device: str,
+    budget: Path,
+    output: Path,
+    root: Path = ROOT,
+) -> dict:
+    """Merge one seed's specialists; density and scale are chosen on dev_select."""
+    from dataclasses import replace
+
+    from src.models.adapters import materialize_merge, merge_deltas
+
+    tasks = list(config["tasks"])
+    specialists = [_read_run(config, budget / task, root) for task in tasks]
+    if any(
+        run["tasks"] != [task] or run["seed"] != seed
+        for run, task in zip(specialists, tasks, strict=True)
+    ):
+        raise ValueError("Merging needs one single-task specialist per study task, one seed")
+    cfg, torch_device, snapshot, tokenizer = _runtime(config, device, root)
+    vocab = vocabulary(config, root)
+    base = build_base(config, cfg, tokenizer, snapshot, seed, vocab)
+    deltas = _specialist_deltas(config, cfg, base, budget, seed)
+    select_split, report_split = (
+        config["evaluation"][name] for name in ("selection_split", "report_split")
+    )
+    rows = {
+        source: load(config, source, select_split, root)
+        for source in {spec["source"] for spec in config["tasks"].values()}
+    }
+
+    def predictions(merged, split):
+        model = materialize_merge(base, merged, private_tasks=tasks).to(torch_device)
+        return _predict_split(
+            config, model, tokenizer, tasks, split, torch_device, EVAL_BATCH, root
+        )
+
+    settings, best, searched = config["merge"][method], None, []
+    for density in settings["densities"]:
+        unit = merge_deltas(deltas, method=method, density=density)
+        for scale in settings["scales"]:
+            shared = {name: value * scale for name, value in unit.shared.items()}
+            merged = replace(unit, shared=shared, scale=scale)
+            selected = predictions(merged, select_split)
+            score = primary_score(config, selected, rows, vocab)
+            searched.append({"density": density, "scale": scale, "score": score})
+            print(f"  {method} density {density} scale {scale}: {score:.4f}", flush=True)
+            if best is None or score > best[0]:
+                best = (score, merged, selected)
+    assert best is not None
+    _, merged, selected = best
+    sources = sum((Counter(run["examples_by_source"]) for run in specialists), Counter())
+    result = {
+        "kind": "merged",
+        "arm": arm,
+        "tasks": tasks,
+        "seed": seed,
+        "method": method,
+        "density": merged.density,
+        "scale": merged.scale,
+        "scale_at_grid_edge": merged.scale in (min(settings["scales"]), max(settings["scales"])),
+        "updates": sum(run["updates"] for run in specialists),
+        "examples": sum(run["examples"] for run in specialists),
+        "examples_by_source": dict(sources),
+        "train_seconds": sum(run["train_seconds"] for run in specialists),
+        "selection": searched,
+        "selection_examples": len(searched) * sum(len(values) for values in rows.values()),
+        **_provenance(config, "merged", root),
+    }
+    _write_run(
+        output, result, {select_split: selected, report_split: predictions(merged, report_split)}
+    )
+    return result
+
+
+def sweep(
+    config: dict,
+    output: Path,
+    seeds: list[int],
+    stage: str,
+    device: str,
+    root: Path = ROOT,
+    microbatch: int | None = None,
+) -> None:
+    """Every run of a stage for each seed; finished runs are skipped, so it can be resumed."""
+    if set(seeds) - {config["pilot_seed"], *config["seeds"]}:
+        raise ValueError(f"Seeds must be the pilot {config['pilot_seed']} or {config['seeds']}")
+    for seed in seeds:
+        for arm, spec in plan(config, stage).items():
+            path = output / f"seed-{seed}" / arm
+            if (path / "run.json").exists():
+                _read_run(config, path, root)
+                print(f"seed {seed} {arm}: already finished", flush=True)
+                continue
+            print(f"seed {seed} {arm}", flush=True)
+            with _new_run(path) as partial:
+                if "method" in spec:
+                    merge(config, arm, spec["method"], seed, device, path.parent, partial, root)
+                else:
+                    train(config, arm, spec, seed, device, partial, root, microbatch)
+
+
+def evaluate(config: dict, output: Path, split: str, device: str, root: Path = ROOT) -> None:
+    """Predict one more split with every finished run, without any retraining."""
+    from src.models.adapters import materialize_merge, merge_deltas
+
+    runtime = None
+    for path in _run_paths(output):
+        run = _read_run(config, path, root)
+        if (path / f"{split}.npz").exists():
+            continue
+        print(f"{path}: {split}", flush=True)
+        if run["kind"] == "lexical":
+            probabilities = _predict_lexical(config, run, split, root)
+        else:
+            runtime = runtime or _runtime(config, device, root)
+            cfg, torch_device, snapshot, tokenizer = runtime
+            vocab = vocabulary(config, root)
+            base = build_base(config, cfg, tokenizer, snapshot, run["seed"], vocab)
+            if run["kind"] == "neural":
+                model, _ = _load_adapter(config, cfg, base, path, run["tasks"], run["seed"])
+            else:
+                merged = merge_deltas(
+                    _specialist_deltas(config, cfg, base, path.parent, run["seed"]),
+                    method=run["method"],
+                    density=run["density"],
+                    scale=run["scale"],
+                )
+                model = materialize_merge(base, merged, private_tasks=run["tasks"])
+            probabilities = _predict_split(
+                config,
+                model.to(torch_device),
+                tokenizer,
+                run["tasks"],
+                split,
+                torch_device,
+                EVAL_BATCH,
+                root,
+            )
+        _save_split(path, split, probabilities)
+
+
+# ------------------------------------------------------------------- report
+
+
+def _contrasts(config: dict, task: str) -> list[tuple[str, str]]:
+    """Paired comparisons for one task; the first arm minus the second."""
+    pairs = []
+    for budget in config["budget"]["specialist_updates"]:
+        pairs += [(f"{budget}/{method}", f"{budget}/joint") for method in MERGES]
+        pairs += [(f"{budget}/{arm}", f"{budget}/{task}") for arm in (*MERGES, "joint")]
+        pairs += [(f"{budget}/{arm}", "lexical") for arm in (task, "joint", *MERGES)]
+    matched = "full/joint_matched_labels"
+    return [*pairs, (matched, "full/joint"), *((f"full/{method}", matched) for method in MERGES)]
+
+
+def _collect(config: dict, output: Path, root: Path) -> tuple[dict[str, dict], list[int], bool]:
+    """Finished runs as arm -> seed -> (run, path); the pilot seed only ever stands alone."""
+    found: dict[str, dict] = {}
+    for path in _run_paths(output):
+        run = _read_run(config, path, root)
+        arm = found.setdefault(run["arm"], {})
+        if run.get("seed") in arm:
+            raise ValueError(f"Two runs of {run['arm']} for seed {run.get('seed')} in {output}")
+        arm[run.get("seed")] = (run, path)
+    seeds = {seed for arm in found.values() for seed in arm if seed is not None}
+    pilot = seeds == {config["pilot_seed"]}
+    if not pilot:
+        seeds -= {config["pilot_seed"]}
+        found = {
+            arm: {seed: run for seed, run in runs.items() if seed != config["pilot_seed"]}
+            for arm, runs in found.items()
+        }
+    return {arm: runs for arm, runs in found.items() if runs}, sorted(seeds), pilot
+
+
+def _task_report(config: dict, task: str, runs: dict, seeds: list[int], split: str, data) -> dict:
+    """One task's arms and paired contrasts on the same group resamples."""
+    evaluation, spec = config["evaluation"], config["tasks"][task]
+    support, primary = evaluation["min_label_support"], spec["primary_metric"]
+    labels, truth, select_truth, weights = data
+    entry: dict = {"rows": len(truth), "primary_metric": primary, "arms": {}, "contrasts": {}}
+    if spec["type"] == "multi_label":
+        entry["excluded_labels"] = [
+            label for label, n in zip(labels, truth.sum(0), strict=True) if n < support
+        ]
+    scored: dict[str, dict] = {}
+    for arm, by_seed in runs.items():
+        thresholds = []
+        for seed, (run, path) in sorted(by_seed.items(), key=lambda item: item[0] or 0):
+            if task not in run["tasks"]:
+                continue
+            probs = np.load(path / f"{split}.npz")[task]
+            if spec["type"] == "multi_label":
+                select = np.load(path / f"{evaluation['selection_split']}.npz")[task]
+                grid = evaluation["threshold_grid"]
+                thresholds.append(select_threshold(select, select_truth, grid, support))
+                values = metrics(probs, truth, thresholds[-1], weights, support)
+            else:
+                values = distribution_metrics(probs, truth, weights)
+            scored.setdefault(arm, {})[seed] = values
+        if arm in scored:
+            entry["arms"][arm] = {
+                "seeds_run": list(scored[arm]),
+                "thresholds": thresholds,
+                **{
+                    name: estimate([values[name] for values in scored[arm].values()])
+                    for name in next(iter(scored[arm].values()))
+                },
+            }
+    if None in scored.get("lexical", {}):  # One deterministic fit pairs with every seed.
+        scored["lexical"] = dict.fromkeys(seeds, scored["lexical"][None])
+    for first, second in _contrasts(config, task):
+        shared = [seed for seed in scored.get(first, {}) if seed in scored.get(second, {})]
+        if not shared:
+            continue
+        differences = {
+            name: [scored[first][seed][name] - scored[second][seed][name] for seed in shared]
+            for name in scored[first][shared[0]]
+        }
+        contrast: dict = {"seeds_run": shared}
+        contrast |= {name: estimate(values) for name, values in differences.items()}
+        contrast["verdict"] = verdict(contrast[primary]["ci95"], evaluation["margin"])
+        entry["contrasts"][f"{first} - {second}"] = contrast
+    return entry
+
+
+def _answer(config: dict, tasks: dict, split: str) -> dict:
+    """Whether each merge matches the joint adapter on every task, per budget."""
+    answer = {}
+    for budget in config["budget"]["specialist_updates"]:
+        for method in MERGES:
+            name = f"{budget}/{method} - {budget}/joint"
+            found = {
+                task: entry["contrasts"][name]
+                for task, entry in tasks.items()
+                if name in entry["contrasts"]
+            }
+            if set(found) != set(config["tasks"]):
+                continue
+            verdicts = {task: contrast["verdict"] for task, contrast in found.items()}
+            outcome = "inconclusive"
+            if set(verdicts.values()) <= {"better", "matches"}:
+                outcome = "matches joint"
+            elif "worse" in verdicts.values():
+                outcome = "does not match joint"
+            complete = all(c["seeds_run"] == sorted(config["seeds"]) for c in found.values())
+            answer[name] = {
+                "tasks": verdicts,
+                "outcome": outcome,
+                "final": complete and split == "test",
+            }
+    return answer
+
+
+def report(config: dict, output: Path, split: str | None = None, root: Path = ROOT) -> dict:
+    """Seed-averaged results, paired arm contrasts, costs and the study's answer."""
+    evaluation = config["evaluation"]
+    split = split or evaluation["report_split"]
+    vocab = vocabulary(config, root)
+    runs, seeds, pilot = _collect(config, output, root)
+    tasks: dict[str, dict] = {}
+    for source in sorted({spec["source"] for spec in config["tasks"].values()}):
+        rows = load(config, source, split, root)
+        select_rows = load(config, source, evaluation["selection_split"], root)
+        weights = group_weights(
+            [row["group"] for row in rows],
+            evaluation["bootstrap_resamples"],
+            evaluation["bootstrap_seed"],
+        )
+        for task, spec in config["tasks"].items():
+            if spec["source"] == source:
+                truths = (targets(values, task, vocab[task]) for values in (rows, select_rows))
+                data = (vocab[task], *truths, weights)
+                tasks[task] = _task_report(config, task, runs, seeds, split, data)
+    costs = {}
+    for arm, by_seed in runs.items():
+        if arm == "lexical":
+            continue
+        found = [run for run, _ in by_seed.values()]
+        costs[arm] = {
+            **{key: found[0][key] for key in ("updates", "examples", "examples_by_source")},
+            "selection_examples": found[0].get("selection_examples", 0),
+            "mean_train_seconds": float(np.mean([run["train_seconds"] for run in found])),
+        }
+        if found[0]["kind"] == "merged":
+            costs[arm]["seeds_with_scale_at_grid_edge"] = [
+                run["seed"] for run in found if run["scale_at_grid_edge"]
+            ]
+    return {
+        "study_id": config["study_id"],
+        "split": split,
+        "pilot": pilot,
+        "seeds": seeds,
+        "margin": evaluation["margin"],
+        "answer": _answer(config, tasks, split),
+        "tasks": tasks,
+        "costs": costs,
+    }
+
+
+# ---------------------------------------------------------------------- CLI
+
+
+def configure_parser(parser: argparse.ArgumentParser) -> None:
+    parser.add_argument("--config", type=Path, default=CONFIG)
+    actions = parser.add_subparsers(dest="action", required=True)
+    actions.add_parser("prepare", help="Build the BGC and CR4 splits")
+    lexical_parser = actions.add_parser("lexical", help="Fit the tuned TF-IDF baselines")
+    run_parser = actions.add_parser("run", help="Train and merge a stage; resumes when repeated")
+    evaluate_parser = actions.add_parser("evaluate", help="Predict a split with finished runs")
+    report_parser = actions.add_parser("report", help="Summarize a study directory")
+    for command in (lexical_parser, run_parser, evaluate_parser, report_parser):
+        command.add_argument(
+            "study", type=Path, help="Study directory, e.g. outputs/merge-study/v2"
+        )
+    run_parser.add_argument("--stage", choices=["primary", "secondary"], default="primary")
+    run_parser.add_argument("--seeds", type=int, nargs="+", help="Default: the five study seeds")
+    run_parser.add_argument("--device", choices=["cuda", "mps"], required=True)
+    run_parser.add_argument(
+        "--microbatch", type=int, help="Gradient-accumulation chunk; must divide the batch"
+    )
+    evaluate_parser.add_argument("--split", default="test", choices=SPLITS[1:])
+    evaluate_parser.add_argument("--device", choices=["cuda", "mps"], required=True)
+    report_parser.add_argument("--split", choices=SPLITS[1:], help="Default: dev_report")
+    report_parser.add_argument("--output", type=Path, required=True)
+
+
+def _print_report(summary: dict) -> None:
+    def cell(value: dict) -> str:
+        return f"{value['mean']:+.4f} [{value['ci95'][0]:+.4f}, {value['ci95'][1]:+.4f}]"
+
+    for task, entry in summary["tasks"].items():
+        metric = entry["primary_metric"]
+        print(f"{task} ({metric}, {summary['split']})")
+        for arm, values in entry["arms"].items():
+            print(f"  {arm:28} {cell(values[metric])}")
+        for name, values in entry["contrasts"].items():
+            print(f"  {name:48} {cell(values[metric])}  {values['verdict']}")
+    for name, value in summary["answer"].items():
+        print(f"{name}: {value['outcome']}{'' if value['final'] else ' (provisional)'}")
+
+
+def run(args: argparse.Namespace, parser: argparse.ArgumentParser) -> int:
+    config = read_json(args.config)
+    if args.action == "prepare":
+        for source, splits in prepare(config)["sources"].items():
+            for split, value in splits.items():
+                print(f"{source} {split}: {value['rows']} rows, sha256 {value['sha256']}")
+    elif args.action == "lexical":
+        print(json.dumps(lexical(config, args.study)))
+    elif args.action == "run":
+        seeds = args.seeds or config["seeds"]
+        sweep(config, args.study, seeds, args.stage, args.device, microbatch=args.microbatch)
+    elif args.action == "evaluate":
+        evaluate(config, args.study, args.split, args.device)
+    else:
+        summary = report(config, args.study, args.split)
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        args.output.write_text(json.dumps(summary, indent=2) + "\n")
+        _print_report(summary)
+    return 0

@@ -1,0 +1,92 @@
+{
+  "url": "https://openlibrary.org/works/OL17891134W.json",
+  "retrievedAt": "2026-12-06T00:15:47.801673+00:00",
+  "sha256": "ddc4c9563bb7a3306e7332a2169d6fbbce6a0463bd92fd17c090d486d099930f",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "On April 20, 1999, Eric Harris and Dylan Klebold walked into Columbine High School in Littleton, Colorado. In a matter of minutes, they killed twelve students and a teacher and wounded twenty-four others before taking their own lives. \r\n\r\nFor the last sixteen years, Sue Klebold, Dylan's mother, has lived with the indescribable grief and shame of that day. How could her child, the promising young man she had loved and raised, be responsible for such horror? And how, as his mother, had she not known something was wrong? Were there subtle signs she had missed? What, if anything, could she have done differently? \r\n\r\nHere she chronicles her journey as a mother trying to come to terms with the incomprehensible, shedding light on one of the most pressing issues of our time. In the hope that the insights and understanding she has gained may help other families recognize when a child is in distress, she tells her story in full, drawing upon her personal journals, the videos and writings that Dylan left behind, and on countless interviews with mental health experts."
+    },
+    "subtitle": "Living in the Aftermath of Tragedy",
+    "covers": [
+      8203966,
+      8563837
+    ],
+    "key": "/works/OL17891134W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7416705A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "A Mother's Reckoning",
+    "subjects": [
+      "Columbine High School",
+      "school shootings",
+      "Columbine High School (Littleton, Colo.)",
+      "Mothers",
+      "Columbine High School Massacre, Littleton, Colo., 1999",
+      "Biography",
+      "School shootings, colorado, littleton",
+      "Women, united states, biography",
+      "Depression in adolescence",
+      "Mass murderers",
+      "Psychological aspects",
+      "Education",
+      "bereaved parents",
+      "nyt:combined-print-and-e-book-nonfiction=2016-03-06",
+      "New York Times bestseller",
+      "New York Times reviewed",
+      "Columbine high school massacre, littleton, colo., 1999",
+      "School shootings",
+      "Biography & Autobiography",
+      "Family & Relationships",
+      "True Crime",
+      "Nonfiction",
+      "BIOGRAPHY & AUTOBIOGRAPHY/Personal Memoirs/",
+      "TRUE CRIME/Murder/",
+      "FAMILY & RELATIONSHIPS/Death, Grief, Bereavement/"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_places": [
+      "Littleton",
+      "Colorado"
+    ],
+    "subject_people": [
+      "Sue Klebold"
+    ],
+    "links": [
+      {
+        "url": "https://www.nytimes.com/2016/02/28/books/review/a-mothers-reckoning-by-sue-klebold.html",
+        "title": "New York Times review",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL166T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 13,
+    "revision": 13,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2018-07-11T20:31:41.766985"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-22T09:31:54.923859"
+    }
+  }
+}

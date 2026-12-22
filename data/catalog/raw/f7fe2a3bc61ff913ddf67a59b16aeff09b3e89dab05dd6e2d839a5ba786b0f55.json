@@ -1,0 +1,144 @@
+{
+  "url": "https://openlibrary.org/works/OL2718328W.json",
+  "retrievedAt": "2026-12-06T00:20:31.114071+00:00",
+  "sha256": "8dac382cd1d837555b0bb16e8a9cb5c2caba959bfb8110bc1fd679e791b5e18a",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "According to Ponyboy, there are two kinds of people in the world: greasers and socs. A soc (short for \"social\") has money, can get away with just about anything, and has an attitude longer than a limousine. A greaser, on the other hand, always lives on the outside and needs to watch his back.\r\n\r\nPonyboy is a greaser, and he's always been proud of it, even willing to rumble against a gang of socs for the sake of his fellow greasers--until one terrible night when his friend Johnny kills a soc. The murder gets under Ponyboy's skin, causing his world to crumble and teaching him that pain feels the same whether a soc or a greaser.\r\n\r\n([source][1])\r\n\r\n\r\n  [1]: http://www.sehinton.com/books/"
+    },
+    "title": "The Outsiders",
+    "covers": [
+      7263662,
+      8417435,
+      10197361,
+      8769038,
+      10768533,
+      -1,
+      14483618,
+      10860208
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "WHEN I STEPPED out into the bright sunlight from the darkness of the movie house, I had only two things on my mind: Paul Newman and a ride home."
+    },
+    "subject_places": [
+      "New York"
+    ],
+    "first_publish_date": "1967",
+    "subject_people": [
+      "Ponyboy",
+      "Dally",
+      "Jonnhy",
+      "Dallys",
+      "Two-bit",
+      "Steve",
+      "Paul Newman",
+      "Socs",
+      "Greasers"
+    ],
+    "key": "/works/OL2718328W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL397826A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL3745030A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL78925A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "WHEN I STEPPED out into the bright sunlight from the darkness of the movie house, I had only two things on my mind: Paul Newman and a ride home."
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "fiction classics",
+      "Fiction",
+      "Gangs",
+      "Family life",
+      "Family",
+      "Juvenile fiction",
+      "Brothers",
+      "Young adult fiction",
+      "open_syllabus_project",
+      "Orphans",
+      "Spanish language",
+      "Readers",
+      "Families",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Friendship",
+      "Superheroes",
+      "Children's fiction",
+      "Family life, fiction",
+      "Gangs, fiction",
+      "Boys, fiction",
+      "Alienation (Social psychology)",
+      "Teenagers",
+      "Large type books",
+      "Bullying",
+      "Determination (Personality trait)",
+      "Individuality",
+      "Familles",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Frères",
+      "Intimidation",
+      "Détermination (Trait de personnalité)",
+      "Individualité",
+      "Family, fiction",
+      "Orphans, fiction",
+      "Bullying, fiction",
+      "Families -- Fiction",
+      "Violence -- Fiction",
+      "Gangs -- Fiction",
+      "Orphans -- Fiction",
+      "Brothers -- Fiction",
+      "Friendship -- Fiction",
+      "Teen fiction",
+      "Boys & men",
+      "Fiction in english",
+      "Juvenile works",
+      "Violence"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 73,
+    "revision": 73,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T00:17:25.488733"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T23:29:04.803944"
+    }
+  }
+}

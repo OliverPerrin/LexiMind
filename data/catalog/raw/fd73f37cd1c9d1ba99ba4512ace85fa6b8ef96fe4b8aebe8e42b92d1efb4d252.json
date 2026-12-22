@@ -1,0 +1,126 @@
+{
+  "url": "https://openlibrary.org/works/OL515051W.json",
+  "retrievedAt": "2026-12-06T00:15:07.275815+00:00",
+  "sha256": "05cc03a48b25c45ff1159b80aca2b1b06fa9e1931b67d737424d089452db33c8",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Charles Darwin's seminal work laying the foundations for the principles of evolutionary biology via natural selection, based on evidence that he collected during his expedition on *HMS Beagle* in the 1830s."
+    },
+    "links": [
+      {
+        "title": "Dutch Wikisource",
+        "url": "https://nl.wikisource.org/wiki/Darwin_-_Het_ontstaan_der_soorten_(1860)",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Internet Archive",
+        "url": "https://archive.org/details/HetOntstaanDerSoortenVanDierenEnPlantenDoorMiddelVanDeNatuurkeusCharlesDarwin1860/page/n7/mode/2up",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "On the origin of species by means of natural selection",
+    "covers": [
+      7153600,
+      7304055,
+      6419741,
+      119196,
+      118352,
+      5909114,
+      3332115,
+      248247,
+      538865,
+      314729,
+      6548297,
+      6954207,
+      295937,
+      5765709,
+      770363,
+      12627680,
+      6897185,
+      6899083,
+      9179752,
+      11690803,
+      11768812,
+      11778343,
+      11791396,
+      11907076,
+      12621749
+    ],
+    "subject_places": [
+      "Galapagos Islands"
+    ],
+    "subjects": [
+      "Evolution",
+      "Evolution (Biology)",
+      "Evolución",
+      "great_books_of_the_western_world",
+      "Natural selection",
+      "Nonfiction",
+      "Classic Literature",
+      "open_syllabus_project",
+      "Origin",
+      "Heredity",
+      "Man",
+      "Biological Evolution",
+      "Genetic Selection",
+      "Human evolution",
+      "Evolución (Biología)",
+      "Selección natural",
+      "Human beings",
+      "Origin of species",
+      "Life Sciences",
+      "Évolution",
+      "Literature",
+      "Collections",
+      "Obras Gerais",
+      "Origin of Secies",
+      "Sélection naturelle",
+      "Espèces, Origine des",
+      "Homme",
+      "Hérédité",
+      "Origines",
+      "Évolution (Biologie)",
+      "Selection (Genetics)",
+      "Science",
+      "Long Now Manual for Civilization"
+    ],
+    "key": "/works/OL515051W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL35839A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_publish_date": "1882",
+    "genres": [
+      "/tags/OL174T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 82,
+    "revision": 82,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T04:12:51.190994"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-25T13:46:52.044060"
+    }
+  }
+}

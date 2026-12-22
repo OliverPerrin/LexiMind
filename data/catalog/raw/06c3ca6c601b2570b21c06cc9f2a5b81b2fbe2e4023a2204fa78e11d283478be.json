@@ -1,0 +1,59 @@
+{
+  "url": "https://openlibrary.org/works/OL18108064W.json",
+  "retrievedAt": "2026-12-06T00:12:27.562527+00:00",
+  "sha256": "817f061e7bc35b918a3c2470118c0bed85c963b615dc6bacb45023c65054aa62",
+  "data": {
+    "title": "Can't Hurt Me",
+    "covers": [
+      8305903,
+      9406261
+    ],
+    "key": "/works/OL18108064W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7440751A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "nyt:advice-how-to-and-miscellaneous=2019-01-13",
+      "New York Times bestseller",
+      "United states, navy, seals",
+      "United states, navy, biography",
+      "United states, air force",
+      "Triathlon",
+      "Athletes, biography",
+      "Endurance sports",
+      "Motivation (psychology)",
+      "Self-realization",
+      "Marathon running",
+      "Recreation"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "For David Goggins, childhood was a nightmare--poverty, prejudice, and physical abuse colored his days and haunted his nights. But through self-discipline, mental toughness, and hard work, Goggins transformed himself from a depressed, overweight young man with no future into a US Armed Forces icon and one of the world's top endurance athletes. The only man in history to complete elite training as a Navy SEAL, Army Ranger, and Air Force tactical air controller, he went on to set records in numerous endurance events, inspiring Outside magazine to name him the Fittest (Real) Man in America.\r\n\r\nIn Can't Hurt Me, he shares his astonishing life story and reveals that most of us tap into only 40 percent of our capabilities. Goggins calls this The 40% Rule, and his story illuminates a path that anyone can follow to push past pain, demolish fear, and reach their full potential."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 18,
+    "revision": 18,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2018-12-19T21:34:55.738527"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:23.453257"
+    }
+  }
+}

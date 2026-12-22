@@ -1,0 +1,87 @@
+{
+  "url": "https://openlibrary.org/works/OL19096402W.json",
+  "retrievedAt": "2026-12-06T00:07:37.997401+00:00",
+  "sha256": "3665684463ee8b956875c1b8724b9fdcb374a08f4d343035a41316b46d7aaf72",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Alicia Berenson’s life is seemingly perfect. One evening her husband Gabriel returns home late from a fashion shoot, and Alicia shoots him five times in the face, and then never speaks another word. Alicia’s refusal to talk, or give any kind of explanation, turns a domestic tragedy into something far grander, a mystery that captures the public imagination and casts Alicia into notoriety. The price of her art skyrockets, and she, the silent patient, is hidden away from the tabloids and spotlight at the Grove, a secure forensic unit in North London. Theo Faber is a criminal psychotherapist who has waited a long time for the opportunity to work with Alicia. His determination to get her to talk and unravel the mystery of why she shot her husband takes him down a twisting path into his own motivations–a search for the truth that threatens to consume him."
+    },
+    "covers": [
+      9407338,
+      8415060,
+      9256147,
+      10415490,
+      10850814,
+      13556029,
+      13776272,
+      14061678,
+      14061679,
+      15105887
+    ],
+    "key": "/works/OL19096402W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7471384A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "The Silent Patient",
+    "subjects": [
+      "Fiction, psychological",
+      "Fiction, thrillers",
+      "London (england), fiction",
+      "Artists, fiction",
+      "Marriage, fiction",
+      "New York Times bestseller",
+      "Fiction, thrillers, general",
+      "Family violence",
+      "Fiction",
+      "Marriage",
+      "Artists",
+      "Psychotherapy patients",
+      "FICTION / Thrillers / Psychological",
+      "FICTION / Thrillers / Suspense",
+      "FICTION / Thrillers / General"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_places": [
+      "London (England)"
+    ],
+    "links": [
+      {
+        "title": "The Silent Patient PDF",
+        "url": "https://chesserresources.com.au/doc/the-silent-patient-by-alex-michaelides/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL180T"
+      }
+    ],
+    "latest_revision": 32,
+    "revision": 32,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-03-09T00:57:37.925127"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:23.453257"
+    }
+  }
+}

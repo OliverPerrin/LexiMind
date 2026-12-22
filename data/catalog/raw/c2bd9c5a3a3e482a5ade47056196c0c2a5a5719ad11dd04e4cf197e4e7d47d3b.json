@@ -1,0 +1,59 @@
+{
+  "url": "https://openlibrary.org/works/OL25296570W.json",
+  "retrievedAt": "2026-12-06T00:13:34.294295+00:00",
+  "sha256": "a792d1624ee9e96fac3c4b460e5f56315be756fff35a028500101f3cf198c8d6",
+  "data": {
+    "title": "A Gentle Reminder",
+    "key": "/works/OL25296570W",
+    "type": {
+      "key": "/type/work"
+    },
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL9562989A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "covers": [
+      14424196
+    ],
+    "subjects": [
+      "Self-help",
+      "personal development",
+      "self-love",
+      "self-care",
+      "motivation",
+      "mental health",
+      "Self-actualization (Psychology)",
+      "Hope",
+      "Espérance",
+      "Well-being",
+      "Inspiration",
+      "Mindfulness",
+      "Personal Growth"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "A gentle reminder for the days you feel light in this world, and for the days in which the sun rises a little slower. A gentle reminder for when your heart is full of hope and for when you are learning how to heal it. A gentle reminder for when you finally begin to trust in the goodness and for when you need the kind of words that hug your broken pieces back together.\r\n\r\nA gentle reminder for when growth hangs heavy in the air, for when you need to tuck your strength into your bones just to make it to tomorrow. A gentle reminder for when you are balancing the messiness—and the beauty—of what it means to be human, when you are teaching yourself that it is okay to be both happy and sad, that you are real, not perfect.\r\n\r\nA gentle reminder to keep going. A gentle reminder to hope. A gentle reminder for you. Take what you need."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 13,
+    "revision": 13,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2021-09-24T02:57:56.282557"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T02:11:33.756457"
+    }
+  }
+}

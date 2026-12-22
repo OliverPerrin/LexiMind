@@ -1,0 +1,81 @@
+{
+  "url": "https://openlibrary.org/works/OL21775531W.json",
+  "retrievedAt": "2026-12-06T00:09:51.205787+00:00",
+  "sha256": "12e97786a6c6e6fae88a63b9e5182be06f933e6dd8c69234957428345563e373",
+  "data": {
+    "title": "Destroy Me",
+    "subjects": [
+      "Fantasy",
+      "Dystopia",
+      "Young Adult",
+      "Romance",
+      "Novella Science Fiction",
+      "Fiction",
+      "Romantasy",
+      "Paranormal",
+      "Dystopian",
+      "science fiction",
+      "dystopian romance",
+      "science fiction romance",
+      "forbidden love",
+      "power dynamics",
+      "Redemption",
+      "Abuse",
+      "Trauma",
+      "Healing"
+    ],
+    "key": "/works/OL21775531W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL6964763A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": "In Shatter Me, Juliette escaped from The Reestablishment by seducing Warner -- and then putting a bullet in his shoulder. But as she'll learn in Destroy Me, Warner is not that easy to get rid of . . .\r\n\r\nBack at the base and recovering from his near-fatal wound, Warner must do everything in his power to keep his soldiers in check and suppress any mention of a rebellion in the sector. Still as obsessed with Juliette as ever, his first priority is to find her, bring her back, and dispose of Adam and Kenji, the two traitors who helped her escape. But when Warner's father, the Supreme Commander of The Reestablishment, arrives to correct his son's mistakes, it's clear that he has much different plans for Juliette. Plans Warner simply cannot allow",
+    "covers": [
+      14427908,
+      14427907,
+      12717315
+    ],
+    "genres": [
+      "/tags/OL179T",
+      "/tags/OL177T"
+    ],
+    "identifiers": {
+      "librarything": [
+        "12744859"
+      ],
+      "wikidata": [
+        "Q27132607"
+      ],
+      "isfdb": [
+        "1508381"
+      ]
+    },
+    "subject_people": [
+      "Aaron Warner Anderson"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 12,
+    "revision": 12,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2020-08-29T09:56:26.403638"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T02:03:21.366281"
+    }
+  }
+}

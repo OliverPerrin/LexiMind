@@ -1,0 +1,176 @@
+{
+  "url": "https://openlibrary.org/works/OL50565W.json",
+  "retrievedAt": "2026-12-06T00:10:48.660171+00:00",
+  "sha256": "4b688a29638d4aef9e38e7d8cc4826f7b1f2302f3664f8d9ad75cca09a2a9c1a",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Each night Pecola prayed for blue eyes.\r\n\r\nIn her eleven years, no one had ever noticed Pecola. But with blue eyes, she thought, everything would be different. She would be so pretty that her parents would stop fighting. Her father would stop drinking. Her brother would stop running away. If only she could be beautiful. If only people would look at her.\r\n\r\nWhen someone finally did, it was her father, drunk. He raped her. Soon she would bear his child..."
+    },
+    "links": [
+      {
+        "title": "The Bluest Eye - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Bluest_Eye",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "SparkNotes: The Bluest Eye",
+        "url": "https://www.sparknotes.com/lit/bluesteye/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Bluest Eye by Toni Morrison – review",
+        "url": "https://www.theguardian.com/childrens-books-site/2016/jan/11/the-bluest-eye-toni-morrison-review",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Bluest Eye | Introduction & Summary | Britannica.com",
+        "url": "https://www.britannica.com/topic/The-Bluest-Eye",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Bluest Eye",
+    "covers": [
+      15152696,
+      9255403,
+      13802257,
+      13683206,
+      12281282,
+      12347827
+    ],
+    "subject_places": [
+      "Ohio",
+      "Lorain"
+    ],
+    "subjects": [
+      "foster care",
+      "Dick and Jane",
+      "flashback",
+      "White Anglo-Saxon Protestants",
+      "inferiority complex",
+      "whiteness",
+      "third-person narrative",
+      "Coming of age",
+      "African American fiction",
+      "Eye",
+      "African American girls",
+      "Eleven-year-old girls",
+      "Incest",
+      "Fiction",
+      "Open Library Staff Picks",
+      "novels",
+      "fictional works",
+      "blacks",
+      "Bildungsromans",
+      "Girls in fiction",
+      "Girls",
+      "African Americans in fiction",
+      "African Americans",
+      "Ohio in fiction",
+      "Fiction in English",
+      "Afro-Americans",
+      "Afro-Americans in fiction",
+      "Literature",
+      "open_syllabus_project",
+      "Literary",
+      "African American",
+      "1000blackgirlbooks",
+      "Historical fiction",
+      "American fiction (fictional works by one author)",
+      "Ohio, fiction",
+      "African americans, fiction",
+      "Fiction, coming of age",
+      "nyt:trade-fiction-paperback=2019-08-25",
+      "New York Times bestseller",
+      "collectionID:TexChallenge2021",
+      "collectionID:KellerChallenge",
+      "collectionID:EanesChallenge",
+      "collectionID:ConroeChallenge",
+      "Race identity",
+      "Racism",
+      "Child abuse",
+      "Colorism",
+      "Conformity",
+      "General",
+      "Drama",
+      "Classics",
+      "Race",
+      "Domestic fiction",
+      "Literary Fiction"
+    ],
+    "subject_people": [
+      "Pecola Breedlove",
+      "Claudia MacTeer",
+      "Frieda MacTeer",
+      "Cholly Breedlove",
+      "Pauline Breedlove",
+      "Sam Breedlove",
+      "Auntie Jimmy",
+      "Samson Fuller",
+      "The Fishers",
+      "Geraldine",
+      "Louis Junior",
+      "Maginot Line",
+      "Rosemary Villanucci",
+      "Mr. Yacobowski",
+      "Maureen Peal",
+      "Soaphead Church",
+      "Dick",
+      "Jane"
+    ],
+    "key": "/works/OL50565W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL31120A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1941"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "excerpts": [
+      {
+        "excerpt": "Here is the house.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL170T",
+      "/tags/OL167T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 77,
+    "revision": 77,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T13:38:43.937250"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T02:35:49.569026"
+    }
+  }
+}

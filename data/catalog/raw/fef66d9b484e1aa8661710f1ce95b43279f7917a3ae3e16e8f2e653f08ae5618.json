@@ -1,0 +1,174 @@
+{
+  "url": "https://openlibrary.org/works/OL17231441W.json",
+  "retrievedAt": "2026-12-06T00:19:58.974539+00:00",
+  "sha256": "9d9aacdfd516e71c3a099a163ef5b98ebbe2bd8e294fc848d53c9feed15462ec",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Just Mercy: A Story of Justice and Redemption is a memoir by Bryan Stevenson that documents his career as a lawyer for disadvantaged clients. The book, focusing on injustices in the United States judicial system, alternates chapters between documenting Stevenson's efforts to overturn the wrongful conviction of Walter McMillian and his work on other cases, including children who receive life sentences and other poor or marginalized clients.\r\n\r\nInitially published by Spiegel & Grau, then an imprint of Penguin Random House, on 21 October 2014 in hardcover and digital formats and by Random House Audio in audiobook format read by Stevenson, a paperback edition was released on 16 August 2015 by Penguin Random House and a young adult adaptation was published by Delacorte Press on 18 September 2018. The memoir was later adapted into a 2019 movie of the same name by Destin Daniel Cretton and, commemorating the film, \"Movie Tie-In\" editions were released for both versions of the memoir on 3 December 2019 by imprints of Penguin Random House.\r\n\r\nThe memoir has received many honors and won multiple non-fiction book awards. It was a New York Times best seller and spent more than 230 weeks on the paperback nonfiction best sellers list. It won the 2015 Andrew Carnegie Medal for Excellence in Nonfiction, given annually by the American Library Association. Stevenson's acceptance speech for the award, given at the Library Association's annual meeting, was said to be the best that many of the librarians had ever heard, and was published with acclaim by Publishers Weekly. The book was also awarded the 2015 Dayton Literary Peace Prize for Nonfiction and the 2015 NAACP Image Award for Outstanding Literary Work in Nonfiction. It was named one of \"10 of the decade's most influential books\" in December 2019 by CNN."
+    },
+    "links": [
+      {
+        "title": "Author's Book Page",
+        "url": "http://bryanstevenson.com/the-book/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/2014/10/19/books/review/just-mercy-by-bryan-stevenson.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Washington Post review",
+        "url": "https://www.washingtonpost.com/opinions/book-review-just-mercy-a-story-of-justice-and-redemption-by-bryan-stevenson/2014/10/23/5d590580-3f67-11e4-9587-5dafd96295f0_story.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "https://justmercy.eji.org/",
+        "title": "justmercy.eji.org",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Just Mercy (book) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Just_Mercy_(book)",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "http://www.nytimes.com/2014/10/19/books/review/just-mercy-by-bryan-stevenson.html",
+        "title": "New York Times review",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Just Mercy",
+    "covers": [
+      12001726,
+      11445591,
+      8068835,
+      8955134
+    ],
+    "subjects": [
+      "Autobiographies",
+      "Biography",
+      "Biographies",
+      "Equal Justice Initiative",
+      "lawyers",
+      "social reformers",
+      "administration of criminal justice",
+      "discrimination in criminal justice administration",
+      "legal assistance to the poor",
+      "false imprisonment",
+      "judicial error",
+      "public interest law",
+      "jurists",
+      "Southern Center for Human Rights",
+      "Eighth Amendment to the United States Constitution",
+      "Supreme Court of the United States",
+      "Miller v. Alabama",
+      "law",
+      "criminal law",
+      "sentencing",
+      "political science",
+      "social science",
+      "penology",
+      "Law - Criminal Law - Sentencing",
+      "Political Science - Public Policy - General",
+      "Social Science - Penology",
+      "Criminal justice, administration of",
+      "Lawyers, biography",
+      "Criminal law, united states",
+      "Justice",
+      "Todesstrafe",
+      "Rassismus",
+      "Jurist",
+      "Umschulungswerkstätten für Siedler und Auswanderer",
+      "Strafverfolgung",
+      "United states, biography, juvenile literature",
+      "Reformers",
+      "Justice, administration of",
+      "nyt:crime-and-punishment=2014-10-12",
+      "New York Times bestseller",
+      "New York Times reviewed",
+      "Public defenders",
+      "Popular works",
+      "Avocats",
+      "Réformateurs sociaux",
+      "Justice pénale",
+      "Administration",
+      "Discrimination dans l'administration de la justice pénale",
+      "Erreur judiciaire",
+      "Avocats d'office",
+      "Umschulungswerkst©Þtten f©ơr Siedler und Auswanderer",
+      "Memoirs",
+      "Sentences (Criminal procedure)",
+      "Public Policy"
+    ],
+    "subject_people": [
+      "Bryan Stevenson",
+      "Walter McMillan",
+      "Ronda Morrison",
+      "Harper Lee",
+      "Walter McMillian"
+    ],
+    "key": "/works/OL17231441W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7399686A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "comment": "first sentence",
+        "excerpt": "I wasn't prepared to meet a condemned man.",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_places": [
+      "Monroeville",
+      "Alabama",
+      "United States"
+    ],
+    "subject_times": [
+      "1993",
+      "1983",
+      "2013",
+      "2012"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 47,
+    "revision": 47,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2015-11-06T15:56:05.144134"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T03:26:21.074448"
+    }
+  }
+}

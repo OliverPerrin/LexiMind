@@ -1,0 +1,82 @@
+{
+  "url": "https://openlibrary.org/works/OL15914981W.json",
+  "retrievedAt": "2026-12-06T00:20:11.132217+00:00",
+  "sha256": "da9880915c3af0453fc8281d7c655c084bd939902cf5d5a4a8b2b839636e20a3",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "1900 BC. In what modern Indians mistakenly call the Indus Valley Civilisation. The inhabitants of that period called it the land of Meluha – a near perfect empire created many centuries earlier by Lord Ram, one of the greatest monarchs that ever lived. This once proud empire and its Suryavanshi rulers face severe perils as its primary river, the revered\r\nSaraswati, is slowly drying to extinction. They also face devastating terrorist attacks from the east, the land of the Chandravanshis. To make matters worse, the Chandravanshis appear to have allied with the Nagas,\r\n\r\nan ostracised and sinister race of deformed humans with astonishing martial skills.\r\n\r\nThe only hope for the Suryavanshis is an ancient legend: ‘When evil reaches epic proportions, when all seems lost, when it appears that your enemies have  triumphed, a hero will emerge.’\r\n\r\nIs the rough-hewn Tibetan immigrant Shiva, really that hero? And does he want to be that hero at all? Drawn suddenly to his destiny, by duty as well as by love, will Shiva lead the Suryavanshi vengeance and destroy evil?"
+    },
+    "covers": [
+      11152324,
+      6851335,
+      9957972,
+      13657893,
+      12858057,
+      13304517
+    ],
+    "key": "/works/OL15914981W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL6976840A"
+        }
+      }
+    ],
+    "title": "The Immortals of Meluha",
+    "subjects": [
+      "Indic Mythology",
+      "Siva (Hindu deity)",
+      "Fiction",
+      "Fiction, fantasy, general",
+      "India, fiction",
+      "India Mythology",
+      "Indus civilization",
+      "Indic fiction (English)",
+      "Translations into Gujarati"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_places": [
+      "Meluha",
+      "Mohanjo Daro",
+      "Panchavati",
+      "Ujjain",
+      "Ayodhya"
+    ],
+    "subject_people": [
+      "Shiva",
+      "Siva (Hindu deity)"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL334594L"
+        },
+        "position": "1"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 16,
+    "revision": 16,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2011-07-23T12:53:04.228597"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-15T19:23:46.070754"
+    }
+  }
+}

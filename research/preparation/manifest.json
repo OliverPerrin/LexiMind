@@ -13,8 +13,8 @@
       "id": "preparation_status",
       "scope": "common",
       "path": "configs/research/preparation.json",
-      "bytes": 14175,
-      "sha256": "5a678bd342c52994c952ac205bface5a0fcecd378cab640f7550fffb69d017de"
+      "bytes": 14301,
+      "sha256": "f7394a7f8e704d838fce9242c9afcfa1fafe55f3259f8ed6e4ca9222399768d1"
     },
     {
       "id": "research_visual_archive",
@@ -27,8 +27,8 @@
       "id": "research_index",
       "scope": "common",
       "path": "docs/research/README.md",
-      "bytes": 40209,
-      "sha256": "4b279a54f523e725309c8d9ecd798f3d0ca79170640711111b742986d2448e57"
+      "bytes": 12464,
+      "sha256": "56061622a3acc5466a76b1c6bbe98d08b3cb64483218ba704d88b28a6278b7a3"
     },
     {
       "id": "study_decisions",
@@ -69,8 +69,8 @@
       "id": "research_entry",
       "scope": "common",
       "path": "scripts/research.py",
-      "bytes": 3254,
-      "sha256": "8991d357365787ce1b2571ad6e7c143e32f14ab5961b137a855274889dc92744"
+      "bytes": 3392,
+      "sha256": "cba53ede18f7b630efd07158c5b57907159b40bcf7d5656c38f2ed06aacc4f6b"
     },
     {
       "id": "builder_location",
@@ -328,8 +328,8 @@
       "id": "adapter_runtime",
       "scope": "model_study",
       "path": "src/models/adapters.py",
-      "bytes": 22058,
-      "sha256": "04026d30b3379258f86801c5a94844402fd351e7a97f3e70c108bd8c085321a1"
+      "bytes": 22317,
+      "sha256": "a3e60f82c08139c7fe3303f09a31e2d2a5b36cf5a51724946064f1ac58b01682"
     },
     {
       "id": "pilot_runtime",
@@ -601,8 +601,8 @@
       "id": "training_runtime_helpers",
       "scope": "model_study",
       "path": "src/training/utils.py",
-      "bytes": 17354,
-      "sha256": "900ef271820a7b79e286b1b73ab1322faa30bb2310424bc3e7f72531370878d6"
+      "bytes": 17855,
+      "sha256": "7c6a525f4124ef3be5dd2a29d1685b4f52fa4532abfe59b9b6101b08c78ca3dc"
     },
     {
       "id": "book_lora_recipe",
@@ -853,15 +853,15 @@
       "id": "annotation_packet",
       "scope": "book_study",
       "path": "research/preparation/annotation_packet.json",
-      "bytes": 43674,
-      "sha256": "563d29dfb8e9cd7fca83993476a4130dd9a5225b187550bbc6e097a67471c0a5"
+      "bytes": 174874,
+      "sha256": "86657bd2b0cf2c64abd8086d945b02c500e59dc9009ccf80d5da4e07f7715d66"
     },
     {
       "id": "catalogue_contract",
       "scope": "book_study",
       "path": "src/catalog/openlibrary.py",
-      "bytes": 21317,
-      "sha256": "2519d563e33a6e95360652778f64e7b13e20402fa9287c7dc96d1b38200bec58"
+      "bytes": 23626,
+      "sha256": "cfcbc80372ee0256f34b60f0c4b7cb359d462b4d3bf1c2ba6b1dde1e1e2fbadd"
     },
     {
       "id": "annotation_contract",
@@ -875,7 +875,7 @@
       "scope": "book_study",
       "path": "docs/research/annotation_preparation.md",
       "bytes": 9354,
-      "sha256": "97ee0e6bb81d78c1d9b4314ea9793a2d639d77bbb8750b3b3e3540ff9261fa01"
+      "sha256": "d4cefbc4a448b8d08538a0cfdd7b089d5cb4a808ec22623b46382e4e3913850b"
     },
     {
       "id": "mood_rubric",

@@ -1,0 +1,66 @@
+{
+  "url": "https://openlibrary.org/works/OL21084352W.json",
+  "retrievedAt": "2026-12-06T00:08:38.639821+00:00",
+  "sha256": "ca786fdbc187c0b6541b05956668039d6a178acc37fd021817e779e05b83528f",
+  "data": {
+    "title": "Good Girl, Bad Blood",
+    "key": "/works/OL21084352W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7722491A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Young adult fiction",
+      "thrillers & suspense",
+      "crime\"",
+      "Young adult fiction, law & crime",
+      "Young adult fiction, family, blended families",
+      "Young adult fiction, romance, contemporary",
+      "Young adult fiction, school & education, college & university",
+      "Young adult fiction, diversity & multicultural"
+    ],
+    "covers": [
+      11466695,
+      13793726
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "More dark secrets are exposed in this addictive, true-crime fueled sequel when Pip finds herself in another deadly case.\r\n\r\nPip is not a detective anymore. With the help of Ravi Singh, she released a true-crime podcast about the murder case they solved together last year. The podcast has gone viral, yet Pip insists her investigating days are behind her.\r\n\r\nBut she will have to break that promise when someone she knows goes missing. Jamie Reynolds has disappeared, on the very same night the town hosted a memorial for the sixth-year anniversary of the deaths of Andie Bell and Sal Singh.\r\n\r\nThe police won't do anything about it. And if they won't look for Jamie then Pip will, uncovering more of her town's dark secrets along the way... and this time everyone is listening. But will she find him before it's too late?"
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL166T"
+      },
+      {
+        "key": "/tags/OL177T"
+      },
+      {
+        "key": "/tags/OL180T"
+      }
+    ],
+    "latest_revision": 9,
+    "revision": 9,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2020-08-04T07:01:40.115869"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T21:52:12.789170"
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "url": "https://openlibrary.org/works/OL1822313W.json",
+  "retrievedAt": "2026-12-06T00:12:31.977222+00:00",
+  "sha256": "d35962c65dcf765e449a86f2afe2925d70d55242b879ecb470f27c6bb3a2d68a",
+  "data": {
+    "key": "/works/OL1822313W",
+    "title": "Tuesdays with Morrie",
+    "covers": [
+      12560417,
+      1006900,
+      1006172,
+      980087,
+      980656,
+      9156552,
+      8870584,
+      812443,
+      2379646,
+      7883971,
+      6780316,
+      6819874,
+      8012839,
+      8019546,
+      3356147,
+      5275884,
+      10289346,
+      2147309,
+      12351315,
+      9034731,
+      12759822,
+      12806882,
+      12863369,
+      13678228,
+      13731163,
+      12574745,
+      13167918,
+      13701591,
+      13837637,
+      13695930
+    ],
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL218444A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "first_publish_date": "March 2002",
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "ALS",
+      "Nightline",
+      "Death",
+      "Brandeis University",
+      "Amyotrophic lateral sclerosis",
+      "Faculty",
+      "Patients",
+      "Case studies",
+      "Teacher-student relationships",
+      "Biography",
+      "Psychological aspects",
+      "Universities and colleges",
+      "Biography & Memoir",
+      "Inspiration & Motivation",
+      "Personal Growth",
+      "Psychological aspects of Death",
+      "Attitude to Death",
+      "Muerte",
+      "Psychology",
+      "Universidad de Brandeis",
+      "Enfermos",
+      "Philosophy",
+      "Esclerosis lateral amiotrófica",
+      "Relaciones maestro-estudiante",
+      "Biografía",
+      "Análisis de casos",
+      "Aspectos psicológicos",
+      "Profesorado",
+      "Nonfiction",
+      "Conduct of life",
+      "Schwartz, Morris S",
+      "Brandeis University -- Faculty -- Biography",
+      "Amyotrophic lateral sclerosis -- Patients -- United States -- Biography",
+      "Teacher-student relationships -- United States -- Case studies",
+      "Death -- Psychological aspects -- Case studies",
+      "Patients -- United States -- Biography",
+      "Teacher-student relationship",
+      "Terminally ill, biography",
+      "Death, psychological aspects",
+      "Educators, united states",
+      "Authors, american",
+      "Open Library Staff Picks",
+      "Large type books",
+      "Tong su dou wu .",
+      "Ren sheng zhe xue .",
+      "Ren sheng zhe xue",
+      "Esclerosi lateral amiotròfica",
+      "Pacients",
+      "Biografia",
+      "Relacions humanes",
+      "Llibres per a joves",
+      "Mort",
+      "Amistat",
+      "Emocions",
+      "Narrativa per a joves",
+      "Novel·la realista",
+      "Sclérose latérale amyotrophique",
+      "Biographies",
+      "Études de cas",
+      "Aspect psychologique",
+      "Pacientes",
+      "Relaciones entre maestro y alumno",
+      "Zhong pian Xiao shuo",
+      "Tong su du wu",
+      "Ethnology",
+      "Intergenerational relationships",
+      "Ying yu",
+      "Dui zhao du wu",
+      "Han yu",
+      "Terminally ill",
+      "Facultybrandeis university",
+      "Death--psychological aspects",
+      "Death--psychological aspects--case studies",
+      "Teacher-student relationships--united states--case studies",
+      "Amyotrophic lateral sclerosis--patients",
+      "Amyotrophic lateral sclerosis--patients--united states--biography",
+      "Spiritual life",
+      "Sick",
+      "Ld571.b418 s383 1997",
+      "We 550 a339 1997",
+      "378.1/2/092 b",
+      "Education - social & political aspects",
+      "Emotional healing",
+      "Teaching - classroom planning & management",
+      "Education biography",
+      "Inspiration",
+      "Patient narratives",
+      "Intergenerational relations",
+      "Sociology",
+      "Memoir"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Tuesdays with Morrie is a memoir by American author Mitch Albom about a series of visits Albom made to his former sociology professor Morrie Schwartz, as Schwartz gradually dies of ALS. The book topped the New York Times Non-Fiction Best-Sellers List for 23 combined weeks in 2000, and remained on the New York Times best-selling list for more than four years after. In 2006, Tuesdays with Morrie was the bestselling memoir of all time."
+    },
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "The last class of my old professor's life took place once a week in his house, by a window in the study where he could watch a small hibiscus plant shed its pink leaves."
+    },
+    "subject_places": [
+      "Estados Unidos",
+      "United States",
+      "Massachusetts",
+      "Estats Units d'Amèrica",
+      "États-Unis",
+      "mei guo"
+    ],
+    "subject_people": [
+      "Morris S. Schwartz",
+      "Mitch Albom"
+    ],
+    "links": [
+      {
+        "title": "mitchalbom.com/books/tuesdays-with-morrie/",
+        "url": "https://www.mitchalbom.com/books/tuesdays-with-morrie/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "en.wikipedia.org/wiki/Tuesdays_with_Morrie",
+        "url": "https://en.wikipedia.org/wiki/Tuesdays_with_Morrie",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Tuesdays with Morrie: Study Guide | SparkNotes",
+        "url": "https://www.sparknotes.com/lit/morrie/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "10 favorite quotes from Tuesdays with Morrie - The Crown ...",
+        "url": "https://crownpublishing.com/archives/feature/quotes-tuesdays-with-morrie",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_times": [
+      "1995",
+      "xian dai"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 41,
+    "revision": 41,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:25:39.660399"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T00:55:30.794677"
+    }
+  }
+}

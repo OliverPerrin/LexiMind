@@ -1,0 +1,207 @@
+{
+  "url": "https://openlibrary.org/works/OL27479W.json",
+  "retrievedAt": "2026-12-06T00:20:08.904845+00:00",
+  "sha256": "3a5657b609c04881c4a1c4202fa324c28a27b5c64962ee40d2637592c050cdc8",
+  "data": {
+    "description": "The Lord of the Rings, J.R.R. Tolkien's three-volume epic, is set in the imaginary world of Middle-earth -- home to many strange beings, and most notably hobbits, a peace-loving \"little people,\" cheerful and shy. Since its original British publication in 1954-55, the saga has entranced readers of all ages. It is at once a classic myth and a modern fairy tale. Critic Michael Straight has hailed it as one of the \"very few works of genius in recent literature.\" Middle-earth is a world receptive to poets, scholars, children, and all other people of good will. Donald Barr has described it as \"a scrubbed morning world, and a ringing nightmare world...especially sunlit, and shadowed by perils very fundamental, of a peculiarly uncompounded darkness.\" The story of this world is one of high and heroic adventure. Barr compared it to Beowulf, C.S. Lewis to Orlando Furioso, W.H. Auden to The Thirty-nine Steps. In fact the saga is sui generis -- a triumph of imagination which springs to life within its own framework and on its own terms. - Jacket flap.\r\n\r\nFrodo and the Companions of the Ring have been beset by danger during their quest to prevent the Ruling Ring from falling into the hands of the Dark Lord by destroying it in the Cracks of Doom. They have lost the wizard, Gandalf, in the battle with an evil spirit in the Mines of Moria; and at the Falls of Rauros, Boromir, seduced by the power of the Ring, tried to seize it by force. While Frodo and Sam made their escape the rest of the company were attacked by Orcs. Now they continue their journey alone down the great River Anduin – alone, that is, save for the mysterious creeping figure that follows wherever they go. J.R.R. Tolkien’s great work of imaginative fiction has been labelled both a heroic romance and a classic fantasy fiction. By turns comic and homely, epic and diabolic, the narrative moves through countless changes of scene and character in an imaginary world which is totally convincing in its detail.\r\n\r\n---\r\n\r\n**Also contained in:**\r\n\r\n- [The Lord of the Rings](https://openlibrary.org/works/OL27448W/The_Lord_of_the_Rings)",
+    "links": [
+      {
+        "title": "The Two Towers - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Two_Towers",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Tolkien Estate | The Lord of the Rings",
+        "url": "http://www.tolkienestate.com/en/writing/tales-of-middle-earth/the-lord-of-the-rings.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Two Towers - Tolkien Gateway",
+        "url": "https://tolkiengateway.net/wiki/The_Two_Towers",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Two Towers",
+    "covers": [
+      14627564,
+      14031784,
+      13332782,
+      13944540
+    ],
+    "subject_places": [
+      "Middle Earth (Imaginary place)",
+      "Tierra Media",
+      "River Anduin",
+      "Middle Earth",
+      "Minas Tirith",
+      "Rohan",
+      "Fangorn Forrest",
+      "Moria",
+      "Edoras",
+      "Helm's Deep",
+      "Isengard",
+      "Gondor",
+      "Mount Doom",
+      "Ithilien",
+      "Dead Marshes"
+    ],
+    "first_publish_date": "October 1999",
+    "subject_people": [
+      "Gandalf",
+      "Frodo Baggins",
+      "Aragorn II",
+      "Merry",
+      "Pippin",
+      "Samwise",
+      "Boromir",
+      "Saruman the White",
+      "Uruk-hai",
+      "Sauron",
+      "Shelob",
+      "Legolas",
+      "Gimli",
+      "Huorns",
+      "Gollum",
+      "Éomer",
+      "Gríma Wormtongue",
+      "the Balrog",
+      "Treebeard",
+      "Rohirrim",
+      "Théoden"
+    ],
+    "key": "/works/OL27479W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL26320A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "ARAGORN sped on up the hill.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Ents",
+      "Orcs",
+      "hobbits",
+      "Ficción fantástica inglesa",
+      "Ficción",
+      "translations into Spanish",
+      "readers for new literates",
+      "The Lord of the Rings",
+      "English Fantasy fiction",
+      "Open Library Staff Picks",
+      "Fiction",
+      "Fantasy",
+      "Popular Carousel",
+      "Middle Earth (Imaginary place)",
+      "Tierra Media (Lugar imaginario)",
+      "Baggins, Frodo (Personaje literario)",
+      "Chinese language materials",
+      "Translations into Chinese",
+      "English fiction",
+      "Frodo Baggins (Fictitious character)",
+      "Fantasy fiction",
+      "Adventure fiction",
+      "Fiction, fantasy, epic",
+      "Middle earth (imaginary place), fiction",
+      "Baggins, frodo (fictitious character), fiction",
+      "Gandalf (fictitious character), fiction",
+      "Fantasmes",
+      "Roman fantastique",
+      "Spanish: Adult Nonfiction",
+      "Gondolf (Fictitious character)",
+      "Epic fiction",
+      "FICTION / Fantasy / Epic",
+      "Fantastic fiction",
+      "Fiction, fantasy, general",
+      "Science-fiction anglaise",
+      "English Fantastic fiction",
+      "Translations into French",
+      "French language materials",
+      "Terre du Milieu (Lieu imaginaire)",
+      "Romans, nouvelles",
+      "Hobbits (Fictitious characters)",
+      "Hobbits (Personnages fictifs)",
+      "Littérature britannique",
+      "Fantasy anglaise",
+      "Baggins, Frodo (Personaje ficticio)",
+      "Novela",
+      "Geographical myths",
+      "Children's fiction",
+      "Baggins, bilbo (fictitious character), fiction",
+      "Lord of the rings (Tolkien, J.R.R.)",
+      "Gandalf (Fictitious character)",
+      "English literature",
+      "Quests (Expeditions)",
+      "English Fantasy literature",
+      "Mythology",
+      "Wizards",
+      "Magic"
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "ARAGORN sped on up the hill."
+    },
+    "identifiers": {
+      "wikidata": [
+        "Q332388"
+      ],
+      "bookbrainz": [
+        "20c66af8-00b4-4e3e-b83d-eac4134f4e8b"
+      ],
+      "musicbrainz": [
+        "89b74001-02b5-47f8-8aa2-d16033aa51f2"
+      ],
+      "librarything": [
+        "3203350"
+      ]
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL330052L"
+        },
+        "position": "2"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL164T",
+      "/tags/OL176T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 96,
+    "revision": 96,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-13T02:46:28.838662"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T03:03:00.560650"
+    }
+  }
+}

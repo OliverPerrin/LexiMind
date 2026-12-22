@@ -1,0 +1,203 @@
+{
+  "url": "https://openlibrary.org/works/OL471565W.json",
+  "retrievedAt": "2026-12-06T00:08:19.340993+00:00",
+  "sha256": "ccb01ae695a2faf273423579e41b7f0dfdddb5dc1b1b1b313cc8f2ff65fe1f00",
+  "data": {
+    "title": "And Then There Were None",
+    "key": "/works/OL471565W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL27695A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Roman policier",
+      "French language materials",
+      "Lectures et morceaux choisis",
+      "cyanide poisoning",
+      "chloral hydrate",
+      "potassium cyanide",
+      "Scotland Yard",
+      "message in a bottle",
+      "Detective and mystery stories",
+      "Mystery fiction",
+      "Fiction",
+      "Millionaires",
+      "Murder victims",
+      "Islands",
+      "Millionaires in fiction",
+      "Murder victims in fiction",
+      "Islands in fiction",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Crime",
+      "Historical",
+      "Mystery & Detective",
+      "Traditional",
+      "Roman anglais",
+      "Littérature anglaise",
+      "English language",
+      "Fiction, mystery & detective, traditional",
+      "Fiction, thrillers, suspense",
+      "Fiction, mystery & detective, general",
+      "Fiction, crime",
+      "English literature",
+      "England, fiction",
+      "English Detective and mystery stories",
+      "General",
+      "Serial murders, fiction",
+      "Coroners",
+      "Murder",
+      "Français (Langue)"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "And Then There Were None is a mystery novel by the English writer Agatha Christie, described by her as the most difficult of her books to write. It was first published in the United Kingdom by the Collins Crime Club on 6 November 1939, as Ten Little Niggers, after the children's counting rhyme and minstrel song, which serves as a major element of the plot. A US edition was released in January 1940 with the title And Then There Were None, which is taken from the last five words of the song. All successive American reprints and adaptations use that title, except for the Pocket Books paperbacks published between 1964 and 1986, which appeared under the title Ten Little Indians. UK editions continued to use the original title until the current definitive title appeared with a reprint of the 1963 Fontana Paperback in 1985.\r\n\r\nIn 1990 Crime Writers' Association ranked And Then There Were None 19th in their The Top 100 Crime Novels of All Time list. In 1995 in a similar list Mystery Writers of America ranked the novel 10th. In September 2015, to mark her 125th birthday, And Then There Were None was named the \"World's Favourite Christie\" in a vote sponsored by the author's estate. In the \"Binge!\" article of Entertainment Weekly Issue #1343-44 (26 December 2014–3 January 2015), the writers picked And Then There Were None as an \"EW favorite\" on the list of the \"Nine Great Christie Novels\".\r\n\r\n---\r\n\r\nAlso contained in:\r\n\r\n- [Five Complete Novels of Murder and Detection](https://openlibrary.org/works/OL471812W)\r\n- [Masterpieces of Murder](https://openlibrary.org/works/OL471974W)\r\n- [Novels](https://openlibrary.org/works/OL24261345W)\r\n- [Oeuvres complètes d'Agatha Christie: Volume VII](https://openlibrary.org/works/OL24710553W)\r\n- [Works](https://openlibrary.org/works/OL17306242W)"
+    },
+    "links": [
+      {
+        "title": "VIAF ID: 313145424580486831117",
+        "url": "https://viaf.org/viaf/313145424580486831117",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "And Then There Were None - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/And_Then_There_Were_None",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Collecting Ten Little Niggers by Christie, Agatha - First edition ...",
+        "url": "https://www.biblio.com/ten-little-niggers-by-christie-agatha/work/290352",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The History Behind Agatha Christie's “And Then There Were None”",
+        "url": "https://www.theparisreview.org/blog/2016/02/05/mystery/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Ten Little Niggers - Agatha Christie (1939) - BoekMeter.nl",
+        "url": "https://www.boekmeter.nl/book/197",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Summary and trivia at AgathaChristie.com",
+        "url": "https://www.agathachristie.com/stories/and-then-there-were-none",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/2255",
+        "url": "https://thegreatestbooks.org/items/2255",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "covers": [
+      11172296,
+      12855113,
+      12724688,
+      13247695,
+      13165483,
+      10472056,
+      12317285,
+      10581983,
+      10581984,
+      13120898,
+      13470486,
+      13477152,
+      13622482
+    ],
+    "subject_places": [
+      "Devon (England)",
+      "Devon",
+      "England"
+    ],
+    "subject_people": [
+      "U.N.Owen",
+      "Anthony James Marston",
+      "Ethel Rogers",
+      "John Gordon MacArthur",
+      "Thomas Rogers",
+      "Emily Caroline Brent",
+      "Edward George Armstrong",
+      "William Henry Blore",
+      "Philip Lombard",
+      "Vera Elizabeth Claythorne",
+      "Lawrence John Wargrave",
+      "Isaac Morris",
+      "Fred Narracott",
+      "Thomas Legge",
+      "Inspector Maine"
+    ],
+    "subject_times": [
+      "1930s"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "In the corner of a first-class smoking carriage, Mr. Justice Wargrave, lately retired from the bench, puffed at a cigar and ran an interested eye throught the political news in the Times.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q214132"
+      ],
+      "bookbrainz": [
+        "2f295163-5f00-4e2e-a69c-24362b08c002"
+      ],
+      "musicbrainz": [
+        "06e02c24-2499-40fe-95f4-34b2dac65457"
+      ],
+      "librarything": [
+        "7962202"
+      ]
+    },
+    "genres": [
+      "/tags/OL175T",
+      "/tags/OL166T",
+      "/tags/OL170T",
+      "/tags/OL180T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 36,
+    "revision": 36,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T02:57:06.485874"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:01:30.839874"
+    }
+  }
+}

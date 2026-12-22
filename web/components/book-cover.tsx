@@ -1,8 +1,10 @@
 "use client";
 
-import { memo, useState } from "react";
+import { memo, useEffect, useRef, useState } from "react";
 import type { Book } from "@/lib/types";
 import { Icon } from "./icons";
+
+const MAX_RETRIES = 2;
 
 export const BookCover = memo(function BookCover({
   book,
@@ -12,6 +14,13 @@ export const BookCover = memo(function BookCover({
   eager?: boolean;
 }) {
   const [failedUrl, setFailedUrl] = useState<string | null>(null);
+  // Open Library is occasionally slow under bursts; retry before falling back.
+  const [retry, setRetry] = useState<{ url: string; attempt: number } | null>(
+    null,
+  );
+  const timer = useRef<number | undefined>(undefined);
+  useEffect(() => () => window.clearTimeout(timer.current), []);
+  const attempt = retry?.url === book.coverUrl ? retry.attempt : 0;
   const tone =
     Array.from(book.id).reduce((sum, letter) => sum + letter.charCodeAt(0), 0) %
     5;
@@ -21,11 +30,24 @@ export const BookCover = memo(function BookCover({
         // Source covers are cached independently of Next's image service; fallback remains usable offline.
         // eslint-disable-next-line @next/next/no-img-element
         <img
+          key={attempt}
           src={book.coverUrl}
           alt=""
           loading={eager ? "eager" : "lazy"}
           decoding="async"
-          onError={() => setFailedUrl(book.coverUrl)}
+          onError={() => {
+            const url = book.coverUrl;
+            if (!url) return;
+            if (attempt >= MAX_RETRIES) {
+              setFailedUrl(url);
+              return;
+            }
+            window.clearTimeout(timer.current);
+            timer.current = window.setTimeout(
+              () => setRetry({ url, attempt: attempt + 1 }),
+              1500 * (attempt + 1),
+            );
+          }}
         />
       ) : (
         <div className="cover-fallback" aria-hidden="true">

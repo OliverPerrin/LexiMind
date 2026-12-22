@@ -1,0 +1,255 @@
+{
+  "url": "https://openlibrary.org/works/OL14942956W.json",
+  "retrievedAt": "2026-12-06T00:15:00.648143+00:00",
+  "sha256": "6dfd5b3233adf6d15bd1db79d98d53dd835895e7af5b7f00e0f08d7bd91ea0db",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "As Buck, a mixed breed dog, is taken away from his home, instead of facing a feast for breakfast and the comforts of home, he faces the hardships of being a sled dog. Soon he lands in the wrong hands, being forced to keep going when it is too rough for him and the other dogs in his pack. He also fights the urges to run free with his ancestors, the wolves who live around where he is pulling the sled."
+    },
+    "links": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Call_of_the_Wild",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "VIAF ID: 179138821",
+        "url": "https://viaf.org/viaf/179138821",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "inventaire.io",
+        "url": "https://inventaire.io/entity/wd:Q476871",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Call of the Wild",
+    "covers": [
+      12393037,
+      8236400,
+      9937272,
+      2198332,
+      10464266,
+      10556322,
+      10572379,
+      10573213,
+      1003258,
+      3211424,
+      11517259,
+      10860327,
+      11113181,
+      11231425,
+      11317849,
+      8689876,
+      8759327,
+      8772782,
+      10348781,
+      11718893,
+      11431987,
+      11795379,
+      12027559,
+      12062865,
+      12079852,
+      11513955,
+      12376862,
+      11539109,
+      12311593,
+      967001,
+      8085857,
+      12621974,
+      13812330,
+      13190698,
+      13265327,
+      13847475,
+      13676808,
+      13486596,
+      13795013,
+      13676482,
+      9381629,
+      12244073,
+      11116703,
+      11610982,
+      13541102,
+      13836954,
+      13791396,
+      14923277,
+      13498097,
+      14190115
+    ],
+    "subject_places": [
+      "Klondike River Valley (Yukon)",
+      "Yukon",
+      "Canada",
+      "Yukon Territory",
+      "Klondike, Valle del Río (Yukon)",
+      "Klondike River Valley",
+      "Alaska",
+      "Canadian Northwest"
+    ],
+    "subjects": [
+      "Gold discoveries",
+      "Bienestar",
+      "Lobos",
+      "Descubrimiento de oro",
+      "Crítica e interpretación",
+      "American Nature stories",
+      "Cartoons and comics",
+      "Feral dogs",
+      "Robo de mascotas",
+      "Pet theft",
+      "Dogs in literature",
+      "American Adventure stories",
+      "Criticism and interpretation",
+      "Dogs",
+      "Literatura norte americana",
+      "High interest-low vocabulary books",
+      "Sea stories",
+      "Gold mines and mining",
+      "In literature",
+      "Relatos de aventuras",
+      "Readers for new literates",
+      "Animales",
+      "Perros",
+      "Children's stories, American",
+      "Adventure and adventurers",
+      "Open Library Staff Picks",
+      "Animal welfare",
+      "Ficción juvenil",
+      "open_syllabus_project",
+      "Adventure stories",
+      "Perros de trineo",
+      "Wolves",
+      "Fiction",
+      "History",
+      "Wolfdogs",
+      "Perros salvajes",
+      "Juvenile fiction",
+      "History and criticism",
+      "Sled dogs",
+      "Ficción",
+      "Human-animal relationships",
+      "Social life and customs",
+      "Reading Level-Grade 5",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 6",
+      "Reading Level-Grade 8",
+      "Children: Grades 4-6",
+      "Children: Grades 3-4",
+      "Children's fiction",
+      "Alaska, fiction",
+      "Dogs, fiction",
+      "American fiction (fictional works by one author)",
+      "Fiction, action & adventure",
+      "Readers",
+      "American literature",
+      "Wolves, fiction",
+      "Yukon, fiction",
+      "Adventure and adventurers, fiction",
+      "Fiction, fantasy, general",
+      "Fiction, general",
+      "Italijanščina",
+      "Vaje",
+      "Jezikovni pouk",
+      "British and irish fiction (fictional works by one author)",
+      "Animals, fiction",
+      "Theft, fiction",
+      "Canada, fiction",
+      "Juvenile literature",
+      "American fiction",
+      "Translations into Chinese",
+      "Fiction, historical, general",
+      "English language, juvenile literature",
+      "Natural disasters, fiction",
+      "Chiens",
+      "Romans, nouvelles",
+      "Loups",
+      "Chiens-loups",
+      "Livres en gros caractères",
+      "Large print books",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Canada, history, fiction",
+      "Gold mines and mining, fiction",
+      "Human-animal relationships in literature",
+      "Découvertes d'or",
+      "Action & Adventure",
+      "General",
+      "Literature",
+      "Call of the wild (London, Jack)",
+      "Dogs -- Fiction",
+      "Nature stories",
+      "Klondike River Valley (Yukon) -- Fiction",
+      "Sled dogs -- Fiction",
+      "Pet theft -- Fiction",
+      "Feral dogs -- Fiction",
+      "Animal welfare -- Fiction",
+      "Dogs--klondike river valley (yukon)--fiction",
+      "Adventure stories, american",
+      "Wolfdogs--fiction",
+      "Ps3523.o46 a6 1998b",
+      "813/.52",
+      "London, jack , 1876-1916",
+      "Adventure stories, american--history and criticism",
+      "Nature stories, american--history and criticism",
+      "Animal welfare--fiction",
+      "Feral dogs--fiction",
+      "Pet theft--fiction",
+      "Sled dogs--fiction",
+      "Dogs--fiction",
+      "Ps3523.o46 c3 1980",
+      "Chiens errants",
+      "Vol d'animaux familiers",
+      "Chiens de traîneaux",
+      "Long Now Manual for Civilization",
+      "Short stories"
+    ],
+    "key": "/works/OL14942956W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL44633A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1867-1914",
+      "20th century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "identifiers": {
+      "wikidata": [
+        "Q476871"
+      ],
+      "bookbrainz": [
+        "38443b91-dde4-4310-ba66-b90b26df35b9"
+      ],
+      "librarything": [
+        "21623"
+      ],
+      "goodreads": [
+        "3252320"
+      ]
+    },
+    "latest_revision": 78,
+    "revision": 78,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2010-03-15T03:20:32.878511"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:20:38.216586"
+    }
+  }
+}

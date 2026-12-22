@@ -1,0 +1,122 @@
+{
+  "url": "https://openlibrary.org/works/OL3353439W.json",
+  "retrievedAt": "2026-12-06T00:14:37.425604+00:00",
+  "sha256": "cdf105b9d73354c9c543ac2169e9bebaf15a43f153a43e778de13624eb8892ee",
+  "data": {
+    "first_publish_date": "April 24, 2007",
+    "key": "/works/OL3353439W",
+    "title": "The 4-Hour Workweek",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2865846A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      539652,
+      6306016,
+      1469079,
+      1469078,
+      10467938,
+      12071174,
+      14044994,
+      13608300,
+      13178383,
+      14844218
+    ],
+    "description": "The New York Times bestselling how-to and why-to guide to throwing out the old tools and methods for success and replacing them with a whole new way of living\r\n\r\nTim Ferriss has trouble defining what he does for a living. Depending on when you ask this controversial Princeton University guest lecturer, he might answer:'I race motorcycles in Europe' 'I ski in the Andes' 'I scuba dive in Panama' 'I dance tango in Buenos Aires'He has spent more than five years learning the secrets of the 'New Rich', a fast-growing subculture that has abandoned the 'deferred-life plan' and instead mastered the new currencies - time and mobility - to create a new way of living. Why wait a lifetime for your retirement when you can enjoy luxury now?Whether your dream is escaping the rat race, experiencing first class world travel, earning a monthly five-figure income with no management, or just living more and working less, this book is the blueprint. Join Tim Ferriss as he teaches you:- How to outsource your life to overseas virtual assistants for $5 per hour and do whatever you want- How blue chip escape artists travel the world without quitting their jobs - How to eliminate 50% of your work in 48 hours using the principles of a forgotten Italian economist - How exchange your career for life for short work bursts and frequent 'mini-retirements' - How to train your boss to value performance over presence, or kill your job (or company) if it's beyond repair - How to cultivate selective ignorance - and create time - with a low-information diet - How to get free housing worldwide and airfare at 50-80% off - How to fill the void and create a meaningful life after removing work and the officeLearn about this and more to live the life you want - now.",
+    "subjects": [
+      "Business",
+      "Finance",
+      "New York Times bestseller",
+      "Nonfiction",
+      "Part-time self-employment",
+      "Quality of life",
+      "Quality of work life",
+      "Self-actualization (Psychology)",
+      "Self-realization",
+      "Qualité de la vie au travail",
+      "Actualisation de soi",
+      "Arbeitszeit",
+      "Qualité de la vie",
+      "Vergütung",
+      "Lebensarbeitszeitverkürzung",
+      "Réalisation de soi",
+      "nyt:hardcover_business_books=2012-02-25",
+      "Part-time employment",
+      "Self-employed",
+      "Flextime",
+      "Success in business",
+      "Long Now Manual for Civilization",
+      "Quick and easy cooking",
+      "Career development",
+      "Interpersonal relations"
+    ],
+    "links": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_4-Hour_Workweek",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "VIAF ID: 9184159764096908170002",
+        "url": "https://viaf.org/viaf/9184159764096908170002",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "VIAF ID: 2998151051776333530000",
+        "url": "https://viaf.org/viaf/2998151051776333530000",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "inventaire.io",
+        "url": "https://inventaire.io/entity/wd:Q7711902",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q7711902"
+      ],
+      "librarything": [
+        "2174241"
+      ],
+      "goodreads": [
+        "1885647"
+      ],
+      "bookbrainz": [
+        "02dc8d40-5098-4cca-9411-34eb337a8855"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 13,
+    "revision": 13,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T03:21:38.178627"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-15T14:15:04.071000"
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "url": "https://openlibrary.org/works/OL875437W.json",
+  "retrievedAt": "2026-12-06T00:10:42.014199+00:00",
+  "sha256": "b11ef0ca41cd2afb742fe8ef37d06426b3c1be8cc84488c61efb66e42e29e156",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The Perks of Being a Wallflower is a young adult coming-of-age epistolary novel by American writer Stephen Chbosky, which was first published on February 1, 1999, by Pocket Books. Set in the early 1990s, the novel follows Charlie, an introverted observing teenager, through his freshman year of high school in a Pittsburgh suburb. The novel details Charlie's unconventional style of thinking as he navigates between the worlds of adolescence and adulthood, and attempts to deal with poignant questions spurred by his interactions with both his friends and family."
+    },
+    "links": [
+      {
+        "title": "The Perks of Being a Wallflower - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Perks_of_Being_a_Wallflower",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "SparkNotes: The Perks of Being a Wallflower",
+        "url": "https://www.sparknotes.com/lit/the-perks-of-being-a-wallflower/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Stephen Chbosky Talks The Perks of Being a Wallflower",
+        "url": "https://www.independent.com/news/2013/jan/10/stephen-chbosky-talks-em-perks-being-wallflowerem/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Bookish Elf: The Perks of Being a Wallflower",
+        "url": "https://www.bookishelf.com/book-review-the-perks-of-being-a-wallflower-by-stephen-chbosky/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Perks of Being a Wallflower",
+    "covers": [
+      14315052,
+      -1
+    ],
+    "subject_places": [
+      "Pittsburgh"
+    ],
+    "subjects": [
+      "Young adult fiction",
+      "Bildungsroman",
+      "Epistolary fiction",
+      "Bildungsromans",
+      "Diary novels",
+      "Fiction",
+      "Juvenile works",
+      "Young adult works",
+      "Juvenile fiction",
+      "high school students",
+      "social conditions",
+      "adolescence",
+      "fiction classics",
+      "introversion",
+      "mental health",
+      "coming-of-age",
+      "music",
+      "infinite",
+      "repression",
+      "Loss (Psychology)",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 6",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Diaries, fiction",
+      "Schools, fiction",
+      "Emotions, fiction",
+      "Children's fiction",
+      "Friendship, fiction",
+      "American fiction",
+      "Translations into Vietnamese",
+      "nyt:paperback-books=2012-06-24",
+      "New York Times bestseller",
+      "Letters, fiction",
+      "Youth, fiction",
+      "collectionID:TexChallenge2021",
+      "collectionID:EanesChallenge",
+      "collectionID:ConroeChallenge",
+      "Adolescents",
+      "Romans, nouvelles",
+      "Élèves du secondaire",
+      "Conditions sociales",
+      "Lettres (Genre littéraire)",
+      "Roman pour jeunes adultes",
+      "collectionID:bannedbooks",
+      "Epistolary novels",
+      "High school students--social conditions",
+      "High school students--social conditions--fiction",
+      "High school students--social conditions--juvenile fiction",
+      "Teenagers--juvenile fiction",
+      "Letters--juvenile fiction",
+      "High school students--juvenile fiction",
+      "Adolescence--juvenile fiction",
+      "Young Adult",
+      "Contemporary",
+      "Classics",
+      "Romance",
+      "Realistic Fiction",
+      "LGBT",
+      "Queer",
+      "LGBTQ+",
+      "Diary fiction",
+      "Drug use",
+      "Teenagers",
+      "Abuse",
+      "Letters",
+      "Sexuality",
+      "Literary Fiction",
+      "Friendship",
+      "Coming of age"
+    ],
+    "subject_people": [
+      "The Smiths",
+      "Charlie",
+      "Patrick",
+      "Sam",
+      "Craig",
+      "Bill Anderson",
+      "Mary Elizabeth",
+      "Brad",
+      "Bob",
+      "Charlie’s Brother",
+      "Charlie’s Sister",
+      "Charlie’s Mom",
+      "Charlie’s Dad",
+      "Aunt Helen",
+      "Charlie’s Grandfather",
+      "Michael Dobson",
+      "Susan",
+      "Peter"
+    ],
+    "key": "/works/OL875437W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL76675A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1990's"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "genres": [
+      "/tags/OL174T"
+    ],
+    "identifiers": {
+      "librarything": [
+        "10482"
+      ],
+      "wikidata": [
+        "Q7723889"
+      ],
+      "goodreads": [
+        "2236198"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 92,
+    "revision": 92,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T06:21:13.336125"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:27:36.073468"
+    }
+  }
+}

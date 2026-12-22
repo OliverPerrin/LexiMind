@@ -1,0 +1,149 @@
+{
+  "url": "https://openlibrary.org/works/OL20090688W.json",
+  "retrievedAt": "2026-12-06T00:08:57.528137+00:00",
+  "sha256": "4bb5c26ffd1c0a2b55b35bf18050a38ab94e610ee5bf20df116fdb2d255a0d47",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "**What happens when America's First Son falls in love with the Prince of Wales?**\r\n\r\nWhen his mother became President of the United States, Alex Claremont-Diaz was promptly cast as the American equivalent of a young royal. Handsome, charismatic, genius--his image is pure millennial-marketing gold for the White House. There's only one problem: Alex has a beef with an actual prince, Henry, across the pond. And when the tabloids get hold of a photo involving an Alex/Henry altercation, U.S./British relations take a turn for the worse.\r\n\r\nHeads of family and state and other handlers devise a plan for damage control: Stage a truce between the two rivals. What at first begins as a fake, Instagrammable friendship grows deeper, and more dangerous, than either Alex or Henry could have imagined. Soon Alex finds himself hurtling into a secret romance with a surprisingly unstuffy Henry that could derail the presidential campaign and upend two nations. It raises the question: Can love save the world after all? Where do we find the courage, and the power, to be the people we are meant to be? And how can we learn to let our true colors shine through?\r\n\r\nThis description comes from the publisher."
+    },
+    "covers": [
+      9171544,
+      9080073,
+      12532335,
+      15154662
+    ],
+    "key": "/works/OL20090688W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7620131A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "Red, White & Royal Blue",
+    "subjects": [
+      "Fiction, gay",
+      "Fiction, romance, contemporary",
+      "Fiction, humorous",
+      "Gay men, fiction",
+      "Presidents, united states, fiction",
+      "nyt:trade-fiction-paperback=2019-06-02",
+      "New York Times bestseller",
+      "fiction",
+      "romance",
+      "LGBTQ romance",
+      "Fiction, lgbtq+, gay",
+      "Fiction, humorous, general",
+      "Bisexuals",
+      "Bisexual men",
+      "Gay men",
+      "Presidents",
+      "Family",
+      "Princes",
+      "Children of heads of state",
+      "LGBTQ+",
+      "LGBT",
+      "Contemporary",
+      "Queer",
+      "Young Adult",
+      "Enemies To Lovers",
+      "New Adult",
+      "Gay",
+      "Humor"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "RED, WHITE AND ROYAL BLUE - CMQ",
+        "url": "https://caseymcquiston.com/rwrb",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Red, White & Royal Blue Is a Romance Perfectly Tailored for Viral Success",
+        "url": "https://www.vanityfair.com/style/2019/08/red-white-and-royal-blue-author-interview",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "'Red, White & Royal Blue' Reigns As Must-Read Romance",
+        "url": "https://www.npr.org/2019/05/18/724106008/red-white-royal-blue-reigns-as-must-read-romance",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "In This Escapist Masterpiece, America Has a Woman President, and Her Son Is in Love With a Prince",
+        "url": "https://www.vogue.com/article/red-white-and-royal-casey-mcquiston-book-review",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_places": [
+      "Washington D.C.",
+      "London",
+      "White House",
+      "United States of American",
+      "United Kingdom"
+    ],
+    "subject_people": [
+      "Alex Claremont-Diaz",
+      "Prince Henry of Wales",
+      "June Claremont-Diaz",
+      "Ellen Claremont"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "On the White House roof, tucked into one corner of the Promenade, there's a bit of loose paneling right on the edge of the Solarium.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "subject_times": [
+      "2019",
+      "2020"
+    ],
+    "genres": [
+      "/tags/OL177T",
+      "/tags/OL172T",
+      "/tags/OL173T"
+    ],
+    "identifiers": {
+      "librarything": [
+        "22488651"
+      ],
+      "wikidata": [
+        "Q104876272"
+      ],
+      "goodreads": [
+        "61657690"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 24,
+    "revision": 24,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-08-17T21:56:12.899684"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:48:48.372646"
+    }
+  }
+}

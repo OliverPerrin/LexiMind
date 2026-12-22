@@ -1,0 +1,111 @@
+{
+  "url": "https://openlibrary.org/works/OL17054790W.json",
+  "retrievedAt": "2026-12-06T00:20:10.051536+00:00",
+  "sha256": "6ba72ced37149460f973c9704b10ab2604797ac1031259fb98561bb0347a76ac",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "\"A publisher in New York asked me to write down what I know about the Greek gods, and I was like, 'Can we do this anonymously?' Because I don't need the Olympians mad at me again. But if it helps you to know your Greek gods, and survive an encounter with them if they ever show up in your face, then I guess writing all this down will be my good deed for the week.\"\r\n\r\nSo begins Percy Jackson's Greek Gods, in which the son of Poseidon adds his own magic - and sarcastic asides - to the classics. He explains how the world was created, then gives listeners his personal take on a who's who of ancients, from Apollo to Zeus. Percy does not hold back: \"If you like horror shows, blood baths, lying, stealing, backstabbing, and cannibalism, then read on, because it definitely was a Golden Age for all that.\""
+    },
+    "covers": [
+      7396660,
+      -1,
+      8776810,
+      10840972,
+      9285666,
+      10311846,
+      11415329,
+      11452667,
+      8129030,
+      9372651,
+      12201563,
+      14171463
+    ],
+    "key": "/works/OL17054790W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL30765A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "Percy Jackson's Greek Gods",
+    "subjects": [
+      "Greek Gods",
+      "Young adult fiction",
+      "Percy Jackson (Fictitious character)",
+      "Anthologies",
+      "Percy Jackson (Fictional character)",
+      "Classics",
+      "Legends, Myths, Fables",
+      "Greek & Roman",
+      "JUVENILE FICTION / Fairy Tales & Folklore / Anthologies",
+      "Gods and goddesses",
+      "JUVENILE FICTION",
+      "JUVENILE FICTION / Legends, Myths, Fables / Greek & Roman",
+      "Fiction",
+      "JUVENILE FICTION / Classics",
+      "Fairy Tales & Folklore",
+      "kids",
+      "teens",
+      "Dioses griegos",
+      "Greek Mythology",
+      "Materiales en español",
+      "Ficción juvenil",
+      "Mitología griega",
+      "nyt:childrens-middle-grade=2014-09-07",
+      "New York Times bestseller",
+      "Children's fiction",
+      "Gods, fiction",
+      "Adventure stories (Children's / Teenage)",
+      "Traditional stories (Children's / Teenage)",
+      "Fantasy fiction",
+      "Children"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_people": [
+      "Percy Jackson (Fictitious character)"
+    ],
+    "links": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Percy_Jackson%27s_Greek_Gods",
+        "title": "Wikipedia entry",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "identifiers": {
+      "librarything": [
+        "14648021"
+      ],
+      "wikidata": [
+        "Q18387659"
+      ]
+    },
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL169T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 25,
+    "revision": 25,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2014-09-28T07:18:19.133941"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T04:40:39.698963"
+    }
+  }
+}

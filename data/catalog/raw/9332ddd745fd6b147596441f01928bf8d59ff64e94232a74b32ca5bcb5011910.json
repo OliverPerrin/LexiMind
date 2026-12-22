@@ -1,0 +1,271 @@
+{
+  "url": "https://openlibrary.org/works/OL82537W.json",
+  "retrievedAt": "2026-12-06T00:09:21.411699+00:00",
+  "sha256": "61cf52ab3912c67ae695a548ae92f36229242cb8f966080f3f6ca49de69dd721",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Throughout the summer holidays after his first year at Hogwarts School of Witchcraft and Wizardry, Harry Potter has been receiving sinister warnings from a house-elf called Dobby.\r\n\r\nNow, back at school to start his second year, Harry hears unintelligible whispers echoing through the corridors.\r\n\r\nBefore long the attacks begin: students are found as if turned to stone.\r\n\r\nDobby’s predictions seem to be coming true.\r\n\r\n[Source][1]\r\n\r\n\r\n  [1]: https://www.jkrowling.com/book/harry-potter-chamber-secrets/"
+    },
+    "links": [
+      {
+        "title": "Author's book page",
+        "url": "https://www.jkrowling.com/book/harry-potter-chamber-secrets/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Wikipedia entry",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Harry Potter and the Chamber of Secrets by J.K. Rowling - review | Children's books | The Guardian",
+        "url": "https://www.theguardian.com/childrens-books-site/2015/mar/02/review-j-k-rowling-harry-potter-chamber-secrets",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Harry Potter and the Chamber of Secrets by J.K. Rowling - review 2 | Children's books | The Guardian",
+        "url": "https://www.theguardian.com/childrens-books-site/2016/may/26/harry-potter-and-the-chamber-of-secrets-jk-rowling-review",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Harry Potter and the Chamber of Secrets",
+    "covers": [
+      15158664
+    ],
+    "subject_places": [
+      "England",
+      "London",
+      "Hogwarts School of Witchcraft and Wizardry",
+      "Inglaterra",
+      "Privet Drive",
+      "London (England)",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary organization)",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary place)"
+    ],
+    "subjects": [
+      "series:Harry_Potter",
+      "Fantasy fiction",
+      "Fiction",
+      "Fantasy",
+      "Nestlé Smarties Book Prize winner",
+      "Juvenile fiction",
+      "Wizards",
+      "Magic",
+      "Schools",
+      "Spanish language materials",
+      "Magia",
+      "Escuelas",
+      "Ficción juvenil",
+      "Novela fantástica",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary place)",
+      "Harry Potter (Fictitious character)",
+      "Wizards -- Juvenile fiction",
+      "Witches",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary organization)",
+      "Magos",
+      "Translations from English",
+      "Chinese fiction",
+      "Orphans",
+      "Aunts",
+      "Uncles",
+      "Cousins",
+      "Determination (Personality trait) in children",
+      "Friendship",
+      "Potter, Harry (Fictitious character)",
+      "Witches Fiction",
+      "Wizards Fiction",
+      "Schools Fiction",
+      "England Fiction",
+      "Magic -- Juvenile fiction",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary place) -- Juvenile fiction",
+      "Schools -- Juvenile fiction",
+      "Wizards -- Fiction",
+      "Magic -- Fiction",
+      "Schools -- Fiction",
+      "England -- Juvenile fiction",
+      "England -- Fiction",
+      "Fantasy & Magic",
+      "Action & Adventure",
+      "Witchcraft",
+      "Harry Potter (Fictional character)",
+      "Engels",
+      "Social Themes",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 12",
+      "Schools, fiction",
+      "England, fiction",
+      "Potter, harry (fictitious character), fiction",
+      "Hogwarts school of witchcraft and wizardry (imaginary organization), fiction",
+      "Wizards, fiction",
+      "Magic, fiction",
+      "Children's fiction",
+      "Adventure and adventurers, fiction",
+      "English literature",
+      "Fiction, fantasy, general",
+      "Hermione Granger (Fictitious character)",
+      "Ron Weasley (Fictitious character)",
+      "Latin language materials",
+      "Children's stories",
+      "Magiciens",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Nécromancie",
+      "Écoles",
+      "Potter, Harry (Personnage fictif)",
+      "Romans, nouvelles",
+      "Magie",
+      "Family",
+      "Orphans & Foster Homes",
+      "Magía",
+      "Novela juvenil",
+      "Juvenile",
+      "Children's stories, English",
+      "Sieg",
+      "Basilisk",
+      "Das Böse",
+      "Das Gute",
+      "Internat",
+      "Lebensgefahr",
+      "Lebensrettung",
+      "List",
+      "Magier",
+      "Jugendbuch",
+      "Kampf",
+      "Schule",
+      "Basilisk (Fabeltier)",
+      "Junge",
+      "Phönix",
+      "Deutschland Grenzschutzkommando Mitte Schule",
+      "Deutschland",
+      "Friendship, fiction",
+      "Hogwartes School of Witchcraft and Wizardry (Imaginary place)",
+      "General",
+      "Social Issues",
+      "Witches, fiction",
+      "English Fantasy literature",
+      "Translations into Marathi",
+      "Humor",
+      "Toy and movable books",
+      "New York Times bestseller",
+      "Specimens",
+      "Juvenile literature",
+      "Adventure",
+      "Open Library Staff Picks",
+      "Books and reading",
+      "Blind",
+      "Braille books",
+      "Warlocks",
+      "Boarding schools",
+      "Poudlard, école de sorcellerie (Organisation imaginaire)",
+      "Sorciers",
+      "Sorcières",
+      "Internats",
+      "Poudlard (Organisation imaginaire)",
+      "Schools in fiction",
+      "Wizards in fiction",
+      "Magic in fiction",
+      "England in fiction",
+      "Accessible book",
+      "Protected DAISY",
+      "School stories"
+    ],
+    "subject_people": [
+      "Harry Potter",
+      "Hermione Granger",
+      "Ron Weasley",
+      "Albus Dumbledore",
+      "Hagrid",
+      "The Dursleys",
+      "Gilderoy Lockhart",
+      "Dobby",
+      "Moaning Myrtle",
+      "Ginny Weasley",
+      "Draco Malfoy",
+      "J.K Rowling",
+      "Witches",
+      "Wizards",
+      "Harry Potter (Fictitious character)",
+      "Aunts",
+      "Cousins",
+      "Orphans",
+      "Uncles"
+    ],
+    "key": "/works/OL82537W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL23919A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "Not for the first time, an argument had broken out over breakfast at number four, Privet Drive.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      },
+      {
+        "pages": "341",
+        "excerpt": "I would say that the main reason I am reading this book is because my whole family read the book series and it was still a little hard for me to read but I started the series when I was in second grade but it was still to hard so I stopped and started aging in 4th grade and now I am still reading the series over and over and over again because I love Harry Potter and J.K. Rowling.",
+        "comment": "I recommend this book for anyone who loves fantasy.",
+        "author": {
+          "key": "/people/audrey_berns"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_times": [
+      "Late 1990s"
+    ],
+    "first_publish_date": "1999",
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL326110L"
+        },
+        "position": "2"
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL169T"
+      },
+      {
+        "key": "/tags/OL164T"
+      },
+      {
+        "key": "/tags/OL175T"
+      }
+    ],
+    "latest_revision": 113,
+    "revision": 113,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T07:07:29.461716"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T21:35:59.754482"
+    }
+  }
+}

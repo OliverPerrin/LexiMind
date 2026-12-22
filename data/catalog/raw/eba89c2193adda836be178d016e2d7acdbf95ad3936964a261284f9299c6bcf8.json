@@ -1,0 +1,137 @@
+{
+  "url": "https://openlibrary.org/works/OL28353073W.json",
+  "retrievedAt": "2026-12-06T00:13:47.560086+00:00",
+  "sha256": "4101b5be656f60fb78d880058a8ea011f62d071fcd69469b56a6660ccfb408af",
+  "data": {
+    "type": {
+      "key": "/type/work"
+    },
+    "title": "Me Before You",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL1478799A"
+        }
+      }
+    ],
+    "key": "/works/OL28353073W",
+    "description": {
+      "type": "/type/text",
+      "value": "Louisa Clark is an ordinary young woman living an exceedingly ordinary life—steady boyfriend, close family—who has never been farther afield than their tiny village. She takes a badly needed job working for ex-Master of the Universe Will Traynor, who is wheelchair-bound after an accident. Will has always lived a huge life—big deals, extreme sports, worldwide travel—and now he’s pretty sure he cannot live the way he is.\r\n\r\nWill is acerbic, moody, bossy—but Lou refuses to treat him with kid gloves, and soon his happiness means more to her than she expected. When she learns that Will has shocking plans of his own, she sets out to show him that life is still worth living.\r\n\r\nA love story for this generation, Me Before You brings to life two people who couldn’t have less in common—a heartbreakingly romantic novel that asks, What do you do when making the person you love happy also means breaking your own heart?"
+    },
+    "covers": [
+      14419339,
+      7278593,
+      8475971,
+      7434876,
+      8272777,
+      8067016,
+      9327905,
+      10124042,
+      12454491,
+      10499304,
+      10561878,
+      11097029,
+      11284541,
+      12111490,
+      12123908,
+      12224442,
+      12330321,
+      12707460,
+      7443623,
+      12325148,
+      13556205,
+      14060761,
+      14060762,
+      15089748
+    ],
+    "subject_places": [
+      "England"
+    ],
+    "subjects": [
+      "Young women",
+      "FICTION / Contemporary Women",
+      "FICTION / Romance / Contemporary",
+      "Fiction",
+      "Paraplegics",
+      "Fiction, women",
+      "Fiction, romance, contemporary",
+      "Young women, fiction",
+      "People with disabilities, fiction",
+      "Contemporary Women",
+      "Entrepreneurship",
+      "Paralysis",
+      "Contemporary",
+      "Emotions",
+      "Caregivers",
+      "Romance",
+      "Business enterprises",
+      "People with disabilities",
+      "Wheelchairs",
+      "Love stories",
+      "Quadriplegics",
+      "Large type books",
+      "nyt:trade-fiction-paperback=2013-08-18",
+      "New York Times bestseller",
+      "New York Times reviewed",
+      "Interpersonal relations",
+      "Man-woman relationships",
+      "Romance fiction",
+      "Man-woman relations",
+      "Life change events",
+      "nyt:mass-market-paperback=2016-05-15",
+      "Success",
+      "Relaciones hombre-mujer",
+      "Bossiness",
+      "English Romance fiction",
+      "Parapléjicos",
+      "Jóvenes (Mujeres)",
+      "Ficción",
+      "Specimens",
+      "Exito",
+      "English language",
+      "Men with disabilities",
+      "Spanish language materials",
+      "Translations",
+      "Novela",
+      "Cuidadores",
+      "Paralytics"
+    ],
+    "subject_times": [
+      "Present",
+      "21st century"
+    ],
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/2013/01/06/books/review/me-before-you-by-jojo-moyes.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL177T"
+      }
+    ],
+    "latest_revision": 6,
+    "revision": 6,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2022-07-18T17:42:56.468836"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:00.053956"
+    }
+  }
+}

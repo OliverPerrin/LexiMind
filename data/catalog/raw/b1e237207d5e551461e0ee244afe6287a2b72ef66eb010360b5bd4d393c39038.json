@@ -1,0 +1,80 @@
+{
+  "url": "https://openlibrary.org/works/OL892130W.json",
+  "retrievedAt": "2026-12-06T00:15:36.535548+00:00",
+  "sha256": "92057caf751083199e41149f22a32b424e16c3d7bfd690568b331b07ca6d08a1",
+  "data": {
+    "subtitle": "a true story of passion and murder",
+    "title": "Small sacrifices",
+    "covers": [
+      291624,
+      6695825,
+      6820729
+    ],
+    "subject_places": [
+      "Oregon",
+      "Springfield",
+      "Eugene"
+    ],
+    "subjects": [
+      "Murder",
+      "Trials (Murder)",
+      "Case studies",
+      "Murderers",
+      "Biography",
+      "Criminals",
+      "Criminals, biography",
+      "Murder, oregon",
+      "Criminal investigation, united states",
+      "Infanticide",
+      "Crime, united states",
+      "New York Times reviewed",
+      "Crime and criminals",
+      "BIOGRAPHY & AUTOBIOGRAPHY / Criminals & Outlaws",
+      "PSYCHOLOGY / Psychopathology",
+      "TRUE CRIME / Murder",
+      "Crime",
+      "Sociology"
+    ],
+    "subject_people": [
+      "Diane Downs",
+      "Diane Downs (1955-)"
+    ],
+    "key": "/works/OL892130W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL78937A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/1987/06/14/books/as-simple-as-good-against-evil.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "description": "the mesmerizing story of Diane Downs, a beautiful, brillient, sociopath, who commits the ultimate evil when she shoots her three children to gain the love of a married man. Anne Rule's insight into the personality of Downs is as horrifying as it is disturbing. She never confesses to shooting her children, but her conduct at the trial is sickening. She taps her foot and smiles while listening to \"Hungry Like the Wolf,\" the song that was playing in her car while she slaughtered her children; she laughs when she should cry, she cries when it benefits her. One daughter is dead, one has lost the use of her arm and speech, and the little boy is paralyzed. None of this horror seems to penetrate Diane. She has no feelings for her children's suffering. The detail in this book is fascinating. Anne Rule describes every bit of evidence and presents it in such a way as to keep the reader of the edge of her seat. A must read for all true crime buffs.",
+    "genres": [
+      "/tags/OL166T"
+    ],
+    "latest_revision": 13,
+    "revision": 13,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T06:47:49.076810"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-08-29T00:58:59.978653"
+    }
+  }
+}

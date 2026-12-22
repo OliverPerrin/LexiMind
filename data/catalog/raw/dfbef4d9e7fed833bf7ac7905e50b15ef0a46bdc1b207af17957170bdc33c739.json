@@ -1,0 +1,99 @@
+{
+  "url": "https://openlibrary.org/works/OL119421W.json",
+  "retrievedAt": "2026-12-06T00:15:29.930233+00:00",
+  "sha256": "740032b34819667d6ebc692838e2d76125bb90f507f97c2d9d21246f83fbfa53",
+  "data": {
+    "title": "Mindhunter",
+    "key": "/works/OL119421W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL32880A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL577684A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      490333,
+      425050,
+      406044,
+      8132776,
+      9264248,
+      403607,
+      14325049
+    ],
+    "description": "Discover the classic, behind-the-scenes chronicle of John E. Douglas’ twenty-five-year career in the FBI Investigative Support Unit, where he used psychological profiling to delve into the minds of the country’s most notorious serial killers and criminals—the basis for the upcoming Netflix original series.\r\n\r\nIn chilling detail, the legendary Mindhunter takes us behind the scenes of some of his most gruesome, fascinating, and challenging cases—and into the darkest recesses of our worst nightmares.\r\n\r\nDuring his twenty-five year career with the Investigative Support Unit, Special Agent John Douglas became a legendary figure in law enforcement, pursuing some of the most notorious and sadistic serial killers of our time: the man who hunted prostitutes for sport in the woods of Alaska, the Atlanta child murderer, and Seattle's Green River killer, the case that nearly cost Douglas his life.\r\n\r\nAs the model for Jack Crawford in The Silence of the Lambs, Douglas has confronted, interviewed, and studied scores of serial killers and assassins, including Charles Manson, Ted Bundy, and Ed Gein, who dressed himself in his victims' peeled skin. Using his uncanny ability to become both predator and prey, Douglas examines each crime scene, reliving both the killer's and the victim's actions in his mind, creating their profiles, describing their habits, and predicting their next moves.",
+    "subject_places": [
+      "United States"
+    ],
+    "subjects": [
+      "Psychology",
+      "Serial murderers",
+      "Officials and employees",
+      "United States",
+      "Serial murder investigation",
+      "United States. Federal Bureau of Investigation. Behavioral Science Unit",
+      "Biography",
+      "Federal Bureau of Investigation",
+      "Serial murders",
+      "Federal Bureau of Investigation. Behavioral Science Unit",
+      "Case studies",
+      "FBI Academy. Behavioral Science Unit",
+      "FBI Academy",
+      "Criminal investigation, united states",
+      "United states, federal bureau of investigation",
+      "Violence, psychological aspects",
+      "True Crime / Espionage",
+      "Murder - General",
+      "Social Science",
+      "Sociology",
+      "Criminology",
+      "Political Freedom & Security - Law Enforcement",
+      "Criminal investigation",
+      "Employees",
+      "Serial Murders-Federal Bureau of Investigation-Officials & Employees",
+      "nyt:paperback-nonfiction=2019-09-22",
+      "New York Times bestseller",
+      "United States. Federal Bureau of Investigation",
+      "BIOGRAPHY & AUTOBIOGRAPHY / General",
+      "True Crime"
+    ],
+    "subject_people": [
+      "John E. Douglas"
+    ],
+    "subject_times": [
+      "1960's through 2000's"
+    ],
+    "genres": [
+      "/tags/OL166T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 8,
+    "revision": 8,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-18T06:38:54.675245"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:51:36.162255"
+    }
+  }
+}

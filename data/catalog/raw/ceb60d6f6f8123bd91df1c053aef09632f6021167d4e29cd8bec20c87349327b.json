@@ -1,0 +1,77 @@
+{
+  "url": "https://openlibrary.org/works/OL4325274W.json",
+  "retrievedAt": "2026-12-06T00:15:38.838061+00:00",
+  "sha256": "d5b14f77770dfe16cf2017e0d0263dfda265ceff15f34b6fab15c952f7b78bde",
+  "data": {
+    "subtitle": "The Autobiography of a Serial Killer",
+    "description": "Synopsis:\r\n\r\nOffering rare insight into the tortured mind of a mass murderer and serial killer, this autobiographical account graphically details the crimes of this South Carolina resident prior to his execution in 1991. Original.\r\n\r\nFrom the Author:\r\n\r\nBY SERIAL KILLER GASKINS: \"In this book I'm not asking nobody's forgiveness. I got no apologies to make for my life. I always had my reasons for everything I ever done.\"\r\n\r\n- Donald 'Pee Wee' Gaskins",
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2020-02-27T18:48:53.692745"
+    },
+    "title": "Final Truth",
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T06:00:45.436808"
+    },
+    "covers": [
+      726738
+    ],
+    "subject_places": [
+      "South Carolina"
+    ],
+    "subjects": [
+      "Case studies",
+      "Mass murder",
+      "Serial murders",
+      "Homicide",
+      "Infamous Crimes And Criminals",
+      "True Crime / Murder",
+      "Fiction - Psychological Suspense",
+      "Psychological",
+      "Biography/Autobiography",
+      "Murder - General",
+      "Murder",
+      "Rape",
+      "Gaskins, Pee Wee",
+      "South Carolina",
+      "1935-1991",
+      "Gaskins, Pee Wee,"
+    ],
+    "subject_people": [
+      "Pee Wee Gaskins (1935-1991)"
+    ],
+    "key": "/works/OL4325274W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL842512A"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL3003046A"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL549367A"
+        }
+      }
+    ],
+    "latest_revision": 6,
+    "type": {
+      "key": "/type/work"
+    },
+    "revision": 6
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "url": "https://openlibrary.org/works/OL716850W.json",
+  "retrievedAt": "2026-12-06T00:16:23.035328+00:00",
+  "sha256": "a25fc42050ce302bdafdf2a595efcfdbf7e0dec00b36ee42ab52b2765eb3831e",
+  "data": {
+    "subtitle": "an Eternal Golden Braid",
+    "description": "Winner of the Pulitzer Prize\r\n\r\nA metaphorical fugue on minds and machines in the spirit of Lewis Carroll\r\n\r\nDouglas Hofstadter's book is concerned directly with the nature of \"maps\" or links between formal systems. However, according to Hofstadter, the formal system that underlies all mental activity transcends the system that supports it. If life can grow out of the formal chemical substrate of the cell, if consciousness can emerge out of a formal system of firing neurons, then so too will computers attain human intelligence. Gödel, Escher, Bach is a wonderful exploration of fascinating ideas at the heart of cognitive science: meaning, reduction, recursion, and much more.",
+    "links": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q831517",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Gödel, Escher, Bach",
+    "covers": [
+      14368453,
+      7895393,
+      8747509,
+      8071363,
+      7884848,
+      298581,
+      7278339,
+      4616176,
+      100799,
+      4616177,
+      5273508,
+      972287,
+      7401281,
+      8148459,
+      10493274,
+      10193953,
+      12246198,
+      12352456,
+      13125885
+    ],
+    "subjects": [
+      "Logics",
+      "Teoria Do Conhecimento",
+      "Artificial intelligence",
+      "Metamathematics",
+      "Symmetry",
+      "Mathematics",
+      "Open Library Staff Picks",
+      "Symbolic and mathematical Logic",
+      "Long Now Manual for Civilization",
+      "Kognitiver Prozess",
+      "Metamathematik",
+      "Computer",
+      "Künstliche Intelligenz",
+      "Weltbild",
+      "Simetrâi",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "maths",
+      "music",
+      "complexity",
+      "Goedel, kurt, 1906-1978",
+      "Escher, m. c. (maurits cornelis), 1898-1970",
+      "Escher, M. C. (Maurits Cornelis), 1898-1972",
+      "Gödel, Kurt",
+      "Matematica",
+      "Logica",
+      "Inteligencia Artificial (Computacao)",
+      "Simetría",
+      "Inteligencia artificial",
+      "Metamathematica",
+      "Mathématiques",
+      "Symétrie",
+      "Intelligence artificielle",
+      "Philosophy",
+      "Escher, m. c. (maurits cornelis) , 1898-1972",
+      "Qa9.8 .h63 1999"
+    ],
+    "subject_people": [
+      "Kurt Gödel (1906-1978)",
+      "M. C. Escher (1898-1972)",
+      "Johann Sebastian Bach (1685-1750)"
+    ],
+    "key": "/works/OL716850W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL57437A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_publish_date": "1979",
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 59,
+    "revision": 59,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T02:13:09.535169"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-18T09:01:16.044249"
+    }
+  }
+}

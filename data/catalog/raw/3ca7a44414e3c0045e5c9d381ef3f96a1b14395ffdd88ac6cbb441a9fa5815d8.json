@@ -1,0 +1,70 @@
+{
+  "url": "https://openlibrary.org/works/OL20068530W.json",
+  "retrievedAt": "2026-12-06T00:08:32.503441+00:00",
+  "sha256": "85182710eca5ee1572ffbde46234198ae7330bee9eb4028db07003c7b3bb57eb",
+  "data": {
+    "title": "Verity",
+    "key": "/works/OL20068530W",
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Fiction, romance, contemporary, suspense",
+      "New York Times bestseller",
+      "Family secrets in fiction",
+      "Man-woman relationships, fiction",
+      "Secrecy in fiction",
+      "Fiction",
+      "Romance",
+      "collectionid:nyt2020s",
+      "Man-woman relationships"
+    ],
+    "covers": [
+      8747160,
+      10093012,
+      10213135,
+      14350877,
+      13790917
+    ],
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7315784A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Lowen Ashleigh is a struggling writer on the brink of financial ruin when she accepts the job offer of a lifetime. Jeremy Crawford, husband of bestselling author Verity Crawford, has hired Lowen to complete the remaining books in a successful series his injured wife is unable to finish.\r\n \r\nLowen arrives at the Crawford home, ready to sort through years of Verity’s notes and outlines, hoping to find enough material to get her started. What Lowen doesn’t expect to uncover in the chaotic office is an unfinished autobiography Verity never intended for anyone to read. Page after page of bone-chilling admissions, including Verity's recollection of the night her family was forever altered.\r\n \r\nLowen decides to keep the manuscript hidden from Jeremy, knowing its contents could devastate the already grieving father. But as Lowen’s feelings for Jeremy begin to intensify, she recognizes all the ways she could benefit if he were to read his wife’s words. After all, no matter how devoted Jeremy is to his injured wife, a truth this horrifying would make it impossible for him to continue loving her."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL177T"
+      },
+      {
+        "key": "/tags/OL167T"
+      },
+      {
+        "key": "/tags/OL168T"
+      }
+    ],
+    "latest_revision": 37,
+    "revision": 37,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-07-26T18:27:30.327907"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:18.012570"
+    }
+  }
+}

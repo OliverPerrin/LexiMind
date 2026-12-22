@@ -1,0 +1,204 @@
+{
+  "url": "https://openlibrary.org/works/OL5781992W.json",
+  "retrievedAt": "2026-12-06T00:10:22.129070+00:00",
+  "sha256": "2b9bf00900e763c22d12f6c99e33ccfeccc1bad83cc52d8eeefddfc6395bf3c1",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The unforgettable, heartbreaking story of the unlikely friendship between a wealthy boy and the son of his father’s servant, The Kite Runner is a beautifully crafted novel set in a country that is in the process of being destroyed. It is about the power of reading, the price of betrayal, and the possibility of redemption; and an exploration of the power of fathers over sons—their love, their sacrifices, their lies.\r\n\r\nA sweeping story of family, love, and friendship told against the devastating backdrop of the history of Afghanistan over the last thirty years, The Kite Runner is an unusual and powerful novel that has become a beloved, one-of-a-kind classic.\r\n([source][1])\r\n\r\n\r\n  [1]: https://khaledhosseini.com/books/the-kite-runner/"
+    },
+    "subjects": [
+      "New York Times bestseller",
+      "nyt:trade_fiction_paperback=2008-10-26",
+      "Male friendship",
+      "Betrayal",
+      "Fiction",
+      "Social classes",
+      "Boys",
+      "nyt:trade_fiction_paperback=2009-09-26",
+      "Bacha bazi",
+      "Soviet-Afghan war",
+      "Mullahs",
+      "sadistic personality disorder",
+      "brass knuckles",
+      "fighter kites",
+      "Pashtuns",
+      "Hazaras",
+      "Teenage boys",
+      "Bildungsromans",
+      "Competitions",
+      "Kites",
+      "Literature",
+      "Open Library Staff Picks",
+      "open_syllabus_project",
+      "Amistad entre hombres",
+      "Social conditions",
+      "Ficción",
+      "Clases sociales",
+      "Parent and child",
+      "Interpersonal relations",
+      "Historical fiction",
+      "Friendship",
+      "Fiction, coming of age",
+      "Afghanistan, fiction",
+      "Friendship, fiction",
+      "Autographed books",
+      "Social Class",
+      "Fictional Works [Publication Type]",
+      "Afghanistan-Konflikt",
+      "Modern & contemporary fiction (post c 1945)",
+      "Freundschaft",
+      "Soziale Ungleichheit",
+      "General",
+      "Junge",
+      "Arabic fiction",
+      "Romans, nouvelles",
+      "Amitié masculine",
+      "Afghans",
+      "Histoire",
+      "Littérature américaine",
+      "Afghanistan",
+      "Talibans",
+      "Novelas afganas",
+      "Novela",
+      "Traición",
+      "Muchachos",
+      "Social classes&#x200B;",
+      "American fiction",
+      "collectionID:TexChallenge2021",
+      "Drama",
+      "Classes sociales",
+      "Trahison (Morale)",
+      "Garçons",
+      "Male friendship--fiction",
+      "Social classes--fiction",
+      "Betrayal--fiction",
+      "Boys--fiction",
+      "World literature",
+      "Fiction subjects",
+      "Fictional works",
+      "Translations into Persian",
+      "In library",
+      "Large type books",
+      "Long Now Manual for Civilization",
+      "Literary Fiction"
+    ],
+    "key": "/works/OL5781992W",
+    "title": "The Kite Runner",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1412764A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      14846827,
+      -1
+    ],
+    "links": [
+      {
+        "title": "The Kite Runner - Khaled Hosseini",
+        "url": "https://khaledhosseini.com/books/the-kite-runner/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Kite Runner - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Kite_Runner",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Khaled Hosseini: 'If I could go back now, I'd take The Kite Runner apart'",
+        "url": "https://www.theguardian.com/books/2013/jun/01/khaled-hosseini-kite-runner-interview",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Kite Runner - SparkNotes",
+        "url": "https://www.sparknotes.com/lit/the-kite-runner/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_places": [
+      "Afghanistan",
+      "Kabul (Afganistán)",
+      "Kabul (Afghanistan)",
+      "Kābol (Afghanistan)",
+      "Kabul",
+      "Hazarajat",
+      "Soviet Union",
+      "Peshawar",
+      "Pakistan",
+      "America",
+      "Fremont",
+      "California",
+      "San Jose State University",
+      "San Jose"
+    ],
+    "subject_people": [
+      "Amir",
+      "Hassan",
+      "Ali",
+      "Sanaubar",
+      "Baba",
+      "Rahim Khan",
+      "Assef",
+      "Soraya Taheri",
+      "Taliban",
+      "Farid",
+      "Sohrab"
+    ],
+    "subject_times": [
+      "2001",
+      "1975",
+      "1979",
+      "20th century"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "I became what I am today at the age of twelve, on a frigid overcast day in the winter of 1975.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "first_publish_date": "2004",
+    "lc_classifications": [
+      "PS8000"
+    ],
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL170T",
+      "/tags/OL167T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 43,
+    "revision": 43,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T17:58:21.861697"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T02:35:52.297826"
+    }
+  }
+}

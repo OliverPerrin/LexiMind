@@ -1,0 +1,68 @@
+{
+  "url": "https://openlibrary.org/works/OL27203W.json",
+  "retrievedAt": "2026-12-06T00:14:00.832729+00:00",
+  "sha256": "4dd700a0e44af67a9f3fb7186d9a0fd5b00bd19da55e1ea302da657b21af7a8b",
+  "data": {
+    "title": "The Four Agreements",
+    "covers": [
+      924521,
+      924529,
+      2631484,
+      11369399,
+      9261111
+    ],
+    "first_publish_date": "1997",
+    "key": "/works/OL27203W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL26273A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Conduct of life",
+      "Conduct of life.",
+      "Miscellanea",
+      "Toltec philosophy",
+      "Philosophy",
+      "Life Style",
+      "Conducta (Etica)",
+      "Filosofía tolteca",
+      "Spirituality",
+      "Character",
+      "Personal growth and achievement",
+      "Indian philosophy, north america",
+      "Large type books",
+      "nyt:religion-spirituality-and-faith=2015-03-08",
+      "New York Times bestseller",
+      "Toltecs",
+      "SELF-HELP / Motivational & Inspirational"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "In The Four Agreements, don Miguel Ruiz reveals the source of self-limiting beliefs that rob us of joy and create needless suffering. Based on ancient Toltec wisdom, The Four Agreements offer a powerful code of conduct that can rapidly transform our lives to a new experience of freedom, true happiness, and love.\r\n\r\nA New York Times bestseller for over a decade\r\nAn international bestseller published in 52 languages worldwide\r\n\r\n\"This book by don Miguel Ruiz, simple yet so powerful, has made a tremendous difference in how I think and act in every encounter.\" — Oprah Winfrey\r\n\r\n\"Don Miguel Ruiz's book is a roadmap to enlightenment and freedom.\" — Deepak Chopra, Author, The Seven Spiritual Laws of Success\r\n\r\n\"An inspiring book with many great lessons.\" — Wayne Dyer, Author, Real Magic\r\n\r\n\"In the tradition of Castaneda, Ruiz distills essential Toltec wisdom, expressing with clarity and impeccability what it means for men and women to live as peaceful warriors in the modern world.\" — Dan Millman, Author, Way of the Peaceful Warrior"
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 24,
+    "revision": 24,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-12T22:31:17.033421"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T21:54:28.202321"
+    }
+  }
+}

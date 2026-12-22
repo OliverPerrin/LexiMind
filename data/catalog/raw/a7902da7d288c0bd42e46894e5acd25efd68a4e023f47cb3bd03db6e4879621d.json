@@ -1,0 +1,173 @@
+{
+  "url": "https://openlibrary.org/works/OL134834W.json",
+  "retrievedAt": "2026-12-06T00:16:03.161621+00:00",
+  "sha256": "c1e79afdd836dc0fa91a592560d8e6aa87ef1d229ad9db60973dccf5abf109e2",
+  "data": {
+    "description": "Flowers in the Attic is a 1979 Gothic novel by V. C. Andrews. It is the first book in the Dollanganger Series. The novel is written in the first-person, from the point of view of Cathy Dollanganger. In 1993, Flowers in the Attic was awarded the Secondary BILBY Award. In 2003 the book was listed on the BBC's The Big Read poll of the UK's 200 \"best-loved novels.\"\r\n\r\n\r\n----------\r\nAlso contained in:\r\n[Flowers in the Attic / Petals on the Wind](https://openlibrary.org/works/OL16524231W)",
+    "links": [
+      {
+        "title": "Flowers in the Attic - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flowers_in_the_Attic",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Flowers in the Attic by Virginia Andrews – review",
+        "url": "https://www.theguardian.com/childrens-books-site/2015/jun/14/flowers-in-the-attic-virginia-andrews-review",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Virginia Andrews's shocking success",
+        "url": "https://www.theguardian.com/books/booksblog/2014/jan/20/virginia-andrews-success-flowers-in-the-attic",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "“Flowers in the Attic” Is the Best Book Ever* And Here Is Why",
+        "url": "https://thenewinquiry.com/blog/flowers-in-the-attic-is-the-best-book-ever-and-here-is-why/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Reading in the Attic",
+        "url": "https://www.newyorker.com/books/page-turner/reading-in-the-attic",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Were V.C. Andrews' Books Based on True Stories?",
+        "url": "https://www.completevca.com/bio_truestory.shtml",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "“I May Look Like Her, but Inside I Am Honorable!”",
+        "url": "https://slate.com/human-interest/2014/01/flowers-in-the-attic-by-v-c-andrews-and-teenage-girl-readers.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Flowers in the Attic",
+    "covers": [
+      14598487
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Truly, when I was very young, way back in the Fifties, I believed all of life would be like one long and perfect summer day."
+    },
+    "subject_places": [
+      "Gladstone",
+      "Pennsylvania",
+      "Foxworth Hall",
+      "Europe",
+      "Florida"
+    ],
+    "first_publish_date": "January 1979",
+    "subject_people": [
+      "Christopher Dollanganger",
+      "John Amos",
+      "Corrine Foxworth",
+      "Olivia Winfield",
+      "Malcolm Foxworth",
+      "Catherine Leigh Dollanganger",
+      "Christopher Garland Dollanganger Jr.",
+      "Carrie Dollanganger",
+      "Cory Dollanganger",
+      "Bartholomew Winslow"
+    ],
+    "location": "/works/OL134834W",
+    "key": "/works/OL134834W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL22019A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1957",
+      "1960"
+    ],
+    "subjects": [
+      "Gothic fiction",
+      "Psychological Thriller",
+      "series:dollanganger",
+      "doughnuts",
+      "incest",
+      "Psychological fiction",
+      "Fiction",
+      "abused children",
+      "brothers and sisters",
+      "grandparents",
+      "Novela",
+      "Hermanos",
+      "Ficcion",
+      "Abuso de niños",
+      "Niños maltratados",
+      "Abuelos",
+      "American fiction",
+      "Grandparent and child",
+      "Social isolation",
+      "Inheritance and succession",
+      "Fiction, horror",
+      "Dollanger family (fictitious characters), fiction",
+      "Large type books",
+      "Children",
+      "Health and hygiene",
+      "Families",
+      "Horror tales",
+      "Enfants",
+      "Romans",
+      "collectionid:vcadg",
+      "Fiction, general",
+      "Classics",
+      "Child abuse",
+      "Coming of age"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "excerpts": [
+      {
+        "excerpt": "It is so appropriate to color hope yellow, like that sun we seldom saw.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      },
+      {
+        "excerpt": "Truly, when I was very young, way back in the Fifties, I believed all of life would be like one long and perfect summer day."
+      }
+    ],
+    "genres": [
+      "/tags/OL171T",
+      "/tags/OL174T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 56,
+    "revision": 56,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-19T14:05:11.183754"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:27:32.857057"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "url": "https://openlibrary.org/works/OL24557376W.json",
+  "retrievedAt": "2026-12-06T00:12:50.774105+00:00",
+  "sha256": "f4ca33f751f565c521073cc9e9b945ffd57a1f2fbbdcd539003015aed59eb63f",
+  "data": {
+    "type": {
+      "key": "/type/work"
+    },
+    "title": "Man's Search for Meaning adapted for Young Adults [adaptation]",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL128213A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "covers": [
+      11203708
+    ],
+    "key": "/works/OL24557376W",
+    "subjects": [
+      "Frankl, viktor emil, 1905-1997",
+      "Holocaust, jewish (1939-1945), personal narratives",
+      "Holocaust, jewish (1939-1945), psychological aspects",
+      "Psychologists, biography",
+      "Austria, biography",
+      "Logotherapy",
+      "Frankl, Viktor E. (Viktor Emil), 1905-1997 -- Juvenile literature",
+      "Frankl, Viktor E. (Viktor Emil), 1905-1997",
+      "Frankl, Viktor E",
+      "Frankl, Viktor E., 1905-1997 (Viktor Emil)",
+      "Holocaust, Jewish (1939-1945) -- Personal narratives -- Juvenile literature",
+      "Holocaust, Jewish (1939-1945) -- Psychological aspects -- Juvenile literature",
+      "Psychologists -- Austria -- Biography -- Juvenile literature",
+      "Logotherapy -- Juvenile literature",
+      "Holocaust, Jewish (1939-1945)",
+      "Psychologists -- Austria -- Biography",
+      "Holocauste, 1939-1945 -- Récits personnels -- Ouvrages pour la jeunesse",
+      "Holocauste, 1939-1945 -- Aspect psychologique -- Ouvrages pour la jeunesse",
+      "Psychologues -- Autriche -- Biographies -- Ouvrages pour la jeunesse",
+      "Logothérapie -- Ouvrages pour la jeunesse",
+      "YOUNG ADULT NONFICTION -- Biography & Autobiography -- Historical",
+      "YOUNG ADULT NONFICTION -- History -- Holocaust",
+      "YOUNG ADULT NONFICTION -- Religion -- Judaism",
+      "Autobiographies",
+      "Personal narratives",
+      "Psychological aspects",
+      "Psychologists",
+      "Jewish psychotherapists -- Austria -- Biography",
+      "Holocaust, Jewish (1939-1945) -- Personal narratives",
+      "Holocaust, Jewish (1939-1945) -- Psychological aspects",
+      "Austria",
+      "Long Now Manual for Civilization"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 10,
+    "revision": 10,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2021-06-01T16:59:12.253303"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-13T10:39:23.328193"
+    }
+  }
+}

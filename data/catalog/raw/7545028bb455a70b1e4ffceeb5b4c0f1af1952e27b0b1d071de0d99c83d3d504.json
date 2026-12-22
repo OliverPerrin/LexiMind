@@ -1,0 +1,175 @@
+{
+  "url": "https://openlibrary.org/works/OL5819895W.json",
+  "retrievedAt": "2026-12-06T00:20:17.794035+00:00",
+  "sha256": "b6cfd26095c3d6b11f441119322e9b4916b8a44dd01fca19410e758f4f792a2f",
+  "data": {
+    "subjects": [
+      "Fantasy",
+      "Juvenile fiction",
+      "Dragons",
+      "Magic",
+      "Fiction",
+      "dwarves",
+      "humans",
+      "fighting",
+      "elves",
+      "Action & Adventure",
+      "Fantasy fiction",
+      "American Fantasy fiction",
+      "Mythical Creatures",
+      "Animals",
+      "Epic",
+      "Youths' writings",
+      "nyt:series-books=2008-10-05",
+      "New York Times bestseller",
+      "Heather's Pick",
+      "Magia",
+      "Adventure and adventurers",
+      "nyt:series_books=2011-06-11",
+      "Ficción juvenil",
+      "Novela fantástica",
+      "Science Fiction, Fantasy, & Magic",
+      "Fiction - Science Fiction",
+      "Spanish: Grades 3-4",
+      "Fantasy - General",
+      "Fairy Tales & Folklore - General",
+      "Fairy Tales & Folklore - Single Title",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 6",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Children's fiction",
+      "Dragons, fiction",
+      "Spanish language materials",
+      "Dragones",
+      "Novela juvenil",
+      "Adventure and adventurers, fiction",
+      "Magic, fiction",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Fantasmes",
+      "Young men",
+      "Juvenile literature",
+      "Roman pour la jeunesse",
+      "Science fiction",
+      "Juvenile Fantasy",
+      "American fiction",
+      "Translations into German",
+      "German language materials",
+      "Phantastische Erzählung",
+      "Romans, nouvelles",
+      "Écrits de jeunes",
+      "Flucht",
+      "Bedrohung",
+      "Drache",
+      "Männliche Jugend",
+      "Das Gute",
+      "Erwachsenwerden",
+      "Das Böse",
+      "Violence",
+      "War",
+      "Adventure",
+      "Young adult fiction"
+    ],
+    "key": "/works/OL5819895W",
+    "title": "Eragon",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1425963A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      13921600,
+      5239652,
+      468656,
+      2421301,
+      1048681,
+      7371910,
+      8314597,
+      233418,
+      6943975,
+      8596317,
+      8006237,
+      6495856,
+      7798848,
+      8556204,
+      8645974,
+      8758086,
+      10084061,
+      10505911,
+      12335983,
+      12372973,
+      13449635,
+      13122906,
+      13449817,
+      13686887,
+      13956822,
+      243296,
+      8636130,
+      8639120,
+      8673658,
+      10255111,
+      12939091,
+      14852713
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "One boy...\r\nOne dragon...\r\nA world of adventure.\r\n\r\nWhen Eragon finds a polished blue stone in the forest, he thinks it is the lucky discovery of a poor farm boy; perhaps it will buy his family meat for the winter. But when the stone brings a dragon hatchling, Eragon soon realizes he has stumbled upon a legacy nearly as old as the Empire itself.\r\n\r\nOvernight his simple life is shattered, and he is thrust into a perilous new world of destiny, magic, and power. With only an ancient sword and the advice of an old storyteller for guidance, Eragon and the fledgling dragon must navigate the dangerous terrain and dark enemies of an Empire ruled by a king whose evil knows no bounds.\r\n\r\nCan Eragon take up the mantle of the legendary Dragon Riders? The fate of the Empire may rest in his hands."
+    },
+    "subject_people": [
+      "Eragon"
+    ],
+    "subject_places": [
+      "Fantasy world of Alagaësia"
+    ],
+    "subject_times": [
+      "Fantasy",
+      "magic",
+      "Dragons"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL326107L"
+        },
+        "position": "1"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL169T"
+      },
+      {
+        "key": "/tags/OL164T"
+      },
+      {
+        "key": "/tags/OL179T"
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 33,
+    "revision": 33,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T18:01:52.014210"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:38:19.383104"
+    }
+  }
+}

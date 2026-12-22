@@ -1,0 +1,98 @@
+{
+  "url": "https://openlibrary.org/works/OL17823218W.json",
+  "retrievedAt": "2026-12-06T00:20:18.881457+00:00",
+  "sha256": "9d508c6c85172868a6a4061ed208bc806195b820c6ff0425472b1a5d4600d2b3",
+  "data": {
+    "title": "A Court of Wings and Ruin",
+    "key": "/works/OL17823218W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7115219A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      8506724,
+      8736836,
+      8736838,
+      8539071,
+      8818012,
+      12202660,
+      12539360,
+      13560802,
+      13732120,
+      13771263
+    ],
+    "subjects": [
+      "War stories",
+      "Fairy tales",
+      "Fantasy fiction",
+      "Women spies",
+      "Spy stories",
+      "Fiction",
+      "Children's fiction",
+      "Fairies, fiction",
+      "nyt:series-books=2017-05-21",
+      "New York Times bestseller",
+      "Fairies",
+      "Fantasy",
+      "Spies",
+      "collectionID:EanesChallenge",
+      "Juvenile fiction",
+      "Deception",
+      "Imaginary wars and battles",
+      "collectionID:AlpineChallenge",
+      "series:A_Court_of_Thorns_and_Roses"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Looming war threatens all Feyre holds dear in the third volume of the #1 New York Times bestselling A Court of Thorns and Roses series.\r\n\r\nFeyre has returned to the Spring Court, determined to gather information on Tamlin's manoeuvrings and the invading king threatening to bring Prythian to its knees. But to do so she must play a deadly game of deceit – and one slip may spell doom not only for Feyre, but for her world as well.\r\n\r\nAs war bears down upon them all, Feyre must decide who to trust amongst the dazzling and lethal High Lords – and hunt for allies in unexpected places.\r\n\r\nIn this thrilling third book in the #1 New York Times bestselling series from Sarah J. Maas, the earth will be painted red as mighty armies grapple for power over the one thing that could destroy them all."
+    },
+    "subject_places": [
+      "Prythian"
+    ],
+    "subject_people": [
+      "Nesta Archeron",
+      "Rhysand",
+      "Lucien Vanserra",
+      "Tamlin",
+      "Elain Archeron",
+      "Feyre Archeron",
+      "Azriel",
+      "Cassian"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327003L"
+        },
+        "position": "3"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 25,
+    "revision": 25,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2017-12-29T21:19:42.274320"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:11.434719"
+    }
+  }
+}

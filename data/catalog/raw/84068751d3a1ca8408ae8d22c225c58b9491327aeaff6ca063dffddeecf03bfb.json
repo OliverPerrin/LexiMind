@@ -1,0 +1,88 @@
+{
+  "url": "https://openlibrary.org/works/OL13806374W.json",
+  "retrievedAt": "2026-12-06T00:13:51.998372+00:00",
+  "sha256": "cacf9eae2088ce1072e166336bc35d406de62ace342c3ba43f5129165fdec66c",
+  "data": {
+    "first_publish_date": "2009",
+    "description": {
+      "type": "/type/text",
+      "value": "The most important question for any organization There's a naturally occurring pattern shared by the people and organizations that achieve the greatest long-term success. From Martin Luther King Jr. to Steve Jobs, from the pioneers of aviation to the founders of Southwest Airlines, the most inspiring leaders think, act, and communicate the exact same way—and it's the complete opposite of everyone else.The common thread, according to Simon Sinek, is that they all start with why. This simple question has the power to inspire others to achieve extraordinary things.Any organization can explain what it does; some can explain how; but very few can clearly articulate why. Why do we offer these particular products or services? Why do our customers choose us? Why do our employees stay (or leave)? Once you have those answers, teams get stronger, the mission clicks into place, and the path ahead becomes much clearer.Starting with why is the key to everything from putting a man on the moon to launching the iPod. Drawing on a wide range of fascinating examples, Sinek shows readers how to apply why to their culture, hiring decisions, product development, sales, marketing, and many other challenges. Some naturally think this way, but Sinek proves that anyone can learn how."
+    },
+    "title": "Start with why",
+    "lc_classifications": [
+      "HD57.7 .S549 2009"
+    ],
+    "key": "/works/OL13806374W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL6645079A"
+        }
+      }
+    ],
+    "dewey_number": [
+      "658.4/092"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Business",
+      "Nonfiction",
+      "Leadership",
+      "Management",
+      "Motivational",
+      "Entrepreneurship",
+      "Computer industry",
+      "Business & economics -> management -> leadership",
+      "Business & economics -> management -> principles of management",
+      "Business & economics -> management -> motivation",
+      "Business & economics -> management -> entrepreneurship",
+      "Business & economics -> business -> industries",
+      "Inspiration",
+      "Motivation",
+      "Communication",
+      "Purpose",
+      "Values",
+      "Culture",
+      "Trust",
+      "Credibility",
+      "Authenticity",
+      "Innovation",
+      "Long Now Manual for Civilization",
+      "Kooperativer Führungsstil",
+      "Berufserfolg",
+      "Ledarskap",
+      "Success in business",
+      "Alzheimer's disease",
+      "Treatment",
+      "Employee motivation"
+    ],
+    "covers": [
+      6395237,
+      8051750,
+      6819677,
+      8142523,
+      14811374,
+      8761345
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 11,
+    "revision": 11,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-11T10:41:34.006569"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T10:00:55.682535"
+    }
+  }
+}

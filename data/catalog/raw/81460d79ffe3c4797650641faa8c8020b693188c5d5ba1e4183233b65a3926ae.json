@@ -1,0 +1,81 @@
+{
+  "url": "https://openlibrary.org/works/OL1906484W.json",
+  "retrievedAt": "2026-12-06T00:13:45.331977+00:00",
+  "sha256": "af68865934dccb79bd904d68db74ac1f0cf5f44336bcd8e289c76e9fbb9cc3cd",
+  "data": {
+    "first_publish_date": "March 1, 2003",
+    "key": "/works/OL1906484W",
+    "title": "The Magic of Thinking Big",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1071215A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      480539,
+      1385846,
+      14418596,
+      407050,
+      409101,
+      6533964,
+      7892538,
+      13206246,
+      8970749,
+      13898321,
+      10670354,
+      12620399,
+      12648111,
+      13891465,
+      12334170
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "SUCCESS MEANS MANY WONDERFUL, POSITIVE THINGS."
+    },
+    "subjects": [
+      "Success",
+      "Success in business",
+      "Personal development",
+      "Motivation",
+      "Attitude",
+      "Thinking",
+      "Positive thinking",
+      "Goal setting",
+      "Visualization",
+      "Self-confidence",
+      "Belief",
+      "Achievement",
+      "Inspiration",
+      "Self-realization",
+      "Level of aspiration",
+      "Self-actualization (Psychology)",
+      "Psychology",
+      "Cheng gong xin li",
+      "Tong su du wu"
+    ],
+    "description": "The timeless and practical advice in The Magic of Thinking Big clearly demonstrates how you can:\r\nSell more\r\nManage better\r\nLead fearlessly\r\nEarn more\r\nEnjoy a happier, more fulfilling life \r\nWith applicable and easy-to-implement insights, you’ll discover:\r\nWhy believing you can succeed is essential\r\nHow to quit making excuses\r\nThe means to overcoming fear and finding confidence\r\nHow to develop and use creative thinking and dreaming\r\nWhy making (and getting) the most of your attitudes is critical\r\nHow to think right towards others\r\nThe best ways to make “action” a habit\r\nHow to find victory in defeat\r\nGoals for growth, and\r\nHow to think like a leader\r\n \r\n\"Believe Big,” says Schwartz. “The size of your success is determined by the size of your belief. Think little goals and expect little achievements. Think big goals and win big success. Remember this, too! Big ideas and big plans are often easier -- certainly no more difficult - than small ideas and small plans.\"",
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 13,
+    "revision": 13,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:33:06.069850"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-09T18:25:37.702127"
+    }
+  }
+}

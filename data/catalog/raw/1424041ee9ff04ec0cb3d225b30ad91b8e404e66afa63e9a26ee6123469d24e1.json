@@ -1,0 +1,176 @@
+{
+  "url": "https://openlibrary.org/search.json?q=key%3A%28%22%2Fworks%2FOL1673205W%22+OR+%22%2Fworks%2FOL16806877W%22+OR+%22%2Fworks%2FOL16807730W%22+OR+%22%2Fworks%2FOL16819897W%22+OR+%22%2Fworks%2FOL16820059W%22+OR+%22%2Fworks%2FOL16821606W%22+OR+%22%2Fworks%2FOL17054790W%22+OR+%22%2Fworks%2FOL17075811W%22+OR+%22%2Fworks%2FOL17076473W%22+OR+%22%2Fworks%2FOL17076678W%22+OR+%22%2Fworks%2FOL17078706W%22+OR+%22%2Fworks%2FOL17184556W%22+OR+%22%2Fworks%2FOL17203232W%22+OR+%22%2Fworks%2FOL17231441W%22+OR+%22%2Fworks%2FOL17319838W%22+OR+%22%2Fworks%2FOL17332479W%22+OR+%22%2Fworks%2FOL17352669W%22+OR+%22%2Fworks%2FOL17356252W%22+OR+%22%2Fworks%2FOL17356883W%22+OR+%22%2Fworks%2FOL17360811W%22+OR+%22%2Fworks%2FOL17370186W%22+OR+%22%2Fworks%2FOL17508740W%22+OR+%22%2Fworks%2FOL17546674W%22+OR+%22%2Fworks%2FOL17603394W%22+OR+%22%2Fworks%2FOL17606111W%22+OR+%22%2Fworks%2FOL17610507W%22+OR+%22%2Fworks%2FOL17610986W%22+OR+%22%2Fworks%2FOL17619932W%22+OR+%22%2Fworks%2FOL17641518W%22+OR+%22%2Fworks%2FOL17713267W%22+OR+%22%2Fworks%2FOL17714701W%22+OR+%22%2Fworks%2FOL17715454W%22+OR+%22%2Fworks%2FOL17715915W%22+OR+%22%2Fworks%2FOL17716925W%22+OR+%22%2Fworks%2FOL17732W%22+OR+%22%2Fworks%2FOL17762235W%22+OR+%22%2Fworks%2FOL17778665W%22+OR+%22%2Fworks%2FOL17793648W%22+OR+%22%2Fworks%2FOL17795349W%22+OR+%22%2Fworks%2FOL17797130W%22%29&limit=40&fields=key%2Creadinglog_count",
+  "retrievedAt": "2026-12-06T00:24:04.392321+00:00",
+  "sha256": "59a4264315a47796f5098f7db457def48252cf9bc55807b4e71af3c5515df43d",
+  "data": {
+    "numFound": 40,
+    "start": 0,
+    "numFoundExact": true,
+    "num_found": 40,
+    "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+    "q": "key:(\"/works/OL1673205W\" OR \"/works/OL16806877W\" OR \"/works/OL16807730W\" OR \"/works/OL16819897W\" OR \"/works/OL16820059W\" OR \"/works/OL16821606W\" OR \"/works/OL17054790W\" OR \"/works/OL17075811W\" OR \"/works/OL17076473W\" OR \"/works/OL17076678W\" OR \"/works/OL17078706W\" OR \"/works/OL17184556W\" OR \"/works/OL17203232W\" OR \"/works/OL17231441W\" OR \"/works/OL17319838W\" OR \"/works/OL17332479W\" OR \"/works/OL17352669W\" OR \"/works/OL17356252W\" OR \"/works/OL17356883W\" OR \"/works/OL17360811W\" OR \"/works/OL17370186W\" OR \"/works/OL17508740W\" OR \"/works/OL17546674W\" OR \"/works/OL17603394W\" OR \"/works/OL17606111W\" OR \"/works/OL17610507W\" OR \"/works/OL17610986W\" OR \"/works/OL17619932W\" OR \"/works/OL17641518W\" OR \"/works/OL17713267W\" OR \"/works/OL17714701W\" OR \"/works/OL17715454W\" OR \"/works/OL17715915W\" OR \"/works/OL17716925W\" OR \"/works/OL17732W\" OR \"/works/OL17762235W\" OR \"/works/OL17778665W\" OR \"/works/OL17793648W\" OR \"/works/OL17795349W\" OR \"/works/OL17797130W\")",
+    "offset": null,
+    "docs": [
+      {
+        "readinglog_count": 2927,
+        "key": "/works/OL17732W"
+      },
+      {
+        "readinglog_count": 6226,
+        "key": "/works/OL17075811W"
+      },
+      {
+        "readinglog_count": 4625,
+        "key": "/works/OL17352669W"
+      },
+      {
+        "readinglog_count": 4892,
+        "key": "/works/OL17370186W"
+      },
+      {
+        "readinglog_count": 3219,
+        "key": "/works/OL17714701W"
+      },
+      {
+        "readinglog_count": 4793,
+        "key": "/works/OL17713267W"
+      },
+      {
+        "readinglog_count": 1090,
+        "key": "/works/OL1673205W"
+      },
+      {
+        "readinglog_count": 2561,
+        "key": "/works/OL17332479W"
+      },
+      {
+        "readinglog_count": 3752,
+        "key": "/works/OL17508740W"
+      },
+      {
+        "readinglog_count": 1465,
+        "key": "/works/OL16821606W"
+      },
+      {
+        "readinglog_count": 2086,
+        "key": "/works/OL17356883W"
+      },
+      {
+        "readinglog_count": 1695,
+        "key": "/works/OL17076678W"
+      },
+      {
+        "readinglog_count": 2445,
+        "key": "/works/OL17606111W"
+      },
+      {
+        "readinglog_count": 2357,
+        "key": "/works/OL17610986W"
+      },
+      {
+        "readinglog_count": 1926,
+        "key": "/works/OL17360811W"
+      },
+      {
+        "readinglog_count": 1739,
+        "key": "/works/OL17603394W"
+      },
+      {
+        "readinglog_count": 1735,
+        "key": "/works/OL17184556W"
+      },
+      {
+        "readinglog_count": 2956,
+        "key": "/works/OL17078706W"
+      },
+      {
+        "readinglog_count": 1413,
+        "key": "/works/OL17715454W"
+      },
+      {
+        "readinglog_count": 1207,
+        "key": "/works/OL16807730W"
+      },
+      {
+        "readinglog_count": 1468,
+        "key": "/works/OL17054790W"
+      },
+      {
+        "readinglog_count": 1146,
+        "key": "/works/OL17076473W"
+      },
+      {
+        "readinglog_count": 1127,
+        "key": "/works/OL17356252W"
+      },
+      {
+        "readinglog_count": 1273,
+        "key": "/works/OL17793648W"
+      },
+      {
+        "readinglog_count": 1039,
+        "key": "/works/OL17797130W"
+      },
+      {
+        "readinglog_count": 740,
+        "key": "/works/OL16820059W"
+      },
+      {
+        "readinglog_count": 572,
+        "key": "/works/OL16806877W"
+      },
+      {
+        "readinglog_count": 581,
+        "key": "/works/OL17641518W"
+      },
+      {
+        "readinglog_count": 727,
+        "key": "/works/OL17203232W"
+      },
+      {
+        "readinglog_count": 583,
+        "key": "/works/OL17319838W"
+      },
+      {
+        "readinglog_count": 715,
+        "key": "/works/OL17546674W"
+      },
+      {
+        "readinglog_count": 445,
+        "key": "/works/OL17716925W"
+      },
+      {
+        "readinglog_count": 321,
+        "key": "/works/OL17610507W"
+      },
+      {
+        "readinglog_count": 632,
+        "key": "/works/OL17231441W"
+      },
+      {
+        "readinglog_count": 258,
+        "key": "/works/OL17619932W"
+      },
+      {
+        "readinglog_count": 304,
+        "key": "/works/OL17778665W"
+      },
+      {
+        "readinglog_count": 358,
+        "key": "/works/OL17795349W"
+      },
+      {
+        "readinglog_count": 432,
+        "key": "/works/OL16819897W"
+      },
+      {
+        "readinglog_count": 348,
+        "key": "/works/OL17762235W"
+      },
+      {
+        "readinglog_count": 59,
+        "key": "/works/OL17715915W"
+      }
+    ]
+  }
+}

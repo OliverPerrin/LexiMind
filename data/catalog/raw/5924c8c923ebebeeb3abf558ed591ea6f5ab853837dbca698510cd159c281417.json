@@ -1,0 +1,98 @@
+{
+  "url": "https://openlibrary.org/works/OL17797857W.json",
+  "retrievedAt": "2026-12-06T00:08:09.835479+00:00",
+  "sha256": "be89a56af3fcb7461cba175460a3bfbc9a7c151303f97df91d6aae8fd0982245",
+  "data": {
+    "title": "One Of Us Is Lying",
+    "subjects": [
+      "Children's fiction",
+      "Mystery and detective stories",
+      "Murder, fiction",
+      "Schools, fiction",
+      "Young adult fiction",
+      "Juvenile fiction",
+      "Fiction",
+      "YOUNG ADULT FICTION / Social Themes / Friendship",
+      "Murder",
+      "YOUNG ADULT FICTION / Mysteries & Detective Stories",
+      "High schools",
+      "Schools",
+      "Murder suspects",
+      "YOUNG ADULT FICTION / Thrillers & Suspense",
+      "Young adult fiction, mysteries & detective stories",
+      "Young adult fiction, romance, contemporary",
+      "Young adult fiction, thrillers & suspense, general",
+      "nyt:young-adult-paperback-monthly=2023-04-09",
+      "New York Times bestseller",
+      "English language",
+      "nyt:young-adult-hardcover=2017-07-09"
+    ],
+    "key": "/works/OL17797857W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7399550A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL9947293A"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL12044473A"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      12503935,
+      8185007,
+      8870575,
+      8870570,
+      13669622,
+      12249943,
+      8067643,
+      14020762,
+      13899996,
+      14020763
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Pay close attention and you might solve this.\r\nOn Monday afternoon, five students at Bayview High walk into detention.\r\n\r\n    Bronwyn, the brain, is Yale-bound and never breaks a rule.\r\n    Addy, the beauty, is the picture-perfect homecoming princess.\r\n    Nate, the criminal, is already on probation for dealing.\r\n    Cooper, the athlete, is the all-star baseball pitcher.\r\n    And Simon, the outcast, is the creator of Bayview High’s notorious gossip app.\r\n \r\nOnly, Simon never makes it out of that classroom. Before the end of detention Simon's dead. And according to investigators, his death wasn’t an accident. On Monday, he died. But on Tuesday, he’d planned to post juicy reveals about all four of his high-profile classmates, which makes all four of them suspects in his murder. Or are they the perfect patsies for a killer who’s still on the loose?\r\n\r\nEveryone has secrets, right? What really matters is how far you would go to protect them."
+    },
+    "subject_places": [
+      "School"
+    ],
+    "genres": [
+      "/tags/OL175T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 18,
+    "revision": 18,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2017-10-16T03:14:49.292040"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:20:55.058812"
+    }
+  }
+}

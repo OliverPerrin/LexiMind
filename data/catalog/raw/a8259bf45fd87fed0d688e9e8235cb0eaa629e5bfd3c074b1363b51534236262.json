@@ -1,0 +1,97 @@
+{
+  "url": "https://openlibrary.org/works/OL1672346W.json",
+  "retrievedAt": "2026-12-06T00:14:55.242573+00:00",
+  "sha256": "59ac1e2588d83841a6c6645e8fc0857bc31474cdb79a46763df88a761985a501",
+  "data": {
+    "description": "When three hungry soldiers come to a town where all the food has been hidden, they set out to make soup of water and stones, and all the town enjoys a feast.",
+    "title": "Stone soup",
+    "covers": [
+      429038,
+      4656057,
+      5368971,
+      433551,
+      433550,
+      5368970,
+      4858293,
+      5195044,
+      439117
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Three soldiers trudged down a road in a strange country."
+    },
+    "subject_places": [
+      "France",
+      "Francia"
+    ],
+    "first_publish_date": "1947",
+    "key": "/works/OL1672346W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL188320A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Folklore",
+      "Soups",
+      "Spanish language",
+      "Picture books",
+      "Vocabulary",
+      "Readers",
+      "Juvenile fiction",
+      "Fiction",
+      "Novela juvenil",
+      "Juvenile literature",
+      "History",
+      "Children's fiction",
+      "Folklore, france",
+      "Soldiers, fiction",
+      "soup",
+      "neighbors",
+      "Caldecott Honor",
+      "Europe, fiction",
+      "collectionID:caldecotthonor40",
+      "France, fiction",
+      "Food, fiction",
+      "Short stories",
+      "Cooking, fiction",
+      "Caldecott Medal",
+      "award:Caldecott_award",
+      "lexile:550",
+      "lexile_range:501-600",
+      "lexile_code:AD",
+      "age:min:3",
+      "age:max:8",
+      "grade:min:Preschool",
+      "grade:max:3"
+    ],
+    "subject_people": [
+      "soldier"
+    ],
+    "lc_classifications": [
+      "PZ",
+      "PZ23.B76 D7"
+    ],
+    "dewey_number": [
+      "FIC"
+    ],
+    "latest_revision": 28,
+    "revision": 28,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:06:25.969357"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2024-01-07T09:42:17.919558"
+    }
+  }
+}

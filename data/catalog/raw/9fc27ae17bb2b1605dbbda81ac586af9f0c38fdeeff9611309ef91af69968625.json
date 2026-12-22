@@ -1,0 +1,113 @@
+{
+  "url": "https://openlibrary.org/works/OL5749847W.json",
+  "retrievedAt": "2026-12-06T00:13:56.441404+00:00",
+  "sha256": "3cf0efdc8c7c587727e1ca8a615504644ff031cf93629e866326ab5603cd8ec2",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "In this stunning new book, Malcolm Gladwell takes us on an intellectual journey through the world of \"outliers\"--the best and the brightest, the most famous and the most successful. He asks the question: what makes high-achievers different? His answer is that we pay too much attention to what successful people are like, and too little attention to where they are from: that is, their culture, their family, their generation, and the idiosyncratic experiences of their upbringing. Along the way he explains the secrets of software billionaires, what it takes to be a great soccer player, why Asians are good at math, and what made the Beatles the greatest rock band.  Brilliant and entertaining, OUTLIERS is a landmark work that will simultaneously delight and illuminate."
+    },
+    "title": "Outliers",
+    "covers": [
+      10021591,
+      7281399,
+      10858646,
+      6581522,
+      3371416,
+      9083008,
+      7091412,
+      7684290,
+      8762882,
+      10533978,
+      7941411,
+      12371221,
+      15032287,
+      14467395
+    ],
+    "subjects": [
+      "Psychology",
+      "Business",
+      "Successful people",
+      "Success",
+      "Nonfiction",
+      "nyt:paperback_business_books=2012-02-25",
+      "New York Times bestseller",
+      "Interpersonal relations",
+      "Social interaction",
+      "Inductee",
+      "Erfolg",
+      "Famous Persons",
+      "LEADERSHIP",
+      "Framgång",
+      "Achievement",
+      "Exito",
+      "New York Times reviewed",
+      "Social Environment",
+      "Celebrities",
+      "BUSINESS & ECONOMICS",
+      "Social Psychology",
+      "Economics",
+      "General",
+      "Social sciences -> psychology -> general",
+      "Bf637.s8 g533 2013",
+      "Bf 637.s8 g543o 2013",
+      "302",
+      "Success, psychological aspects",
+      "Health behavior"
+    ],
+    "key": "/works/OL5749847W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL1398754A"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "comment": "https://kindle.amazon.com/most_popular",
+        "excerpt": "Those three things—autonomy, complexity, and a connection between effort and reward—are, most people agree, the three qualities that work has to have if it is to be satisfying.",
+        "author": {
+          "key": "/people/george08"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "url": "https://www.nytimes.com/2008/11/18/books/18kaku.html",
+        "title": "New York Times review",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "https://www.nytimes.com/2008/11/30/books/review/Leonhardt-t.html",
+        "title": "New York Times review",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 129,
+    "revision": 129,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T11:13:37.132635"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:15:28.371000"
+    }
+  }
+}

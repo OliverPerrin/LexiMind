@@ -1,0 +1,233 @@
+{
+  "url": "https://openlibrary.org/works/OL14856842W.json",
+  "retrievedAt": "2026-12-06T00:12:54.070164+00:00",
+  "sha256": "be67eddcfe062631c8a92695810df80ca33023db6e109798993a6169bea0db2a",
+  "data": {
+    "description": "Night is Elie Wiesel's masterpiece, a candid, horrific, and deeply poignant autobiographical account of his survival as a teenager in the Nazi death camps. This new translation by Marion Wiesel, Elie's wife and frequent translator, presents this seminal memoir in the language and spirit truest to the author's original intent. And in a substantive new preface, Elie reflects on the enduring importance of Night and his lifelong, passionate dedication to ensuring that the world never forgets man's capacity for inhumanity to man. Night offers much more than a litany of the daily terrors, everyday perversions, and rampant sadism at Auschwitz and Buchenwald; it also eloquently addresses many of the philosophical as well as personal questions implicit in any serious consideration of what the Holocaust was, what it meant, and what its legacy is and will be. - Publisher.\r\n\r\nNight is Elie Wiesel's account of his childhood experiences in a Hungarian ghetto and the Nazi death camps of Auschwitz and Buchenwald.\r\n\r\nAlso contained in:\r\n\r\n[Night with Related Readings](https://openlibrary.org/works/OL268513W/Night_with_Related_Readings)\r\n[La Nuit / L'Aube / Le Jour](https://openlibrary.org/works/OL14856828W/La_Nuit_L'Aube_Le_Jour)",
+    "links": [
+      {
+        "title": "Night (book) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Night_(book)",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Yiddish Book Center's Great Jewish Books Teacher Resources",
+        "url": "http://www.teachgreatjewishbooks.org/resource-kits/elie-wiesels-night#resources",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Elie Wiesel and the Scandal of Jewish Rage - jstor",
+        "url": "https://www.jstor.org/stable/4467484",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "La Nuit (Wiesel) - Wikipedia",
+        "url": "https://fr.wikipedia.org/wiki/La_Nuit_(Wiesel)",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "La nuit, Elie Wiesel - Souvenirs d'Auschwitz-Birkenau",
+        "url": "https://www.alleedescuriosites.com/la-nuit-elie-wiesel/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Elie Wiesel est mort : pourquoi il faut relire \"La Nuit\", son chef ...",
+        "url": "http://leplus.nouvelobs.com/contribution/1538032-elie-wiesel-la-nuit-et-l-homme-decoupe.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "VIAF ID: 5144151965293400470007 (Work)",
+        "url": "http://viaf.org/viaf/5144151965293400470007",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "La Nuit",
+    "covers": [
+      9154540,
+      98002,
+      -1
+    ],
+    "subject_places": [
+      "Romania",
+      "Sighet",
+      "Sighet (Romania)",
+      "Europe",
+      "Poland",
+      "Eastern Germany",
+      "Auschwitz",
+      "Buchenwald",
+      "Nazi Germany",
+      "Weimar",
+      "Jerusalem",
+      "Hungary",
+      "Galacia",
+      "Kolomay",
+      "Monowitz",
+      "Buna",
+      "Gleiwitz",
+      "Transylvania (Romania)"
+    ],
+    "first_publish_date": "1956",
+    "subject_people": [
+      "Elie Wiesel (1928-2016)",
+      "Allies",
+      "Hilda Wiesel",
+      "Beatrice Wiesel",
+      "Tzipora Wiesel",
+      "Chlomo Wiesel",
+      "Moshe the Beadle",
+      "God",
+      "Gestapo",
+      "SS",
+      "Sixth Armored Division"
+    ],
+    "key": "/works/OL14856842W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL20891A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "They called him Moshe the Beadle, as though he had never had a surname in his life.",
+        "comment": "first sentence.",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "subjects": [
+      "Holocaust literature",
+      "death marches",
+      "Talmud",
+      "Siege of Jerusalem",
+      "Cabala",
+      "Hasidism",
+      "yellow badges",
+      "Kaddish",
+      "death of God",
+      "Buchenwald Resistance",
+      "Concentration camps",
+      "World War, 1939-1945",
+      "Jewish Personal narratives",
+      "Children in the Holocaust",
+      "Holocaust survivors",
+      "Personal narratives",
+      "Jewish authors",
+      "Modern Literature",
+      "French Authors",
+      "History",
+      "Jews",
+      "Ethnic relations",
+      "Holocaust, Jewish (1939-1945)",
+      "Childhood and youth",
+      "Biography",
+      "Youth",
+      "Genocide",
+      "Persecutions",
+      "Children",
+      "Creative nonfiction",
+      "Autobiography",
+      "war and conflict",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Fiction, fantasy, general",
+      "Fiction, science fiction, general",
+      "Holocaust, jewish (1939-1945), personal narratives",
+      "Fiction, general",
+      "Romance literature",
+      "Jews, biography",
+      "Jews, romania",
+      "Romania, biography",
+      "Fiction, suspense",
+      "Fiction, thrillers, general",
+      "Poetry (poetic works by one author)",
+      "Canadian drama (dramatic works by one author)",
+      "Philosophy",
+      "Wiesel, elie, 1928-2016",
+      "Transylvania (romania)",
+      "Fiction, thrillers, suspense",
+      "Literature, collections",
+      "Holocaust, 1939-1945",
+      "History and criticism",
+      "Prisoners' writings, Romanian",
+      "Study and teaching (Secondary)",
+      "Wiesel, elie , 1928-2016",
+      "Childhood and youthwiesel, elie , 1928-2016",
+      "World war, 1939-1945--personal narratives, jewish",
+      "Holocaust, jewish (1939-1945)--personal narratives",
+      "Jews--romania--sighet--biography",
+      "Holocaust, jewish (1939-1945)--romania--sighet--personal narratives",
+      "Concentration camps--autobiography",
+      "Holocaust",
+      "Holocaust--autobiography",
+      "Jews--autobiography",
+      "Ds135.r73 w54813 2006",
+      "D810.j4 w514 2006",
+      "Ds135 .r73 w651n 2006",
+      "Second world war",
+      "Kabbalah",
+      "Holocaust, jewish (1939-1945) fast (ocolc)fst00958866",
+      "Personal memoirs",
+      "English & college success -> english -> biography & autobiography",
+      "Social sciences -> history -> jewish history",
+      "Holocaust, Jewish (1935-1945)",
+      "Förintelsen",
+      "Personliga berättelser"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_times": [
+      "20th century",
+      "1944",
+      "1945",
+      "1941"
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "They called him Moche the Beadle, as though he had never had a surname in his life."
+    },
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL179T",
+      "/tags/OL180T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 77,
+    "revision": 77,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-07T22:09:47.915939"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T22:13:08.726882"
+    }
+  }
+}

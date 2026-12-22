@@ -1,0 +1,105 @@
+{
+  "url": "https://openlibrary.org/works/OL77015W.json",
+  "retrievedAt": "2026-12-06T00:15:37.685088+00:00",
+  "sha256": "8dda2857cd1d281648e27afd74419cb87fc6dfa9e79fd89cb96301c9ff3c903e",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Murder and injustice in a small townJohn Grisham's first work of non-fiction, an exploration of small town justice gone terribly awry, is his most extraordinary legal thriller yet. In the major league draft of 1971, the first player chosen from the State of Oklahoma was Ron Williamson. When he signed with the Oakland A's, he said goodbye to his hometown of Ada and left to pursue his dreams of big league glory. Six years later he was back, his dreams broken by a bad arm and bad habits - drinking, drugs and women. He began to show signs of mental illness. Unable to keep a job, he moved in with his mother and slept 20 hours a day on her sofa. In 1982, a 21 year-old cocktail waitress in Ada named Debra Sue Carter was raped and murdered, and for five years the police could not solve the crime. For reasons that were never clear, they suspected Ron Williamson and his friend Dennis Fritz. The two were finally arrested in 1987 and charged with capital murder. With no physical evidence, the prosecution's case was built on junk science and the testimony of jaihouse snitches and convicts. Dennis Fritz was found guilty and given a life sentence. Ron Williamson was sent to Death Row. If you believe that in America you are innocent until proven guilty, this book will shock you. If you believe in the death penalty, this book will disturb you. If you believe the criminal justice system is fair, this book will infuriate you."
+    },
+    "title": "The Innocent Man",
+    "covers": [
+      9322895,
+      -1,
+      10187206,
+      11196082,
+      11816697
+    ],
+    "subject_places": [
+      "Oklahoma",
+      "United States"
+    ],
+    "subjects": [
+      "Judicial error",
+      "Trials, litigation",
+      "Trials (Murder)",
+      "True Crime",
+      "Capital punishment",
+      "Biography & Autobiography",
+      "Sociology",
+      "Nonfiction",
+      "Legal System",
+      "Murder - General",
+      "Penology",
+      "True Crime / Espionage",
+      "Williamson, Ronald Keith, 1953-2004",
+      "Mentally ill",
+      "Administration of Criminal justice",
+      "Judicial corruption",
+      "Biography",
+      "Trials (Rape)",
+      "Trials (Homicide)",
+      "Capital punishmnet",
+      "Large type books",
+      "Criminal justice, administration of",
+      "Mentally ill, biography",
+      "nyt:combined-print-and-e-book-nonfiction=2019-01-13",
+      "New York Times bestseller",
+      "New York Times reviewed",
+      "Audiobooks",
+      "SOCIAL SCIENCE / Penology"
+    ],
+    "subject_people": [
+      "Ronald Keith Williamson (1953-2004)",
+      "Ronald Keith - Processo Williamson"
+    ],
+    "key": "/works/OL77015W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL39329A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "url": "http://www.nytimes.com/2006/10/09/books/09masl.html",
+        "title": "New York Times review",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "http://www.nytimes.com/2006/12/10/books/review/Lewine.t.html",
+        "title": "New York Times review",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL166T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 44,
+    "revision": 44,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-16T10:23:53.515424"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:02:19.026050"
+    }
+  }
+}

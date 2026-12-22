@@ -1,0 +1,197 @@
+{
+  "url": "https://openlibrary.org/works/OL695408W.json",
+  "retrievedAt": "2026-12-06T00:12:43.205496+00:00",
+  "sha256": "b8a4108b101165b7d78c7cb2454638a9574bee56879069c811ac28cf9970f230",
+  "data": {
+    "title": "Leonardo",
+    "covers": [
+      919361,
+      4898540,
+      4898539,
+      1261404,
+      6523270
+    ],
+    "subject_places": [
+      "Italy",
+      "England",
+      "Saint Petersburg",
+      "London",
+      "Russia (Federation)",
+      "Turin"
+    ],
+    "subjects": [
+      "Exhibitions",
+      "Knowledge",
+      "Early works to 1800",
+      "Windsor Castle",
+      "Biblioteca ambrosiana",
+      "Catalogs",
+      "Engineering",
+      "Hydraulics",
+      "Italian Manuscripts",
+      "Proportion (Art)",
+      "Research",
+      "Inventions",
+      "Human anatomy",
+      "Alte Pinakothek (Munich, Germany)",
+      "Manuscripts",
+      "Illumination of books and mauscripts",
+      "Artistic Anatomy",
+      "Architecture",
+      "Gosudarstvennyĭ Ėrmitazh (Russia)",
+      "Art",
+      "Influence",
+      "Catalogues raisonnés",
+      "Italy",
+      "Painters",
+      "Art collections",
+      "Male nude in art",
+      "Windsor Castle. Royal Library",
+      "Criticism and interpretation",
+      "Proportion (Anthropometry) in art",
+      "Hydrodynamics",
+      "Italian Drawing",
+      "Science",
+      "Renaissance Drawing",
+      "Leonardo,",
+      "Renaissance Architecture",
+      "Painting",
+      "Drawing",
+      "Mechanics",
+      "Human figure in art",
+      "Machinery in art",
+      "Biography",
+      "Artists' preparatory studies",
+      "Technology",
+      "Leonardo da Vinci school",
+      "Machinery",
+      "Last supper (Leonardo, da Vinci)",
+      "Italian Mural painting and decoration",
+      "Peinture et decoration murales italiennes",
+      "Derniere Cene dans l'art",
+      "Critique et interpretation",
+      "PRO Gotham Book Mart (former owner) (Gotham Book Mart Collection copy)",
+      "Renaissance Mural painting and decoration",
+      "Last Supper in art",
+      "Peinture et decoration murales de la Renaissance",
+      "CHR 1999",
+      "Schilderkunst",
+      "Theorieen",
+      "Individual artists",
+      "Leonardo",
+      "Drawing & drawings",
+      "History of science",
+      "Other prose: 16th to 18th centuries",
+      "History - Renaissance",
+      "Biography/Autobiography",
+      "Biography & Autobiography",
+      "Art & Art Instruction",
+      "Individual Artist",
+      "European",
+      "General",
+      "Private collections",
+      "Non-classifiable",
+      "Painting, early works to 1800",
+      "Malerei",
+      "Artists",
+      "Windsor castle, exhibitions",
+      "Anatomy, artistic",
+      "Windsor, house of, art collections",
+      "Illumination of books and manuscripts",
+      "Bibliography",
+      "Codice atlantico",
+      "Codex Leicester",
+      "Contributions in Renaissance architecture",
+      "Historisches Museum der Pfalz (Speyer, Germany)",
+      "Leonardo, da vinci, 1452-1519",
+      "Renaissance Art",
+      "Drawing, Italian"
+    ],
+    "subject_people": [
+      "Leonardo da Vinci (1452-1519)",
+      "Jesus Christ",
+      "Mary Mother of Jesus Christ",
+      "House of Windsor",
+      "Mary Blessed Virgin, Saint",
+      "Giorgio Castelfranco (1896-)",
+      "Leonardo da Vinci (1452-1519,)",
+      "Paolo D'Ancona"
+    ],
+    "key": "/works/OL695408W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL54736A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL3197787A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL3197788A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL3197789A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL337819A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL135568A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "15th century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "Bill Gates bought the Codex Leicester a notebook of Leonardo da Vinci's scientific observations and theories in 1994 from the estate of Armand Hammer for $30.8 million. Last year Gates loaned the work to Australia's Powerhouse Museum, which prepared this companion to its exhibition. No longer in codex form (the pages were bound in the 1600s, but Gates had the binding dismantled for digital reproduction), the manuscript ranges over topics from fossils to astronomy. Each recto of this edition reproduces one of Leonardo's pages, written in mirror-script Italian with sketches jotted in the margins; a discussion (but not a translation) appears on the verso. It includes an introduction to Leonardo's life, but no index."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 42,
+    "revision": 42,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T01:38:41.938500"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T01:59:41.223863"
+    }
+  }
+}

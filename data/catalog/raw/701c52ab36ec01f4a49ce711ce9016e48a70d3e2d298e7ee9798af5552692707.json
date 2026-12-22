@@ -1,0 +1,57 @@
+{
+  "url": "https://openlibrary.org/works/OL21216897W.json",
+  "retrievedAt": "2026-12-06T00:15:28.848935+00:00",
+  "sha256": "020891f41e45964ae1483b36de1479754df63063d3aa777ed4cc94fa2806ecf6",
+  "data": {
+    "title": "Talking With Psychopaths and Savages",
+    "subjects": [
+      "Sociology",
+      "True Crime",
+      "Nonfiction",
+      "Crime",
+      "Psychology"
+    ],
+    "key": "/works/OL21216897W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2829522A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "identifiers": {
+      "librarything": [
+        "26822239"
+      ]
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "The leading writer and criminologist directs his uncompromising gaze on a growing phenomenon - so-called 'rampage killers', whose random multiple killings invariably leave entire communities in shock and mourning.\r\n\r\nA natural subject for the UK's bestselling true-crime a study of people who randomly kill large numbers of others (spree killers), or who set out to do so in specific places or situations (mass killers). Because of the ease of obtaining firearms in the USA, many of these, inevitably, are American, but there have been other recent examples in New Zealand and Norway, while three major mass shootings took place in the UK at Hungerford in 1987 (17 dead, including the killer), Dunblane in 1996 (18, including the killer), and in Cumbria in 2010 (13, including the killer).\r\n\r\nAs such killings become more frequent, it is easy to blame them on the ready availability of firearms and weak or non-existent background checks, even though many countries, including the UK, have extremely robust firearms legislation. What is more difficult to establish, however, is the motivation behind such some are occasioned by grievance, real or imagined, while others have their origins in a sense of failure or feelings of inadequacy. Other killers, however, seem to be driven by a desire for power over their fellow humans, often coupled with an overriding contempt for the lives of others. In search of answers to the questions raised, Christopher Berry-Dee offers case studies in some of the most infamous mass killings of the past fifty years, from school massacres to workplace killings, hate crimes to familicides. In doing so he demonstrates, chillingly, that such murders are almost impossible to predict, and therefore almost impossible to prevent."
+    },
+    "subtitle": "Mass Murderers and Spree Killers",
+    "genres": [
+      "/tags/OL166T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 6,
+    "revision": 6,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2020-08-13T18:24:32.974037"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:11.434719"
+    }
+  }
+}

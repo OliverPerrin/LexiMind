@@ -1,0 +1,122 @@
+{
+  "url": "https://openlibrary.org/works/OL15155002W.json",
+  "retrievedAt": "2026-12-06T00:12:24.262191+00:00",
+  "sha256": "b528e2941b223c7e826c7823e0119ef8b9d8ce696d872839678fc9cc3ad42845",
+  "data": {
+    "description": "An ugly and unloved duckling turns out to be a beautiful swan.",
+    "title": "The Ugly Duckling",
+    "covers": [
+      446546,
+      1357791,
+      2590355,
+      2590356,
+      8912590,
+      10325921,
+      12371155,
+      1255541,
+      10994978,
+      1357964,
+      1357897,
+      1288920,
+      12163465,
+      3351144,
+      3334585,
+      5264743,
+      2685236,
+      3351060,
+      5268026,
+      2271689,
+      7355803,
+      7482568,
+      10547640,
+      11353031,
+      11980629,
+      12098528,
+      12504826
+    ],
+    "subject_places": [
+      "Denmark"
+    ],
+    "subjects": [
+      "Ducklings",
+      "Swans",
+      "Juvenile literature",
+      "Fairy tales",
+      "Translations into English",
+      "Children's stories, Danish",
+      "Folklore",
+      "Juvenile fiction",
+      "Ducks",
+      "Fiction",
+      "Children's literature",
+      "Self-perception",
+      "Child and youth fiction",
+      "Children's fiction",
+      "Readers",
+      "Children's stories, English",
+      "Picture books for children",
+      "TÓFK",
+      "Gyermek",
+      "Irodalom",
+      "Mese (műfaj)",
+      "Drama",
+      "Reading materials",
+      "Cuentos de hadas",
+      "Spanish language",
+      "Ugliness",
+      "Patos",
+      "Literatura juvenil",
+      "Comic and Graphic Books",
+      "Sign language",
+      "Means of communication",
+      "Deaf",
+      "Classic Fairy Tales",
+      "Literature and fiction, juvenile",
+      "Children's stories, Polish",
+      "Translations from Danish",
+      "Toy and movable books",
+      "Cartoons and comics",
+      "Deaf, education",
+      "Deaf, books for the",
+      "Ducks, fiction",
+      "Swans, fiction",
+      "Legends",
+      "Myths & fables",
+      "Fiction - animals",
+      "Folklore & mythology",
+      "Children - fiction & literature",
+      "Children - fairy tales",
+      "Fiction, fantasy, general"
+    ],
+    "key": "/works/OL15155002W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL25931A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_publish_date": "March 1, 1985",
+    "location": "/works/OL15155002W",
+    "genres": [
+      "/tags/OL167T",
+      "/tags/OL169T"
+    ],
+    "latest_revision": 28,
+    "revision": 28,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2010-05-06T05:53:16.798311"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-08-30T10:20:12.866363"
+    }
+  }
+}

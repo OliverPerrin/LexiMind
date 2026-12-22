@@ -1,0 +1,147 @@
+{
+  "url": "https://openlibrary.org/works/OL1898308W.json",
+  "retrievedAt": "2026-12-06T00:12:08.836897+00:00",
+  "sha256": "efcc9ca36e4de7afb082de8c5e1e88fe66adbabc0fa3118b18224d09bfa4b2f8",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Sam-I-am tries to persuade the character in the top hat to try green eggs and ham.\r\n “Do you like green eggs and ham?” asks Sam-I-am in this Beginner Book by Dr. Seuss. In a house or with a mouse? In a boat or with a goat? On a train or in a tree? Sam keeps asking persistently. With unmistakable characters and signature rhymes, Dr. Seuss’s beloved favorite has cemented its place as a children’s classic. In this most famous of cumulative tales, the list of places to enjoy green eggs and ham, and friends to enjoy them with, gets longer and longer. Follow Sam-I-am as he insists that this unusual treat is indeed a delectable snack to be savored everywhere and in every way."
+    },
+    "links": [
+      {
+        "url": "https://www.bookculture.com/book/9780394900162",
+        "title": "bookculture: Green Eggs and Ham 1960-08-12",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Bookazine Green Eggs & Ham 1960-08-12",
+        "url": "https://orders.bookazine.com/0394800168/detail/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "https://www.amazon.ca/Green-Eggs-Ham-Trb-Ww/dp/1571352880?SubscriptionId=AKIAILSHYYTFIVPWUY6Q&tag=duc12-20&linkCode=xm2&camp=2025&creative=165953&creativeASIN=1571352880",
+        "title": "Amazon Green Eggs and Ham Living Books SepOct 96",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Green Eggs and Ham",
+    "covers": [
+      231746,
+      4985653,
+      9319922,
+      9319921,
+      6841167,
+      11346,
+      655756,
+      167,
+      7434441,
+      7603056,
+      4843145,
+      11989890
+    ],
+    "first_publish_date": "1960",
+    "key": "/works/OL1898308W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2622837A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1960-1988",
+      "2009"
+    ],
+    "subjects": [
+      "1960-1988",
+      "Dr. Seuss",
+      "Beginner Books",
+      "I Can Read It All By Myself",
+      "Green Eggs and Ham",
+      "Audio-Cassette included",
+      "First time readers",
+      "English",
+      "2-3 years",
+      "Pre-school",
+      "Children's",
+      "Stories",
+      "Books",
+      "In rhymes",
+      "Rhyming",
+      "Fiction",
+      "Juvenile Fiction",
+      "Picture books",
+      "Food",
+      "Eggs",
+      "Ham",
+      "Food habits",
+      "Open Library Staff Picks",
+      "Nonsense verses",
+      "Specimens",
+      "Children's fiction",
+      "Humorous stories",
+      "Stories in rhyme",
+      "Food, fiction",
+      "Latin language",
+      "Readers",
+      "Latin language materials",
+      "Food preferences",
+      "Children's stories",
+      "Juvenile poetry",
+      "Vocabulary",
+      "Classics",
+      "Reader",
+      "Beginner",
+      "PICTURE LIONS",
+      "Jig Story",
+      "4",
+      "Jigsaw",
+      "Puzzles",
+      "20",
+      "Activities",
+      "Chamber music",
+      "Eggs, fiction",
+      "Puzzles, juvenile literature"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "excerpts": [
+      {
+        "author": {
+          "key": "/people/defgp"
+        },
+        "comment": "I have been much confused as to what ISBNs belong with this ''1960'' edition of ''Green Eggs and Ham.'' Finding this excerpt at https://archive.org/details/greeneggsham00geis/page/n3 has greatly helped me in the understanding and handling of the many different Dr. Seuss, ''Green Eggs and Ham'' editions (or their data), that have been and are, protected within the walls of this important open library.",
+        "excerpt": "Green eggs and ham by Geisel, Theodor Seuss, 1904-1991 \r\nThis excerpt was transcribed manually, from inside the Preview copy of this particular ''Green Eggs and Ham'' edition.  https://archive.org/details/greeneggsham00geis/page/n3 \r\n\r\nThis title was originally catalogued by the Library of Congress as follows: Geisel, Theodor Seuss, Green eggs and ham, by Dr. Seuss [pseud.] New York, Beginner Books; distributed by Random House, 1960. 62 p. Illus. 24 cm. (Beginner Books, B-16) I. Title. PZ8.3.G276Gr. 60-13493 ISBN: 0-394-80016-8 ISBN:0-394-90016-2 (lib. Bdg.)\r\n\r\nCopyright 1960 by Theodor S. Geisel and Audrey S. Geisel. All rights reserved under International and Pan-American Copyright Conventions. This edition published in 1987 as part of an audiocassette and paperback package in the United States by Random House, Inc., New York, and simultaneously in Toronto, Canada, by Random House of Canada Limited. Originally published in hardcover in New York by Beginner Books, Inc., and simultaneously in Toronto, Canada, by Random House of Canada Limited. Manufactured in United States of America. ISBN: 0-394-89220-8 (pbk. And audiocassette pkg.)"
+      }
+    ],
+    "genres": [
+      "/tags/OL172T",
+      "/tags/OL174T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 61,
+    "revision": 61,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:32:17.323303"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T09:27:24.297974"
+    }
+  }
+}

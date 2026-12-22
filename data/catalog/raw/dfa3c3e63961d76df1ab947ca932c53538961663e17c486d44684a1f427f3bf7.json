@@ -1,0 +1,90 @@
+{
+  "url": "https://openlibrary.org/works/OL2003465W.json",
+  "retrievedAt": "2026-12-06T00:13:40.941259+00:00",
+  "sha256": "f9dc0fc5a72e6421c9747641c05776c21d9a1add6322460224d2cbcacd6bc4c7",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Mindset is one of those rare books that can help you make positive changes in your life and at the same time see the world in a new way.A leading expert in motivation and personality psychology, Carol Dweck has discovered in more than twenty years of research that our mindset is not a minor personality quirk: it creates our whole mental world. It explains how we become optimistic or pessimistic. It shapes our goals, our attitude toward work and relationships, and how we raise our kids, ultimately predicting whether or not we will fulfill our potential. Dweck has found that everyone has one of two basic mindsets.If you have the fixed mindset, you believe that your talents and abilities are set in stone--either you have them or you don't. You must prove yourself over and over, trying to look smart and talented at all costs. This is the path of stagnation. If you have a growth mindset, however, you know that talents can be developed and that great abilities are built over time. This is the path of opportunity--and success.Dweck demonstrates that mindset unfolds in childhood and adulthood and drives every aspect of our lives, from work to sports, from relationships to parenting.  She reveals how creative geniuses in all fields--music, literature, science, sports, business--apply the growth mindset to achieve results.  Perhaps even more important, she shows us how we can change our mindset at any stage of life to achieve true success and fulfillment.  She looks across a broad range of applications and helps parents, teachers, coaches, and executives see how they can promote the growth mindset. Highly engaging and very practical, Mindset breaks new ground as it leads you to change how you feel about yourself and your future.\"This book is an essential read for parents, teachers, coaches, and others who are instrumental in determining a child's mind-set, and in turn, his or her future success, as well as for those who would like to increase their own feelings of success and fulfillment.\" --Library JournalContentsIntroduction1. The MindsetsWhy Do People Differ?What Does All This Mean for You? The Two MindsetsA View from the Two MindsetsSo, What's New?Self-Insight: Who Has Accurate Views of Their Assets and Limitations?What's iIn Store2. Inside The MindsetsIs Success About Learning--Or Proving You're Smart?Mindsets Change the Meaning of FailureMindsets Change the Meaning of EffortQuestions and Answers3. The Truth About Ability and AccomplishmentMindset and School AchievementIs Artistic Ability a Gift?The Danger of Praise and Positive LabelsNegative Labels and How They Work4. Sports: The Mindset Of A ChampionThe Idea of the Natural\"Character\"What Is Success?What Is Failure?Taking Charge of SuccessWhat Does It Mean to Be a Star?Hearing the Mindsets5. Business: Mindset and LeadershipEnron and the Talent MindsetOrganizations That GrowA Study of Mindset and Management DecisionsLeadership and the Fixed MindsetFixed-Mindset Leaders in ActionGrowth-Mindset Leaders in ActionA Study of Group ProcessesGroupthink Versus We ThinkAre Leaders Born or Made?6. Relationships: Mindsets In Love (Or Not)Relationships Are DifferentMindsets Falling in LoveThe Partner as EnemyCompetition: Who's The Greatest?Developing in RelationshipsFriendshipShynessBullies and Victims: Revenge Revisited7. Parents, Teachers, And Coaches:   Where Do Mindsets Come From?Parents (and..."
+    },
+    "title": "Mindset",
+    "covers": [
+      746414,
+      1185470,
+      8571819,
+      8576900,
+      12371451,
+      10441646
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "\"When I was a young researcher, just starting out, something happened that changed my life.\""
+    },
+    "first_publish_date": "1007",
+    "key": "/works/OL2003465W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL241293A"
+        }
+      }
+    ],
+    "dewey_number": [
+      "153.8"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Belief and doubt",
+      "Nonfiction",
+      "Psychological aspects",
+      "Psychological aspects of Success",
+      "Psychology",
+      "Success",
+      "Selbstbild",
+      "Erfolg",
+      "Attitude",
+      "Set (Psychology)",
+      "Achievement",
+      "Success, psychological aspects",
+      "Self-confidence",
+      "Self-actualization (psychology)",
+      "Achievement motivation",
+      "Croyance et doute",
+      "Succès",
+      "Aspect psychologique",
+      "Success--psychological aspects",
+      "Business & economics / personal success",
+      "Psychology / social psychology",
+      "Self-help / personal growth / success",
+      "Bf773 .d85 2016",
+      "153.8",
+      "Éxito",
+      "Aspectos psicológicos",
+      "Creencia y duda",
+      "Psychology Set",
+      "Science",
+      "Cognitive science",
+      "Cognitive psychology"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 20,
+    "revision": 20,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:41:52.263686"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:17:03.580420"
+    }
+  }
+}

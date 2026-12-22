@@ -1,0 +1,177 @@
+{
+  "url": "https://openlibrary.org/works/OL1230613W.json",
+  "retrievedAt": "2026-12-06T00:11:23.596384+00:00",
+  "sha256": "788670a10b8c90aad327b495190a4576649c4a7d2424a9c03bd9b41f146bedec",
+  "data": {
+    "key": "/works/OL1230613W",
+    "title": "L’étranger",
+    "first_publish_date": "1998",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL124171A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      13151269,
+      12771438,
+      14891008,
+      15009448,
+      14909891,
+      15003776
+    ],
+    "subjects": [
+      "Philosophical Novels",
+      "Murder",
+      "Fiction",
+      "Medicine in Literature",
+      "French",
+      "Novelas francesas",
+      "Asesinato",
+      "Ficción",
+      "Relatos de aventuras",
+      "Critique et interprétation",
+      "Social conditions",
+      "Camus, Albert, 1913-1960. L'étranger",
+      "Criticism and interpretation",
+      "French language materials",
+      "Algeria, fiction",
+      "Fiction, general",
+      "Homicide",
+      "Adventure stories",
+      "Action and adventure fiction",
+      "Continental european fiction (fictional works by one author)",
+      "Trials (Murder)",
+      "Young men",
+      "History",
+      "Fictional Works Publication Type",
+      "Nobel Prize for Literature laureate",
+      "Literary",
+      "Translations into English",
+      "Psychological",
+      "Fictional Works [Publication Type]",
+      "Classics",
+      "French fiction",
+      "Fiction, psychological",
+      "Large type books",
+      "Argelia",
+      "Novela",
+      "Relatos de aventura",
+      "Social Marginality",
+      "Romance literature",
+      "Death",
+      "Happiness",
+      "Life",
+      "French language",
+      "Murder in fiction",
+      "Algeria in fiction",
+      "Angestellter",
+      "Mord",
+      "Todesstrafe",
+      "Étranger (Camus, Albert)",
+      "Comics & graphic novels, literary",
+      "Novela francesa",
+      "Français",
+      "Romans, nouvelles",
+      "England, fiction",
+      "French Philosophy",
+      "Murder--fiction",
+      "World literature",
+      "Fiction subjects",
+      "Peoples & cultures - fiction",
+      "Translations into Persian",
+      "Fictional works"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "*L'Étranger* est le premier roman publié d’Albert Camus, paru en 1942. Il prend place dans la tétralogie que Camus nommera « cycle de l’absurde » qui décrit les fondements de la philosophie camusienne : l’absurde. Le roman a été traduit en soixante-huit langues."
+    },
+    "subject_places": [
+      "Algeria",
+      "North Africa",
+      "New Mexico (United States",
+      "1881)"
+    ],
+    "subject_people": [
+      "Albert Camus (1913-1960)",
+      "Meursault",
+      "Raymond Sintès",
+      "Marie Cardona",
+      "Salamano"
+    ],
+    "subject_times": [
+      "20th century",
+      "1830-1962"
+    ],
+    "links": [
+      {
+        "title": "L'Étranger (Wikipedia)",
+        "url": "https://fr.wikipedia.org/wiki/L%27%C3%89tranger",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Stranger (Britannica)",
+        "url": "https://www.britannica.com/topic/The-Stranger-novel-by-Camus",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "L’étranger d’Albert Camus",
+        "url": "https://love-books-review.com/fr/l-etranger-albert-camus/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q163297"
+      ],
+      "bookbrainz": [
+        "e5184a67-3cf7-4856-9081-fd303b9a2f05"
+      ],
+      "librarything": [
+        "2150"
+      ],
+      "goodreads": [
+        "3324344"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL166T"
+      },
+      {
+        "key": "/tags/OL175T"
+      },
+      {
+        "key": "/tags/OL180T"
+      }
+    ],
+    "latest_revision": 53,
+    "revision": 53,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T20:48:02.913910"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T00:45:24.288790"
+    }
+  }
+}

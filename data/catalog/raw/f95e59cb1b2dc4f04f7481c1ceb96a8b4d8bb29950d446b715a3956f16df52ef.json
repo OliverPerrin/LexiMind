@@ -1,0 +1,77 @@
+{
+  "url": "https://openlibrary.org/works/OL17837119W.json",
+  "retrievedAt": "2026-12-06T00:13:37.585400+00:00",
+  "sha256": "8325e9cf126ef992141e57b9966e81bb73918b7ea6bd3691acdca8caf480f720",
+  "data": {
+    "subjects": [
+      "Conduct of life",
+      "Philosophy",
+      "PHILOSOPHY / Social",
+      "PSYCHOLOGY / Applied Psychology",
+      "SELF-HELP / Personal Growth",
+      "psychology",
+      "self-help",
+      "Ethics",
+      "Social",
+      "Applied Psychology",
+      "Personal Growth",
+      "Positive Psychologie",
+      "Psychologie",
+      "Lebensführung",
+      "Regel",
+      "Philosophische Psychologie",
+      "Self-help techniques",
+      "Psychiatry",
+      "Mythology"
+    ],
+    "key": "/works/OL17837119W",
+    "title": "12 Rules for Life",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL234426A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      8131760,
+      8142514,
+      8588065
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Duplicate of https://openlibrary.org/books/OL27241047M/12_Rules_For_Life_Paperback"
+    },
+    "subject_people": [
+      "Jordan B Peterson"
+    ],
+    "subject_times": [
+      "January 16",
+      "2018"
+    ],
+    "genres": [
+      "/tags/OL176T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 30,
+    "revision": 30,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2018-02-05T16:00:09.019343"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T01:35:02.182917"
+    }
+  }
+}

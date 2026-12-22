@@ -1,0 +1,150 @@
+{
+  "url": "https://openlibrary.org/works/OL23481W.json",
+  "retrievedAt": "2026-12-06T00:20:40.195190+00:00",
+  "sha256": "2cd277716cdc06c56907c9bc585ed4546d330f2724a97abbbf43c1822fce85f7",
+  "data": {
+    "description": "The Silence of the Lambs is a psychological horror novel by Thomas Harris. First published in 1988, it is the sequel to Harris's 1981 novel Red Dragon. Both novels feature the cannibalistic serial killer Dr. Hannibal Lecter, this time pitted against FBI Special Agent Clarice Starling. \r\n\r\nThe novel won the 1988 Bram Stoker Award for Best Novel.\r\nThe novel also won the 1989 Anthony Award for Best Novel.\r\nIt was nominated for the 1989 World Fantasy Award.\r\n----------\r\nAlso contained in:\r\n\r\n - [Red Dragon / The Silence of the Lambs](https://openlibrary.org/works/OL138391W)",
+    "links": [
+      {
+        "title": "The Silence of the Lambs (novel) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(novel)",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Silence of the Lambs by Thomas Harris - review",
+        "url": "https://www.theguardian.com/childrens-books-site/2013/dec/30/review-silence-of-the-lambs-thomas-harris",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Silence of the Lambs",
+    "covers": [
+      8580475,
+      10213192,
+      10403779,
+      8625166,
+      -1,
+      10454416,
+      10720856,
+      10720855,
+      12563856,
+      12563855,
+      14810140
+    ],
+    "subject_places": [
+      "United States",
+      "Quantico",
+      "Maryland",
+      "Kansas City",
+      "West Virginia",
+      "Smithsonian Institution",
+      "Tennessee"
+    ],
+    "first_publish_date": "1988",
+    "subject_people": [
+      "Hannibal Lecter",
+      "Clarice Starling",
+      "Jack Crawford",
+      "Catherine Baker Martin",
+      "Ruth Martin",
+      "President of the United States",
+      "John Brigham",
+      "Barney Matthews",
+      "Ardelia Mapp",
+      "Paul Krendler",
+      "Noble Pilcher",
+      "Albert Roden",
+      "I. J. Miggs",
+      "Fredrica Bimmel",
+      "Benjamin Raspail",
+      "Jame Gumb",
+      "Frederick Chilton",
+      "William  Rubin"
+    ],
+    "key": "/works/OL23481W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2032671A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "Behavioral Science, the FBI section that deals with serial murder, is on the bottom floor of the Academy building at Quantico, half-buried in the earth.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "black witch moth",
+      "pupa",
+      "offender profiling",
+      "forensic psychiatry",
+      "Federal Bureau of Investigation",
+      "Fiction",
+      "Government investigators",
+      "Psychology",
+      "Serial murderers",
+      "Serial murders",
+      "Detective and mystery stories",
+      "Hannibal Lecter (Fictitious character)",
+      "Large type books",
+      "Fiction, suspense",
+      "Fiction, horror",
+      "Fiction, psychological",
+      "Fiction, mystery & detective, women sleuths",
+      "Lecter, hannibal (fictitious character), fiction",
+      "Hannibal, nick (fictitious character), fiction",
+      "Fiction, mystery & detective, general",
+      "Serial murders, fiction",
+      "Regény",
+      "Amerikai irodalom",
+      "Fiction, thrillers, suspense",
+      "Hannibal Lector (Fictitious character)",
+      "Autopsy",
+      "Lambs"
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Behavioral Science, the FBI section that deals with serial murder, is on the bottom floor of the Academy building at Quantico, half-buried in the earth."
+    },
+    "lc_classifications": [
+      "PS3558.A6558"
+    ],
+    "dewey_number": [
+      "813/.54"
+    ],
+    "genres": [
+      "/tags/OL175T",
+      "/tags/OL180T",
+      "/tags/OL171T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 44,
+    "revision": 44,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-08T22:45:44.848463"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T20:44:23.923593"
+    }
+  }
+}

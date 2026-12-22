@@ -1,0 +1,208 @@
+{
+  "url": "https://openlibrary.org/works/OL675783W.json",
+  "retrievedAt": "2026-12-06T00:09:35.754176+00:00",
+  "sha256": "cbe984bfaeef6b52b568ad3cee58293b2ff07af2b71ad0baf453d8dc49405ce1",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The Handmaid's Tale is a dystopian novel by Canadian author Margaret Atwood, published in 1985. It is set in a near-future New England, in a strongly patriarchal, totalitarian theonomic state, known as the Republic of Gilead, which has overthrown the United States government. The central character and narrator is a woman named Offred, one of the group known as \"handmaids\", who are forcibly assigned to produce children for the \"commanders\" — the ruling class of men in Gilead.\r\n\r\nThe novel explores themes of subjugated women in a patriarchal society, loss of female agency and individuality, and the various means by which they resist and attempt to gain individuality and independence.\r\n\r\nThe Handmaid's Tale won the 1985 Governor General's Award and the first Arthur C. Clarke Award in 1987; it was also nominated for the 1986 Nebula Award, the 1986 Booker Prize, and the 1987 Prometheus Award.\r\n\r\n\r\n----------\r\nAlso contained in:\r\n[Novels](https://openlibrary.org/works/OL24301311W)"
+    },
+    "links": [
+      {
+        "title": "The Handmaid's Tale - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Handmaid%27s_Tale",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "sparknotes.com/lit/handmaid/",
+        "url": "https://www.sparknotes.com/lit/handmaid/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Margaret Atwood: The Handmaid’s Tale feels real in 2019, but the solution won’t come from novels",
+        "url": "http://theconversation.com/margaret-atwood-the-handmaids-tale-feels-real-in-2019-but-the-solution-wont-come-from-novels-112854",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "An analysis of The Handmaid's Tale by Margaret Atwood",
+        "url": "https://www.skyminds.net/analysis-handmaids-tale-by-margaret-atwood/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Handmaid's Tale | Plot, Legacy, & Facts | Britannica.com",
+        "url": "https://www.britannica.com/topic/The-Handmaids-Tale-by-Atwood",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "VIAF ID: 186154411 (Work)",
+        "url": "http://viaf.org/viaf/186154411",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/1368",
+        "url": "https://thegreatestbooks.org/items/1368",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Handmaid's Tale",
+    "covers": [
+      8231851,
+      -1,
+      10848888,
+      14112300,
+      13114859
+    ],
+    "subjects": [
+      "brothels",
+      "Canadian fantasy fiction",
+      "Canadian fiction (fictional works by one author)",
+      "Christian fundamentalism",
+      "Dystopian fiction",
+      "Dystopias",
+      "Fiction",
+      "Fiction, dystopian",
+      "Fiction, fantasy, general",
+      "handmaids",
+      "Large type books",
+      "Man-woman relationships",
+      "Man-woman relationships, fiction",
+      "military dictatorship",
+      "Misogyny",
+      "New York Times bestseller",
+      "nyt:e-book-fiction=2017-01-22",
+      "nyt:trade-fiction-paperback=2017-02-26",
+      "Old Testament",
+      "Political",
+      "political fiction",
+      "religious fanaticism",
+      "revolution",
+      "science fiction",
+      "Scrabble",
+      "Social aspects",
+      "theocracy",
+      "theonomy",
+      "United States Congress",
+      "Women",
+      "Study guides",
+      "History and criticism",
+      "Handmaid's tale (Atwood, Margaret)",
+      "Roman canadien de langue anglaise",
+      "Misogynie",
+      "collectionID:EanesChallenge",
+      "Romans, nouvelles",
+      "Femmes",
+      "collectionID:ConroeChallenge",
+      "FICTION / Dystopian",
+      "FICTION / Political",
+      "FICTION / Science Fiction",
+      "Teen fiction",
+      "World literature",
+      "Fiction subjects",
+      "Science fiction & fantasy",
+      "Comics & graphic novels, adaptations",
+      "Comics & graphic novels, literary",
+      "Comics & graphic novels, fantasy",
+      "Dystopian",
+      "Foreign relations",
+      "Neutrality",
+      "Long Now Manual for Civilization",
+      "collection:otherwise_tiptree_award=retrohonor",
+      "English literature",
+      "Canadian Authors",
+      "Pregnancy",
+      "Totalitarianism",
+      "Fantasy fiction"
+    ],
+    "subject_people": [
+      "Margaret Atwood (1939-)",
+      "Offred",
+      "Commanders",
+      "Rachel",
+      "Bilhah",
+      "Aunts",
+      "Handmaids",
+      "Marthas",
+      "Econowives",
+      "Moira",
+      "Serena Joy",
+      "Ofglen",
+      "Nick",
+      "Eyes of God",
+      "Luke",
+      "Professor Pieixoto"
+    ],
+    "key": "/works/OL675783W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL52922A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_places": [
+      "Republic of Gilead",
+      "New England",
+      "United States of America",
+      "Canada",
+      "Jezebel's",
+      "Colonies"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "We slept in what had become the gymnasium.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q1541914"
+      ],
+      "librarything": [
+        "1667444"
+      ]
+    },
+    "genres": [
+      "/tags/OL179T",
+      "/tags/OL169T",
+      "/tags/OL177T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 77,
+    "revision": 77,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T01:02:43.882811"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T01:24:00.926795"
+    }
+  }
+}

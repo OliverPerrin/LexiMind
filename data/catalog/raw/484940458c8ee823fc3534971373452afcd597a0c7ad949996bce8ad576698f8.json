@@ -1,0 +1,220 @@
+{
+  "url": "https://openlibrary.org/works/OL16142094W.json",
+  "retrievedAt": "2026-12-06T00:09:07.064630+00:00",
+  "sha256": "74b8c4e18243ac2557d3673b9a9653512179a9cc41cf3a9a9cbb577277f92d56",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Wonder is a children's novel written by R. J. Palacio,[2] published on 14 February 2012.\r\n\r\nR. J. Palacio wrote Wonder after an incident where her son noticed a girl with a severe facial difference and started to cry. Fearing he would react badly, Palacio attempted to remove her son from the situation so as not to upset the girl and her family but ended up worsening the situation. Natalie Merchant's song of the same name made her realize that the incident could illustrate a valuable lesson. Palacio was inspired by Merchant's lyrics and she began writing. She named the book directly after the song and used the song's chorus as the prologue of the first chapter."
+    },
+    "links": [
+      {
+        "title": "Telegraph review",
+        "url": "http://www.telegraph.co.uk/culture/books/children_sbookreviews/9099174/Wonder-by-R.J-Palacio-review.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Guardian review",
+        "url": "https://www.theguardian.com/childrens-books-site/2014/feb/02/review-wonder-r-j-palacio-review",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Official web site",
+        "url": "https://wonderthebook.com/books/wonder",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Wikipedia entry",
+        "url": "https://en.wikipedia.org/wiki/Wonder_(Palacio_novel)",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/2012/04/08/books/review/wonder-by-r-j-palacio.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Wonder",
+    "covers": [
+      8223160,
+      8135946,
+      10186646,
+      8135939,
+      8136549,
+      8112436,
+      7371891,
+      7371623,
+      8112437,
+      8581439,
+      8184971,
+      8592473,
+      8991174,
+      9041845,
+      9423148,
+      11054746,
+      11446697,
+      -1,
+      11947260,
+      12372729
+    ],
+    "subject_places": [
+      "Beecher Prep",
+      "New York",
+      "Manhattan",
+      "Manhattan (New York, N.Y.)",
+      "New York (State)"
+    ],
+    "subjects": [
+      "daily living",
+      "mainstreaming",
+      "Craniofacial Abnormalities",
+      "Mark Twain Award",
+      "Special Needs",
+      "Fiction - Social Themes - Special Needs",
+      "Diseases Illnesses & Injuries",
+      "Fiction - Health & Daily Living - Diseases Illnesses & Injuries",
+      "Fiction - School & Education",
+      "Self-acceptance",
+      "Human Abnormalities",
+      "Middle schools",
+      "New York Times bestseller",
+      "nyt:chapter_books=2012-02-25",
+      "Juvenile fiction",
+      "face abnormalities",
+      "personal beauty",
+      "body image",
+      "Spanish language materials",
+      "Escuelas",
+      "Padres e hijos",
+      "Aprobación de sí mismo",
+      "Divorcio",
+      "Deformidades",
+      "Ficción juvenil",
+      "Hermanos y hermanas",
+      "Psychology",
+      "Health & Daily Living",
+      "Divorce",
+      "School & Education",
+      "Disabled Children",
+      "Fiction",
+      "Private schools",
+      "Birth defects",
+      "Family Relations",
+      "Brothers and sisters",
+      "Parent and child",
+      "Students",
+      "Social Themes",
+      "Mainstreaming (Education)",
+      "Diseases, Illnesses & Injuries",
+      "Children with disabilities",
+      "Multiple Abnormalities",
+      "Schools",
+      "Children's fiction",
+      "Self-acceptance, fiction",
+      "Schools, fiction",
+      "People with disabilities, fiction",
+      "Education Mainstreaming",
+      "Large type books",
+      "JUVENILE FICTION / Social Issues / Self-Esteem & Self-Reliance",
+      "Teasing",
+      "Children's audiobooks",
+      "Imagination",
+      "JUVENILE FICTION / Health & Daily Living / Diseases",
+      "JUVENILE FICTION / School & Education",
+      "JUVENILE FICTION / Health & Daily Living / Daily Activities",
+      "New York Times reviewed",
+      "American fiction",
+      "Face",
+      "Abnormalities",
+      "NEW LIST 20120229",
+      "award:Nēnē_award",
+      "Young Adult",
+      "Middle Grade",
+      "Contemporary",
+      "Realistic Fiction",
+      "Childrens",
+      "Friendship",
+      "Children's books",
+      "Health",
+      "Coming of age",
+      "Young adult fiction"
+    ],
+    "subject_people": [
+      "August Pullman",
+      "August \"Auggie\" Pullman",
+      "Olivia \"Via\" Pullman",
+      "Mr. Browne",
+      "Summer Dawson"
+    ],
+    "key": "/works/OL16142094W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL6995566A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "2011"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "excerpts": [
+      {
+        "excerpt": "I know I'm not an ordinary ten-year-old kid.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "identifiers": {
+      "librarything": [
+        "11993910"
+      ],
+      "wikidata": [
+        "Q13476115"
+      ],
+      "goodreads": [
+        "16319487"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL167T"
+      },
+      {
+        "key": "/tags/OL174T"
+      }
+    ],
+    "latest_revision": 81,
+    "revision": 81,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2011-10-22T04:14:43.688352"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:38:19.383104"
+    }
+  }
+}

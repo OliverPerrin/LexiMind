@@ -1,0 +1,57 @@
+{
+  "url": "https://openlibrary.org/works/OL19722003W.json",
+  "retrievedAt": "2026-12-06T00:16:02.032043+00:00",
+  "sha256": "f9fb372d65b4452fd364e773bbbe920e908889d90f5f048da2539959c11323f2",
+  "data": {
+    "description": "\"The author of the New York Times bestseller You Are the Placebo, as well asBreaking the Habit of Being Yourself and Evolve Your Brain, draws on research conducted at his advanced workshops since 2012 to explore how common people are doing the uncommon to transform themselves and their lives. Becoming Supernatural marries some of the most profound scientific information with ancient wisdom to show how people like you and me can experience a more mystical life. Readers will learn that we are, quite literally supernatural by nature if given the proper knowledge and instruction, and when we learn how to apply that information through various meditations, we should experience a greater expression of our creative abilities; that we have the capacity to tune in to frequencies beyond our material world and receive more orderly coherent streams of consciousness and energy; that we can intentionally change our brain chemistry to initiate profoundly mystical transcendental experiences; and how, if we do this enough times, we can develop the skill of creating a more efficient, balanced, healthy body, a more unlimited mind, and greater access to the realms of spiritual truth. Topics include: Demystifying the body's 7 energy centers and how you can balance them to heal. How to free yourself from the past by reconditioning your body to a new mind. How you can create reality in the generous present moment by changing your energy. The difference between third-dimension creation and fifth-dimension creation. The secret science of the pineal gland and its role in accessing mystical realms of reality. The distinction between Space-Time vs. Time-Space realities... and much more. Using tools and disciplines ranging from cutting-edge physics to practical exercises such as a walking meditation, Dr. Joe offers nothing less than a program for stepping outside our physical reality and into the quantum field of infinite possibilities\"--",
+    "covers": [
+      8596356,
+      13201795,
+      8802011,
+      10639752
+    ],
+    "key": "/works/OL19722003W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2834234A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "Becoming Supernatural",
+    "subjects": [
+      "Mind and body",
+      "Self-care, Health",
+      "Energy medicine",
+      "Self-actualization (psychology)",
+      "Occultism",
+      "Medicina energetica",
+      "Mente y cuerpo",
+      "Cuidado de la salud propia",
+      "BODY, MIND & SPIRIT -- New Thought",
+      "BODY, MIND & SPIRIT -- Inspiration & Personal Growth",
+      "BODY, MIND & SPIRIT -- General"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 8,
+    "revision": 8,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-05-24T00:26:15.000129"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T21:45:14.937446"
+    }
+  }
+}

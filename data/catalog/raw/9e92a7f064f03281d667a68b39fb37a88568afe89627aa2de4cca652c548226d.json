@@ -1,0 +1,218 @@
+{
+  "url": "https://openlibrary.org/works/OL455327W.json",
+  "retrievedAt": "2026-12-06T00:07:56.018788+00:00",
+  "sha256": "e329ed4d2d78609f5bf496bbf5e4427328dd5c871e7f693975b8b6aa93a09a8b",
+  "data": {
+    "title": "Lord of the Flies",
+    "key": "/works/OL455327W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL335424A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_publish_date": "May 17, 2006",
+    "covers": [
+      8684447,
+      4903075,
+      1023088,
+      8750385,
+      8750387,
+      106164,
+      100543,
+      8231827,
+      824257,
+      7395496,
+      7395495,
+      6900322,
+      6425238,
+      4735503,
+      6740212,
+      5388545,
+      5120811,
+      376507,
+      260789,
+      7395494,
+      9349927,
+      10467751,
+      11428531,
+      8556212,
+      8785997,
+      260328,
+      109156,
+      6258374,
+      9176044,
+      8483795,
+      8483803,
+      8737488,
+      10452872,
+      11428024,
+      12635571,
+      4725765,
+      8499067,
+      8785643,
+      10474253,
+      11525863,
+      -1,
+      13285720,
+      13285726,
+      1022732,
+      13502063,
+      15008590
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "The boy with fair hair lowered himself down the last few feet of rock and began to pick his way toward the lagoon."
+    },
+    "excerpts": [
+      {
+        "excerpt": "The boy with fair hair lowered himself down the last few feet of rock and began to pick his way toward the lagoon."
+      }
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Lord of the Flies is a 1954 novel by Nobel Prize–winning British author William Golding. The book focuses on a group of British boys stranded on an uninhabited island and their disastrous attempt to govern themselves. Themes include the tension between groupthink and individuality, between rational and emotional reactions, and between morality and immorality.\r\n\r\nThe novel has been generally well received. It was named in the Modern Library 100 Best Novels, reaching number 41 on the editor's list, and 25 on the reader's list. In 2003 it was listed at number 70 on the BBC's The Big Read poll, and in 2005 Time magazine named it as one of the 100 best English-language novels from 1923 to 2005. Time also included the novel in its list of the 100 Best Young-Adult Books of All Time. Popular reading in schools, especially in the English-speaking world, a 2016 UK poll saw Lord of the Flies ranked third in the nation's favourite books from school.\r\n\r\n(From https://en.wikipedia.org/wiki/Lord_of_the_Flies)"
+    },
+    "links": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lord_of_the_Flies",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "VIAF ID: 119144648592107423604",
+        "url": "https://viaf.org/viaf/119144648592107423604",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "inventaire.io",
+        "url": "https://inventaire.io/entity/wd:Q271764",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "William Golding’s Lord of the Flies",
+        "url": "https://love-books-review.com/blog/lord-of-the-flies-william-golding/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_places": [
+      "Pacific Ocean",
+      "On an inhabited island",
+      "Island",
+      "England",
+      "The Country",
+      "Ying guo"
+    ],
+    "subject_people": [
+      "William Golding (1911-1993)",
+      "a group of young boys"
+    ],
+    "subject_times": [
+      "1940-1960",
+      "Xiandai"
+    ],
+    "subjects": [
+      "fiction",
+      "morality",
+      "boys",
+      "castaway",
+      "shipwreck",
+      "regression",
+      "British and irish fiction (fictional works by one author)",
+      "Fiction, psychological",
+      "Literature and fiction (general)",
+      "English literature",
+      "Death",
+      "Interpersonal relations",
+      "Islands",
+      "Castaways",
+      "Good and evil",
+      "Survival after airplane accidents, shipwrecks",
+      "Leadership",
+      "Regression (Psychology)",
+      "Interpersonal relations in children",
+      "Zhang pian xiao shuo",
+      "Moral conditions",
+      "Golding, william, 1911-1993",
+      "English literature, outlines, syllabi, etc.",
+      "History and criticism",
+      "Airplane crash survival",
+      "Allegories",
+      "Psychological fiction",
+      "Shipwreck survival",
+      "Adventure stories",
+      "Human relations",
+      "Adventure and adventurers",
+      "Psychological aspects",
+      "FICTION / Classics",
+      "FICTION / Psychological",
+      "FICTION / Action & Adventure",
+      "Childhood",
+      "Ethics",
+      "Survival",
+      "Relationships",
+      "Thriller",
+      "Children",
+      "Adventure"
+    ],
+    "lc_classifications": [
+      "PR6013.O35 L6 1983",
+      "PR6013.O35"
+    ],
+    "dewey_number": [
+      "823"
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q271764"
+      ],
+      "bookbrainz": [
+        "c97af2c8-d90d-4e10-984e-a51bdff9260e"
+      ],
+      "librarything": [
+        "2475502"
+      ],
+      "goodreads": [
+        "2766512"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL164T"
+      },
+      {
+        "key": "/tags/OL174T"
+      }
+    ],
+    "latest_revision": 30,
+    "revision": 30,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T02:25:53.401550"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T05:28:43.447935"
+    }
+  }
+}

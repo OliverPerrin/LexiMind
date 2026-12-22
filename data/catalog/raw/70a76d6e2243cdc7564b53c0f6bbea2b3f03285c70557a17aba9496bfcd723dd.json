@@ -1,0 +1,79 @@
+{
+  "url": "https://openlibrary.org/works/OL1968364W.json",
+  "retrievedAt": "2026-12-06T00:12:57.374949+00:00",
+  "sha256": "23e23f113e2620713ff116f401043be9fdef03961fc02cc9b279fb37bf4323fa",
+  "data": {
+    "title": "The Art of Seduction",
+    "covers": [
+      917840,
+      402627,
+      7643441,
+      917652,
+      1900234,
+      13547816,
+      13724106,
+      8157307,
+      13757874,
+      14047631,
+      7887150
+    ],
+    "first_publish_date": "September 4, 2003",
+    "key": "/works/OL1968364W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL236414A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Courtship",
+      "Seduction",
+      "Sexual excitement",
+      "Sex instruction",
+      "History",
+      "Nonfiction",
+      "Cortejo amoroso",
+      "Excitación sexual",
+      "Estupro",
+      "Educación sexual",
+      "Excitation sexuelle",
+      "Éducation sexuelle",
+      "Séduction",
+      "Control (Psychology)",
+      "Persuasion (Psychology)"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "This mesmerizing exploration of the most subtle, elusive, and effective form of power is a masterful analysis of civilization's greatest seducers, from Cleopatra to JFK, as well as the classic literature of seduction from Freud to Kierkegaard and Ovid to Casanova. Robert Greene once again identifies the rules of a timeless, amoral game and explores how to cast a spell, break down resistance, and, ultimately, compel a target to surrender. Presenting the timeless profiles of each type of seducer and the twenty-four maneuvers that will guide you step by step in the game of seduction, The Art of Seduction is an indispensable primer of persuasion that reveals the timeless power of this age-old art."
+    },
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "We all have the power of attraction-the ability to draw people in and hold them in our thrall."
+    },
+    "lc_classifications": [
+      "HQ31 .G82 2001"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 18,
+    "revision": 18,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:38:30.270940"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T02:41:28.841436"
+    }
+  }
+}

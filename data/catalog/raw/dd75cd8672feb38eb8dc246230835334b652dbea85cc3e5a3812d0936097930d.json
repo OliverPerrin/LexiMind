@@ -1,0 +1,88 @@
+{
+  "url": "https://openlibrary.org/works/OL20234863W.json",
+  "retrievedAt": "2026-12-06T00:10:11.114893+00:00",
+  "sha256": "9407549375119cfcfe31a5d7a0d4d37beba9d5c0dd4f623e859538c01112a885",
+  "data": {
+    "title": "Girl in Pieces",
+    "covers": [
+      8888850,
+      10254290,
+      11972409,
+      12211015,
+      12396722,
+      14425259,
+      14339122,
+      13122985,
+      14597967,
+      15074759,
+      13707198,
+      13707199,
+      12330770
+    ],
+    "key": "/works/OL20234863W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7632574A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Children's fiction",
+      "Emotions, fiction",
+      "Survival, fiction",
+      "Homeless persons, fiction",
+      "Child sexual abuse, fiction",
+      "Self-mutilation, fiction",
+      "Emotional problems",
+      "Survival",
+      "Abandoned children",
+      "Fiction",
+      "Homeless persons",
+      "Cutting (Self-mutilation)",
+      "Sex crimes",
+      "Sexual abuse",
+      "nyt:young-adult-hardcover=2016-09-25",
+      "New York Times bestseller",
+      "Juvenile fiction",
+      "Suicidal behavior",
+      "Absentee fathers",
+      "Abusive mothers",
+      "Emotions",
+      "Child sexual abuse",
+      "Self-mutilation",
+      "nyt:young-adult-paperback-monthly=2023-07-02",
+      "nyt:young-adult-paperback-monthly=2023-04-16"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Charlotte Davis is in pieces. At 17 she's already lost more than most people do in a lifetime. But she's learned how to forget. The broken glass washes away the sorrow until there is nothing but calm. You don't have to think about your father and the river. Your best friend, who is gone forever. Or your mother, who has nothing left to give you. \r\n\r\nEvery new scar hardens Charlie's heart just a little more, yet it still hurts so much. It hurts enough to not care anymore, which is sometimes what has to happen before you can find your way back from the edge. \r\n\r\nA deeply moving portrait of a girl in a world that owes her nothing, and has taken so much, and the journey she undergoes to put herself back together. Kathleen Glasgow's debut is heartbreakingly real and unflinchingly honest. It's a story you won't be able to look away from."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL167T"
+      }
+    ],
+    "latest_revision": 20,
+    "revision": 20,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-10-12T17:08:32.671129"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-18T09:09:12.275091"
+    }
+  }
+}

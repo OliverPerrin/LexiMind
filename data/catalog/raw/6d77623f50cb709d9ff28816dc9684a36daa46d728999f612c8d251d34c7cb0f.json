@@ -1,0 +1,60 @@
+{
+  "url": "https://openlibrary.org/works/OL19680630W.json",
+  "retrievedAt": "2026-12-06T00:15:24.424747+00:00",
+  "sha256": "f9fe1667ebb042578999c7233ced1c08e55b6738b355513b707adc724fe72b9c",
+  "data": {
+    "covers": [
+      8575084
+    ],
+    "key": "/works/OL19680630W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1391428A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "The Green Witch",
+    "subjects": [
+      "witch",
+      "wicca",
+      "green",
+      "green witch",
+      "Nature",
+      "Nature -- Miscellanea",
+      "BODY, MIND & SPIRIT -- Healing",
+      "BODY, MIND & SPIRIT -- Shamanism",
+      "BODY, MIND & SPIRIT -- Witchcraft",
+      "Miscellanea",
+      "BODY, MIND & SPIRIT",
+      "Healing",
+      "Shamanism",
+      "Witchcraft"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "\"Discover the power of natural magic and healing through herbs, flowers, and essential oils in this new guide to green witchcraft. At her core, the green witch is a naturalist, an herbalist, a wise woman, and a healer. She embraces the power of nature; she draws energy from the Earth and the Universe; she relies on natural objects like stones and gems to commune with the land she lives off of; she uses plants, flowers, oils, and herbs for healing; she calls on nature for guidance; and she respects every living being no matter how small. In The Green Witch, you will learn the way of the green witch, from how to use herbs, plants, and flowers to make potions and oils for everyday healing as well as how crystals, gems, stones, and even twigs can help you find balance within. You?ll discover how to find harmony in Earth?s great elements and connect your soul to every living creature. This guide also contains directions for herbal blends and potions, ritual suggestions, recipes for sacred foods, and information on how to listen to and commune with nature. Embrace the world of the green witch and discover what the power of nature has in store for you.\"--Goodreads.com."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 11,
+    "revision": 11,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-05-17T21:47:57.145929"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T22:05:14.984275"
+    }
+  }
+}

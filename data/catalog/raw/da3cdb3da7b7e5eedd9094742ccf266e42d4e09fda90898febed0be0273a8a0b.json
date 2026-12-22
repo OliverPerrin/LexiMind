@@ -1,0 +1,331 @@
+{
+  "url": "https://openlibrary.org/works/OL21177W.json",
+  "retrievedAt": "2026-12-06T00:10:21.054733+00:00",
+  "sha256": "0c8fe251e118a4ceb83a9d5fd5c4627324b8dfb537a25a5b795a27a4f01c2ee1",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Wuthering Heights is an 1847 novel by Emily Brontë, initially published under the pseudonym Ellis Bell. It concerns two families of the landed gentry living on the West Yorkshire moors, the Earnshaws and the Lintons, and their turbulent relationships with Earnshaw's adopted son, Heathcliff. The novel was influenced by Romanticism and Gothic fiction."
+    },
+    "title": "Wuthering Heights",
+    "key": "/works/OL21177W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL24529A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      12818862,
+      12775465,
+      11469269,
+      12943256,
+      12912660,
+      12334782,
+      13517219,
+      11666218,
+      12332879,
+      12339565,
+      12348268,
+      13016279,
+      13455603,
+      13500142,
+      13502207,
+      11519318,
+      12083367,
+      -1,
+      12862422,
+      13578658,
+      13720107,
+      13769260,
+      12331538,
+      13498148,
+      13671971,
+      13674223,
+      14083394,
+      14083395,
+      12790201,
+      11241106,
+      12393400,
+      12120618,
+      12121397,
+      12203662,
+      12448011,
+      14301200,
+      14301201,
+      14301203,
+      14301202,
+      13895334,
+      13895339,
+      13895343,
+      13895344,
+      13237785,
+      13835378
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "1801.-I have just returned from a visit to my landlord-the solitary neighbour that I shall be troubled with."
+    },
+    "first_publish_date": "April 1, 2000",
+    "links": [
+      {
+        "title": "Wuthering Heights - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wuthering_Heights",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Wuthering Heights at a glance (cliffsnotes.com)",
+        "url": "https://www.cliffsnotes.com/literature/w/wuthering-heights/wuthering-heights-at-a-glance",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The 100 best novels: No 13 – Wuthering Heights by Emily Brontë (1847) (theguardian.com)",
+        "url": "https://www.theguardian.com/books/2013/dec/16/emily-bronte-wuthering-heights-100-best",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The reader's guide to Emily Bronte's classic 'Wuthering Heights' (wuthering-heights.co.uk)",
+        "url": "https://www.wuthering-heights.co.uk/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/108",
+        "url": "https://thegreatestbooks.org/items/108",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Amazon.com",
+        "url": "https://www.amazon.com/Wuthering-Heights-Emily-Bronte-ebook/dp/B07FH7PY5F",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_places": [
+      "England",
+      "Yorkshire",
+      "Northern England",
+      "Wuthering Heights",
+      "Thrushcross Grange",
+      "Yorkshire (England)",
+      "Inglaterra",
+      "Ying guo",
+      "Angleterre",
+      "Jin dai"
+    ],
+    "subjects": [
+      "form:novel",
+      "genre:tragedy",
+      "genre:gothic",
+      "British and irish fiction (fictional works by one author)",
+      "Children's fiction",
+      "Classic fiction",
+      "Classic Literature",
+      "Country homes",
+      "Country life",
+      "Cousins",
+      "Death",
+      "Drama",
+      "English language",
+      "English language readers",
+      "English literature",
+      "Examinations",
+      "Families",
+      "Fiction",
+      "Foundlings",
+      "Historical Fiction",
+      "Inheritance and succession",
+      "Interpersonal relations",
+      "Juvenile fiction",
+      "Landscape in literature",
+      "Manners and customs",
+      "Psychological fiction",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 12",
+      "Rejection (Psychology)",
+      "romance",
+      "Romance fiction",
+      "Rural families",
+      "Social life and customs",
+      "Triangles (Interpersonal relations)",
+      "Young women",
+      "Fiction, general",
+      "Revenge -- Fiction",
+      "Rejection (Psychology) -- Fiction",
+      "Love stories",
+      "Domestic fiction",
+      "Yorkshire (England) -- Fiction",
+      "Foundlings -- Fiction",
+      "Rural families -- Fiction",
+      "Heathcliff (Fictitious character : Brontë) -- Fiction",
+      "Triangles (Interpersonal relations) -- Fiction",
+      "Heathcliff (fictitious character), fiction",
+      "Fiction, family life, general",
+      "Fiction, psychological",
+      "Fiction, romance, general",
+      "Man-woman relationships, fiction",
+      "England, fiction",
+      "Triangle (Relations humaines)",
+      "Romans, nouvelles",
+      "Rejet (Psychologie)",
+      "Familles rurales",
+      "Enfants trouvés",
+      "Wuthering Heights (Brontë, Emily)",
+      "Vengeance",
+      "English fiction",
+      "Triangles (Interpersonal relationships)",
+      "Yorkshire (England)",
+      "Roman anglais",
+      "Relations entre hommes et femmes",
+      "Mœurs et coutumes",
+      "Women",
+      "Femmes",
+      "Heathcliff (Fictitious character)",
+      "Catherine Earnshawm (Fictitious character)",
+      "English Gothic fiction",
+      "Adaptations",
+      "Social conditions",
+      "Interpersonal relations, fiction",
+      "Roman",
+      "Englisch",
+      "Wuthering heights (Emily Brontë)",
+      "Comics & graphic novels, romance",
+      "Love, fiction",
+      "Comic books, strips, etc.",
+      "Comics & graphic novels, literary",
+      "Literature, collections",
+      "American fiction",
+      "Foundlings in fiction",
+      "Rural families in fiction",
+      "England in fiction",
+      "Revenge in fiction",
+      "Landscape in literature in fiction",
+      "Slavery in fiction",
+      "Reading books",
+      "Country life in fiction",
+      "Readers",
+      "Orphans in fiction",
+      "Study and teaching",
+      "Love in fiction",
+      "Readers (Adult)",
+      "Study guides",
+      "Zhang pian xiao shuo",
+      "Heathcliff (Fictitious character : Brontë)",
+      "Social conflict",
+      "Triangles (interpersonal relations)--fiction",
+      "Revenge--fiction",
+      "Pr4172 .w7 2009c",
+      "823/.8",
+      "Hl 2083",
+      "Bronte, emily, 1818-1848",
+      "Long Now Manual for Civilization",
+      "Man-woman relationships",
+      "Beuve de Hanstone (Legendary character)",
+      "Texts",
+      "French fiction",
+      "Romantic fiction",
+      "Tragedy",
+      "Orphans",
+      "Revenge",
+      "Slavery",
+      "Love",
+      "Family life"
+    ],
+    "subject_people": [
+      "Catherine Earnshaw",
+      "Cathy Linton",
+      "Edgar Linton",
+      "Heathcliff",
+      "Hindley Earnshaw",
+      "Isabella Linton",
+      "Joseph",
+      "Linton Heathcliff",
+      "Mr Lockwood",
+      "Nelly Dean",
+      "Zillah",
+      "Emily Brontë (1818-1848)"
+    ],
+    "subject_times": [
+      "1801",
+      "19th Century",
+      "Siglo XIX",
+      "Jin dai",
+      "Jindai",
+      "19e siècle",
+      "1950-",
+      "Yingguo"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "1801.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q202975"
+      ],
+      "goodreads": [
+        "1565818"
+      ],
+      "isfdb": [
+        "1622405"
+      ],
+      "librarything": [
+        "1538"
+      ],
+      "musicbrainz": [
+        "f7e18ac3-ea35-4ae4-a430-7e9cc0f50abf"
+      ],
+      "bookbrainz": [
+        "32587c21-d227-4fec-be5d-7f729300cd3e"
+      ]
+    },
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL167T",
+      "/tags/OL170T",
+      "/tags/OL177T",
+      "/tags/OL181T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 195,
+    "revision": 195,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-08T20:21:04.556628"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-25T13:46:22.644414"
+    }
+  }
+}

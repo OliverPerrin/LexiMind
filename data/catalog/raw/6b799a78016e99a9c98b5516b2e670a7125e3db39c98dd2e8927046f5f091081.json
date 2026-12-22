@@ -1,0 +1,116 @@
+{
+  "url": "https://openlibrary.org/works/OL17184556W.json",
+  "retrievedAt": "2026-12-06T00:12:35.334471+00:00",
+  "sha256": "0e2862531e169b433120cb0f2de522570563ac8167e7afef7eec1a0b9df5d5d8",
+  "data": {
+    "description": "In the spirit of Steve Jobs and Moneyball, Elon Musk is both an illuminating and authorized look at the extraordinary life of one of Silicon Valley's most exciting, unpredictable, and ambitious entrepreneurs -- a real-life Tony Stark -- and a fascinating exploration of the renewal of American invention and its new \"makers.\" Elon Musk spotlights the technology and vision of Elon Musk, the renowned entrepreneur and innovator behind SpaceX, Tesla, and SolarCity, who sold one of his Internet companies, PayPal, for $1.5 billion. Ashlee Vance captures the full spectacle and arc of the genius's life and work, from his tumultuous upbringing in South Africa and flight to the United States to his dramatic technical innovations and entrepreneurial pursuits. Vance uses Musk's story to explore one of the pressing questions of our age: can the nation of inventors and creators who led the modern world for a century still compete in an age of fierce global competition? He argues that Musk -- one of the most unusual and striking figures in American business history -- is a contemporary, visionary amalgam of legendary inventors and industrialists including Thomas Edison, Henry Ford, Howard Hughes, and Steve Jobs. More than any other entrepreneur today, Musk has dedicated his energies and his own vast fortune to inventing a future that is as rich and far-reaching as the visionaries of the golden age of science-fiction fantasy. Thorough and insightful, Elon Musk brings to life a technology industry that is rapidly and dramatically changing by examining the life of one of its most powerful and influential titans. - Publisher.",
+    "covers": [
+      8463846,
+      8765418,
+      7359078,
+      8563835,
+      13450899,
+      8595963,
+      10450909,
+      10531985,
+      10653145,
+      12239908,
+      12339501,
+      13523472,
+      13744973,
+      10235128,
+      10645616,
+      8814387,
+      13867909
+    ],
+    "key": "/works/OL17184556W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL3513180A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "Elon Musk",
+    "subjects": [
+      "SpaceX (Firm)",
+      "PayPal (Firm)",
+      "Businesspeople",
+      "Biography",
+      "Tesla Motors",
+      "Businesspeople, biography",
+      "Technological innovations, economic aspects",
+      "Aerospace industries",
+      "Automobiles, electric",
+      "Inventors",
+      "nyt:combined-print-and-e-book-nonfiction=2015-06-07",
+      "New York Times bestseller",
+      "New York Times reviewed",
+      "Technological innovations",
+      "Economic aspects",
+      "Gens d'affaires",
+      "Biographies",
+      "Inventeurs",
+      "Innovations",
+      "Aspect économique",
+      "Innovations technologiques",
+      "Hommes d'affaires",
+      "Aspects économiques",
+      "SpaceX (Firme)",
+      "PayPal (Firme)",
+      "Technology, economic aspects",
+      "Entrepreneurship",
+      "Business, biography",
+      "BIOGRAPHY & AUTOBIOGRAPHY / Business",
+      "BUSINESS & ECONOMICS / Entrepreneurship",
+      "TECHNOLOGY & ENGINEERING / Inventions",
+      "Business, juvenile literature",
+      "Inventors, juvenile literature",
+      "Technology",
+      "Technology, juvenile literature",
+      "South africa, biography",
+      "Juvenile literature",
+      "Uvenile literature",
+      "English language"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/2015/05/17/books/review/elon-musk-by-ashlee-vance.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_places": [
+      "United States",
+      "South Africa",
+      "Canada"
+    ],
+    "subject_people": [
+      "Elon Musk"
+    ],
+    "subtitle": "Tesla, SpaceX, and the Quest for a Fantastic Future",
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 21,
+    "revision": 21,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2015-07-30T16:16:37.122988"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-06T17:13:42.933249"
+    }
+  }
+}

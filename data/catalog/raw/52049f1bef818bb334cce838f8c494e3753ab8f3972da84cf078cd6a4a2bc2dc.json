@@ -1,0 +1,125 @@
+{
+  "url": "https://openlibrary.org/works/OL2625431W.json",
+  "retrievedAt": "2026-12-06T00:20:35.521083+00:00",
+  "sha256": "b476a0aabcaa3dc66a3002fd54c87c9ad128df5ba8b8b3eb1202900f8bc33341",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "A boy trying to escape a gruesome oedipedal prophecy, a simple man who can talk to cats, a mysterious librarian, and a woman waiting for a long-dead lover."
+    },
+    "title": "海辺のカフカ",
+    "first_publish_date": "November 2006",
+    "key": "/works/OL2625431W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL382524A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      4982600,
+      746985,
+      745387,
+      75336,
+      -1,
+      8981313,
+      10194039,
+      9327339,
+      10491628,
+      7710194,
+      10543767,
+      10849044,
+      10874125,
+      8016430,
+      12623097,
+      12337618,
+      12372155,
+      14592127,
+      14485022,
+      13234513,
+      13524034,
+      13925970
+    ],
+    "lc_classifications": [
+      "PL856.U673 U636 2002"
+    ],
+    "subjects": [
+      "Self-actulaization (Psychology)",
+      "Fiction",
+      "Miscellanea",
+      "Japanese Authors",
+      "Runaway teenagers",
+      "Parent and child",
+      "Japan, fiction",
+      "Near and far eastern fiction (fictional works by one author)",
+      "Japanese fiction",
+      "Translations into Chinese",
+      "Chang pian xiao shuo",
+      "Eccentrics and eccentricities",
+      "Detective and mystery stories",
+      "New York Times reviewed",
+      "Korean language materials",
+      "Runaways",
+      "Juvenile fiction",
+      "Teenage boys",
+      "Fiction, general",
+      "Self-actualization (Psychology)",
+      "Correspondence",
+      "Magic realism (Literature)",
+      "Literature",
+      "Translations into English",
+      "Relationships"
+    ],
+    "subject_places": [
+      "ri ben",
+      "Japan"
+    ],
+    "subject_times": [
+      "xian dai",
+      "20th century"
+    ],
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/2005/02/06/books/review/kafka-on-the-shore-realitys-culdesacs.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "identifiers": {
+      "librarything": [
+        "5819"
+      ],
+      "wikidata": [
+        "Q579744"
+      ]
+    },
+    "genres": [
+      "/tags/OL175T",
+      "/tags/OL174T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 20,
+    "revision": 20,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T00:06:59.302014"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T10:01:35.152692"
+    }
+  }
+}

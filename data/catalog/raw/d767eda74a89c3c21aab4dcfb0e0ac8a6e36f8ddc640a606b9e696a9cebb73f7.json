@@ -1,0 +1,90 @@
+{
+  "url": "https://openlibrary.org/works/OL20646061W.json",
+  "retrievedAt": "2026-12-06T00:07:36.169170+00:00",
+  "sha256": "402c3d2e1f32ada6db834623c9829fe04a22a20654e30019401d757b533431d4",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Everyone is talking about A Good Girl's Guide to Murder! With shades of Serial and Making a Murderer this is the story about an investigation turned obsession, full of twists and turns and with an ending you'll never expect.\r\n\r\nEveryone in Fairview knows the story.\r\n\r\nPretty and popular high school senior Andie Bell was murdered by her boyfriend, Sal Singh, who then killed himself. It was all anyone could talk about. And five years later, Pip sees how the tragedy still haunts her town.\r\n\r\nBut she can't shake the feeling that there was more to what happened that day. She knew Sal when she was a child, and he was always so kind to her. How could he possibly have been a killer?\r\n\r\nNow a senior herself, Pip decides to reexamine the closed case for her final project, at first just to cast doubt on the original investigation. But soon she discovers a trail of dark secrets that might actually prove Sal innocent . . . and the line between past and present begins to blur. Someone in Fairview doesn't want Pip digging around for answers, and now her own life might be in danger."
+    },
+    "covers": [
+      13156188,
+      9274813,
+      10394360,
+      13211493,
+      14005897,
+      14040614,
+      14040613
+    ],
+    "key": "/works/OL20646061W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7722491A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "A Good Girl's Guide to Murder",
+    "subjects": [
+      "Cold cases (Criminal investigation)--Fiction.",
+      "Murder--Fiction.",
+      "Mystery and detective stories.",
+      "Children's fiction",
+      "Murder, fiction",
+      "Mystery and detective stories",
+      "Criminals, fiction",
+      "Young adult fiction, law & crime",
+      "Young adult fiction, social themes, prejudice & racism",
+      "Young adult fiction, thrillers & suspense",
+      "nyt:young-adult-hardcover=2020-02-23",
+      "New York Times bestseller",
+      "nyt:young-adult-paperback-monthly=2021-02-07",
+      "Young adult fiction, thrillers & suspense, general",
+      "series:A_Good_Girl's_Guide_to_Murder",
+      "Crime, fiction",
+      "Fiction, thrillers, crime",
+      "FICTION / Thrillers / Crime"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_times": [
+      "NOW! 2000 -2100"
+    ],
+    "links": [
+      {
+        "title": "Amazon",
+        "url": "https://amzn.eu/d/6JUO1yp",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL166T"
+      },
+      {
+        "key": "/tags/OL175T"
+      }
+    ],
+    "latest_revision": 24,
+    "revision": 24,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2020-02-18T21:00:35.958938"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:18.012570"
+    }
+  }
+}

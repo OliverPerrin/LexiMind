@@ -1,0 +1,227 @@
+{
+  "url": "https://openlibrary.org/works/OL498556W.json",
+  "retrievedAt": "2026-12-06T00:09:32.471306+00:00",
+  "sha256": "f3603254236a1ff4050b71669e08b9d9c50da93bcbc7b11ac1923956f52dfe3f",
+  "data": {
+    "title": "Die Verwandlung",
+    "key": "/works/OL498556W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL33146A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Lectures et morceaux choisis",
+      "Fantastique",
+      "Nouvelles",
+      "Métamorphose",
+      "Romans",
+      "Famille",
+      "Metamorphosis",
+      "Die Verwandlung",
+      "an interpretation",
+      "Fiction",
+      "German fiction",
+      "Texts",
+      "Social problems",
+      "English",
+      "German language",
+      "Continental european fiction (fictional works by one author)",
+      "Fiction, psychological",
+      "Alienación (Psicología social)",
+      "Alienation (Social psychology)",
+      "Criticism and interpretation",
+      "Crítica e interpretación",
+      "Familia",
+      "Family",
+      "Ficción",
+      "Insectos",
+      "Insects",
+      "Sales personnel",
+      "Vendedores",
+      "Translations into English",
+      "Families",
+      "Fiction, short stories (single author)",
+      "Kafka, franz, 1883-1924",
+      "Korean",
+      "English language",
+      "Psychological fiction",
+      "German",
+      "Trials",
+      "Spanish",
+      "French",
+      "Chinese",
+      "Fiction, general",
+      "FICTION / Classics",
+      "LITERARY CRITICISM / General",
+      "FICTION / Literary",
+      "German language, readers",
+      "Classic Literature",
+      "Nouvelles fantastiques",
+      "Germanic literature",
+      "Fiction, science fiction, general",
+      "Alienation (Psychology)",
+      "Fiction, historical, general",
+      "Verwandlung (Kafka, Franz)",
+      "Allemand (Langue)",
+      "Textes",
+      "Problèmes sociaux",
+      "Romans, nouvelles",
+      "Austrian Short stories",
+      "Fiction In Translation",
+      "Kafka, franz , 1883-1924",
+      "Criticism and interpretationkafka, franz , 1883-1924",
+      "Metamorphosis--fiction",
+      "Alienation (social psychology)--fiction",
+      "Working class families",
+      "Working class families--fiction",
+      "German fiction--20th century",
+      "Readers",
+      "Textbooks for foreign speakers"
+    ],
+    "covers": [
+      12820198,
+      1052284,
+      1055933,
+      1052154,
+      5229469,
+      5283981,
+      981398,
+      2468522,
+      8353139,
+      9214260,
+      9358067,
+      10354971,
+      10532841,
+      10559452,
+      10671426,
+      10671425,
+      10850559,
+      10851599,
+      10851662,
+      11567332,
+      11664004,
+      11796281,
+      11969572,
+      12120141,
+      12216415,
+      12244101,
+      12246736,
+      12251646,
+      12253417,
+      12267960,
+      12274834,
+      12296200,
+      12329696,
+      4902416,
+      252562,
+      2414121,
+      5111080,
+      3204232,
+      3207638,
+      2196401,
+      3206512,
+      3170374,
+      3214080,
+      747637,
+      368538,
+      5012646,
+      5111079,
+      8025511,
+      8541566,
+      8694139,
+      8694140,
+      8694141,
+      10188716,
+      971603,
+      7994058,
+      1260251,
+      8890051,
+      9868243,
+      10475970,
+      10655871,
+      10786588,
+      10863797,
+      11318849,
+      11733115,
+      12042837,
+      12110496,
+      12213823,
+      12265254,
+      12267153,
+      12294385,
+      12299894,
+      12348005,
+      12373168,
+      8257081,
+      10848974,
+      12128713,
+      12220582,
+      12240979,
+      12248401,
+      12265515,
+      13250537
+    ],
+    "description": "Metamorphosis (German: Die Verwandlung) is a novella written by Franz Kafka which was first published in 1915. One of Kafka's best-known works, Metamorphosis tells the story of salesman Gregor Samsa, who wakes one morning to find himself inexplicably transformed into a huge insect (German: ungeheueres Ungeziefer, lit. \"monstrous vermin\") and subsequently struggles to adjust to this new condition. The novella has been widely discussed among literary critics, with differing interpretations being offered. In popular culture and adaptations of the novella, the insect is commonly depicted as a cockroach.\r\n\r\nWith a length of about 70 printed pages over three chapters, it is the longest of the stories Kafka considered complete and published during his lifetime. The text was first published in 1915 in the October issue of the journal Die weißen Blätter under the editorship of René Schickele. The first edition in book form appeared in December 1915 in the series Der jüngste Tag, edited by Kurt Wolff.",
+    "subject_people": [
+      "Franz Kafka (1883-1924)",
+      "Gregor Samsa (Fictitious character)"
+    ],
+    "subject_times": [
+      "1912"
+    ],
+    "links": [
+      {
+        "title": "Project Gutenberg ePub",
+        "url": "http://www.gutenberg.org/ebooks/5200.epub.noimages",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL162T"
+      },
+      {
+        "key": "/tags/OL171T"
+      },
+      {
+        "key": "/tags/OL180T"
+      }
+    ],
+    "content_formats": [
+      {
+        "key": "/tags/OL128T"
+      }
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q184222"
+      ]
+    },
+    "latest_revision": 45,
+    "revision": 45,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T03:43:19.545440"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-12-01T10:56:56.977825"
+    }
+  }
+}

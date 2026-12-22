@@ -1,0 +1,184 @@
+{
+  "url": "https://openlibrary.org/works/OL103123W.json",
+  "retrievedAt": "2026-12-06T00:09:33.558650+00:00",
+  "sha256": "222f10f230717ebd09e9f60b62c23972f682969ec4673478209fd1025d9947fc",
+  "data": {
+    "title": "Fahrenheit 451",
+    "key": "/works/OL103123W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL24137A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "Fahrenheit 451 is a 1953 dystopian novel by American writer Ray Bradbury. Often regarded as one of his best works, the novel presents a future American society where books are outlawed and \"firemen\" burn any that are found. The book's tagline explains the title as \"'the temperature at which book paper catches fire, and burns\": the autoignition temperature of paper. The lead character, Guy Montag, is a fireman who becomes disillusioned with his role of censoring literature and destroying knowledge, eventually quitting his job and committing himself to the preservation of literary and cultural writings.\r\n\r\nThe novel has been the subject of interpretations focusing on the historical role of book burning in suppressing dissenting ideas for change. In a 1956 radio interview, Bradbury said that he wrote Fahrenheit 451 because of his concerns at the time (during the McCarthy era) about the threat of book burning in the United States. In later years, he described the book as a commentary on how mass media reduces interest in reading literature.\r\n\r\nIn 1954, Fahrenheit 451 won the American Academy of Arts and Letters Award in Literature and the Commonwealth Club of California Gold Medal. It later won the Prometheus \"Hall of Fame\" Award in 1984 and a \"Retro\" Hugo Award, one of a limited number of Best Novel Retro Hugos ever given, in 2004. Bradbury was honored with a Spoken Word Grammy nomination for his 1976 audiobook version.\r\n\r\n---\r\n\r\nAlso contained in:\r\n\r\n- [451° по Фаренгейту: Рассказы](https://openlibrary.org/works/OL17811384W/Fahrenheit_451_stories)\r\n- [451° по Фаренгейту: повести и рассказы](https://openlibrary.org/works/OL27741633W)\r\n- [Works](https://openlibrary.org/works/OL28185143W)"
+    },
+    "links": [
+      {
+        "title": "Fahrenheit 451 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fahrenheit_451",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Fahrenheit 451: Reading the 1950s | Books | The Guardian",
+        "url": "https://www.theguardian.com/books/2011/sep/21/fahrenheit-451-reading-the-1950s",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Ray Bradbury | Books (official web site)",
+        "url": "http://www.raybradbury.com/books/fahrenheit451.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/2009",
+        "url": "https://thegreatestbooks.org/items/2009",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Fahrenheit 451",
+        "url": "https://love-books-review.com/blog/fahrenheit-451-ray-bradbury/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "covers": [
+      12993656,
+      13248959,
+      13633165,
+      10489108,
+      12971854,
+      13766795,
+      13995883,
+      13803692,
+      13959051,
+      13959052,
+      14158758,
+      -1
+    ],
+    "subjects": [
+      "Mechanical Hound",
+      "girl next door",
+      "Long Now Manual for Civilization",
+      "Terrorismo estatal",
+      "Censura",
+      "Novela",
+      "Totalitarismo",
+      "science fiction",
+      "political fiction",
+      "Zukunft",
+      "State-sponsored terrorism",
+      "Totalitarianism",
+      "Book burning",
+      "Censorship",
+      "Fiction",
+      "American Science fiction",
+      "Terrorism",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Fiction, dystopian",
+      "Fiction, science fiction, general",
+      "Fiction, political",
+      "Drama",
+      "Large type books",
+      "American literature",
+      "award:retro_hugo",
+      "Terrorismo",
+      "Totalitarianisms",
+      "Bücherverbrennung",
+      "Terrorisme d'État",
+      "Romans, nouvelles",
+      "Totalitarisme",
+      "Autodafé de livres",
+      "Zhang pian xiao shuo",
+      "Education",
+      "Language arts",
+      "Fiction, horror",
+      "Science fiction, american",
+      "Book burning--fiction",
+      "Censorship--fiction",
+      "State-sponsored terrorism--fiction",
+      "Totalitarianism--fiction",
+      "Ps3503.r167 f3 2012",
+      "813/.54",
+      "Fictional works",
+      "Satire"
+    ],
+    "subject_people": [
+      "Guy Montag",
+      "Captain Beatty",
+      "Clarisse McClellan"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "It was a pleasure to burn.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "lc_classifications": [
+      "PS3503.R167 F318 2005"
+    ],
+    "dewey_number": [
+      "813/.54"
+    ],
+    "subject_places": [
+      "Mei guo"
+    ],
+    "subject_times": [
+      "Xiandai"
+    ],
+    "identifiers": {
+      "librarything": [
+        "4248"
+      ],
+      "wikidata": [
+        "Q202009"
+      ]
+    },
+    "genres": [
+      "/tags/OL179T",
+      "/tags/OL178T",
+      "/tags/OL167T",
+      "/tags/OL171T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 37,
+    "revision": 37,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T19:31:58.335109"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T01:05:29.446799"
+    }
+  }
+}

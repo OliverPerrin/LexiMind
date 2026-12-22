@@ -1,0 +1,161 @@
+{
+  "url": "https://openlibrary.org/works/OL796465W.json",
+  "retrievedAt": "2026-12-06T00:09:19.223924+00:00",
+  "sha256": "328fc5e259c204c01900a84e6da5f31b8ed851951498a70f418f21985975c6eb",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The Alchemist details the journey of a young Andalusian shepherd boy named Santiago. Santiago, believing a recurring dream to be prophetic, decides to travel to the pyramids of Egypt to find treasure. On the way, he encounters love, danger, opportunity and disaster. One of the significant characters that he meets is an old king named Melchizedek who tells him that \"When you want something, all the universe conspires in helping you to achieve it.\" This is the core philosophy and motif of the book."
+    },
+    "key": "/works/OL796465W",
+    "title": "O Alquimista",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL66700A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      7414780,
+      6765020,
+      445076,
+      445074,
+      1359373,
+      39162,
+      8004606,
+      8023014,
+      8314135,
+      8616079,
+      8761615,
+      10541289,
+      10582587,
+      10582586,
+      998454,
+      4859547,
+      7257534,
+      8684195,
+      10571420,
+      4923420,
+      2156134,
+      5423842,
+      1054121,
+      7105277,
+      48241,
+      6390304,
+      7414779,
+      6930155,
+      8071914,
+      10079291,
+      8756737,
+      -1,
+      22871,
+      10705682,
+      11106473,
+      8784256,
+      8860898,
+      8993544,
+      9370281,
+      10668393,
+      12372777,
+      6669308
+    ],
+    "subjects": [
+      "Translations into Indonesian",
+      "Voyages and travels",
+      "Fiction",
+      "Portuguese Fiction",
+      "Self-realization",
+      "Alchemists",
+      "Young men",
+      "Shepherds",
+      "New York Times bestseller",
+      "nyt:trade_fiction_paperback=2008-01-05",
+      "nyt:trade_fiction_paperback=2007-12-02",
+      "Fiction, visionary & metaphysical",
+      "Spain, fiction",
+      "FICTION / Literary",
+      "BODY, MIND & SPIRIT / Spirituality / General",
+      "BODY, MIND & SPIRIT / Inspiration & Personal Growth",
+      "Fables",
+      "Translations from English",
+      "Thai fiction",
+      "French language",
+      "Reading materials",
+      "Russian language edition",
+      "Powieść brazylijska",
+      "Tłumaczenia polskie",
+      "Comics & graphic novels, general",
+      "Mexican literature",
+      "Alquimia",
+      "Novela",
+      "Pastores",
+      "Andalucía (España)",
+      "Alquimistas",
+      "Large type books",
+      "Fiction, fantasy, general",
+      "Alchemy",
+      "Quests (Expeditions)",
+      "Literary",
+      "BODY, MIND & SPIRIT",
+      "Spirituality",
+      "General",
+      "Inspiration & Personal Growth",
+      "Expeditions",
+      "Parodies, imitations",
+      "Comic books, strips",
+      "Graphic novels",
+      "Translations into Russian",
+      "Literature",
+      "Ficción",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12"
+    ],
+    "subject_places": [
+      "Spain",
+      "Saara Desert",
+      "Andalusia",
+      "Andalusia (Spain)"
+    ],
+    "subject_people": [
+      "Paulo Coelho",
+      "Daniel Sampere",
+      "Derek Ruiz",
+      "Sea Lion Books",
+      "HarperCollins"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL164T"
+      },
+      {
+        "key": "/tags/OL169T"
+      },
+      {
+        "key": "/tags/OL170T"
+      }
+    ],
+    "latest_revision": 63,
+    "revision": 63,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T04:18:04.254120"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:23.453257"
+    }
+  }
+}

@@ -1,0 +1,809 @@
+{
+  "url": "https://openlibrary.org/search.json?q=subject%3A%22true+crime%22+language%3Aeng&sort=readinglog&limit=20&fields=key%2Ctitle%2Cauthor_name%2Cauthor_key%2Cfirst_publish_year%2Ccover_i%2Csubject%2Clanguage",
+  "retrievedAt": "2026-12-06T00:15:27.833343+00:00",
+  "sha256": "40d3b4c18c588123aea5c66ae51e47318d5cc0b16465a9eefcda40af52651e4d",
+  "data": {
+    "numFound": 1672,
+    "start": 0,
+    "numFoundExact": true,
+    "num_found": 1672,
+    "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+    "q": "subject:\"true crime\" language:eng",
+    "offset": null,
+    "docs": [
+      {
+        "author_key": [
+          "OL239800A"
+        ],
+        "author_name": [
+          "Truman Capote"
+        ],
+        "cover_i": 228066,
+        "first_publish_year": 1965,
+        "key": "/works/OL1992198W",
+        "language": [
+          "rus",
+          "chi",
+          "ita",
+          "heb",
+          "ger",
+          "jpn",
+          "spa",
+          "eng",
+          "fre"
+        ],
+        "title": "In Cold Blood",
+        "subject": [
+          "True",
+          "Crime",
+          "Murder",
+          "Mystery",
+          "Cas, Études de",
+          "Meurtre",
+          "Análisis de casos",
+          "Asesinato",
+          "Case studies",
+          "Murder -- Kansas -- Case studies.",
+          "Smith, Perry Edward, 1928-1965",
+          "Kansas",
+          "Hickock, Richard Eugene, 1931-1965",
+          "Murder, kansas",
+          "Criminology and law enforcement",
+          "Large type books",
+          "American",
+          "Bäuerliche Familie",
+          "Roman",
+          "Deutsch",
+          "Ausgabe",
+          "Mord",
+          "Amerikanisch",
+          "Criminal investigation, united states",
+          "Investigation",
+          "Fiction, coming of age",
+          "Fiction, humorous, general",
+          "Ukraine, fiction",
+          "World war, 1939-1945, fiction",
+          "Authors, fiction",
+          "Grandparents, fiction",
+          "Fiction, family life",
+          "Fiction, jewish",
+          "Jews, fiction",
+          "Fiction",
+          "Etudes de Cas",
+          "Clutter family",
+          "Homicide",
+          "Murder--kansas--case studies",
+          "Literatura norte-americana",
+          "Romance",
+          "Asesinato--kansas--estudio de casos",
+          "Hv6533.k3 c3 1993",
+          "364.1/523/0978144",
+          "True Crime"
+        ]
+      },
+      {
+        "author_key": [
+          "OL2829522A"
+        ],
+        "author_name": [
+          "Christopher Berry-Dee"
+        ],
+        "cover_i": 15250270,
+        "first_publish_year": 2019,
+        "key": "/works/OL21216897W",
+        "language": [
+          "pol",
+          "eng"
+        ],
+        "title": "Talking With Psychopaths and Savages",
+        "subject": [
+          "Sociology",
+          "True Crime",
+          "Nonfiction",
+          "Crime",
+          "Psychology"
+        ]
+      },
+      {
+        "author_key": [
+          "OL32880A",
+          "OL577684A"
+        ],
+        "author_name": [
+          "John E. Douglas",
+          "Mark Olshaker"
+        ],
+        "cover_i": 490333,
+        "first_publish_year": 1995,
+        "key": "/works/OL119421W",
+        "language": [
+          "eng",
+          "spa"
+        ],
+        "title": "Mindhunter",
+        "subject": [
+          "Psychology",
+          "Serial murderers",
+          "Officials and employees",
+          "United States",
+          "Serial murder investigation",
+          "United States. Federal Bureau of Investigation. Behavioral Science Unit",
+          "Biography",
+          "Federal Bureau of Investigation",
+          "Serial murders",
+          "Federal Bureau of Investigation. Behavioral Science Unit",
+          "Case studies",
+          "FBI Academy. Behavioral Science Unit",
+          "FBI Academy",
+          "Criminal investigation, united states",
+          "United states, federal bureau of investigation",
+          "Violence, psychological aspects",
+          "True Crime / Espionage",
+          "Murder - General",
+          "Social Science",
+          "Sociology",
+          "Criminology",
+          "Political Freedom & Security - Law Enforcement",
+          "Criminal investigation",
+          "Employees",
+          "Serial Murders-Federal Bureau of Investigation-Officials & Employees",
+          "nyt:paperback-nonfiction=2019-09-22",
+          "New York Times bestseller",
+          "United States. Federal Bureau of Investigation",
+          "BIOGRAPHY & AUTOBIOGRAPHY / General",
+          "True Crime"
+        ]
+      },
+      {
+        "author_key": [
+          "OL1708483A",
+          "OL7271032A"
+        ],
+        "author_name": [
+          "Elizabeth Kendall",
+          "Elizabeth Kendall "
+        ],
+        "cover_i": 9032959,
+        "first_publish_year": 1981,
+        "key": "/works/OL6443533W",
+        "language": [
+          "eng"
+        ],
+        "title": "The Phantom Prince",
+        "subject": [
+          "Criminals",
+          "True Crime",
+          "Women",
+          "Biography",
+          "Crime",
+          "Serial murderers",
+          "Relations with women",
+          "Friendship",
+          "Friends and associates",
+          "Serial killer"
+        ]
+      },
+      {
+        "author_key": [
+          "OL5124799A",
+          "OL3203001A"
+        ],
+        "author_name": [
+          "David Grann",
+          "Luis Murillo Fort"
+        ],
+        "cover_i": 8055064,
+        "first_publish_year": 2017,
+        "key": "/works/OL17778665W",
+        "language": [
+          "eng",
+          "spa"
+        ],
+        "title": "Killers of the Flower Moon",
+        "subject": [
+          "Case studies",
+          "United States. Federal Bureau of Investigation",
+          "Osage Indians",
+          "Murder",
+          "Native American",
+          "United States",
+          "20th Century",
+          "Crimes against Osage Indians",
+          "Homicide investigation",
+          "Crimes against",
+          "United states, federal bureau of investigation",
+          "Murder, oklahoma",
+          "Oklahoma, history",
+          "Indians of north america, west (u.s.)",
+          "Indians of north america, history",
+          "nyt:combined-print-and-e-book-nonfiction=2017-05-07",
+          "New York Times bestseller",
+          "New York Times reviewed",
+          "HISTORY / Native American",
+          "HISTORY / United States / 20th Century",
+          "TRUE CRIME / Murder",
+          "United States Federal Bureau of Investigation",
+          "Large type books",
+          "nyt:paperback-nonfiction=2018-04-22",
+          "United states, history",
+          "History",
+          "True Crime"
+        ]
+      },
+      {
+        "author_key": [
+          "OL590331A"
+        ],
+        "author_name": [
+          "John Berendt"
+        ],
+        "cover_i": 8231883,
+        "first_publish_year": 1785,
+        "key": "/works/OL3524935W",
+        "language": [
+          "rus",
+          "fre",
+          "chi",
+          "eng",
+          "heb"
+        ],
+        "title": "Midnight in the Garden of Good and Evil",
+        "subject": [
+          "Social life and customs",
+          "Trials (Murder)",
+          "True Crime",
+          "Nonfiction",
+          "History",
+          "Celebrities",
+          "Description and travel",
+          "Tours",
+          "Travel",
+          "Williams, Jim, d. 1990",
+          "Williams, Jim,",
+          "Trials, united states",
+          "Savannah (ga.), history",
+          "Murder, georgia",
+          "Georgia, social life and customs",
+          "Large type books",
+          "Manners and customs",
+          "Chang pian xiao shuo",
+          "LGBTQ mystery",
+          "Lambda Literary Awards",
+          "Lambda Literary Award Winner",
+          "Homicide",
+          "Savannah (Ga.)",
+          "Guidebooks",
+          "Trials (Homicide)",
+          "Ferro-Grumley Award for Literary Excellence (Men) Winner",
+          "LGBTQ true crime"
+        ]
+      },
+      {
+        "author_key": [
+          "OL5845577A"
+        ],
+        "author_name": [
+          "John Kiriamiti"
+        ],
+        "cover_i": 2304824,
+        "first_publish_year": 1989,
+        "key": "/works/OL16332124W",
+        "language": [
+          "eng"
+        ],
+        "title": "My life with a criminal",
+        "subject": [
+          "criminal",
+          "Redemption",
+          "Forgiveness",
+          "Betrayal",
+          "Memoir",
+          "Crime",
+          "Love",
+          "Family",
+          "True Crime"
+        ]
+      },
+      {
+        "author_key": [
+          "OL501274A"
+        ],
+        "author_name": [
+          "Lyle Menendez"
+        ],
+        "cover_i": 547734,
+        "first_publish_year": 1993,
+        "key": "/works/OL3151202W",
+        "language": [
+          "eng"
+        ],
+        "title": "The private diary of Lyle Menendez",
+        "subject": [
+          "Case studies",
+          "Murder",
+          "Parricide",
+          "Criminals",
+          "Biography",
+          "True Crime"
+        ]
+      },
+      {
+        "author_key": [
+          "OL78937A"
+        ],
+        "author_name": [
+          "Ann Rule"
+        ],
+        "cover_i": 291624,
+        "first_publish_year": 1987,
+        "key": "/works/OL892130W",
+        "language": [
+          "eng"
+        ],
+        "title": "Small sacrifices",
+        "subject": [
+          "Murder",
+          "Trials (Murder)",
+          "Case studies",
+          "Murderers",
+          "Biography",
+          "Criminals",
+          "Criminals, biography",
+          "Murder, oregon",
+          "Criminal investigation, united states",
+          "Infanticide",
+          "Crime, united states",
+          "New York Times reviewed",
+          "Crime and criminals",
+          "BIOGRAPHY & AUTOBIOGRAPHY / Criminals & Outlaws",
+          "PSYCHOLOGY / Psychopathology",
+          "TRUE CRIME / Murder",
+          "Crime",
+          "Sociology"
+        ]
+      },
+      {
+        "author_key": [
+          "OL39329A"
+        ],
+        "author_name": [
+          "John Grisham"
+        ],
+        "cover_i": 9322895,
+        "first_publish_year": 2006,
+        "key": "/works/OL77015W",
+        "language": [
+          "dut",
+          "chi",
+          "ita",
+          "por",
+          "spa",
+          "pol",
+          "eng"
+        ],
+        "title": "The Innocent Man",
+        "subject": [
+          "Judicial error",
+          "Trials, litigation",
+          "Trials (Murder)",
+          "True Crime",
+          "Capital punishment",
+          "Biography & Autobiography",
+          "Sociology",
+          "Nonfiction",
+          "Legal System",
+          "Murder - General",
+          "Penology",
+          "True Crime / Espionage",
+          "Williamson, Ronald Keith, 1953-2004",
+          "Mentally ill",
+          "Administration of Criminal justice",
+          "Judicial corruption",
+          "Biography",
+          "Trials (Rape)",
+          "Trials (Homicide)",
+          "Capital punishmnet",
+          "Large type books",
+          "Criminal justice, administration of",
+          "Mentally ill, biography",
+          "nyt:combined-print-and-e-book-nonfiction=2019-01-13",
+          "New York Times bestseller",
+          "New York Times reviewed",
+          "Audiobooks",
+          "SOCIAL SCIENCE / Penology"
+        ]
+      },
+      {
+        "author_key": [
+          "OL842512A",
+          "OL3003046A",
+          "OL549367A"
+        ],
+        "author_name": [
+          "Pee Wee Gaskins",
+          "Donald H. Gaskins",
+          "Wilton Earle"
+        ],
+        "cover_i": 726738,
+        "first_publish_year": 1992,
+        "key": "/works/OL4325274W",
+        "language": [
+          "eng"
+        ],
+        "title": "Final Truth",
+        "subject": [
+          "Case studies",
+          "Mass murder",
+          "Serial murders",
+          "Homicide",
+          "Infamous Crimes And Criminals",
+          "True Crime / Murder",
+          "Fiction - Psychological Suspense",
+          "Psychological",
+          "Biography/Autobiography",
+          "Murder - General",
+          "Murder",
+          "Rape",
+          "Gaskins, Pee Wee",
+          "South Carolina",
+          "1935-1991",
+          "Gaskins, Pee Wee,"
+        ]
+      },
+      {
+        "author_key": [
+          "OL7756918A",
+          "OL7828191A",
+          "OL8119562A"
+        ],
+        "author_name": [
+          "Tom O'Neill",
+          "Tom O'Neill",
+          "Dan Piepenbring"
+        ],
+        "cover_i": 8760179,
+        "first_publish_year": 2019,
+        "key": "/works/OL20097532W",
+        "language": [
+          "eng"
+        ],
+        "title": "Chaos",
+        "subject": [
+          "Mass murder",
+          "Case studies",
+          "TRUE CRIME / Murder / General",
+          "HISTORY / United States / 20th Century",
+          "POLITICAL SCIENCE / Intelligence & Espionage",
+          "United States. Central Intelligence Agency",
+          "Murderers",
+          "Murder, california",
+          "Manson, charles, 1934-2017",
+          "United states, central intelligence agency",
+          "Legal ethics",
+          "Homicide investigation",
+          "nyt:paperback-nonfiction=2024-06-30",
+          "New York Times bestseller"
+        ]
+      },
+      {
+        "author_key": [
+          "OL237257A"
+        ],
+        "author_name": [
+          "Jon Krakauer"
+        ],
+        "cover_i": 744923,
+        "first_publish_year": 2003,
+        "key": "/works/OL1974545W",
+        "language": [
+          "ger",
+          "eng"
+        ],
+        "title": "Under the Banner of Heaven",
+        "subject": [
+          "True Crime",
+          "Mormon fundamentalism",
+          "Nonfiction",
+          "Religion & Spirituality",
+          "Mormon church, doctrines",
+          "Religious fundamentalism",
+          "nyt:combined-print-and-e-book-nonfiction=2022-05-15",
+          "New York Times bestseller",
+          "New York Times reviewed",
+          "Mormon church, history",
+          "Violence, religious aspects",
+          "Murder, united states",
+          "Religious fanaticism",
+          "Church of jesus christ of latter-day saints",
+          "Mormons, biography",
+          "Murder",
+          "General",
+          "Fundamentalisme",
+          "Geweldsdelicten",
+          "Mormonen",
+          "Mormons",
+          "nyt:paperback-nonfiction=2022-05-15",
+          "Fondamentalisme"
+        ]
+      },
+      {
+        "author_key": [
+          "OL32880A",
+          "OL2636853A",
+          "OL577684A"
+        ],
+        "author_name": [
+          "John E. Douglas",
+          "John Douglas",
+          "Mark Olshaker"
+        ],
+        "cover_i": 7437718,
+        "first_publish_year": 1999,
+        "key": "/works/OL15211798W",
+        "language": [
+          "eng"
+        ],
+        "title": "The anatomy of motive",
+        "subject": [
+          "Homicide investigation",
+          "Criminal investigation",
+          "Criminal psychology",
+          "Criminal behavior",
+          "Officials and employees",
+          "Biography",
+          "Violent offenders",
+          "United States",
+          "United States. Federal Bureau of Investigation. Behavior Science Unit",
+          "United States. Federal Bureau of Investigation. Behavioral Science Unit",
+          "Federal Bureau of Investigation. Behavioral Science Unit",
+          "Federal Bureau of Investigation",
+          "FBI Academy. Behavioral Science Unit",
+          "FBI Academy",
+          "Crime & criminology",
+          "Criminal or forensic psychology",
+          "Espionage & secret services",
+          "Political structure & processes",
+          "True Crime",
+          "Psychopathology - General",
+          "Infamous Crimes And Criminals",
+          "Intelligence Agencies",
+          "True Crime / Espionage",
+          "Nonfiction - True Crime / Espionage",
+          "General",
+          "Murder - General",
+          "Criminology",
+          "United States. Federal Bureau of Investigation. Behavior Science United",
+          "Crime, sociological aspects",
+          "Criminal investigation, united states",
+          "United states, federal bureau of investigation",
+          "Forensic psychology",
+          "TRUE CRIME / General"
+        ]
+      },
+      {
+        "author_key": [
+          "OL6511583A",
+          "OL9942209A"
+        ],
+        "author_name": [
+          "Patrick Radden Keefe",
+          "Ariel Font Prades"
+        ],
+        "cover_i": 9242450,
+        "first_publish_year": 2018,
+        "key": "/works/OL20153382W",
+        "language": [
+          "eng"
+        ],
+        "title": "Say Nothing",
+        "subject": [
+          "European World History",
+          "Troubles",
+          "history",
+          "Abduction",
+          "Northern ireland, history",
+          "Murder, ireland",
+          "nyt:combined-print-and-e-book-nonfiction=2019-03-17",
+          "New York Times bestseller",
+          "New York Times reviewed",
+          "nyt:paperback-nonfiction=2020-03-15",
+          "Political violence",
+          "Violence",
+          "Religious aspects",
+          "Provisional IRA",
+          "Irish Republican Army",
+          "Murder",
+          "True Crime"
+        ]
+      },
+      {
+        "author_key": [
+          "OL620954A"
+        ],
+        "author_name": [
+          "Brian Masters"
+        ],
+        "cover_i": 280676,
+        "first_publish_year": 1985,
+        "key": "/works/OL3636266W",
+        "language": [
+          "eng"
+        ],
+        "title": "Killing for Company",
+        "subject": [
+          "Sex crimes",
+          "Serial murders",
+          "Gay murderers",
+          "Criminals",
+          "Case studies",
+          "Murderers",
+          "Serial murderers",
+          "Murder",
+          "Biography",
+          "New York Times reviewed",
+          "Murder, great britain",
+          "Sex crimes, great britain",
+          "Mass murder",
+          "Crime",
+          "Homicide",
+          "Etiology",
+          "History",
+          "LGBTQ true crime",
+          "Great britain, biography",
+          "Sociology",
+          "Criminal psychology"
+        ]
+      },
+      {
+        "author_key": [
+          "OL6511583A",
+          "OL5332901A"
+        ],
+        "author_name": [
+          "Patrick Radden Keefe",
+          "Ricard Gil"
+        ],
+        "cover_i": 10678221,
+        "first_publish_year": 2021,
+        "key": "/works/OL24218388W",
+        "language": [
+          "spa",
+          "eng"
+        ],
+        "title": "Empire of Pain",
+        "subject": [
+          "Biographies",
+          "Pharmaceutical industry",
+          "Corrupt practices",
+          "marketing",
+          "philanthropists",
+          "Oxycodone",
+          "Oxycodone abuse",
+          "Purdue Pharma L.P.",
+          "Biography",
+          "Biography & Memoir",
+          "Business",
+          "nyt:combined-print-and-e-book-nonfiction=2021-05-02",
+          "New York Times bestseller",
+          "New York Times reviewed",
+          "Opioids",
+          "Medication abuse",
+          "Family",
+          "History",
+          "Rich people",
+          "Marketing",
+          "Drug Industry",
+          "Pharmacology",
+          "BIOGRAPHY & AUTOBIOGRAPHY / Rich & Famous",
+          "TRUE CRIME / White Collar Crime",
+          "BUSINESS & ECONOMICS / Industries / Pharmaceutical & Biotechnology",
+          "Families",
+          "Jews",
+          "Rich",
+          "nyt:paperback-nonfiction=2022-11-06",
+          "Riches",
+          "Histoire",
+          "Industrie pharmaceutique",
+          "Pratiques déloyales",
+          "Drugs"
+        ]
+      },
+      {
+        "author_key": [
+          "OL259282A",
+          "OL1872666A"
+        ],
+        "author_name": [
+          "Williams, Stephen",
+          "Stephen Williams"
+        ],
+        "cover_i": 372178,
+        "first_publish_year": 1996,
+        "key": "/works/OL2099016W",
+        "language": [
+          "eng"
+        ],
+        "title": "Invisible darkness",
+        "subject": [
+          "Murder",
+          "Trials (Murder)",
+          "Case studies",
+          "Murder, canada",
+          "Procès (Meurtre)",
+          "Nonfiction",
+          "True Crime"
+        ]
+      },
+      {
+        "author_key": [
+          "OL7416705A"
+        ],
+        "author_name": [
+          "Sue Klebold"
+        ],
+        "cover_i": 8203966,
+        "first_publish_year": 2016,
+        "key": "/works/OL17891134W",
+        "language": [
+          "eng"
+        ],
+        "title": "A Mother's Reckoning",
+        "subject": [
+          "Columbine High School",
+          "school shootings",
+          "Columbine High School (Littleton, Colo.)",
+          "Mothers",
+          "Columbine High School Massacre, Littleton, Colo., 1999",
+          "Biography",
+          "School shootings, colorado, littleton",
+          "Women, united states, biography",
+          "Depression in adolescence",
+          "Mass murderers",
+          "Psychological aspects",
+          "Education",
+          "bereaved parents",
+          "nyt:combined-print-and-e-book-nonfiction=2016-03-06",
+          "New York Times bestseller",
+          "New York Times reviewed",
+          "Columbine high school massacre, littleton, colo., 1999",
+          "School shootings",
+          "Biography & Autobiography",
+          "Family & Relationships",
+          "True Crime",
+          "Nonfiction",
+          "BIOGRAPHY & AUTOBIOGRAPHY/Personal Memoirs/",
+          "TRUE CRIME/Murder/",
+          "FAMILY & RELATIONSHIPS/Death, Grief, Bereavement/"
+        ]
+      },
+      {
+        "author_key": [
+          "OL24180A"
+        ],
+        "author_name": [
+          "Faith McNulty"
+        ],
+        "cover_i": 6641529,
+        "first_publish_year": 1980,
+        "key": "/works/OL103372W",
+        "language": [
+          "eng"
+        ],
+        "title": "The burning bed",
+        "subject": [
+          "Abused wives",
+          "Marital violence",
+          "Biography",
+          "Wife abuse",
+          "True Crime",
+          "Abused women",
+          "Michigan, biography",
+          "Femmes",
+          "Violence envers",
+          "Femmes victimes de violence",
+          "Biographies"
+        ]
+      }
+    ]
+  }
+}

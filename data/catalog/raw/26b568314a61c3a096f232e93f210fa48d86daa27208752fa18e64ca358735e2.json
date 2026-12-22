@@ -1,0 +1,96 @@
+{
+  "url": "https://openlibrary.org/works/OL261202W.json",
+  "retrievedAt": "2026-12-06T00:12:20.964551+00:00",
+  "sha256": "2c745380bc06d1bc34f8a1f638cb92965310f4a599c6575c78c927eff8658a1f",
+  "data": {
+    "title": "One Fish, Two Fish, Red Fish, Blue Fish",
+    "covers": [
+      12096,
+      7363355,
+      4072199,
+      180,
+      4616431,
+      -1
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "From there to here, from here to there, funny things are everywhere."
+    },
+    "first_publish_date": "October 6, 2003",
+    "key": "/works/OL261202W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2622837A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "From there to here, from here to there, funny things are everywhere."
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": "A story-poem about the activities of such unusual animals as the Nook, Wump, Yink, Yop, Gack, and the Zeds.",
+    "subjects": [
+      "Peces",
+      "Animales caseros",
+      "Juvenile fiction",
+      "Fiction",
+      "Stories in rhyme",
+      "Ficción juvenil",
+      "Cuentos en rima",
+      "Pets",
+      "Fishes",
+      "Fishes -- Juvenile fiction",
+      "Spanish language materials",
+      "Pets -- Juvenile fiction",
+      "Children's fiction",
+      "Large type books",
+      "Fishes, fiction",
+      "Stories in rhyme.",
+      "Fantasy.",
+      "Minstrels",
+      "Music",
+      "History and criticism",
+      "Meistersinger",
+      "Animals",
+      "Imagination",
+      "Easy readers",
+      "Picture books",
+      "Classics",
+      "Concepts",
+      "Counting & Numbers",
+      "Nonsense verses",
+      "Littérature pour la jeunesse anglaise",
+      "High interest-low vocabulary books",
+      "Fantasy",
+      "Humorous stories"
+    ],
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL172T",
+      "/tags/OL169T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 12,
+    "revision": 12,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-24T05:55:18.367086"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:57:06.961911"
+    }
+  }
+}

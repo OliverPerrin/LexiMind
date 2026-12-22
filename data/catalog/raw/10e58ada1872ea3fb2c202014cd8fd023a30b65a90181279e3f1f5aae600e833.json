@@ -1,0 +1,199 @@
+{
+  "url": "https://openlibrary.org/works/OL676009W.json",
+  "retrievedAt": "2026-12-06T00:16:19.005015+00:00",
+  "sha256": "d959aea380badee8e540ce6c0c624999f6dc663d1e7e5f19fd6dfa8c8e28d015",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "*The Master and Margarita* (Russian: Мастер и Маргарита) is a novel by Mikhail Bulgakov, written in the Soviet Union between 1928 and 1940. The story concerns a visit by the devil and his entourage to the officially atheist Soviet Union. The devil, manifested as one Professor Woland, challenges the Soviet citizens' beliefs towards religion and condemns their behavior throughout the book. *The Master and Margarita* combines supernatural elements with satirical dark comedy and Christian philosophy, defying categorization within a single genre. Many critics consider it to be one of the best novels of the 20th century, as well as the foremost of Soviet satires. A censored version, with several chapters cut by editors, was published posthumously in Moscow magazine in 1966–1967 by his widow Elena Bulgakova. The manuscript was not published as a book until 1967, in Paris. A samizdat version circulated that included parts cut out by official censors, and these were incorporated in a 1969 version published in Frankfurt. The novel has since been published in several languages and editions."
+    },
+    "links": [
+      {
+        "title": "Мастер и Маргарита (ru.wikipedia.org)",
+        "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80_%D0%B8_%D0%9C%D0%B0%D1%80%D0%B3%D0%B0%D1%80%D0%B8%D1%82%D0%B0",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Master and Margarita - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Master_and_Margarita",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Master and Margarita showed me just how easy it is to mess up a nation | Viv Groskop | Opinion | The Guardian",
+        "url": "https://www.theguardian.com/commentisfree/2014/aug/19/master-margarita-bulgakov-satire-russia",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Book of a lifetime: The Master and Margarita, By Mikhail Bulgakov | The Independent",
+        "url": "https://www.independent.co.uk/arts-entertainment/books/reviews/book-of-a-lifetime-the-master-and-margarita-by-mikhail-bulgakov-8679009.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "VIAF ID: 175580487 (Work)",
+        "url": "http://viaf.org/viaf/175580487",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/1409",
+        "url": "https://thegreatestbooks.org/items/1409",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Мастер и Маргарита",
+    "covers": [
+      12947486,
+      12227218,
+      12236128,
+      12306956,
+      13313901,
+      10431396,
+      13546256,
+      13498110,
+      13545268,
+      12217967,
+      12253323,
+      12519159
+    ],
+    "subject_places": [
+      "Russia",
+      "Soviet Union",
+      "Jerusalem",
+      "Moscow",
+      "Patriarch's Ponds",
+      "Griboyedov's house"
+    ],
+    "subjects": [
+      "Politicians",
+      "Good and evil",
+      "Alienation",
+      "magicians",
+      "bands",
+      "political fiction",
+      "allegories",
+      "Fiction",
+      "Literature",
+      "Fantasy",
+      "Mental illness",
+      "Classic Literature",
+      "History",
+      "Russian Political fiction",
+      "Continental european fiction (fictional works by one author)",
+      "Moscow (russia), fiction",
+      "Fiction, humorous",
+      "Fiction, satire",
+      "Slavic philology",
+      "E guo xiao shuo",
+      "Jerusalem, fiction",
+      "Soviet union, fiction",
+      "Fiction, historical, general",
+      "Fiction, action & adventure",
+      "Fiction, humorous, general",
+      "Jerusalem",
+      "Fiction, general",
+      "Literature, history and criticism",
+      "Russian fiction",
+      "Translations into English",
+      "Devil",
+      "Fiction, political",
+      "Allegory",
+      "Bands (Music)",
+      "USSR",
+      "Atheism",
+      "Satire",
+      "Humor"
+    ],
+    "subject_people": [
+      "The Devil",
+      "Woland",
+      "Koroviev",
+      "Behemoth",
+      "Azazello",
+      "Hella",
+      "Pontius Pilate",
+      "Yeshua Ha-Notsri",
+      "Mikhail Alexandrovich Berlioz",
+      "Ivan Nikolayevich Ponyryov",
+      "the Master",
+      "Margarita",
+      "Natasha Prokofyevna",
+      "Stephan Bogdanovich Likhodeyev",
+      "Grigory Danilovich Rimsky",
+      "Ivan Savelyevich Varenukha",
+      "Nikanor Ivanovich Bosoy",
+      "Fagotto",
+      "Aphranius",
+      "Levi Matvei",
+      "Caiaphas",
+      "Judas Iscariot"
+    ],
+    "key": "/works/OL676009W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL52940A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1920",
+      "29–30 CE"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "excerpts": [
+      {
+        "excerpt": "At the sunset hour of one warm spring day two men were to be seen at Patriarch's Ponds.",
+        "comment": "first sentence (English translation)",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "first_publish_date": "1985",
+    "dewey_number": [
+      "891.7342"
+    ],
+    "lc_classifications": [
+      "PG'3476'B78'M314'1968"
+    ],
+    "genres": [
+      "/tags/OL178T",
+      "/tags/OL172T",
+      "/tags/OL174T",
+      "/tags/OL169T",
+      "/tags/OL170T",
+      "/tags/OL164T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 96,
+    "revision": 96,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T01:05:53.591770"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:48:42.191486"
+    }
+  }
+}

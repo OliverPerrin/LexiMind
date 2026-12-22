@@ -1,0 +1,195 @@
+{
+  "url": "https://openlibrary.org/works/OL1865528W.json",
+  "retrievedAt": "2026-12-06T00:14:03.039495+00:00",
+  "sha256": "2426a86fc15d34114562dcceb4c6e5cd14707ebc7a871cb64a6178ce9ec5d333",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The Bell Jar is the only novel written by American poet Sylvia Plath. It is an intensely realistic and emotional record of a successful and talented young woman's descent into madness."
+    },
+    "links": [
+      {
+        "title": "The Bell Jar - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Bell_Jar",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The 100 best novels: No 85 – The Bell Jar by Sylvia Plath (1966) (The Guardian)",
+        "url": "https://www.theguardian.com/books/2015/may/04/100-best-novels-no-85-the-bell-jar-sylvia-plath",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Dying: An Introduction (The New Yorker)",
+        "url": "https://www.newyorker.com/magazine/1971/07/10/dying-an-introduction-howard-moss",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Literary Insights of Sylvia Plath’s College Thesis (The Atlantic)",
+        "url": "https://www.theatlantic.com/entertainment/archive/2018/05/sylvia-plaths-undergraduate-thesis-the-bell-jar-doppelgangers-doubles/560540/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Sylvia Plath's Bell Jar still haunts me (The Telegraph)",
+        "url": "https://www.telegraph.co.uk/women/womens-life/9793589/Sylvia-Plaths-Bell-Jar-still-haunts-me.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Spark Notes: The Bell Jar",
+        "url": "http://www.sparknotes.com/lit/belljar/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "VIAF ID: 194759992 (Work)",
+        "url": "https://viaf.org/viaf/194759992",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Bell Jar",
+    "covers": [
+      8477115,
+      30241,
+      10505826,
+      -1,
+      12752096,
+      8564661,
+      13497831,
+      14091257,
+      14091256
+    ],
+    "subject_places": [
+      "New York City",
+      "Adirondacks",
+      "Boston",
+      "United States",
+      "Belsize"
+    ],
+    "first_publish_date": "February 28, 2006",
+    "subject_people": [
+      "Esther Greenwood",
+      "Buddy Willard",
+      "Betsy",
+      "Constantin",
+      "DeeDee",
+      "Doctor Gordon",
+      "Doctor Nolan",
+      "Dodo Conway"
+    ],
+    "key": "/works/OL1865528W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL4327652A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "IT WAS A QUEER, sultry summer, the summer they electrocuted the Rosenbergs, and I didn't know what I was doing in New York.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "subjects": [
+      "women college students",
+      "summer",
+      "Classics",
+      "Literature",
+      "Psychology",
+      "Feminism",
+      "Novel",
+      "Poetry",
+      "Mental Health",
+      "American",
+      "Adult",
+      "Fiction",
+      "Mental Depression",
+      "Suicidal behavior",
+      "Mentally ill",
+      "Psychiatric hospital patients",
+      "Mental illness",
+      "Women authors",
+      "Treatment",
+      "Women periodical editors",
+      "College students",
+      "Suicide",
+      "Psychological fiction",
+      "Autobiographical fiction",
+      "Roman à clef",
+      "open_syllabus_project",
+      "Women psychotherapy patients",
+      "Fiction, psychological",
+      "American fiction (fictional works by one author)",
+      "Young women, fiction",
+      "Students, fiction",
+      "Children's fiction",
+      "Depression, mental, fiction",
+      "Fiction, biographical",
+      "Fiction, general",
+      "New york (n.y.), fiction",
+      "American literature",
+      "Interns",
+      "Women's periodicals",
+      "Electroconvulsive therapy",
+      "Sexism",
+      "Depression in women",
+      "Authors",
+      "Medicine in Literature"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_times": [
+      "1953",
+      "1950s"
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "It was a queer, sultry summer, the summer they electrocuted the Rosenbergs, and I didn't know what I was doing in New York."
+    },
+    "identifiers": {
+      "librarything": [
+        "1512"
+      ],
+      "wikidata": [
+        "Q1213085"
+      ]
+    },
+    "genres": [
+      "/tags/OL174T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 48,
+    "revision": 48,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:29:09.079438"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:11.434719"
+    }
+  }
+}

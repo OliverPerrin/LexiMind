@@ -1,0 +1,148 @@
+{
+  "url": "https://openlibrary.org/works/OL15270622W.json",
+  "retrievedAt": "2026-12-06T00:20:06.706464+00:00",
+  "sha256": "722c853f52626db12c8d7e9fcea237b266cb5498650f12e360dd45f8264a055f",
+  "data": {
+    "title": "The Last Olympian",
+    "key": "/works/OL15270622W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL30765A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "All year the half-bloods have been preparing for battle against the Titans, knowing the odds of victory are grim. Kronos's army is stronger than ever, and with every god and half-blood he recruits, the evil Titan's power only grows. While the Olympians struggle to contain the rampaging monster Typhon, Kronos begins his advance on New York City, where Mount Olympus stands virtually unguarded. Now it's up to Percy Jackson and an army of young demigods to stop the Lord of Time.\r\nIn this momentous final book in the New York Times best-selling Percy Jackson and the Olympians series, the long-awaited prophecy surrounding Percy's sixteenth birthday unfolds. And as the battle for Western civilization rages on the streets of Manhattan, Percy faces a terrifying suspicion that he may be fighting against his own fate."
+    },
+    "covers": [
+      6624107,
+      6275004,
+      7263648,
+      7263647,
+      6744842,
+      7263649,
+      6806915,
+      6680882,
+      8685394,
+      8371279,
+      9111203,
+      10250554,
+      11029787,
+      11029792,
+      11029794,
+      11029801,
+      11029809,
+      7392892,
+      8796693,
+      -1,
+      10334877,
+      8371278,
+      6952277,
+      7656497,
+      7738730,
+      8753453,
+      7292655,
+      7349101,
+      12077067,
+      12215798,
+      14171436,
+      14171437,
+      14171438,
+      14171439
+    ],
+    "subjects": [
+      "Serie:Percy_Jackson_and_the_Olympians",
+      "Fiction",
+      "Greek Mythology",
+      "Monsters",
+      "Mythical Animals",
+      "Juvenile fiction",
+      "Children's fiction",
+      "Monsters, fiction",
+      "Fantasy fiction",
+      "Animals, mythical, fiction",
+      "Adventure and adventurers, fiction",
+      "nyt:series_books=2007-07-21",
+      "New York Times bestseller",
+      "New York Times reviewed",
+      "Teenage boys",
+      "Mothers",
+      "School Library Journal Best Book of the Year (2005)",
+      "Teenagers",
+      "Prophecies",
+      "Attention-deficit hyperactivity disorder",
+      "Dyslexics",
+      "Camps",
+      "Friendship",
+      "Greek Gods",
+      "Children's stories",
+      "Prophecy",
+      "Children's stories, American",
+      "Fantasy",
+      "Titans (Mythology)",
+      "Young adult fiction"
+    ],
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/2009/05/31/books/review/Devereaux-t.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_places": [
+      "United States"
+    ],
+    "subject_people": [
+      "Hades (Greek deity)",
+      "Percy Jackson",
+      "Poseidon (Greek deity)",
+      "Zeus (Greek deity)",
+      "Annabeth Chase"
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q2077641"
+      ],
+      "librarything": [
+        "6185013"
+      ]
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327417L"
+        },
+        "position": "5"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL164T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 10,
+    "revision": 10,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2010-07-28T03:33:28.408333"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:37:32.215129"
+    }
+  }
+}

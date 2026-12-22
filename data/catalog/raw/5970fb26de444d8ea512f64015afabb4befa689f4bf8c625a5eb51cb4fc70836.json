@@ -1,0 +1,92 @@
+{
+  "url": "https://openlibrary.org/works/OL10460640W.json",
+  "retrievedAt": "2026-12-06T00:14:28.533791+00:00",
+  "sha256": "78dfd2666eb7816f1c5067ea4250a5288a77af764c98500d9305724597b27832",
+  "data": {
+    "description": "**Hannah Arendt's definitive work on totalitarianism and an essential component of any study of twentieth-century political history**\r\n\r\nThe Origins of Totalitarianism begins with the rise of anti-Semitism in central and western Europe in the 1800s and continues with an examination of European colonial imperialism from 1884 to the outbreak of World War I. Arendt explores the institutions and operations of totalitarian movements, focusing on the two genuine forms of totalitarian government in her time—Nazi Germany and Stalinist Russia—which she adroitly recognizes were two sides of the same coin, rather than opposing philosophies of Right and Left. From this vantage point, she discusses the evolution of classes into masses, the role of propaganda in dealing with the nontotalitarian world, the use of terror, and the nature of isolation and loneliness as preconditions for total domination.",
+    "title": "The Origins of Totalitarianism",
+    "covers": [
+      10793645,
+      1012737,
+      963853,
+      8230426,
+      5264257,
+      3325237,
+      8118051,
+      10793646,
+      10091584,
+      11949654,
+      -1
+    ],
+    "subject_places": [
+      "Russia",
+      "Germany"
+    ],
+    "subjects": [
+      "Antisemitism",
+      "Imperialism",
+      "Totalitarianism",
+      "Philosophy, german",
+      "Antisémitisme",
+      "Impérialisme",
+      "Totalitarisme",
+      "Histoire",
+      "Juifs",
+      "POLITICAL SCIENCE",
+      "Essays",
+      "Government",
+      "General",
+      "National",
+      "Reference",
+      "Politieke filosofie",
+      "Marxisme",
+      "Impérialisme",
+      "Antisémitisme",
+      "Imperialismo",
+      "Antisemitismo",
+      "Politics and government"
+    ],
+    "subject_people": [
+      "Joseph Stalin (1879-1953)",
+      "Adolf Hitler (1889-1945)"
+    ],
+    "key": "/works/OL10460640W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL142235A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "20th century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_publish_date": "January 1, 2003",
+    "lc_classifications": [
+      "JC481 .A6214 1984"
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "acteristic of these times, when Jewish individuals and the first small wealthy Jewish communities were more powerful than at any time in the nineteenth century, was the frankness with which their privileged status and their right to it was discussed, and the careful testimony of the authorities to the importance of their services to the state. There was not the slightest doubt or ambiguity about the connection between services rendered and privileges granted."
+    },
+    "dewey_number": [
+      "320.53 A"
+    ],
+    "latest_revision": 29,
+    "revision": 29,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-11T03:00:40.062927"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T09:05:25.239475"
+    }
+  }
+}

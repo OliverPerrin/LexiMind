@@ -1,0 +1,120 @@
+{
+  "url": "https://openlibrary.org/works/OL17352669W.json",
+  "retrievedAt": "2026-12-06T00:09:04.862749+00:00",
+  "sha256": "f89ffa0b0ab7c07393662bc8bda10e188c633cb9adf29e82b15dec3edc94d2b7",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "When nineteen-year-old huntress Feyre kills a wolf in the woods, a terrifying creature arrives to demand retribution. Dragged to a treacherous magical land she knows about only from legends, Feyre discovers that her captor is not truly a beast, but one of the lethal, immortal faeries who once ruled her world.\r\n\r\nAt least, he's not a beast all the time.\r\n\r\nAs she adapts to her new home, her feelings for the faerie, Tamlin, transform from icy hostility into a fiery passion that burns through every lie she's been told about the beautiful, dangerous world of the Fae. But something is not right in the faerie lands. An ancient, wicked shadow is growing, and Feyre must find a way to stop it, or doom Tamlin-and his world-forever."
+    },
+    "title": "A Court of Thorns and Roses",
+    "key": "/works/OL17352669W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7115219A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Fantasy",
+      "Love",
+      "Blessing and cursing",
+      "Fairies",
+      "Children's audiobooks",
+      "Fiction",
+      "Juvenile fiction",
+      "Love stories",
+      "Children's fiction",
+      "Love, fiction",
+      "Fantasy fiction",
+      "Fairies, fiction",
+      "nyt:young-adult=2015-05-24",
+      "New York Times bestseller",
+      "nyt:young-adult-paperback=2016-05-22",
+      "collectionID:EanesChallenge",
+      "collectionID:AlpineChallenge",
+      "collectionID:ConroeChallenge",
+      "Magic",
+      "Man-woman relationships",
+      "Älvor",
+      "Kärlek",
+      "Young adult fiction",
+      "Teen fiction",
+      "Juvenile works",
+      "Young adult works",
+      "Magi",
+      "series:A_Court_of_Thorns_and_Roses",
+      "Faerie",
+      "Romance",
+      "Courts ect.",
+      "Shipping",
+      "Taxation",
+      "Commerce",
+      "Drum machine",
+      "Sequencer (Musical instrument)"
+    ],
+    "covers": [
+      15254465,
+      8738585,
+      8738583,
+      8738584,
+      9260032,
+      12390538,
+      10300042,
+      11386027,
+      12390530,
+      13774033,
+      13560761,
+      13732071,
+      13971622,
+      15105897,
+      13971621
+    ],
+    "subject_people": [
+      "Nesta Archeron",
+      "Tamlin",
+      "Feyre Archeron",
+      "Lucien Vanserra",
+      "Elain Archeron",
+      "Rhysand",
+      "Amarantha"
+    ],
+    "subject_places": [
+      "Prythian"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327003L"
+        },
+        "position": "1"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL177T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 32,
+    "revision": 32,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2016-07-04T05:22:42.798555"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T21:34:46.315532"
+    }
+  }
+}

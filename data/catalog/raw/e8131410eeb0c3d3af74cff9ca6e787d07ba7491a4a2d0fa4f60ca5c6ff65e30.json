@@ -1,0 +1,102 @@
+{
+  "url": "https://openlibrary.org/works/OL1878267W.json",
+  "retrievedAt": "2026-12-06T00:13:39.836365+00:00",
+  "sha256": "cc01976fefb453cbc12c3d07dfdba87a48ddd83eae358b395fd37b3b1e9ea775",
+  "data": {
+    "first_publish_date": "April 21, 1997",
+    "key": "/works/OL1878267W",
+    "title": "Emotional Intelligence",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL224907A"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      1359485,
+      3355682,
+      5248101,
+      1054029,
+      374242,
+      369650,
+      7987464,
+      10504148,
+      12803969,
+      13706493,
+      13872197
+    ],
+    "subjects": [
+      "Emotions and cognition",
+      "Intellect",
+      "Success, psychological aspects",
+      "Self-actualization (psychology)",
+      "Emotions",
+      "Social aspects",
+      "Emociones",
+      "Emociones y cognición",
+      "Aspectos sociales",
+      "Emociones y percepción",
+      "Business",
+      "Cognition",
+      "Emotional intelligence",
+      "Nonfiction",
+      "Psychological aspects",
+      "Psychological aspects of Success",
+      "Self-Improvement",
+      "Social aspects of Emotions",
+      "Success",
+      "open_syllabus_project",
+      "Emotionele intelligentie",
+      "Émotions",
+      "Intelligence émotionnelle",
+      "Intelligence",
+      "Émotions et cognition",
+      "Sociological aspects",
+      "Psychology &amp; psychiatry",
+      "Cognitive psychology",
+      "Psychological self-help",
+      "Children with special needs",
+      "Intel·ligència emocional",
+      "Cognició",
+      "Emocions",
+      "Emotion",
+      "Self Concept",
+      "Empathy",
+      "Social Behavior",
+      "Personal Growth"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "¿Por qué algunas personas parecen dotadas de un don especial que les permite vivir bien, aunque no sean las que más se destacan por su inteligencia? ¿Por qué no siempre el alumno más inteligente termina siendo el más exitoso? ¿Por qué unos son más capaces que otros para enfrentar contratiempos, superar obstáculos y ver las dificultades bajo una óptica distinta?\r\n\r\nEl libro demuestra cómo la inteligencia emocional puede ser fomentada y fortalecida en todos nosotros, y cómo la falta de la misma puede influir en el intelecto o arruinar una carrera.\r\n\r\nLa inteligencia emocional nos permite tomar conciencia de nuestras emociones, comprender los sentimientos de los demás, tolerar las presiones y frustraciones que soportamos en el trabajo, acentuar nuestra capacidad de trabajar en equipo y adoptar una actitud empática y social, que nos brindará mayores posibilidades de desarrollo personal."
+    },
+    "lc_classifications": [
+      "BF561 .G65 1995"
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Ponder the last moments of Gary and Mary Jane Chauncey, a couple completely devoted to their eleven-year-old daughter Andrea."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 11,
+    "revision": 11,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:30:19.163627"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T02:11:36.957400"
+    }
+  }
+}

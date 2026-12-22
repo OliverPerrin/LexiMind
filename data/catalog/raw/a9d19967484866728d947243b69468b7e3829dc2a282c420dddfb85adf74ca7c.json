@@ -1,0 +1,72 @@
+{
+  "url": "https://openlibrary.org/works/OL25344431W.json",
+  "retrievedAt": "2026-12-06T00:14:39.643039+00:00",
+  "sha256": "ee5b398827b0428006ee62f10d475539a597de6de83605f80047e1ca2152176b",
+  "data": {
+    "type": {
+      "key": "/type/work"
+    },
+    "title": "Lessons in Chemistry",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL9587269A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "key": "/works/OL25344431W",
+    "subjects": [
+      "nyt:hardcover-fiction=2022-04-24",
+      "New York Times bestseller",
+      "Women scientists",
+      "Fiction",
+      "Single mothers",
+      "Television cooking shows",
+      "Sex role",
+      "Nineteen sixties",
+      "Mères de famille monoparentale",
+      "Romans, nouvelles",
+      "Émissions de cuisine télévisées",
+      "Rôle selon le sexe",
+      "Années soixante (Vingtième siècle)",
+      "American literature"
+    ],
+    "covers": [
+      12725772,
+      13008642,
+      13331395,
+      13529286,
+      13529688
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Chemist Elizabeth Zott is not your average woman. In fact, Elizabeth Zott would be the first to point out that there is no such thing as an average woman. But it’s the early 1960s and her all-male team at Hastings Research Institute takes a very unscientific view of equality. Except for one: Calvin Evans; the lonely, brilliant, Nobel–prize nominated grudge-holder who falls in love with—of all things—her mind. True chemistry results.\r\n\r\nBut like science, life is unpredictable. Which is why a few years later Elizabeth Zott finds herself not only a single mother, but the reluctant star of America’s most beloved cooking show Supper at Six. Elizabeth’s unusual approach to cooking (“combine one tablespoon acetic acid with a pinch of sodium chloride”) proves revolutionary. But as her following grows, not everyone is happy. Because as it turns out, Elizabeth Zott isn’t just teaching women to cook. She’s daring them to change the status quo."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL162T"
+      },
+      {
+        "key": "/tags/OL177T"
+      }
+    ],
+    "latest_revision": 10,
+    "revision": 10,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2021-09-28T15:46:33.010248"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:05.640121"
+    }
+  }
+}

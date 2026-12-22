@@ -1,0 +1,1243 @@
+{
+  "url": "https://openlibrary.org/works/OL1527356W.json",
+  "retrievedAt": "2026-12-06T00:12:23.209209+00:00",
+  "sha256": "4fbd24248018dd5cfb582ab45134fb59a476f1de0f9ac96138a440534a2316de",
+  "data": {
+    "description": "A wooden puppet full of tricks and mischief wants more than anything else to become a real boy.",
+    "first_publish_date": "1904",
+    "title": "Le avventure di Pinocchio",
+    "covers": [
+      8597022,
+      -1,
+      3049632,
+      9140628,
+      10725485,
+      12119696,
+      12223194,
+      14916017,
+      8599218,
+      15038435,
+      2242097,
+      13874637,
+      8598770,
+      10829007,
+      12325553,
+      8598699,
+      8598529,
+      14014193,
+      8599312,
+      15192277,
+      14902968,
+      12597493,
+      13018370,
+      13530058,
+      8600867,
+      14864610,
+      13819157,
+      13326229,
+      12980885,
+      14438286,
+      9087367,
+      12029210,
+      7577300,
+      12074010,
+      14890212,
+      8600845,
+      13004800,
+      14506825,
+      9275630,
+      13851536,
+      7677592,
+      8769553,
+      8598663,
+      9334433,
+      10350442,
+      10550184,
+      10862156,
+      12340479,
+      13456431,
+      13556760,
+      13572995,
+      5002411,
+      3348077,
+      13528022,
+      13540352,
+      13751812,
+      13936016,
+      10655416,
+      12116671,
+      12219650,
+      12223375,
+      12240383,
+      12253562,
+      12274069,
+      12275360,
+      12276986,
+      12320045,
+      12320097,
+      12320480,
+      12321018
+    ],
+    "key": "/works/OL1527356W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL162098A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL10030511A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL2660065A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL6014133A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL7554509A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL406175A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL365010A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL8180929A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL9656602A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL9165432A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL3142407A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL6969249A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL5554560A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL9143572A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL3288225A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL10065001A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL201197A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL1146870A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL10083978A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL10083979A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL10083980A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL10094900A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL8335368A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL10096744A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL10201758A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL8349057A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL14287772A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL6061328A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL14722600A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL16570664A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL3084108A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL2307162A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL3811400A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL2764772A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL23431A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL9656601A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL10038246A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL10038247A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL2693669A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL10273360A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL8069600A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL26997A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL6017482A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL11265024A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL14651177A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL15712092A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL9106455A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL22098A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL16681572A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL16655331A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL16674286A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL16652499A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL6629814A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL15337672A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL1887584A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL15647585A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL5882535A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL16683335A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL16683336A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL16651998A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL3810705A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL12909662A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL7172858A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL1435769A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL10347298A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL11584092A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL12238484A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL12515401A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL11515417A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL12989015A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL15252083A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL15252085A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL439434A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL31573A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL7956990A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL9009454A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL10817695A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL11573163A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL12276154A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL7974911A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL9649410A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL9649411A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL9649412A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL9649413A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL10720444A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL2410100A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL7466200A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL7487847A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL11081284A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL3716154A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL161317A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL7517119A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL13488835A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL7545919A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL4235781A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL3224778A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL1432828A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL4220838A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL4223971A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL9948838A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL7979685A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL3351705A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL4234184A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL476960A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL3209251A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL4170646A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL70958A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL5455357A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL6752097A"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL6406799A"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Fantasy",
+      "Puppets",
+      "Fiction",
+      "Fairy tales",
+      "Children's stories, Italian",
+      "Latin language",
+      "Readers",
+      "dormice",
+      "ringmasters",
+      "glowworrms",
+      "weasels",
+      "hanging",
+      "falcons",
+      "poodles",
+      "stagecoaches",
+      "crows",
+      "funeral directors",
+      "carpenters",
+      "Carabinieri",
+      "blackbirds",
+      "Classic Literature",
+      "Folklore",
+      "Illustrations",
+      "Italian language",
+      "Juvenile fiction",
+      "Juvenile literature",
+      "Puppet plays",
+      "boy",
+      "fairy tale",
+      "puppet",
+      "Children's fiction",
+      "Adventure and adventurers, fiction",
+      "Pinocchio (fictitious character), fiction",
+      "Puppets, fiction",
+      "Fiction, fantasy, general",
+      "Italy, fiction",
+      "Contes",
+      "Pinocchio (Fictitious character)",
+      "Specimens",
+      "Puppets -- Fiction",
+      "General",
+      "Children's stories",
+      "Marionettes",
+      "Truthfulness and falsehood",
+      "Honesty",
+      "Fathers and sons",
+      "Audio: Juvenile",
+      "Child and youth fiction",
+      "Children's literature",
+      "Italian",
+      "England, fiction",
+      "Fathers and daughters, fiction",
+      "Fiction, humorous, general",
+      "Friendship, fiction",
+      "Young women, fiction",
+      "Fantasy fiction",
+      "Biography",
+      "Education",
+      "Parenting",
+      "Picture books",
+      "English language easy readers",
+      "Dialects",
+      "Texts",
+      "Sardinian language",
+      "Lift-the-flap books",
+      "Pop-up books",
+      "Toy and movable books",
+      "Coloring books",
+      "Creative activities and seat work",
+      "Lingua inglese",
+      "Letture",
+      "Opere per bambini",
+      "Reading comprehension",
+      "Reading, parent participation",
+      "Puppets in fiction",
+      "Contes de fées",
+      "Marionnettes",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Children's stories, Danish",
+      "Whales",
+      "Tales",
+      "Titeres",
+      "Cuentos de hadas",
+      "Novela",
+      "Literatura infantil",
+      "Fiction, action & adventure",
+      "Owls",
+      "Rabbits",
+      "Jigsaw puzzles",
+      "Swahili language",
+      "Pinocchio"
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "How it happened that Mastro Cherry, carpenter, found a piece of wood that wept and laughed like a child Centuries ago there lived- \"A king!\" my little readers will say immediately."
+    },
+    "dewey_number": [
+      "428.6",
+      "[Fic]",
+      "398",
+      "853.89",
+      "[E]"
+    ],
+    "lc_classifications": [
+      "PZ8.C7 Aut 2002",
+      "PQ4712L4 A7 1881a",
+      "PZ8.C7 Pi 1985",
+      "PZ8.L887 Pin 3",
+      "Microfilm 85/7106 (PZ)",
+      "PZ8.L887 Pil 1982",
+      "PZ8.L887 Pi 1927x",
+      "PZ8.L887 P65",
+      "PA2099 .L6",
+      "MLCL 2006/40132",
+      "PZ8.C96 Pg 1982",
+      "PZ8.D632 Pi 15",
+      "PZ8.D632 Wal6"
+    ],
+    "links": [
+      {
+        "title": "Wikipedia entry",
+        "url": "http://en.wikipedia.org/wiki/Pinocchio",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Le avventure di Pinocchio. Storia di un burattino - Wikipedia",
+        "url": "https://it.wikipedia.org/wiki/Le_avventure_di_Pinocchio._Storia_di_un_burattino",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Le avventure di Pinocchio - Wikisource",
+        "url": "https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_places": [
+      "Italy",
+      "Tuscany",
+      "Field of Miracles",
+      "Catchfools",
+      "Fairy's house",
+      "Island of Busy Bees",
+      "Toyland",
+      "Yi da li",
+      "Sicily",
+      "Pleasure Island",
+      "Gepetto's workshop"
+    ],
+    "subject_people": [
+      "Carlo Collodi",
+      "Geppetto",
+      "Pinocchio",
+      "Antonio",
+      "Grillo Parlante",
+      "Mangiafuoco",
+      "Arlecchino",
+      "Pulcinella",
+      "Signora Rosaura",
+      "Volpe",
+      "Gatto",
+      "Oste",
+      "Fata dai capelli turchini",
+      "Falco",
+      "Medoro",
+      "Civetta",
+      "Corvo",
+      "Pappagallo",
+      "Giudice",
+      "Serpente",
+      "Contadino",
+      "Lucciola",
+      "terribile Pesce-cane",
+      "Colombo",
+      "Delfino",
+      "Lumaca",
+      "Alidoro",
+      "Pescatore verde",
+      "Lucignolo",
+      "Omino",
+      "Marmotta",
+      "Direttore",
+      "Compratore",
+      "Tonno",
+      "Giangio",
+      "Pinocchio (Fictitious character)",
+      "Jiminy Cricket",
+      "Gepetto",
+      "Figaro",
+      "Blue Fairy",
+      "Stromboli",
+      "Monstro",
+      "Fox",
+      "Cat",
+      "Carlo Collodi (1826-1890)"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "C'era una volta....",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      },
+      {
+        "excerpt": "There was once upon a time... \"A king!\" my little readers will instantly exclaim."
+      },
+      {
+        "excerpt": "There was once upon a time a piece of wood.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      },
+      {
+        "excerpt": "One night log, long ago, the Evening Star shone down across the dark sky.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      },
+      {
+        "excerpt": "There was once a wood-carver who lived in a pretty little house in a sleepy old town.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      },
+      {
+        "excerpt": "Hello there!",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      },
+      {
+        "excerpt": "Have you ever wondered if wishes really do come true?",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      },
+      {
+        "excerpt": "Pinocchio, the little wooden puppet, had come home at last.",
+        "comment": "First sentence, English edition",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "subject_times": [
+      "Jin dai"
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL174T",
+      "/tags/OL164T",
+      "/tags/OL172T"
+    ],
+    "latest_revision": 67,
+    "revision": 67,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T21:47:27.101705"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-12-05T05:52:08.230844"
+    }
+  }
+}

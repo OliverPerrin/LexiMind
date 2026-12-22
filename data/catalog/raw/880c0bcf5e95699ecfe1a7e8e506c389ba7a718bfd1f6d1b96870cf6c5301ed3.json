@@ -1,0 +1,163 @@
+{
+  "url": "https://openlibrary.org/works/OL8756330W.json",
+  "retrievedAt": "2026-12-06T00:12:40.858583+00:00",
+  "sha256": "0bbb41bf89168726e367f931f4590c9d18b95feaee24c2923513b24a33daa7d4",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "A true story from Raina's early years. One day after girl scouts raina trips and falls damaging her two front teeth. Even after she gets her braces off she isn't treated the same. When she meets a bunch of nerdy kids she realizes they may be her true friends."
+    },
+    "links": [
+      {
+        "title": "see raina in action",
+        "url": "http://goraina.com",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/2010/05/16/books/review/Bird-t.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "visit the graphix site",
+        "url": "https://kids.scholastic.com/kid/books/graphix/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Smile",
+    "covers": [
+      9147132,
+      7252661,
+      8533893,
+      7252662,
+      7073396,
+      -1
+    ],
+    "subject_places": [
+      "San Francisco"
+    ],
+    "subjects": [
+      "Dental care",
+      "Fiction",
+      "Graphic novels",
+      "Orthodontics",
+      "Personal Beauty",
+      "Schools",
+      "Self-esteem",
+      "New York Times bestseller",
+      "nyt:paperback_graphic_books=2011-09-24",
+      "Interpersonal relations",
+      "Theater",
+      "Middle schools",
+      "Comic books, strips",
+      "Self-esteem in adolescence",
+      "Girls",
+      "Teenagers",
+      "Youth",
+      "Personal appearance",
+      "Cartoons and comics",
+      "Juvenile literature",
+      "Biography",
+      "Telgemeier, Raina",
+      "Weibliche Jugend",
+      "Zahnarzt",
+      "Zahnspange",
+      "Childhood and youth",
+      "JUVENILE NONFICTION",
+      "Adolescent",
+      "Comics & Graphic Novels",
+      "Self Concept",
+      "Social Topics",
+      "Medicine",
+      "Health & Daily Living",
+      "Operative Dentistry",
+      "Diseases, Illnesses & Injuries",
+      "Child",
+      "Adolescence",
+      "Caricatures and cartoons",
+      "Comic books, strips, etc.",
+      "Teeth",
+      "Girls, juvenile literature",
+      "Teeth, juvenile literature",
+      "New York Times reviewed",
+      "award:Nēnē_award",
+      "Middle Grade",
+      "Young Adult",
+      "Comics",
+      "Realistic Fiction",
+      "Childrens",
+      "Contemporary",
+      "Humor",
+      "Children's books",
+      "Beauty, personal",
+      "Coming of age"
+    ],
+    "subject_people": [
+      "Raina Telgemeier",
+      "Will Telgemeier",
+      "Emily",
+      "Sean",
+      "Sammy",
+      "Dr. Golden"
+    ],
+    "key": "/works/OL8756330W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2980597A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1992"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "excerpts": [
+      {
+        "pages": "2-3",
+        "excerpt": "Why do i need braces? You have an overbite and it can cause problems when you are older. You cant chew popcorn or apples or carrots or gum or taffy or caramel...",
+        "comment": "It symbolizes why some people have braces and why they cant chew certain things.",
+        "author": {
+          "key": "/people/oinkmom4"
+        }
+      }
+    ],
+    "identifiers": {
+      "librarything": [
+        "3620457"
+      ],
+      "wikidata": [
+        "Q7544610"
+      ],
+      "goodreads": [
+        "6582125"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 35,
+    "revision": 35,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T23:15:55.445991"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:27:39.258567"
+    }
+  }
+}

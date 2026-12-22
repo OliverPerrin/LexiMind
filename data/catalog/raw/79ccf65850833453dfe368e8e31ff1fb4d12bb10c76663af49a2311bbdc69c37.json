@@ -1,0 +1,287 @@
+{
+  "url": "https://openlibrary.org/works/OL362427W.json",
+  "retrievedAt": "2026-12-06T00:08:35.298515+00:00",
+  "sha256": "3160989cc59aaae9bb962bc499ea4ff30774636f42fe28087c1fe245590824e7",
+  "data": {
+    "first_publish_date": "1949",
+    "key": "/works/OL362427W",
+    "title": "Romeo and Juliet",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL9388A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "Romeo and Juliet - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Romeo_and_Juliet",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "SparkNotes: Romeo and Juliet",
+        "url": "https://www.sparknotes.com/shakespeare/romeojuliet/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Romeao and Juliet | work by Shakespeare | Britannica.com",
+        "url": "https://www.britannica.com/topic/Romeo-and-Juliet",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "covers": [
+      8257991,
+      10138575,
+      10515590,
+      10236259,
+      10447847,
+      2986505,
+      10397747,
+      10502765,
+      -1,
+      10579187,
+      10579188,
+      10579189,
+      10596531,
+      10875133,
+      10546701,
+      10660249,
+      10861277,
+      10861289,
+      10852411,
+      10668244,
+      10335605,
+      10335604,
+      10524583,
+      981401,
+      11410109,
+      11339568,
+      11484847,
+      11540955,
+      10952541,
+      11064135,
+      11118815,
+      11302027,
+      11398627,
+      11502070,
+      12034826,
+      10861283,
+      11089160,
+      12034875,
+      11343109,
+      11198190,
+      11258319,
+      12043152,
+      10861276,
+      11489842,
+      12387425,
+      8042482,
+      11192615,
+      11353777,
+      11458660,
+      11515360,
+      11949606,
+      11968176,
+      11995443,
+      12089675,
+      12165942,
+      12264575,
+      12532998,
+      12622240,
+      12626826
+    ],
+    "subject_places": [
+      "Italy",
+      "Verona",
+      "Verona (Italy)"
+    ],
+    "lc_classifications": [
+      "PR2800.Y6 R63"
+    ],
+    "subject_people": [
+      "Juliet Capulet",
+      "Romeo Montague",
+      "Escalus",
+      "Mercutio",
+      "Paris",
+      "Lady Montague",
+      "Benvolio",
+      "Abram",
+      "Balthasar",
+      "Lady Capulet",
+      "Tybalt",
+      "Sampson",
+      "Peter",
+      "Gregory",
+      "Friar Lawrence",
+      "Friar John",
+      "William Shakespeare (1564-1616)",
+      "Romeo (Fictitious character)",
+      "Juliet (Fictitious character)"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "Two households, both alike in dignity,\r\nIn fair Verona, where we lay our scene,\r\nFrom ancient grudge break to new mutiny,\r\nWhere civil blood makes civil hands unclean.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "subjects": [
+      "Classical Literature",
+      "British and irish drama (dramatic works by one author)",
+      "Conflicto entre generaciones",
+      "Conflict of generations",
+      "Drama",
+      "Drama inglés",
+      "Dramatic production",
+      "Enemistad mortal",
+      "English drama (collections), early modern and elizabethan, 1500-1600",
+      "English literature",
+      "English literature, study and teaching",
+      "English Love stories",
+      "English Young adult drama",
+      "Families",
+      "Fiction",
+      "Juventud",
+      "Language and linguistics",
+      "Literature",
+      "Love-Romance-Fiction",
+      "Love in adolescence",
+      "Man-woman relationships",
+      "Married people",
+      "open_syllabus_project",
+      "Performing Arts",
+      "Plays",
+      "Quartos",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 12",
+      "Shakespeare",
+      "Sources",
+      "Specimens",
+      "Stage history",
+      "Suicide",
+      "Suspense-Fiction",
+      "Teatro",
+      "Tragedias",
+      "Tragedy",
+      "Vendetta",
+      "Youth",
+      "Shakespeare, william, 1564-1616",
+      "Shakespeare, william, 1564-1616, romeo and juliet",
+      "Shakespeare, william, 1564-1616, criticism, textual",
+      "Shakespeare, william, 1564-1616, outlines, syllabi, etc.",
+      "Shakespeare, william, 1564-1616, dramatic production",
+      "Shakespeare, william, 1564-1616, stage history",
+      "Shakespeare, william, 1564-1616, criticism and interpretation",
+      "Drama, british and irish",
+      "Shakespeare, william, 1564-1616, adaptations",
+      "Critique et interprétation",
+      "Romeo and Juliet (Shakespeare, William)",
+      "Romeo (Fictitious character)",
+      "Juliet (Fictitious character)",
+      "English drama",
+      "Love",
+      "Adaptations",
+      "Comics & graphic novels, literary",
+      "Drama, collections",
+      "Translations",
+      "Tragedies",
+      "Man-woman relationship",
+      "Spanish language",
+      "Motion picture plays",
+      "Romeo and Juliet",
+      "Traducciones al español",
+      "18.05 English literature",
+      "Examinations",
+      "Fiction, general",
+      "Vendetta -- Drama",
+      "Youth -- Drama",
+      "Verona (Italy) -- Drama",
+      "Juliet (Fictitious character) -- Drama",
+      "Romeo (Fictitious character) -- Drama",
+      "Conflict of generations -- Drama",
+      "English drama (Tragedy)",
+      "Translations into Spanish",
+      "Early modern and Elizabethan",
+      "Teatro inglés (Tragedia)",
+      "Literatura inglesa",
+      "Theater",
+      "Aufführung",
+      "Geschichte",
+      "Drama (dramatic works by one author)",
+      "Caricatures and cartoons",
+      "Cartoons and comics",
+      "Caricatures et dessins humoristiques",
+      "Translations into Tibetan",
+      "Translations into German",
+      "Literature and society",
+      "History",
+      "Shakespeare, william , 1564-1616",
+      "Conflict of generations--drama",
+      "Vendetta--drama",
+      "Youth--drama",
+      "Pr2831.a2 b38 2009",
+      "Romeo (fictitious character)--drama",
+      "Juliet (fictitious character)--drama",
+      "Vendetta--italy--verona--drama",
+      "Foreign relations",
+      "Bibliography",
+      "Criticism and interpretation",
+      "Juvenile drama",
+      "Science",
+      "Study and teaching",
+      "Promptbooks",
+      "Courtship"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Romeo and Juliet is a tragedy written by William Shakespeare early in his career about two young Italian star-crossed lovers whose deaths ultimately reconcile their feuding families. It was among Shakespeare's most popular plays during his lifetime and, along with Hamlet, is one of his most frequently performed plays. Today, the title characters are regarded as archetypal young lovers."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL167T"
+      },
+      {
+        "key": "/tags/OL170T"
+      },
+      {
+        "key": "/tags/OL177T"
+      },
+      {
+        "key": "/tags/OL181T"
+      }
+    ],
+    "latest_revision": 82,
+    "revision": 82,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-27T11:22:23.045452"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-25T13:46:33.014482"
+    }
+  }
+}

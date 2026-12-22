@@ -1,0 +1,143 @@
+{
+  "url": "https://openlibrary.org/works/OL16224122W.json",
+  "retrievedAt": "2026-12-06T00:11:33.495161+00:00",
+  "sha256": "29d0d10524a54658401c1a152ad3a578df8353d125795d70b96b19bd85d68083",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Greg Heffley is in big trouble. School property has been damaged, and Greg is the prime suspect. But the crazy thing is, he’s innocent. Or at least sort of.\r\n\r\nThe authorities are closing in, but when a surprise blizzard hits, the Heffley family is trapped indoors. Greg knows that when the snow melts he’s going to have to face the music, but could any punishment be worse than being stuck inside with your family for the holidays?"
+    },
+    "links": [
+      {
+        "title": "offcial website",
+        "url": "http://www.wimpykid.com/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Ebook link",
+        "url": "http://diaryofawimpykidd.weebly.com/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Diary Of A Wimpy Kid Book 06 Cabin Fever",
+        "url": "https://https://archive.org/details/diary-of-a-wimpy-kid-book-06-cabin-fever/page/2/mode/2up",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Cabin Fever",
+    "covers": [
+      7247522,
+      6956622,
+      10242174,
+      10309441,
+      10179755,
+      8538562,
+      7282324,
+      10189512,
+      12686385,
+      8412899,
+      10824661,
+      7243978,
+      8473954,
+      8566026,
+      12330115,
+      12377714,
+      12919379,
+      14130675,
+      14130676,
+      12956445
+    ],
+    "subjects": [
+      "New York Times bestseller",
+      "nyt:series_books=2009-01-10",
+      "Diary Of A Wimpy Kid Book 06 Cabin Fever",
+      "Families",
+      "Middle schools",
+      "Diary fiction",
+      "Juvenile fiction",
+      "Holidays",
+      "Blizzards",
+      "Boredom",
+      "Children's stories",
+      "Greg Heffley",
+      "Fiction",
+      "Friendship",
+      "Child and youth fiction",
+      "Children's fiction",
+      "Diaries, fiction",
+      "Humorous stories",
+      "Behavior, fiction",
+      "Schools, fiction",
+      "Family life, fiction",
+      "Holidays, fiction",
+      "Friendship, fiction",
+      "Diaries",
+      "JUVENILE FICTION / Humorous Stories",
+      "Family life",
+      "Behavior",
+      "JUVENILE FICTION / Comics & Graphic Novels / General",
+      "Schools",
+      "Christmas",
+      "Humor",
+      "Vandalism",
+      "Fear",
+      "Comics & Graphic Novels",
+      "Juvenile Wit and humor",
+      "General",
+      "Christmas stories",
+      "Children",
+      "Children's stories, Chinese",
+      "Children's stories, English"
+    ],
+    "key": "/works/OL16224122W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2832500A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_people": [
+      "Greg Heffley",
+      "Jeff kinney"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327630L"
+        },
+        "position": "6"
+      }
+    ],
+    "genres": [
+      "/tags/OL172T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 36,
+    "revision": 36,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2011-10-30T19:39:51.267580"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:20:23.101730"
+    }
+  }
+}

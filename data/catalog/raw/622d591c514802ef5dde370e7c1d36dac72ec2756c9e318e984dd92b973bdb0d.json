@@ -1,0 +1,177 @@
+{
+  "url": "https://openlibrary.org/works/OL1892617W.json",
+  "retrievedAt": "2026-12-06T00:13:59.758878+00:00",
+  "sha256": "3b8236b9c1f4b117c2deec14ce79f7021939d8047eb4b99fda3dc790c0f422dc",
+  "data": {
+    "first_publish_date": "1989",
+    "title": "A Brief History of Time",
+    "covers": [
+      10432365,
+      13113159,
+      7888152,
+      5410475,
+      386018,
+      1055969,
+      368368,
+      368055,
+      369408,
+      853665,
+      5721858,
+      367792,
+      5410477,
+      6821232,
+      8625022,
+      8666906,
+      8758670,
+      8749703,
+      9966893,
+      9979204,
+      10097123,
+      10212382,
+      10363224,
+      1003887,
+      1015077,
+      10208774,
+      11944504,
+      981327,
+      2156151,
+      971744,
+      10649247,
+      8007565,
+      11528006,
+      12114014,
+      13211494,
+      12315551,
+      13806683,
+      13633110,
+      1015192,
+      1013533,
+      10200087,
+      13189685,
+      11643843,
+      14340094,
+      8284363,
+      9256403,
+      10579016,
+      13737046,
+      13284843,
+      13717857
+    ],
+    "lc_classifications": [
+      "QB'981'H37714",
+      "QC173.59.S65"
+    ],
+    "key": "/works/OL1892617W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2675573A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Cosmologie",
+      "Temps (durée)",
+      "Espace-temps",
+      "Vulgarisation scientifique",
+      "Univers",
+      "Espace extraterrestre",
+      "Expansion",
+      "Cosmology",
+      "Origine",
+      "Trous noirs (astronomie)",
+      "Cosmogonie",
+      "Big Bang",
+      "Espace et temps",
+      "Cosmologia",
+      "Time",
+      "Space and time",
+      "Einfühlung",
+      "Kosmologie",
+      "Open Library Staff Picks",
+      "Raum-Zeit",
+      "Einführung",
+      "Universe",
+      "Physics",
+      "Creation",
+      "Temps",
+      "Astronomy",
+      "Sciences de l'espace",
+      "Einfuhrung",
+      "Relativite (physique)",
+      "Large type books",
+      "astrophysics",
+      "popular science",
+      "Black holes",
+      "nyt:audio-nonfiction=2018-04-08",
+      "New York Times bestseller",
+      "nyt:science=2014-03-09",
+      "Long Now Manual for Civilization",
+      "Universo",
+      "Cosmología",
+      "Quantum theory",
+      "Weltall",
+      "Raum und Zeit",
+      "Allgemeinwissen",
+      "Einheitliche Feldtheorie",
+      "Schwarzes Loch",
+      "Astrophysik",
+      "Kosmogonie",
+      "Zeit",
+      "Raum",
+      "Science, history",
+      "Black holes (Astronomy)",
+      "Physique",
+      "Naturphilosophie",
+      "Théorie",
+      "Sciences",
+      "Astrophysique",
+      "Philosophie",
+      "Kosmologia",
+      "Popular works",
+      "Przestrzeń i czas",
+      "Fizyka",
+      "Filozofia",
+      "Aika",
+      "Maailmankaikkeuden synty",
+      "Alkuräjähdys",
+      "Mustat aukot",
+      "Suhteellisuusteoria",
+      "Kvarkit",
+      "Maailmankaikkeus",
+      "Science",
+      "Relativité (Physique)"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Stephen Hawking's ‘A Brief History of Time* has become an international publishing phenomenon. Translated into thirty languages, it has sold over ten million copies worldwide and lives on as a science book that continues to captivate and inspire new readers each year. When it was first published in 1988 the ideas discussed in it were at the cutting edge of what was then known about the universe. In the intervening twenty years there have been extraordinary advances in the technology of observing both the micro- and macro-cosmic world. Indeed, during that time cosmology and the theoretical sciences have entered a new golden age . Professor Hawking is one of the major scientists and thinkers to have contributed to this renaissance."
+    },
+    "subject_people": [
+      "Stephen Hawking (1942-2018)"
+    ],
+    "dewey_number": [
+      "530.1/1"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 19,
+    "revision": 19,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:31:52.691786"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T00:16:08.715051"
+    }
+  }
+}

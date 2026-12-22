@@ -1,0 +1,171 @@
+{
+  "url": "https://openlibrary.org/works/OL8034119W.json",
+  "retrievedAt": "2026-12-06T00:16:27.447848+00:00",
+  "sha256": "f4f0908fbda332aad6c4a8cb111bd580a399327f3f66b3f83bd4ac0f88e141a4",
+  "data": {
+    "description": "A Long Way Gone: Memoirs of a Boy Soldier (2007) is a memoir written by Ishmael Beah, an author from Sierra Leone. The book is a firsthand account of Beah's time as a child soldier during the civil war in Sierra Leone (1990s). Beah was 12 years old when he fled his village after it was attacked by rebels, and he wandered the war-filled country until brainwashed by an army unit that forced him to use guns and drugs. By 13, he had perpetrated and witnessed numerous acts of violence. Three years later, UNICEF rescued him from the unit and put him into a rehabilitation program that helped him find his uncle, who would eventually adopt him. After his return to civilian life he began traveling the United States recounting his story.\r\n\r\nA Long Way Gone was nominated for a Quill Award in the Best Debut Author category for 2007.\r\n\r\nTime magazine's Lev Grossman named it one of the Top 10 Nonfiction Books of 2007, ranking it at No. 3, and praising it as \"painfully sharp\", and its ability to take \"readers behind the dead eyes of the child-soldier in a way no other writer has.\"\r\n\r\nA Long Way Gone was listed as one of the top ten books for young adults by the American Library Association in 2008.",
+    "title": "A Long Way Gone",
+    "covers": [
+      11592698,
+      8259982,
+      6821102,
+      8356024,
+      7354535,
+      12345361,
+      12209245
+    ],
+    "subject_places": [
+      "Sierra Leone",
+      "Freetown",
+      "United States",
+      "Kamator",
+      "Mattru Jong",
+      "Mogbwemo",
+      "New York City",
+      "Guinea"
+    ],
+    "subjects": [
+      "United Nations",
+      "Africa, biography",
+      "Africa, history",
+      "Africa, juvenile literature",
+      "Africa, west, history",
+      "Barnsoldater",
+      "Biographies",
+      "Biography",
+      "Boy soldiers",
+      "Children",
+      "Child soldiers",
+      "Civil war",
+      "Historia",
+      "History",
+      "Inbördeskriget i Sierra Leone 1991-2002",
+      "Juvenile",
+      "Juvenile Military participation",
+      "Juvenile Participation",
+      "Kind",
+      "Large type books",
+      "Military participation",
+      "New York Times bestseller",
+      "New York Times reviewed",
+      "nyt:paperback_nonfiction=2010-10-30",
+      "Personal narratives",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 12",
+      "Social conditions",
+      "Soldat",
+      "Soldiers",
+      "UNICEF",
+      "Walkman",
+      "cassettes",
+      "rap music",
+      "Sierra Leone Armed Forces",
+      "prisoners of war",
+      "cannabis",
+      "drug withdrawl",
+      "storytellers",
+      "Kindsoldaten",
+      "89.76 polemology",
+      "Sierra leone",
+      "Civil war (sierra leone : 1991-2002) fast (ocolc)fst01721073"
+    ],
+    "subject_people": [
+      "Ishmael Beah (1980-)",
+      "Ishmael Beah",
+      "Junior Beah",
+      "Alhaji",
+      "Kanei",
+      "Musa",
+      "Saidu",
+      "Jumah",
+      "Moriba",
+      "Talloi",
+      "Gibrilla",
+      "Kaloko",
+      "Khalilou",
+      "Uncle Tommy",
+      "Esther",
+      "Mambu",
+      "Mohamed",
+      "Run-DMC",
+      "Bob Marley",
+      "Gasemu"
+    ],
+    "key": "/works/OL8034119W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2674861A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1991-2002",
+      "1961",
+      "1996"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/2007/02/25/books/review/Boyd.t.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "http://alongwaygone.com/",
+        "title": "alongwaygone.com",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "A Long Way Gone - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/A_Long_Way_Gone",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "A long journey: The story of Ishmael Beah | UNICEF",
+        "url": "https://www.unicef.org/stories/long-journey-story-of-ishmael-beah",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "https://thegreatestbooks.org/items/2001",
+        "title": "thegreatestbooks.org/items/2001",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "author": {
+          "key": "/people/seabelis"
+        },
+        "excerpt": "There were all kinds of stories told about the war that made it sound as if it was happening in a faraway and different land.",
+        "comment": "first sentence"
+      }
+    ],
+    "latest_revision": 42,
+    "revision": 42,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T22:19:25.451988"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2024-08-25T05:02:47.477121"
+    }
+  }
+}

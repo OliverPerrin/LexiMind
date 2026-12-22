@@ -1,0 +1,52 @@
+{
+  "url": "https://openlibrary.org/works/OL41892022W.json",
+  "retrievedAt": "2026-12-06T00:14:59.543183+00:00",
+  "sha256": "a375ff7968b7566118efe55b017c6095288801d197c195546248f34f64d6e85c",
+  "data": {
+    "type": {
+      "key": "/type/work"
+    },
+    "title": "Forgotten Home Apothecary",
+    "subjects": [
+      "Nature",
+      "Self-help techniques",
+      "Alternative medicine",
+      "Herbs",
+      "Therapeutic use",
+      "Handbooks, manuals"
+    ],
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL10065061A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "key": "/works/OL41892022W",
+    "description": {
+      "type": "/type/text",
+      "value": "With this book, you'll have a 250-remedy apothecary at your fingertips. These powerful, time-tested formulas were once the cornerstone of traditional apothecaries. It's sad that many of the remedies that could have helped millions of people have vanished along with them. Unlike others, this book is very easy to use! You just go to the beginning of the book, search for the shelf you're looking for, and check the recipe on that shelf. Let's say you have a sore throat that you want to manage. You go to the Respiratory Shelf... and look for some recipes that will help with that. The Amish Cough-Busting Syrup sounds like a good idea! As you can see, the entire process is very simple and practical. Unlike most remedy books that show general information, this one goes straight to the point\" --Back cover"
+    },
+    "covers": [
+      15129769
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 4,
+    "revision": 4,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2024-10-06T04:15:17.781919"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-13T14:08:50.225244"
+    }
+  }
+}

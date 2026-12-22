@@ -3,7 +3,7 @@ import { test, expect } from "@playwright/test";
 test("search, empty state and resetting filters", async ({ page }) => {
   await page.goto("/");
   await expect(
-    page.getByRole("heading", { name: "Follow your curiosity." }),
+    page.getByRole("region", { name: "Featured book" }),
   ).toBeVisible();
   const firstTitle = await page.locator(".book-card h3").first().innerText();
   const search = page.getByRole("searchbox");
@@ -269,4 +269,17 @@ test("modern additions retain reviewed original-publication evidence on page and
   await search.press("Enter");
   await page.getByRole("button", { name: "View Gone Girl", exact: true }).click();
   await expect(page.getByRole("dialog").getByRole("link", { name: sourceName })).toHaveAttribute("href", sourceUrl);
+});
+
+test("dark is the default theme and a choice of light persists", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  await page.getByRole("button", { name: "Switch to light mode" }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+  await page.getByRole("button", { name: "Switch to dark mode" }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
 });

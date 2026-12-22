@@ -1,0 +1,147 @@
+{
+  "url": "https://openlibrary.org/works/OL5682519W.json",
+  "retrievedAt": "2026-12-06T00:11:30.183346+00:00",
+  "sha256": "31ff305d699137e45c1466c6b3a2e4dd52f54381185b2f5ac64a2fb2b49f4a45",
+  "data": {
+    "subject_places": [
+      "Tennessee",
+      "US",
+      "UK",
+      "Xian dai"
+    ],
+    "subjects": [
+      "Clergy",
+      "Dogs",
+      "Fiction",
+      "Spouses of clergy",
+      "Theft",
+      "Summer",
+      "Humorous stories",
+      "Diaries",
+      "Vacations",
+      "Juvenile fiction",
+      "Video games",
+      "Mothers and sons",
+      "Comics & Graphic Novels",
+      "Juvenile Wit and humor",
+      "Humorous fiction",
+      "Friendship",
+      "Children's fiction",
+      "Diaries, fiction",
+      "Summer, fiction",
+      "Children's stories",
+      "Holidays",
+      "Bullying",
+      "New York Times bestseller",
+      "nyt:series_books=2009-01-10",
+      "Child and youth fiction",
+      "Literature, history and criticism",
+      "Greg Heffley (Fictitious character)",
+      "Families",
+      "Schools, fiction",
+      "Friendship, fiction",
+      "Juegos con video",
+      "Cuentos humorosos",
+      "Ficción juvenil",
+      "Vacaciones",
+      "Diarios íntimos",
+      "Spanish language materials",
+      "Verano",
+      "Heffley, Greg -- Juvenile fiction",
+      "Heffley, Greg",
+      "Large type books",
+      "Summer -- Fiction",
+      "Diaries -- Fiction",
+      "JUVENILE FICTION -- Humorous Stories",
+      "JUVENILE FICTION -- Comics & Graphic Novels -- General",
+      "American literature",
+      "Middle school students",
+      "Ri ji",
+      "Zuo pin ji",
+      "Man hua",
+      "Er tong wen xue"
+    ],
+    "key": "/works/OL5682519W",
+    "title": "Dog Days",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2832500A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "In Dog Days, book 4 of the Diary of a Wimpy Kid series from #1 international bestselling author Jeff Kinney, it's summer vacation, the weather's great, and all the kids are having fun outside. So where's Greg Heffley?\r\n\r\nInside his house, playing video games with the shades drawn.\r\n\r\nGreg, a self-confessed \"indoor person,\" is living out his ultimate summer fantasy: no responsibilities and no rules. But Greg's mom has a different vision for an ideal summer . . . one packed with outdoor activities and \"family togetherness.\"\r\n\r\nWhose vision will win out? Or will a new addition to the Heffley family change everything?"
+    },
+    "covers": [
+      12366143,
+      7285377,
+      6683019,
+      7818149,
+      8566675,
+      10288162,
+      12373816,
+      12847595,
+      7701501,
+      12335011,
+      14459671,
+      14431533,
+      7829161,
+      8472437,
+      12361122,
+      13647679,
+      13647680,
+      14130854,
+      14130855,
+      11070493,
+      12901090,
+      8577497,
+      9158713
+    ],
+    "links": [
+      {
+        "title": "for book",
+        "url": "https://virtualbpld.overdrive.com/media/1453866?utm_campaign=searchfeed&utm_source=google",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327630L"
+        },
+        "position": "4"
+      }
+    ],
+    "genres": [
+      "/tags/OL172T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "subject_times": [
+      "Meiguo"
+    ],
+    "latest_revision": 27,
+    "revision": 27,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T11:04:46.574487"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-28T23:27:47.741237"
+    }
+  }
+}

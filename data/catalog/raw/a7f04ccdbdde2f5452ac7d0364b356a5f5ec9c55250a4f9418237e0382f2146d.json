@@ -1,0 +1,83 @@
+{
+  "url": "https://openlibrary.org/works/OL1874827W.json",
+  "retrievedAt": "2026-12-06T00:14:44.071060+00:00",
+  "sha256": "30f54e024251da35bdfe19786ff0d4ad9b640a8ac8cdabdd1023b9c150ead2fa",
+  "data": {
+    "key": "/works/OL1874827W",
+    "title": "On Cooking",
+    "first_publish_date": "April 2005",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL224488A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL2650239A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL7702396A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      92630,
+      83179,
+      83741,
+      83844,
+      1116203,
+      1116204,
+      8846356,
+      8997597,
+      9024083,
+      8761612,
+      9021968,
+      9109909,
+      1116654,
+      11559181
+    ],
+    "dewey_number": [
+      "641.5"
+    ],
+    "subjects": [
+      "Recipes",
+      "Culinary",
+      "Cooking Techniques",
+      "Education",
+      "Cookery",
+      "Cooking",
+      "Cooking fundamentals & reference",
+      "General & miscellaneous cooking",
+      "Study guides",
+      "Study Aids"
+    ],
+    "lc_classifications": [
+      "TX651 .L33 2003"
+    ],
+    "latest_revision": 12,
+    "revision": 12,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:30:03.186483"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T02:47:15.139532"
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "url": "https://openlibrary.org/works/OL298031W.json",
+  "retrievedAt": "2026-12-06T00:16:41.017579+00:00",
+  "sha256": "2df4c41406f8d7eba12722b8bb40a5bbe3aab0c958977935b5b6194ef5471666",
+  "data": {
+    "subtitle": "the story of my experiments with truth",
+    "description": "Gandhi's non-violent struggles against racism, violence, and colonialism in South Africa and India had brought him to such a level of notoriety, adulation that when asked to write an autobiography midway through his career, he took it as an opportunity to explain himself. He feared the enthusiasm for his ideas tended to exceed a deeper understanding of his quest for truth rooted in devotion to God. His attempts to get closer to this divine power led him to seek purity through simple living, dietary practices, celibacy, and a life without violence. This is not a straightforward narrative biography, in The Story of My Experiments with Truth, Gandhi offers his life story as a reference for those who would follow in his footsteps.",
+    "title": "An autobiography",
+    "covers": [
+      108086,
+      13506814,
+      11166888,
+      10287326,
+      13893518,
+      10637171,
+      13788174,
+      13231404,
+      12881975,
+      8172193,
+      13240205,
+      9005559,
+      11688831,
+      12024214,
+      12137237,
+      314284,
+      588086,
+      8965210,
+      12997247,
+      9202160,
+      11194515,
+      13019670
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "The Gandhis belong to the Bania caste and seem to have been originally grocers. But for three generations, from my grandfather, they have been Prime Ministers in several Kathiawad States."
+    },
+    "subject_places": [
+      "India",
+      "Inde",
+      "South Africa"
+    ],
+    "first_publish_date": "September 6, 2001",
+    "subject_people": [
+      "Gandhi Mahatma (1869-1948)",
+      "M. K. Gandhi (1869-1948)"
+    ],
+    "key": "/works/OL298031W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL891A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "The Gandhis belong to the Bania caste and seem to have been originally grocers. But for three generations, from my grandfather, they have been Prime Ministers in several Kathiawad States."
+      },
+      {
+        "excerpt": "q"
+      },
+      {
+        "excerpt": "READER: Just at present there is a Home Rule wave passing over India."
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Biography & Autobiography",
+      "Nonfiction",
+      "Biography",
+      "Statesmen",
+      "Biographies",
+      "Pacifistes",
+      "Nationalistes",
+      "Hommes politiques",
+      "Estadistas",
+      "Gandhi, mahatma, 1869-1948",
+      "Biografía",
+      "Hommes d'État",
+      "Race relations",
+      "East Indians",
+      "Statesmen, biography",
+      "India, biography",
+      "Autobiography",
+      "Authorship",
+      "HISTORY / Asia / India & South Asia",
+      "Satyanā prayogo, athavā, ātmakathā (Gandhi, Mahatma)",
+      "New Age",
+      "Religion & Spirituality",
+      "Asia, history",
+      "Interviews",
+      "Criticism and interpretation",
+      "Nobility",
+      "Constitutional history",
+      "Great Britain. Parliament. House of Lords",
+      "Passive resistance",
+      "History",
+      "Nationalists",
+      "Truth",
+      "God (Hinduism)",
+      "Quotations",
+      "Juvenile literature",
+      "Pictorial works",
+      "India - History",
+      "Inspirational",
+      "Philosophy",
+      "Motivational & Inspirational",
+      "Philosophy / Eastern",
+      "Asia - India & South Asia",
+      "India--History--Independence and partition, 1947-",
+      "India, politics and government, 1765-1947",
+      "Nationalism, india",
+      "Hinduism",
+      "Gandhi, mahatma, 1869-1948, juvenile literature",
+      "Nationalism",
+      "Politics and government",
+      "Statesmen -- India -- Biography",
+      "Nonviolence",
+      "India, juvenile literature",
+      "India, history",
+      "Statesmen, india",
+      "Politique et gouvernement",
+      "Políticos",
+      "Politicians",
+      "Política",
+      "Nacionalistas",
+      "Pacifists",
+      "Politics & government"
+    ],
+    "lc_classifications": [
+      "DS481.G3 A3 1950",
+      "DS481.G3 A36",
+      "DS481 G3 A35"
+    ],
+    "dewey_number": [
+      "923.254",
+      "954.03/5/092",
+      "320"
+    ],
+    "subject_times": [
+      "1919-1947"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 24,
+    "revision": 24,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-26T19:54:42.749060"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:19:50.581764"
+    }
+  }
+}

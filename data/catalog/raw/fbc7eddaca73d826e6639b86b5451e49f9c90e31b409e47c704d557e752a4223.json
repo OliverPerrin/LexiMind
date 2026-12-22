@@ -1,0 +1,127 @@
+{
+  "url": "https://openlibrary.org/works/OL267968W.json",
+  "retrievedAt": "2026-12-06T00:14:40.716291+00:00",
+  "sha256": "86304d58ed6da493eb3a7f43732be0ca122b53126b9976c7896dd31e3cd94802",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "John and Megan developed more than six hundred new recipes for this edition, tested and tweaked thousands of classic recipes, and updated every section of every chapter to reflect the latest ingredients and techniques available to today’s home cooks. Their strategy for revising this edition was the same one Irma and Marion employed: Vet, research, and improve Joy’s coverage of legacy recipes while introducing new dishes, modern cooking techniques, and comprehensive information on ingredients now available at farmers’ markets and grocery stores.\r\n\r\nYou will find tried-and-true favorites like Banana Bread Cockaigne, Chocolate Chip Cookies, and Southern Corn Bread—all retested and faithfully improved—as well as new favorites like Chana Masala, Beef Rendang, Megan’s Seeded Olive Oil Granola, and Smoked Pork Shoulder. In addition to a thoroughly modernized vegetable chapter, there are many more vegan and vegetarian recipes, including Caramelized Tamarind Tempeh, Crispy Pan-Fried Tofu, Spicy Chickpea Soup, and Roasted Mushroom Burgers. Joy’s baking chapters now include gram weights for accuracy, along with a refreshed lineup of baked goods like Cannelés de Bordeaux, Rustic No-Knead Sourdough, Ciabatta, Chocolate-Walnut Babka, and Chicago-Style Deep-Dish Pizza, as well as gluten-free recipes for pizza dough and yeast breads.\r\n\r\nA new chapter on streamlined cooking explains how to economize time, money, and ingredients and avoid waste. You will learn how to use a diverse array of ingredients, from amaranth to za’atar. New techniques include low-temperature and sous vide cooking, fermentation, and cooking with both traditional and electric pressure cookers. Barbecuing, smoking, and other outdoor cooking methods are covered in even greater detail.\r\n\r\nThis new edition of Joy is the perfect combination of classic recipes, new dishes, and indispensable reference information for today’s home cooks. Whether it is the only cookbook on your shelf or one of many, Joy is and has been the essential and trusted guide for home cooks for almost a century. This new edition continues that legacy."
+    },
+    "first_publish_date": "May 1, 1985",
+    "key": "/works/OL267968W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2162882A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL1302373A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL2748330A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL795454A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL2740926A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "Joy of Cooking",
+    "subjects": [
+      "Cookbook",
+      "American Cookery",
+      "Appetizers",
+      "Barbecue cookery",
+      "Breakfasts",
+      "Brunches",
+      "Canning and preserving",
+      "Cocktails",
+      "Cookery (Chicken)",
+      "Cookery (Pasta)",
+      "Cookery (Salad dressing)",
+      "Miniature books",
+      "Pies",
+      "Salad dressing",
+      "Salads",
+      "Soups",
+      "Specimens",
+      "Stews",
+      "Vegetarian cookery",
+      "Kookkunst",
+      "American Cooking",
+      "Cooking (Chicken)",
+      "Barbecuing",
+      "Long Now Manual for Civilization",
+      "Cooking (Pasta)",
+      "Vegetarian cooking",
+      "Cookies",
+      "Desserts",
+      "Baked products",
+      "Tx715 .r7499 1998",
+      "Tx715 .r75 1997",
+      "641.5973",
+      "Food conservation",
+      "Law",
+      "Collections",
+      "Janice Bluestein Longone Culinary Archive",
+      "Cooking (salad dressing)",
+      "Cooking, american",
+      "Cooking"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "thejoykitchen.com",
+        "url": "http://www.thejoykitchen.com/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "covers": [
+      475157,
+      425644,
+      3372951,
+      471513,
+      513291,
+      9225393
+    ],
+    "latest_revision": 17,
+    "revision": 17,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-24T18:37:28.105639"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T04:42:18.623002"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "url": "https://openlibrary.org/works/OL43024W.json",
+  "retrievedAt": "2026-12-06T00:15:52.496491+00:00",
+  "sha256": "bd0c3715b93ab91312fe7bb398272707cb9f7b68b1500e037ba7cb8df63d0758",
+  "data": {
+    "covers": [
+      6268048,
+      1990681,
+      2976899,
+      4916126,
+      9094231,
+      11198343,
+      11754117,
+      12194162,
+      12543112,
+      13333911,
+      11583418,
+      12543101,
+      12543102
+    ],
+    "key": "/works/OL43024W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL9777A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "As a Man Thinketh",
+    "subjects": [
+      "New Thought",
+      "Conduct of life",
+      "Miniature books",
+      "Specimens",
+      "Inspirational",
+      "Body, Mind & Spirit",
+      "New Age",
+      "Inspirational - General",
+      "Self-actualization (Psychology)",
+      "Thought and thinking",
+      "Philosophy",
+      "Nonfiction",
+      "Ethics",
+      "Religion & Spirituality",
+      "Self-Improvement",
+      "Self-help techniques",
+      "Psychology",
+      "Success in business",
+      "Success",
+      "Biblical teaching",
+      "Psychological aspects",
+      "Business"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "Amazon.com",
+        "url": "https://www.amazon.com/As-Man-Thinketh-Deluxe-Hardbound/dp/9388118421",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 23,
+    "revision": 23,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T08:42:13.229356"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T21:58:49.846153"
+    }
+  }
+}

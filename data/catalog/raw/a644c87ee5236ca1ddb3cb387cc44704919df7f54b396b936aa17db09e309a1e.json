@@ -1,0 +1,140 @@
+{
+  "url": "https://openlibrary.org/works/OL17824318W.json",
+  "retrievedAt": "2026-12-06T00:12:48.553847+00:00",
+  "sha256": "b8b1df096bae5d938a9a72bac4ed388c4b61f1186ea5bc21739f5270de8bea91",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Born a Crime is the story of a mischievous young boy who grows into a restless young man as he struggles to find himself in a world where he was never supposed to exist. It is also the story of that young man’s relationship with his fearless, rebellious, and fervently religious mother—his teammate, a woman determined to save her son from the cycle of poverty, violence, and abuse that would ultimately threaten her own life.\r\n\r\nThe stories collected here are by turns hilarious, dramatic, and deeply affecting. Whether subsisting on caterpillars for dinner during hard times, being thrown from a moving car during an attempted kidnapping, or just trying to survive the life-and-death pitfalls of dating in high school, Trevor illuminates his curious world with an incisive wit and unflinching honesty. His stories weave together to form a moving and searingly funny portrait of a boy making his way through a damaged world in a dangerous time, armed only with a keen sense of humor and a mother’s unconventional, unconditional love."
+    },
+    "links": [
+      {
+        "url": "http://www.trevornoah.com/store/",
+        "title": "Author's book page",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Born_a_Crime",
+        "title": "Born a Crime - Wikipedia",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "‘Born a Crime,’ Trevor Noah’s Raw Account of Life Under Apartheid - The New York Times",
+        "url": "https://www.nytimes.com/2016/11/28/books/review-born-a-crime-trevor-noahs-raw-account-of-life-under-apartheid.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Born a Crime: Trevor Noah charts his rise from South Africa's townships | The Guardian",
+        "url": "https://www.theguardian.com/world/2016/nov/25/born-a-crime-trevor-noah-south-africa-townships-daily-show",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Born a Crime: A Memoir of Love, Hope, and Resistance - Los Angeles Review of Books",
+        "url": "https://lareviewofbooks.org/article/born-crime-memoir-love-hope-resistance/#!",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Born a Crime",
+    "covers": [
+      8294078,
+      9401308,
+      10685747,
+      9134951,
+      11611972
+    ],
+    "subject_places": [
+      "South Africa",
+      "Soweto"
+    ],
+    "subjects": [
+      "PERFORMING ARTS",
+      "Television personalities",
+      "PERFORMING ARTS / Comedy",
+      "BIOGRAPHY & AUTOBIOGRAPHY",
+      "HUMOR / Form / Essays",
+      "Essays",
+      "Comedy",
+      "HUMOR / Essays",
+      "Comedians",
+      "Biography",
+      "Comedians, biography",
+      "South africa, biography",
+      "Mothers and sons",
+      "South africa, history",
+      "South africa, social conditions",
+      "nyt:combined-print-and-e-book-nonfiction=2016-12-04",
+      "New York Times bestseller",
+      "BIOGRAPHY & AUTOBIOGRAPHY / Personal Memoirs",
+      "HUMOR / Topic / Cultural, Ethnic & Regional",
+      "Racially mixed people",
+      "Comiques",
+      "Biographies",
+      "Métis",
+      "Vedettes de télévision",
+      "Childhood and youth",
+      "History",
+      "Social conditions",
+      "Apartheid",
+      "Personal memoirs",
+      "Humor"
+    ],
+    "subject_people": [
+      "Trevor Noah"
+    ],
+    "key": "/works/OL17824318W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7406196A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1980s - 2016"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "excerpts": [
+      {
+        "excerpt": "Sometimes in big Hollywood movies they’ll have these crazy chase scenes where somebody jumps or gets thrown from a moving car.",
+        "comment": "First sentence.",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL172T",
+      "/tags/OL165T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 47,
+    "revision": 47,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2018-01-03T22:15:00.082515"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:48:51.595096"
+    }
+  }
+}

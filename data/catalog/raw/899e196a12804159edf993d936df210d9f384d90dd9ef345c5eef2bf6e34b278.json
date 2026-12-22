@@ -1,0 +1,209 @@
+{
+  "url": "https://openlibrary.org/works/OL273644W.json",
+  "retrievedAt": "2026-12-06T00:10:28.334249+00:00",
+  "sha256": "6b86eea6feea4a011f1b927426cbf91a1ea04eab811384109ce82e09c944b25b",
+  "data": {
+    "key": "/works/OL273644W",
+    "type": {
+      "key": "/type/work"
+    },
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL217774A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "The Color Purple",
+    "first_publish_date": "January 31, 1983",
+    "covers": [
+      8564628,
+      -1
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "I am fourteen years old."
+    },
+    "excerpts": [
+      {
+        "excerpt": "I am fourteen years old."
+      },
+      {
+        "excerpt": "You better not never tell nobody but God.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "The Color Purple is a 1982 epistolary novel by American author Alice Walker which won the 1983 Pulitzer Prize for Fiction and the National Book Award for Fiction.\r\n\r\nThe novel has been the frequent target of censors and appears on the American Library Association list of the 100 Most Frequently Challenged Books of 2000–2009 at number seventeenth because of the sometimes explicit content, particularly in terms of violence. In 2003, the book was listed on the BBC's The Big Read poll of the UK's \"best-loved novels.\"\r\n\r\n---\r\n\r\nAlso contained in:\r\n\r\n- [The Third Life of Grange Copeland / Meridian / The Color Purple](https://openlibrary.org/works/OL18025207W/The_Third_Life_of_Grange_Copeland_Meridian_The_Color_Purple)"
+    },
+    "links": [
+      {
+        "title": "alicewalkersgarden.com/books/book-the-color-purple/",
+        "url": "http://alicewalkersgarden.com/books/book-the-color-purple/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Color Purple - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Color_Purple",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Free spirit",
+        "url": "https://www.theguardian.com/books/2007/jun/23/featuresreviews.guardianreview23",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Color Purple | Summary, Characters, & Facts | Britannica.com",
+        "url": "https://www.britannica.com/topic/The-Color-Purple",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/1996/01/14/books/books-in-brief-nonfiction-068179.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/121",
+        "url": "https://thegreatestbooks.org/items/121",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_places": [
+      "Southern States",
+      "United States",
+      "Georgia",
+      "Africa",
+      "Tennessee"
+    ],
+    "subject_people": [
+      "Celie",
+      "Nettie",
+      "Shug Avery",
+      "Albert",
+      "God",
+      "Samuel",
+      "Corrine",
+      "Alphonso",
+      "Adam",
+      "Olivia",
+      "Harpo",
+      "Sofia",
+      "Squeak",
+      "Sheriff Hodges",
+      "Grady",
+      "Germaine",
+      "Tashi"
+    ],
+    "subjects": [
+      "Fiction & Literature",
+      "Blacks",
+      "Lesbian fiction",
+      "Epistolary fiction",
+      "Fiction",
+      "African American women",
+      "Sisters",
+      "Adult child sexual abuse victims",
+      "Abused wives",
+      "Domestic fiction",
+      "National Book Award Winner",
+      "award:national_book_award=1983",
+      "award:national_book_award=fiction",
+      "American fiction",
+      "African American authors",
+      "Social conditions",
+      "open_syllabus_project",
+      "Long Now Manual for Civilization",
+      "Language readers",
+      "Books that Shaped Work in America",
+      "Fictional Works Publication Type",
+      "African Continental Ancestry Group",
+      "Romans",
+      "Noires américaines",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "1000blackgirlbooks",
+      "American fiction (fictional works by one author)",
+      "Southern states, fiction",
+      "Sisters, fiction",
+      "African americans, fiction",
+      "Fiction, family life",
+      "Fiction, general",
+      "Fiction, african american, general",
+      "Large type books",
+      "Noires",
+      "Romans, nouvelles",
+      "Historical fiction",
+      "LGBTQ novels",
+      "Fiction, african american & black, general",
+      "New York Times reviewed",
+      "Fiction, family life, general",
+      "Vrouwenemancipatie",
+      "Racisme",
+      "Romans en novellen ; vertaald",
+      "American literature",
+      "Translations into Spanish",
+      "Spanish fiction",
+      "Spanish imprints",
+      "Roman espagnol",
+      "Imprimés espagnols",
+      "Lesbians",
+      "Friendship",
+      "Fictional Works [Publication Type]",
+      "Social life and customs",
+      "Songs and music"
+    ],
+    "subject_times": [
+      "1930s"
+    ],
+    "identifiers": {
+      "librarything": [
+        "283"
+      ],
+      "wikidata": [
+        "Q1897870"
+      ]
+    },
+    "genres": [
+      "/tags/OL173T",
+      "/tags/OL170T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 34,
+    "revision": 34,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-25T03:20:45.475525"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T01:08:46.340132"
+    }
+  }
+}

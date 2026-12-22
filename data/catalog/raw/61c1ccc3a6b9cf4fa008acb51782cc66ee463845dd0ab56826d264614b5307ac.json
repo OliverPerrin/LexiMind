@@ -1,0 +1,63 @@
+{
+  "url": "https://openlibrary.org/works/OL17930368W.json",
+  "retrievedAt": "2026-12-06T00:13:04.065870+00:00",
+  "sha256": "2529f4c5c640656d0153ff6562b75a43514a53b0f242083ce2e95933312eaf1e",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "No matter your goals, Atomic Habits offers a proven framework for improving every day. James Clear, one of the world's leading experts on habit formation, reveals practical strategies that will teach you exactly how to form good habits, break bad ones, and master the tiny behaviors that lead to remarkable results."
+    },
+    "subjects": [
+      "Habit",
+      "Habit breaking",
+      "Behavior modification",
+      "Self-actualization (psychology)",
+      "Business",
+      "psychology",
+      "Personal Growth",
+      "New York Times bestseller",
+      "BUSINESS & ECONOMICS / Organizational Behavior",
+      "PSYCHOLOGY / Social Psychology",
+      "SELF-HELP / Personal Growth / General."
+    ],
+    "key": "/works/OL17930368W",
+    "title": "Atomic Habits",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7422948A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      12539702,
+      10457042,
+      10958382,
+      8260535,
+      12225471,
+      10510589,
+      11646973
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 85,
+    "revision": 85,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2018-10-20T04:53:43.040839"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:23.453257"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "url": "https://openlibrary.org/works/OL5110680W.json",
+  "retrievedAt": "2026-12-06T00:16:24.529679+00:00",
+  "sha256": "f9b778ca864433a7800983130aea048b7f572f6d75a141448ed6f2a6b6c508ae",
+  "data": {
+    "title": "Elvis and me",
+    "covers": [
+      9736400,
+      7284935,
+      4212122
+    ],
+    "subject_places": [
+      "United States"
+    ],
+    "subjects": [
+      "Biography",
+      "Rock musicians",
+      "Rock musicians' spouses",
+      "Popmuziek",
+      "Biographie",
+      "Autobiographie",
+      "Presley, elvis, 1935-1977",
+      "Singers",
+      "Rock music"
+    ],
+    "subject_people": [
+      "Elvis Presley (1935-1977)",
+      "Priscilla Beaulieu Presley"
+    ],
+    "key": "/works/OL5110680W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1125971A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_times": [
+      "1985"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Elvis and Me is a 1985 biography written by Priscilla Presley with Sandra Harmon. In the book, Priscilla talks about meeting Elvis Presley, their marriage, and the factors and issues that led to the couple's divorce."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 16,
+    "revision": 16,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T08:41:04.849487"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-13T07:25:27.305934"
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "url": "https://openlibrary.org/works/OL264729W.json",
+  "retrievedAt": "2026-12-06T00:16:08.767344+00:00",
+  "sha256": "c0ee4fc994550f43f788667d5401ad586d89852a2e931fd07c3af96c7c87b70f",
+  "data": {
+    "description": "A teen plunges into a downward spiral of addiction in this classic cautionary tale.\r\n\r\nJanuary 24th\r\nAfter you’ve had it, there isn't even life without drugs…\r\n\r\nIt started when she was served a soft drink laced with LSD in a dangerous party game. Within months, she was hooked, trapped in a downward spiral that took her from her comfortable home and loving family to the mean streets of an unforgiving city. It was a journey that would rob her of her innocence, her youth—and ultimately her life.\r\n\r\nRead her diary.\r\nEnter her world.\r\nYou will never forget her.\r\n\r\nFor thirty-five years, the acclaimed, bestselling first-person account of a teenage girl’s harrowing decent into the nightmarish world of drugs has left an indelible mark on generations of teen readers. As powerful—and as timely—today as ever, Go Ask Alice remains the definitive book on the horrors of addiction.",
+    "links": [
+      {
+        "title": "Go Ask Alice - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Go_Ask_Alice",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "A Queer Reading of 'Go Ask Alice' - Paris Review",
+        "url": "https://www.theparisreview.org/blog/2018/01/22/queer-reading-go-ask-alice/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "'Go Ask Alice' Is Still Awash in Controversy, 43 Years After Publication",
+        "url": "https://www.bustle.com/articles/29829-go-ask-alice-is-still-awash-in-controversy-43-years-after-publication",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Go Ask Alice - Snopes.com",
+        "url": "https://www.snopes.com/fact-check/go-ask-alice/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "In the 1970s, this fake diary scared—and tempted—teenage girls all over America",
+        "url": "https://timeline.com/go-ask-alice-diary-55c538282b6f",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Boekverslag Engels Go ask Alice door Anonymous | Scholieren.com",
+        "url": "https://www.scholieren.com/verslag/boekverslag-engels-go-ask-alice-door-anonymous-79545",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Go Ask Alice",
+    "covers": [
+      8749018,
+      -1,
+      980451,
+      980509
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Yesterday I remember thinking I was the happiest person in the whole earth, in the whole galaxy, in all of God's creation."
+    },
+    "subject_places": [
+      "United States",
+      "California",
+      "Colorado",
+      "Oregon",
+      "New York City",
+      "San Francisco",
+      "Berkeley",
+      "Coos Bay"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "Yesterday I remember thinking I was the happiest person in the whole earth, in the whole galaxy, in all of God's creation.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "first_publish_date": "July 1977",
+    "subject_people": [
+      "Alice",
+      "Beth",
+      "Chris",
+      "Richie",
+      "Ted",
+      "Shelia",
+      "Doris",
+      "Babbie"
+    ],
+    "key": "/works/OL264729W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1861418A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1968",
+      "1969",
+      "1970"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "bad trips",
+      "psychiatric hospitals",
+      "psychedelic experiences",
+      "LSD",
+      "deans",
+      "fake memoirs",
+      "book censorship",
+      "fiction",
+      "Personal narratives",
+      "secondary school",
+      "Autobiographical fiction",
+      "Youth, drug use",
+      "Adolescent girls",
+      "Youth, united states",
+      "Children's fiction",
+      "Drug abuse, fiction",
+      "Diaries, fiction",
+      "College students",
+      "Health and hygiene",
+      "Mental health",
+      "Sexual behavior",
+      "Drogue",
+      "[document]",
+      "Fille",
+      "Document",
+      "Biography",
+      "Teenage girls",
+      "Substance-Related Disorders",
+      "Toxicomanie",
+      "Récits personnels",
+      "Child prostitution",
+      "Child sexual abuse",
+      "Diaries",
+      "Diary fiction",
+      "Drug addicts",
+      "Drug use",
+      "Heroin",
+      "Hitchhiking",
+      "Homelessness",
+      "Probation",
+      "Rape",
+      "Substance Dependence",
+      "Propaganda",
+      "Drug abuse",
+      "Youth",
+      "Young adult fiction"
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL167T"
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 56,
+    "revision": 56,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-24T13:14:43.487239"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:38:19.383104"
+    }
+  }
+}

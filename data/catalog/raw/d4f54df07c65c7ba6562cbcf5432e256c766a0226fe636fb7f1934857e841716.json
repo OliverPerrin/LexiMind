@@ -1,0 +1,100 @@
+{
+  "url": "https://openlibrary.org/works/OL5819962W.json",
+  "retrievedAt": "2026-12-06T00:12:02.201401+00:00",
+  "sha256": "35fe04896fa6e8ce3c5878b8f9bb6592d5cee8bc9d0ce4f4950d6ce7919fabd6",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "This book is fresh fun and exciting. 15 year Belly Conklin is enjoying another summer with the people that she loves in Cousins, a place she's been going to since she was a baby! The fishers, Aka Jerimiah and Conrad, are finally grown up, and Belly feels like she can fit in aswell. Belly would be turning 16 this year, as now she feels as if she can fit in with the boys. She thinks the summer will be fun, Hanging out on the beach and Playing with the people she loves, Belly is looking foward to her summer vacation. But that's when she finds out that Susannah Fisher is diagnosed with Cancer, which changes everything. Things are different in the Summer house. Her first love, Conrad is different, he's distant. While the stay in the house was supposed to be enjoying, they need to focus on things that matter the most. Sussanah. Belly decides that it's time she acts like the adult that she is. Choosing between her 2 lovers Jerimiah and Conrad Fisher. Will either of them like her? Because this...Is the Summer I turned Pretty."
+    },
+    "title": "The Summer I Turned Pretty",
+    "covers": [
+      8783502,
+      7114116,
+      7267697,
+      7533619,
+      10328571,
+      10504142,
+      12219554,
+      10328576,
+      13943314,
+      14607965
+    ],
+    "subject_places": [
+      "Cousins"
+    ],
+    "subjects": [
+      "Beaches",
+      "Coming of age",
+      "Fiction",
+      "Friendship",
+      "Interpersonal relations",
+      "Summer",
+      "Vacation homes",
+      "Teenage girls",
+      "Teenage boy/girl",
+      "Juvenile fiction",
+      "Realistic fiction",
+      "Sixteen-year-old girls",
+      "Bildungsromans",
+      "Children's fiction",
+      "Interpersonal relations, fiction",
+      "Seashore, fiction",
+      "Summer, fiction",
+      "Friendship, fiction",
+      "Vacations, fiction",
+      "Juvenile literature"
+    ],
+    "key": "/works/OL5819962W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1425972A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "2012"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL331001L"
+        },
+        "position": "1"
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL167T"
+      },
+      {
+        "key": "/tags/OL169T"
+      },
+      {
+        "key": "/tags/OL181T"
+      }
+    ],
+    "latest_revision": 26,
+    "revision": 26,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T18:01:57.442569"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:20:55.058812"
+    }
+  }
+}

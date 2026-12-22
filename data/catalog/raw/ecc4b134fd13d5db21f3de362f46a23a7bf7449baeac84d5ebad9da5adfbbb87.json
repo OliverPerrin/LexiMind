@@ -1,0 +1,158 @@
+{
+  "url": "https://openlibrary.org/works/OL27634W.json",
+  "retrievedAt": "2026-12-06T00:20:01.183573+00:00",
+  "sha256": "62cdd064a743d195b472f57f3247b82925b7f5c8f89bbee9fc6f5390cabf7f45",
+  "data": {
+    "description": "\"When I look back on my childhood I wonder how I managed to survive at all. It was, of course, a miserable childhood: the happy childhood is hardly worth your while. Worse than the ordinary miserable childhood is the miserable Irish childhood, and worse yet is the miserable Irish Catholic childhood.\" So begins the luminous memoir of Frank McCourt, born in Depression-era Brooklyn to recent Irish immigrants and raised in the slums of Limerick, Ireland.  in the 1930s and 40s. Frank's mother, Angela, has no money to feed the children since Frank's father, Malachy, rarely works, and when he does he drinks his wages. Yet Malachy -- exasperating, irresponsible and beguiling -- does nurture in Frank an appetite for the one thing he can provide: a story. Frank lives for his father's tales of Cuchulain, who saved Ireland, and of the Angel on the Seventh Step, who brings his mother babies. Perhaps it is story that accounts for Frank's survival. Wearing rags for diapers, begging a pig's head for Christmas dinner and gathering coal from the roadside to light a fire, Frank endures poverty, near-starvation and the casual cruelty of relatives and neighbors -- yet lives to tell his tale with eloquence, exuberance and remarkable forgiveness. - Jacket flap.",
+    "title": "Angela's Ashes",
+    "covers": [
+      8231802,
+      1955609,
+      8333100,
+      10397328,
+      10672121,
+      10841462,
+      12308312,
+      13731153,
+      1023358,
+      428097,
+      981871,
+      13431,
+      406610,
+      406814,
+      405309,
+      984317,
+      1007337,
+      1007398,
+      4910985,
+      1049175,
+      6817564,
+      7376043,
+      6919450,
+      10101921,
+      12368844,
+      14869893,
+      9278042
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "My father and mother should have stayed in New York where they met and married and where I was born."
+    },
+    "subject_places": [
+      "Ireland",
+      "Limerick (Limerick, Ireland)",
+      "Limerick (Limerick)",
+      "Limerick",
+      "Limerick (Limerick, Irlanda)",
+      "Limerick (Ireland : County)",
+      "Limerick (Irlande)",
+      "Irlande"
+    ],
+    "first_publish_date": "1996",
+    "subject_people": [
+      "Frank McCourt",
+      "McCourt family",
+      "McCourt (Famille)",
+      "MacCourt Familia"
+    ],
+    "key": "/works/OL27634W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL26363A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "My father and mother should have stayed in New York where they met and married and where I was born."
+      },
+      {
+        "excerpt": "Mi padre y mi madre debieron haberse quedado en Nueva York, donde se conocieron, donde se casaron y donde naci yo."
+      }
+    ],
+    "subjects": [
+      "Irish Americans",
+      "Irlandeses-americanos",
+      "Family",
+      "Social life and customs",
+      "Open Library Staff Picks",
+      "Spanish language materials",
+      "Norteamericanos de origen irlandés",
+      "Children",
+      "Familia",
+      "Biografías",
+      "Childhood and youth",
+      "Biography",
+      "Biografía",
+      "Families",
+      "Biographies",
+      "Histoire",
+      "Enfance et jeunesse",
+      "Américains d'origine irlandaise",
+      "Limerick (Limerick)",
+      "Famille",
+      "Autobiografie",
+      "Manners and customs",
+      "Depression",
+      "Fiction",
+      "Ireland, biography",
+      "Mccourt, frank, 1931-2009",
+      "Large type books",
+      "Autobiography and memoir",
+      "Study guides",
+      "Examinations",
+      "Criticism and interpretation",
+      "Angela's ashes (McCourt, Frank)",
+      "McCourt, Frank",
+      "Katolicisme",
+      "Barndomserindringer",
+      "Irland",
+      "Socialrealisme",
+      "Junge",
+      "Katholische Erziehung",
+      "Familie",
+      "Belletristische Darstellung",
+      "Poor",
+      "Social conditions",
+      "Herinneringen (vorm)",
+      "Readers",
+      "English language, juvenile literature",
+      "Americains d'origine irlandaise",
+      "Moeurs et coutumes",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "nyt:combined-print-and-e-book-nonfiction=2013-04-21",
+      "New York Times bestseller"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_times": [
+      "20th century"
+    ],
+    "lc_classifications": [
+      "E'184'I6'M11714'1998"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 43,
+    "revision": 43,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-13T02:46:28.838662"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-18T10:34:12.122037"
+    }
+  }
+}

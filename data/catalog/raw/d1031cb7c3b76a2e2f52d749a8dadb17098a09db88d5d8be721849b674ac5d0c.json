@@ -1,0 +1,210 @@
+{
+  "url": "https://openlibrary.org/works/OL471932W.json",
+  "retrievedAt": "2026-12-06T00:20:34.397123+00:00",
+  "sha256": "052a26184d3bb8f573d3057b5ebe23ded92b2eecf330c37c227c1b7f25b5b539",
+  "data": {
+    "title": "The Murder of Roger Ackroyd",
+    "key": "/works/OL471932W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL27695A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "Belgian Inspector Hercule Poirot has retired to the countryside in the small English village of King's Abbot. Dr. Sheppard, observing his new neighbor, is sure that he must be a former hairdresser. But the brutal murder of a local squire reveals the truth: the peculiar little man is actually a detective par excellence. The Murder of the wealthy industrialist Roger Ackroyd begins the night before with the suicide of Mrs. Ferrars, a wealthy widow. Her death is believed to be an accident, until Roger Ackroyd is stabbed to death in his locked study. There are rumors she poisoned her first husband, rumors that she was being blackmailed, rumors that her secret lover was Roger Ackroyd, a man who knew too much, but no one is sure.\r\n\r\nThere's no shortage of suspects, all the members of the household stand to gain from his death, from Roger's neurotic sister-in-law who has accumulated personal debts, to a parlormaid with an uncertain history who resigned her post the afternoon of the murder. But the police focus on Ralph Paton, Ackroyd's stepson and heir, and the person with the most to gain from Roger's death. When sleuth Hercule Poirot, who is living quietly in King's Abbot, agrees to investigate, the case takes a completely different turn. Poirot exonerates all of the original suspects, and lays out a completely reasoned case that the clever and devious murderer is someone who had not come under suspicion at all - someone whose motive has nothing to do with money.\r\n([source](https://www.agathachristie.com/stories/the-murder-of-roger-ackroyd))\r\n\r\n---\r\n\r\nAlso contained in:\r\n\r\n- [Five Classic Murder Mysteries](https://openlibrary.org/works/OL471533W)\r\n- [Masterpieces of Murder](https://openlibrary.org/works/OL471974W)\r\n- [More Stories to Remember: Volume II](https://openlibrary.org/works/OL15146874W)\r\n- [The Murder of Roger Ackroyd / The Mystery of the Blue Train / Dumb Witness / Death on the Nile](https://openlibrary.org/works/OL20909872W)\r\n- [Murders to die for](https://openlibrary.org/works/OL27311029W)\r\n- [Novels](https://openlibrary.org/works/OL24535152W)\r\n- [Novels](https://openlibrary.org/works/OL26432485W)\r\n- [Works](https://openlibrary.org/works/OL17307260W/Works)"
+    },
+    "links": [
+      {
+        "title": "agathachristie.com/stories/the-murder-of-roger-ackroyd",
+        "url": "https://www.agathachristie.com/stories/the-murder-of-roger-ackroyd",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Murder of Roger Ackroyd - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Murder_of_Roger_Ackroyd",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "How Agatha Christie hides her plot secrets in plain sight",
+        "url": "https://www.theguardian.com/books/booksblog/2018/nov/20/how-agatha-christie-hides-plot-secrets-the-murder-of-roger-ackroyd",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Agatha Christie's The Murder of Roger Ackroyd voted best crime novel ever",
+        "url": "https://www.independent.co.uk/arts-entertainment/books/news/agatha-christies-the-murder-of-roger-ackroyd-voted-best-crime-novel-ever-8923395.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/2298",
+        "url": "https://thegreatestbooks.org/items/2298",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "El asesinato de Roger Ackroyd de Agatha Christie",
+        "url": "https://love-books-review.com/es/el-asesinato-de-roger-ackroyd/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "O assassinato de Roger Ackroyd, de Agatha Christie",
+        "url": "https://love-books-review.com/pt-br/o-assassinato-de-roger-ackroyd-de-agatha-christie/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "covers": [
+      13151356,
+      13119784,
+      13470493,
+      7385868,
+      14047719,
+      14047720,
+      14286179,
+      14286180,
+      14286181,
+      14286182,
+      13022322
+    ],
+    "subject_places": [
+      "Belgium",
+      "England",
+      "King's Abbot",
+      "Fernly Park",
+      "Ying guo"
+    ],
+    "subjects": [
+      "detective fiction",
+      "investigation",
+      "victim",
+      "Private investigators",
+      "Detective and mystery stories",
+      "Fiction",
+      "Mystery & Detective fiction",
+      "historical fiction",
+      "crime fiction",
+      "Unreliable Narrator",
+      "Belgians",
+      "Investigadores privados",
+      "Novela policíaca",
+      "Ficción",
+      "Fiction, mystery & detective, traditional",
+      "Poirot, hercule (fictitious character), fiction",
+      "England, fiction",
+      "Private investigators, fiction",
+      "Fiction, mystery & detective, general",
+      "Hercule Poirot (Fictitious character)",
+      "Large type books",
+      "Comic books, strips",
+      "Graphic novels",
+      "Detective and mystery comic books, strips",
+      "Meurtre",
+      "Romans, nouvelles",
+      "Enquêtes",
+      "Détectives",
+      "Poirot, Hercule (Personaje literaria)",
+      "Novela",
+      "Detectives privados",
+      "Asesinato",
+      "Spanish fiction",
+      "Roman espagnol",
+      "English literature",
+      "Private investigators -- England -- Fiction",
+      "Detective and mystery stories, English",
+      "Belgians -- England -- Fiction",
+      "Poirot, Hercule (Fictitious character) -- Fiction",
+      "Fiction, general",
+      "Roman policier",
+      "English Detective and mystery stories",
+      "Translations into Russian",
+      "Fiction, mystery & detective, cozy, general",
+      "Fiction, mystery & detective, private investigators",
+      "Zhang pian xiao shuo",
+      "Tradition (Theology)",
+      "Development of Dogma",
+      "Church polity",
+      "Performing arts",
+      "Mystery & Detective",
+      "General",
+      "Mystery",
+      "Murder"
+    ],
+    "subject_people": [
+      "Hercule Poirot (Fictitious character)",
+      "James Sheppard",
+      "Inspector Davis",
+      "Inspector Raglan",
+      "Colonel Melrose",
+      "Roger Ackroyd",
+      "Mrs Ferrars",
+      "Cecil Ackroyd",
+      "Flora Ackroyd",
+      "Ralph Paton",
+      "Hector Blunt",
+      "Geoffrey Raymond",
+      "John Parker",
+      "Elizabeth Russell",
+      "Ursula Bourne",
+      "Charles Kent",
+      "Caroline Sheppar",
+      "Mrs Folliott",
+      "Mr Hammond",
+      "Ship steward"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "Mrs. Ferrars died on the night of the 16th-17th September--a Thursday evening.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "subject_times": [
+      "Xiandai"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL337952L"
+        },
+        "position": "4"
+      }
+    ],
+    "genres": [
+      "/tags/OL175T",
+      "/tags/OL170T",
+      "/tags/OL166T"
+    ],
+    "latest_revision": 49,
+    "revision": 49,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T02:57:56.524333"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:43:34.554585"
+    }
+  }
+}

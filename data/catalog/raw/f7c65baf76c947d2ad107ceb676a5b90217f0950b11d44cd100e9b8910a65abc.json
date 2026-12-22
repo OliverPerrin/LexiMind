@@ -1,0 +1,213 @@
+{
+  "url": "https://openlibrary.org/works/OL82536W.json",
+  "retrievedAt": "2026-12-06T00:09:23.665276+00:00",
+  "sha256": "1576752975a03f5e60933636e9bb46811b475c5b7cc392355a7b35c30a2f4a40",
+  "data": {
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "subjects": [
+      "Fantasy fiction",
+      "foster homes",
+      "literature",
+      "juvenile fantasy fiction",
+      "Locus Award winner",
+      "Bram Stoker Award winner",
+      "Whitbread Book Award winner",
+      "Adventure",
+      "Juvenile literature",
+      "Juvenile works",
+      "Juvenile audience",
+      "Children's books",
+      "Magic",
+      "Open Library Staff Picks",
+      "Juvenile fiction",
+      "Wizards",
+      "New York Times bestseller",
+      "Schools",
+      "nyt:series_books=2006-09-16",
+      "Science Fiction, Fantasy, & Magic",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary place)",
+      "Witches",
+      "Harry Potter (Fictitious character)",
+      "Ficción juvenil",
+      "Magos",
+      "Magia",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary organization)",
+      "Children's Books/Ages 9-12 Fiction",
+      "Spanish: Grades 4-7",
+      "General",
+      "Potter, Harry (Fictitious character)",
+      "Potter, Harry (Caracter ficticio)",
+      "Hogwarts School of Witchcraft and Wizardry (Lugar imaginario)",
+      "Escuelas",
+      "Spanish language",
+      "Literatura juvenil",
+      "Harry Potter (Fictional character)",
+      "Orphans & Foster Homes",
+      "Fantasy & Magic",
+      "French language materials",
+      "School stories",
+      "Family",
+      "Fiction",
+      "Social Themes",
+      "Friendship",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Translations from English",
+      "Chinese language materials",
+      "England",
+      "Chinese fiction",
+      "Tong hua",
+      "England, fiction",
+      "Potter, harry (fictitious character), fiction",
+      "Schools, fiction",
+      "Children's fiction",
+      "Wizards, fiction",
+      "Hogwarts school of witchcraft and wizardry (imaginary organization), fiction",
+      "Magic, fiction",
+      "Fiction, fantasy, general",
+      "Magie",
+      "Magiciens",
+      "Schulferien",
+      "Deutschland",
+      "Verrat",
+      "Freundschaft",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Junge",
+      "Good and evil",
+      "Jugendgruppe",
+      "Fabeltiere",
+      "Lüge",
+      "Rache",
+      "Boarding schools",
+      "Deutschland Grenzschutzkommando Mitte Schule",
+      "Potter, Harry (Personnage fictif)",
+      "English literature",
+      "Hermione Granger (Fictitious character)",
+      "Ron Weasley (Fictitious character)",
+      "Large type books",
+      "Juvenile films",
+      "Películas cinematográficas juveniles",
+      "Hechiceros",
+      "Potter, Harry (Personaje literario)",
+      "Children stories",
+      "Novela juvenil",
+      "Reading materials",
+      "Adventure and adventurers, fiction",
+      "Friendship, fiction",
+      "Witches, fiction",
+      "English Fantasy literature",
+      "Translations into Marathi",
+      "Orphans",
+      "Fantasy"
+    ],
+    "key": "/works/OL82536W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL23919A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "For Harry Potter, it’s the start of another far-from-ordinary year at Hogwarts when the Knight Bus crashes through the darkness and comes to an abrupt halt in front of him.\r\n\r\nIt turns out that Sirius Black, mass-murderer and follower of Lord Voldemort, has escaped – and they say he is coming after Harry.\r\n\r\nIn his first Divination class, Professor Trelawney sees an omen of death in Harry’s tea leaves.\r\n\r\nAnd perhaps most frightening of all are the Dementors patrolling the school grounds with their soul-sucking kiss – in search of fresh victims.\r\n\r\n([source][1])\r\n\r\n\r\n  [1]: https://www.jkrowling.com/book/harry-potter-prisoner-azkaban/"
+    },
+    "links": [
+      {
+        "title": "jkrowling.com/book/harry-potter-prisoner-azkaban/",
+        "url": "https://www.jkrowling.com/book/harry-potter-prisoner-azkaban/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Wikipedia page",
+        "url": "http://en.wikipedia.org/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Bloomsbury",
+        "url": "https://www.bloomsbury.com/uk/harry-potter-and-the-prisoner-of-azkaban-9781408855676/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "covers": [
+      10580435,
+      -1,
+      13870944,
+      13523561,
+      14171596,
+      13950415,
+      13950417,
+      13950421,
+      14473684
+    ],
+    "subject_places": [
+      "England",
+      "Azkaban",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary place)"
+    ],
+    "subject_people": [
+      "Harry Potter",
+      "Hermione Granger",
+      "Ron Weasley",
+      "Sirius Black",
+      "Albus Dumbledore",
+      "Lord Voldemort",
+      "Professor Trelawney",
+      "Harry Potter (Fictitious character)",
+      "Hermine Granger",
+      "Ron Weasly"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "Harry Potter was a highly unusual boy in many ways.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "first_publish_date": "1999",
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL326110L"
+        },
+        "position": "3"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL174T",
+      "/tags/OL164T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 40,
+    "revision": 40,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T07:07:29.461716"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:35:21.228034"
+    }
+  }
+}

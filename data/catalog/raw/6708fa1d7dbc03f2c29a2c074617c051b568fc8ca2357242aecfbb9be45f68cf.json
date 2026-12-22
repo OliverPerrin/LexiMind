@@ -1,0 +1,196 @@
+{
+  "url": "https://openlibrary.org/works/OL17370186W.json",
+  "retrievedAt": "2026-12-06T00:12:01.145864+00:00",
+  "sha256": "4598f1df61e90dfb8026e841cfa83d3d7a931302470fcc923d04739945ed3ec6",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "A Little Life is a 2015 novel by American novelist Hanya Yanagihara. The novel was written over the course of eighteen months. Despite the length and difficult subject matter, it became a bestseller."
+    },
+    "links": [
+      {
+        "title": "The Subversive Brilliance of “A Little Life” - The New Yorker",
+        "url": "https://www.newyorker.com/books/page-turner/the-subversive-brilliance-of-a-little-life",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "A Little Life: why everyone should read this modern-day classic - The Guardian",
+        "url": "https://www.theguardian.com/books/2016/jan/20/a-little-life-why-everyone-should-read-this-modern-day-classic",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Official Instagram page",
+        "url": "https://www.instagram.com/alittlelifebook/?hl=en",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Hanya Yanagihara's A Little Life may be the toughest book you'll ever read - SBS",
+        "url": "https://www.sbs.com.au/topics/life/culture/article/2016/05/24/hanya-yanagiharas-little-life-may-be-toughest-book-youll-ever-read",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "A Little Life - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/A_Little_Life",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/2015/04/05/books/review/hanya-yanagiharas-a-little-life.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "A Little Life",
+    "covers": [
+      12065783,
+      11463213,
+      8294052,
+      10079353,
+      10713768,
+      10849899,
+      9146337,
+      12324374,
+      12775247,
+      13678053,
+      12503415,
+      14249092,
+      13884285
+    ],
+    "subject_places": [
+      "New York City",
+      "Lispenard Street",
+      "Chinatown",
+      "Upper East Side",
+      "SoHo",
+      "Queens",
+      "Brooklyn",
+      "the Bronx",
+      "Manhattan",
+      "Haiti",
+      "Brooklyn College",
+      "Museum of Modern Art",
+      "New York (State)",
+      "New York (N.Y.)",
+      "New York"
+    ],
+    "subjects": [
+      "LGBTQ novels",
+      "Literary",
+      "Sagas",
+      "Families",
+      "Fiction",
+      "Amerikanisches Englisch",
+      "sexual abuse",
+      "Dysfunctional families",
+      "Memory",
+      "FICTION / Coming of Age",
+      "FICTION / Sagas",
+      "Male friendship",
+      "FICTION / Literary",
+      "Memoria",
+      "Familias",
+      "Amistad",
+      "Ficción",
+      "Friendship",
+      "Social life and customs",
+      "Fiction, family life",
+      "Fiction, coming of age",
+      "New york (n.y.), fiction",
+      "American literature",
+      "nyt:trade-fiction-paperback=2016-02-14",
+      "New York Times bestseller",
+      "New York Times reviewed",
+      "Domestic fiction",
+      "Fiction, family life, general",
+      "Gay men",
+      "Familles",
+      "Romans, nouvelles",
+      "Homosexuels masculins",
+      "18.06 Anglo-American literature",
+      "Male friendship -- Fiction",
+      "Dysfunctional families -- Fiction",
+      "Memory -- Fiction",
+      "New York (State) -- Social life and customs -- Fiction",
+      "Ferro-Grumley Award for LGBTQ Fiction Finalist",
+      "Child abuse",
+      "Coming of age"
+    ],
+    "subject_people": [
+      "Willem",
+      "JB",
+      "Malcom",
+      "Jude",
+      "Merritt",
+      "Flora",
+      "Ezra",
+      "Diane Arbus",
+      "Annika",
+      "Yvette",
+      "Christine",
+      "Silvia",
+      "Daniel",
+      "Richard",
+      "Carolina",
+      "Henry Young",
+      "Black Henry Young",
+      "Asian Henry Young"
+    ],
+    "key": "/works/OL17370186W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL9325164A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "The eleventh apartment had only one closet, but it did have a sliding glass door that opened onto a small balcony, from which he could see a man sitting across the way, outdoors in only a T-shirt and shorts even though it was October, smoking.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL173T"
+      },
+      {
+        "key": "/tags/OL174T"
+      }
+    ],
+    "latest_revision": 57,
+    "revision": 57,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2016-09-27T08:22:03.485239"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:27:20.252249"
+    }
+  }
+}

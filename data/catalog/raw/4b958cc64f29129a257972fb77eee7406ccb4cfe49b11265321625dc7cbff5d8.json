@@ -1,0 +1,55 @@
+{
+  "url": "https://openlibrary.org/works/OL20768475W.json",
+  "retrievedAt": "2026-12-06T00:14:41.808607+00:00",
+  "sha256": "abd289464739ba5b1d95d5e34143b73769a4899a7462176de3933d098e799ba2",
+  "data": {
+    "title": "Self Heal by Design",
+    "subjects": [
+      "Health",
+      "Cooking"
+    ],
+    "key": "/works/OL20768475W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL2725454A"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL7913111A"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL7913112A"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      13271436
+    ],
+    "latest_revision": 2,
+    "revision": 2,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2020-05-17T21:57:34.738471"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2025-03-31T17:16:42.880736"
+    }
+  }
+}

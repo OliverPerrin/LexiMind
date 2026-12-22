@@ -1,0 +1,144 @@
+{
+  "url": "https://openlibrary.org/works/OL151515W.json",
+  "retrievedAt": "2026-12-06T00:16:20.830531+00:00",
+  "sha256": "68d6d13feab782f37ed454237cad934ed46f16663fdfa9a30c51ec89e27884df",
+  "data": {
+    "first_publish_date": "1972",
+    "links": [
+      {
+        "title": "A list of volumes and their contents",
+        "url": "https://noet.com/products/29737/the-works-of-aristotle",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "La Poetica",
+    "covers": [
+      129771,
+      5973528
+    ],
+    "lc_classifications": [
+      "PA3893 .P5 1972"
+    ],
+    "subject_people": [
+      "Aristotle",
+      "Aristotle (384-322 B.C)",
+      "Demetrius",
+      "Demetrius of Phaleron (b. 350 B.C)",
+      "Demetrius, of Phaleron",
+      "Aristote"
+    ],
+    "key": "/works/OL151515W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL22105A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "Ancient Greece"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Metaphysics",
+      "Early works to 1800",
+      "Metaphysica (Aristoteles)",
+      "Ethics, greece",
+      "Athens (greece), politics and government",
+      "Meteorology, early works to 1800",
+      "Aristotle",
+      "Philosophers, greece",
+      "Astronomy, early works to 1800",
+      "Animal locomotion",
+      "Philosophy, ancient",
+      "Rhetoric",
+      "Poetry, early works to 1800",
+      "Aesthetics, early works to 1800",
+      "Ancient Rhetoric",
+      "Poetry",
+      "Aesthetics",
+      "Esztétika",
+      "Irodalomelmélet",
+      "Költészet",
+      "Retorika",
+      "Rhétorique ancienne",
+      "Filosofia",
+      "Poétique",
+      "Rhétorique",
+      "Zoology",
+      "Pre-Linnean works",
+      "Philosophy",
+      "Collected Works",
+      "Classical philology",
+      "Philosophie",
+      "Ouvrages avant 1800",
+      "Filosofie",
+      "Poésie",
+      "Esthétique",
+      "18.43 ancient Greek literature",
+      "08.21 Ancient philosophy",
+      "Ancient Philosophy",
+      "Ancient Science",
+      "Science, ancient",
+      "Ethics",
+      "Economics",
+      "Poetics",
+      "Métaphysique",
+      "Criticism and interpretation",
+      "Pa3893 .r3 1991",
+      "808.0092",
+      "Linguistics & semiotics",
+      "Ancient greek philosophy",
+      "Metaphysics--early works to 1800",
+      "B434.a5 b67 1994",
+      "110",
+      "Philosophy--early works to 1800",
+      "B407 .a26 1996",
+      "185",
+      "B407 .f56 1995",
+      "Psychology",
+      "Early works to 1850",
+      "Greek literature",
+      "History and criticism",
+      "Theory",
+      "Literary form",
+      "Ancient Aesthetics",
+      "Horses",
+      "Folklore",
+      "Translations into English",
+      "The Sublime",
+      "Long Now Manual for Civilization",
+      "Music",
+      "Philosophy and aesthetics",
+      "Sarcoptidae",
+      "Ancient Logic",
+      "Physical sciences",
+      "Animals",
+      "Ancient Ethics",
+      "Political science",
+      "Rhetoric, Ancient",
+      "Literary style"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "Few, if any, writers in history have made major contributions to as many fields of knowledge as Aristotle...\r\n\r\n'If there are two definitive features of ancient Greek civilization,' writes Hugh Lawson-Tancred in his wide-ranging Introduction, 'they are articulacy and competition.' In the city-states oratorical competence was an essential asset for politicians in the Assemblies and Councils and even for ordinary citizens in the courts of law. In response, the technique of rhetoric rapidly developed, bringing virtuoso performances and a host of practical manuals for the layman. Yet if many of these were little more than collections of debaters' tricks, the hugely influential Art of Rhetoric has a far deeper purpose. It is here that Aristotle (384-322 B.C.) establishes the methods of informal reasoning, provides the first aesthetic evaluation of prose style and offers detailed observations on character and the emotions. 'Persuasiveness,' suggests Lawson-Tancred, 'becomes for the first time a systematic and even scientific exercise; it can indeed be taught, but only by a deep grasp of some of the most central features of human nature.' His fine translation makes freshly available an epoch-making work of literary criticism."
+    },
+    "latest_revision": 126,
+    "revision": 126,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-19T23:22:20.267455"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-25T13:46:29.940325"
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "url": "https://openlibrary.org/works/OL15678068W.json",
+  "retrievedAt": "2026-12-06T00:14:21.886408+00:00",
+  "sha256": "fb5e36a6ac2905741e584bd8892ff8890ef17f889ebed178625aacae8573e1a5",
+  "data": {
+    "description": "One of the earliest histories of the western world still extant, this gives a contemporary account of the Greco-Persian wars of the fifth century BCE with the rise of the Achaemenid Empire under Cyrus the Great.",
+    "title": "Ἱστορίαι",
+    "covers": [
+      9829028
+    ],
+    "subject_places": [
+      "Greece",
+      "Sardis (Extinct city)",
+      "Egypt",
+      "Macedonia"
+    ],
+    "subjects": [
+      "genre:historiography",
+      "genre:history",
+      "Ancient History",
+      "History",
+      "Early works to 1800",
+      "Plataea, Battle of, Plataiai, Greece, 479 B.C.",
+      "Salamis, Battle of, Greece, 480 B.C.",
+      "Libyans",
+      "Scythians",
+      "Marathon, Battle of, Greece, 490 B.C.",
+      "Historiography",
+      "Macedonians (Ancient)",
+      "Historiae",
+      "Origin",
+      "Translations into English",
+      "Thermopylae, Battle of, Greece, 480 B.C.",
+      "Ancient Geography",
+      "Literature",
+      "Collections",
+      "Indexes",
+      "open_syllabus_project",
+      "Long Now Manual for Civilization",
+      "History, Ancient.",
+      "Greek language materials",
+      "Greece -- History.",
+      "Herodotus",
+      "Greece, history, persian wars, 500-449 b.c.",
+      "Greece, history, to 146 b.c.",
+      "Historians, greece",
+      "Greece, history",
+      "HISTORY / Ancient / General",
+      "Science",
+      "Methodology",
+      "Induction (Logic)",
+      "Utopias",
+      "Logic",
+      "Induction (Logique)",
+      "Sciences",
+      "Philosophie",
+      "Sciences naturelles",
+      "Ouvrages prélinnéens",
+      "FILOSOFIA DE LA CIENCIA",
+      "Montaigne, Michel de,",
+      "Essays",
+      "Skepticism",
+      "French Philosophy",
+      "French essays",
+      "Modern Literature",
+      "French literature",
+      "Psychology",
+      "Psychologie",
+      "Historia antiga",
+      "Grecia (literatura)",
+      "Római történelem",
+      "Histoire",
+      "Historiadores",
+      "Obras Gerais",
+      "World history",
+      "Histoire ancienne",
+      "Historiographie ancienne",
+      "Fiction",
+      "Social life and customs",
+      "Fathers and sons",
+      "Brothers",
+      "Platonists",
+      "Ancient Philosophy",
+      "Economics",
+      "Classical school of economics",
+      "Greek Epic poetry",
+      "Poetry",
+      "Trojan War",
+      "Evidences, authority",
+      "Bible",
+      "D58 .h3313 1998",
+      "930",
+      "Greek world--history",
+      "History, ancient--greece",
+      "D58 .h4713 2007",
+      "D58 h559l 2007",
+      "Salamis, battle of, greece, 480 b.c",
+      "Salamis, battle of, greece, 480 b.c--early works to 1800",
+      "Pa4002 .a38 2007",
+      "938/.03",
+      "18.43",
+      "Greek World",
+      "Greeks",
+      "Ciencia",
+      "Filosofia contemporanea",
+      "Metodologia",
+      "History, ancient"
+    ],
+    "subject_people": [
+      "Darius I King of Persia (548-485 B.C)",
+      "Herodotus (b. 484 B.C.?)",
+      "Homer",
+      "Herodotus",
+      "Aubrey De Sélincourt (1894-1962)"
+    ],
+    "key": "/works/OL15678068W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL90792A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "To 146 B.C.",
+      "Persian Wars, 500-449 B.C.",
+      "Peloponnesian War, 431-404 B.C.",
+      "Ionian Revolt, 499-494 B.C.",
+      "To 168 B.C.",
+      "Persian Wars, 500-449"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "identifiers": {
+      "wikidata": [
+        "Q746583"
+      ],
+      "bookbrainz": [
+        "a1e72658-abb0-42d9-86e6-8502c3dd3f3a",
+        "9435caa4-dfa3-4ac2-93e2-a4b94f06e9da"
+      ],
+      "librarything": [
+        "1020"
+      ],
+      "goodreads": [
+        "488198"
+      ]
+    },
+    "genres": [
+      "/tags/OL174T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 59,
+    "revision": 59,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2011-02-24T22:42:13.379245"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:02:43.483663"
+    }
+  }
+}

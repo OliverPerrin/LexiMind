@@ -1,0 +1,74 @@
+{
+  "url": "https://openlibrary.org/works/OL18203673W.json",
+  "retrievedAt": "2026-12-06T00:08:56.389191+00:00",
+  "sha256": "df4e6aec530817c92680a66a37fda7cbf789241b4a6e18ddadfef03452a6ee10",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Aging and reclusive Hollywood movie icon Evelyn Hugo is finally ready to tell the truth about her glamorous and scandalous life. But when she chooses unknown magazine reporter Monique Grant for the job, no one is more astounded than Monique herself. Why her? Why now?\r\n\r\nMonique is not exactly on top of the world. Her husband has left her, and her professional life is going nowhere. Regardless of why Evelyn has selected her to write her biography, Monique is determined to use this opportunity to jumpstart her career.\r\n\r\nSummoned to Evelyn's luxurious apartment, Monique listens in fascination as the actress tells her story. From making her way to Los Angeles in the 1950s to her decision to leave show business in the '80s, and, of course, the seven husbands along the way, Evelyn unspools a tale of ruthless ambition, unexpected friendship, and a great forbidden love. Monique begins to feel a very real connection to the legendary star, but as Evelyn's story near its conclusion, it becomes clear that her life intersects with Monique's own in tragic and irreversible ways.\r\n\r\nWritten with Reid's signature talent for creating \"complex, likable characters\" (Real Simple), this is a mesmerizing journey through the splendor of old Hollywood into the harsh realities of the present day as two women struggle with what it means—and what it costs—to face the truth"
+    },
+    "covers": [
+      8354226,
+      11172375,
+      10851110,
+      12460361,
+      15105895
+    ],
+    "key": "/works/OL18203673W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL7290222A"
+        }
+      }
+    ],
+    "title": "The Seven Husbands of Evelyn Hugo",
+    "subjects": [
+      "Biographers",
+      "Fiction",
+      "Fiction, general",
+      "Hollywood (los angeles, calif.), fiction",
+      "nyt:trade-fiction-paperback=2021-01-31",
+      "New York Times bestseller",
+      "Fiction, romance, contemporary",
+      "Women journalists",
+      "Motion picture actors and actresses",
+      "Motion picture industry",
+      "Biography",
+      "Authorship",
+      "Man-woman relationships",
+      "LGBTQ novels",
+      "Actors and actresses",
+      "Contemporary Women",
+      "Romance",
+      "Contemporary",
+      "Family life"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL177T"
+      }
+    ],
+    "latest_revision": 24,
+    "revision": 24,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-02-03T14:12:01.320901"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:54:22.341677"
+    }
+  }
+}

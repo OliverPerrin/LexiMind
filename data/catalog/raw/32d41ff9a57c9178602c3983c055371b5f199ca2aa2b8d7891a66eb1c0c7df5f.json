@@ -1,0 +1,61 @@
+{
+  "url": "https://openlibrary.org/works/OL103372W.json",
+  "retrievedAt": "2026-12-06T00:15:49.070461+00:00",
+  "sha256": "3b8a5887abaf72d5ff401de18b1b71fd7834f2a2099a2d5353149a59d089a6b0",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Recounts the tragic story of Francine Hughes, a battered wife who in desperation murdered her abusive husband, detailing their marriage, the deterioration of their relationship, the murder, and the trial that followed."
+    },
+    "title": "The burning bed",
+    "covers": [
+      6641529
+    ],
+    "subject_places": [
+      "Michigan"
+    ],
+    "subjects": [
+      "Abused wives",
+      "Marital violence",
+      "Biography",
+      "Wife abuse",
+      "True Crime",
+      "Abused women",
+      "Michigan, biography",
+      "Femmes",
+      "Violence envers",
+      "Femmes victimes de violence",
+      "Biographies"
+    ],
+    "subject_people": [
+      "Francine Hughes (1947-)"
+    ],
+    "key": "/works/OL103372W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL24180A"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "genres": [
+      "/tags/OL166T"
+    ],
+    "latest_revision": 10,
+    "revision": 10,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T19:31:58.335109"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-08-26T11:23:59.905991"
+    }
+  }
+}

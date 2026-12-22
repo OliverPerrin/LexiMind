@@ -1,0 +1,176 @@
+{
+  "url": "https://openlibrary.org/works/OL278022W.json",
+  "retrievedAt": "2026-12-06T00:10:17.713093+00:00",
+  "sha256": "c61134fd4cec0f364f7971c39b7ed8414e261338e436e7e10ce6f59c44644d56",
+  "data": {
+    "covers": [
+      11172914,
+      11157874,
+      8386919,
+      10194972,
+      10839842,
+      11528522,
+      11831733,
+      12373314,
+      13676657,
+      13676656,
+      13736696,
+      13975948,
+      13975947
+    ],
+    "first_publish_date": "2006",
+    "key": "/works/OL278022W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1453058A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL6820538A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subjects": [
+      "Economics",
+      "Economics -- Psychological aspects",
+      "Economics -- Sociological aspects",
+      "Finance",
+      "Nonfiction",
+      "Sociology",
+      "nyt:paperback_business_books=2012-02-25",
+      "New York Times bestseller",
+      "Popular Culture",
+      "business & economics",
+      "social science",
+      "economics theory",
+      "psychology",
+      "Socioeconomic Factors",
+      "data-mining",
+      "high-stakes tests",
+      "education",
+      "nominative determinism",
+      "collusion",
+      "Japan Sumo Association",
+      "real-estate agents",
+      "illegal drug trade",
+      "low earnings",
+      "crack cocaine",
+      "effect of legalized abortion on crime",
+      "incentives",
+      "sumo wrestlers",
+      "Sociological aspects",
+      "Economia (aspectos sociais)",
+      "Business",
+      "Economia da informação",
+      "Psychological aspects of Economics",
+      "Économie politique",
+      "Aspect psychologique",
+      "Sociological aspects of Economics",
+      "Psychological aspects",
+      "Economia (aspectos psicológicos)",
+      "Aspect sociologique",
+      "Aspectos sociales",
+      "Aspectos psicológicos",
+      "Economía",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Economics, psychological aspects",
+      "Economics, sociological aspects",
+      "Humor",
+      "Large type books",
+      "Economics--psychological aspects",
+      "Economics--sociological aspects",
+      "Hb74.p8 l479 2005",
+      "Hb74 .p8 l666f 2005",
+      "330",
+      "Hb74.p8 l479 2006",
+      "Jing ji xue",
+      "Yan jiu",
+      "Cheating",
+      "Teachers",
+      "Parenting"
+    ],
+    "title": "Freakonomics",
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "*A Rogue Economist Explores the Hidden Side of Everything*\r\n\r\nWhich is more dangerous, a gun or a swimming pool? What do schoolteachers and sumo wrestlers have in common? Why do drug dealers still live with their moms? How much do parents really matter? How did the legalization of abortion affect the rate of violent crime?\r\n\r\nThese may not sound like typical questions for an economist to ask. But Steven D. Levitt is not a typical economist. He is a much-heralded scholar who studies the riddles of everyday life—from cheating and crime to sports and child-rearing—and whose conclusions turn the conventional wisdom on its head.\r\n\r\nFreakonomics is a ground-breaking collaboration between Levitt and Stephen J. Dubner, an award-winning author and journalist. They usually begin with a mountain of data and a simple, unasked question. Some of these questions concern life-and-death issues; others have an admittedly freakish quality. Thus the new field of study contained in this book: Freakonomics.\r\n\r\nThrough forceful storytelling and wry insight, Levitt and Dubner show that economics is, at root, the study of incentives—how people get what they want, or need, especially when other people want or need the same thing. In Freakonomics, they explore the hidden side of … well, everything. The inner workings of a crack gang. The truth about real-estate agents. The myths of campaign finance. The telltale marks of a cheating schoolteacher. The secrets of the Ku Klux Klan.\r\n\r\nWhat unites all these stories is a belief that the modern world, despite a great deal of complexity and downright deceit, is not impenetrable, is not unknowable, and—if the right questions are asked—is even more intriguing than we think. All it takes is a new way of looking at things.\r\n\r\nFreakonomics establishes this unconventional premise: If morality represents how we would like the world to work, then economics represents how it actually does work. It is true that readers of this book will be armed with enough riddles and stories to last a thousand cocktail parties. ButFreakonomics can provide more than that. It will literally redefine the way we view the modern world.\r\n\r\nFirst published in the U.S. in 2005, Freakonomics went on to sell more than 4 million copies around the world, in 35 languages. It also inspired a follow-up book, SuperFreakonomics; a high-profile documentary film; a radio program, and an award-winning blog, which has been called “the most readable economics blog in the universe.”\r\n\r\n([source][1])\r\n\r\n\r\n  [1]: http://freakonomics.com/books/"
+    },
+    "links": [
+      {
+        "title": "Freakonomics - The hidden side of everything Freakonomics | The ...",
+        "url": "http://freakonomics.com/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Freakonomics - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Freakonomics",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Freakonomics: A Rogue Economist Explores the Hidden Side of ...",
+        "url": "https://www.businessinsider.com/freakonomics-levitt-dubner-2011-8",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Economics, Labor, Women Workers, Investments, and the Financial System",
+        "url": "https://www.envisionthepast.com/century-past/century-past-economics-labor/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_places": [
+      "Washington D.C.",
+      "Romainia",
+      "Tokyo",
+      "Chicago"
+    ],
+    "subject_people": [
+      "Steven D. Levitt",
+      "Stephen J. Dubner",
+      "Ku Klux Klan",
+      "Nicolae Ceauşescu",
+      "John Donohue",
+      "Stetson Kennedy"
+    ],
+    "genres": [
+      "/tags/OL172T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 34,
+    "revision": 34,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-25T14:08:14.552984"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T00:09:52.634167"
+    }
+  }
+}

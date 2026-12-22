@@ -1,0 +1,124 @@
+{
+  "url": "https://openlibrary.org/works/OL2827199W.json",
+  "retrievedAt": "2026-12-06T00:15:54.271427+00:00",
+  "sha256": "491d75f014c711e1d7475ab1a8b0bbc3cf749618887b7ff1863d698beb6d0411",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "After the tragic sinking of a cargo ship, one solitary lifeboat remains bobbing on the wild, blue Pacific. The only survivors from the wreck are a sixteen-year-old boy named Pi, a hyena, a zebra (with a broken leg), a female orang-utan… and a 450-pound Royal Bengal tiger. The scene is set for one of the most extraordinary works of fiction in recent years."
+    },
+    "title": "Life of Pi",
+    "first_publish_date": "May 29, 2003",
+    "key": "/works/OL2827199W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL422052A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      12840573,
+      7890714,
+      415745,
+      6459327,
+      995530,
+      529809,
+      112276,
+      6311864,
+      4902763,
+      7537400,
+      8082619,
+      7258954,
+      8551127,
+      8551128,
+      9062957,
+      9296324,
+      10292356,
+      739247,
+      2269756,
+      7258951,
+      9244678,
+      11202682,
+      9389525,
+      7537383,
+      13497125,
+      14042096,
+      14042097
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "My suffering left me sad and gloomy."
+    },
+    "subject_places": [
+      "Pacific Ocean",
+      "India",
+      "Océano Pacífico",
+      "Toronto (Ont.)"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "My suffering left me sad and gloomy."
+      }
+    ],
+    "subjects": [
+      "Shipwrecks",
+      "Castaways",
+      "Survival at Sea",
+      "Lifeboats",
+      "Ocean Travel",
+      "India",
+      "Zoos",
+      "Tigers",
+      "Bengal tiger",
+      "Zoo animals",
+      "Human-animal relationships",
+      "Teenage boys",
+      "Orphans",
+      "Zookeepers",
+      "Storytelling",
+      "Faith",
+      "Religion",
+      "Spirituality",
+      "Fear",
+      "Perseverance",
+      "Adventure",
+      "Magical",
+      "realism",
+      "Philosophical fiction",
+      "Canadian fiction",
+      "Pacific ocean"
+    ],
+    "subject_people": [
+      "pi"
+    ],
+    "subject_times": [
+      "Pacific Ocean"
+    ],
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL164T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 25,
+    "revision": 25,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T00:31:46.468970"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T21:11:35.691329"
+    }
+  }
+}

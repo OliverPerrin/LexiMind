@@ -1,0 +1,188 @@
+{
+  "url": "https://openlibrary.org/works/OL5840870W.json",
+  "retrievedAt": "2026-12-06T00:10:31.312017+00:00",
+  "sha256": "a729e4908f5277b369900ba87cdb4c8bdfc5e640408f8d8ccf98a73ada003c75",
+  "data": {
+    "description": "The Boy in the Striped Pyjamas is a 2006 Holocaust novel by Irish novelist John Boyne.",
+    "links": [
+      {
+        "title": "johnboyne.com/book/the-boy-in-the-striped-pyjamas-6/",
+        "url": "https://johnboyne.com/book/the-boy-in-the-striped-pyjamas-6/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Boy in the Striped Pyjamas - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Boy_in_the_Striped_Pyjamas",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Boy in the Striped Pajamas by John Boyne - Review | | BookPage",
+        "url": "https://bookpage.com/reviews/4855-john-boyne-boy-striped-pajamas-teen",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/3270",
+        "url": "https://thegreatestbooks.org/items/3270",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Boy in the Striped Pyjamas",
+    "covers": [
+      12720687,
+      12716994,
+      12794107,
+      13527179,
+      13777383,
+      14201565,
+      14201566,
+      14201567,
+      13926350,
+      14131057,
+      14131056,
+      13772063
+    ],
+    "subject_places": [
+      "Auschwitz",
+      "Poland",
+      "Europe",
+      "Berlin",
+      "Berlin (Germany)",
+      "Germany"
+    ],
+    "subjects": [
+      "Teen & Young Adult Fiction",
+      "Teen & Young Adult Historical Fiction",
+      "Teen & Young Adult Social Issues",
+      "naivety",
+      "gas chambers",
+      "Commandants",
+      "Juvenile works",
+      "Concentration camps",
+      "Concentration camps in fiction",
+      "Fiction",
+      "Friendship",
+      "Friendship in fiction",
+      "Historical Fiction",
+      "Holocaust",
+      "Jews",
+      "Juvenile fiction",
+      "Nazis",
+      "Nazis in fiction",
+      "World War II",
+      "1939-1945 in fiction",
+      "Auschwitz (Concentration camp)",
+      "World War, 1939-1945",
+      "Holocaust, Jewish (1939-1945)",
+      "Children's fiction",
+      "Holocaust, jewish (1939-1945), fiction",
+      "Friendship, fiction",
+      "Poland, fiction",
+      "Concentration camps, fiction",
+      "World war, 1939-1945, fiction",
+      "Large type books",
+      "nyt:paperback-books=2008-11-23",
+      "New York Times bestseller",
+      "Nazi concentration camps",
+      "Holocaust, 1939-1945",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Amitié",
+      "Camps de concentration",
+      "Holocauste, 1939-1945",
+      "Guerre mondiale, 1939-1945",
+      "Juifs",
+      "Guerre mondiale (1939-1945)",
+      "Roman pour la jeunesse",
+      "Shoah",
+      "Guerre mondiale 1939-1945",
+      "Romans",
+      "Auschwitz (Pologne : Camp de concentration)",
+      "Konzentrationslager",
+      "Historical",
+      "Social Themes",
+      "Prejudice & Racism",
+      "Deutscher Junge",
+      "Freundschaft",
+      "Gefangener",
+      "Reading list",
+      "Episcopal School of Dallas",
+      "5th grade",
+      "Auschwitz",
+      "Junge",
+      "Jugendbuch",
+      "Auschwitz ; IND: c / Konzentrationslager ; SWD-ID: 40036972",
+      "Berlin (germany), fiction",
+      "Konzentrationslager Auschwitz",
+      "Auschwitz - Konzentrationslager",
+      "Jewish children in the Holocaust",
+      "Nazi concentration camp inmates",
+      "Children of Nazis",
+      "Enfants juifs pendant l'Holocauste",
+      "Romans, nouvelles",
+      "Détenus de camp de concentration nazi",
+      "Enfants de nazis",
+      "Arbeitserziehungslager Jägala",
+      "Concentration camp inmates",
+      "English literature",
+      "Domestic fiction",
+      "Children",
+      "Drama",
+      "Adventure",
+      "Young adult fiction"
+    ],
+    "subject_people": [
+      "Bruno",
+      "Shmuel",
+      "Gretel",
+      "Maria",
+      "Adolf Hitler (1889-1945)",
+      "Daniel",
+      "Karl",
+      "Martin"
+    ],
+    "key": "/works/OL5840870W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1432532A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1939-1945"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "genres": [
+      "/tags/OL164T",
+      "/tags/OL170T",
+      "/tags/OL167T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 58,
+    "revision": 58,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T18:03:36.228905"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:38:01.474402"
+    }
+  }
+}

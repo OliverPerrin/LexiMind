@@ -1,0 +1,157 @@
+{
+  "url": "https://openlibrary.org/works/OL59863W.json",
+  "retrievedAt": "2026-12-06T00:15:25.519111+00:00",
+  "sha256": "b342d1b5db09c3be45ade94e6172ae4bcc293eea94341516891500977c24c6e3",
+  "data": {
+    "subtitle": "An Ambiguous Utopia",
+    "description": "Shevek, a brilliant physicist, decides to take action. He will seek answers, question the unquestionable, and attempt to tear down the walls of hatred that have isolated his planet of anarchists from the rest of the civilized universe.  To do this dangerous task will mean giving up his family and possibly his life.  Shevek must make the unprecedented journey to the planet, Anarres, to challenge the complex structures of life and living, and ignite the fires of change.",
+    "links": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Dispossessed",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q467720",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "VIAF ID: 218467810",
+        "url": "https://viaf.org/viaf/218467810",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Edition Phantasia (publisher, german)",
+        "url": "http://www.editionphantasia.de/leguin/enteignete.html",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "BookBrainz",
+        "url": "https://bookbrainz.org/work/39ac1387-3a71-49ee-9ab5-64284bd8e30f",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "inventaire.io",
+        "url": "https://inventaire.io/entity/wd:Q467720",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "The Guardian review",
+        "url": "https://www.theguardian.com/books/booksblog/2011/mar/29/hugo-award-ursula-le-guin",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Why everyone should read The Dispossessed",
+        "url": "https://medium.com/@ValeSalvatierra/why-everyone-should-read-the-dispossessed-eee7a55941cf",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "The Dispossessed",
+    "covers": [
+      6979680,
+      12375387,
+      26459,
+      3098555,
+      5485853,
+      911157,
+      8435299,
+      8635544,
+      8687637,
+      8741928,
+      10114381,
+      10205501,
+      6902259,
+      1047598,
+      4910629,
+      8774198,
+      10645687,
+      8753448,
+      10376642,
+      10505810,
+      13656440
+    ],
+    "first_publish_date": "November 1, 1975",
+    "key": "/works/OL59863W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL31353A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Anarchism",
+      "Anarquismo",
+      "Ciencia-ficción",
+      "Communal living",
+      "Ficción",
+      "Fiction",
+      "Fiction in English",
+      "Físicos",
+      "Hugo Award Winner",
+      "Life on other planets",
+      "Novela utópica",
+      "Physicists",
+      "Science fiction",
+      "Utopias",
+      "Vida comunal",
+      "Vida en otros planets",
+      "award:hugo_award=1975",
+      "award:hugo_award=novel",
+      "Long Now Manual for Civilization",
+      "Fiction, science fiction, general",
+      "American Science fiction",
+      "Interplanetary voyages",
+      "American literature",
+      "award:nebula_award=novel",
+      "Fiction, science fiction, space exploration",
+      "Fiction, visionary & metaphysical",
+      "Fiction, dystopian",
+      "Fiction, nature & the environment",
+      "Fiction, feminist",
+      "Fiction, women",
+      "Fiction, political",
+      "Fiction, fantasy, contemporary",
+      "Fiction, science fiction, time travel"
+    ],
+    "subject_people": [
+      "Shevek"
+    ],
+    "genres": [
+      "/tags/OL179T"
+    ],
+    "latest_revision": 40,
+    "revision": 40,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-16T00:22:57.847081"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-08-31T09:04:24.673276"
+    }
+  }
+}

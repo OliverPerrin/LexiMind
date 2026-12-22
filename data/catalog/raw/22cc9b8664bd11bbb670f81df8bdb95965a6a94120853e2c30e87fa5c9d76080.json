@@ -1,0 +1,191 @@
+{
+  "url": "https://openlibrary.org/works/OL1812933W.json",
+  "retrievedAt": "2026-12-06T00:09:55.632502+00:00",
+  "sha256": "bf857c4347f34bd9838ede0d08dcff1962492657f685fcd019c1bcecf3a28d6e",
+  "data": {
+    "lc_classifications": [
+      "PS3555.L5937 A8 1991"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "American Psycho is a novel by Bret Easton Ellis, published in 1991. The story is told in the first person by Patrick Bateman, a serial killer and Manhattan investment banker. Alison Kelly of The Observer notes that while \"some countries [deem it] so potentially disturbing that it can only be sold shrink-wrapped\", \"critics rave about it\" and \"academics revel in its transgressive and postmodern qualities\"."
+    },
+    "links": [
+      {
+        "title": "American Psycho - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/American_Psycho",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "American Psycho by Bret Easton Ellis | Books | The Guardian",
+        "url": "https://www.theguardian.com/books/2010/jul/17/american-psycho-bret-easton-ellis",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "https://www.rollingstone.com/movies/movie-news/american-psycho-at-25-bret-easton-ellis-on-patrick-batemans-legacy-175227/",
+        "title": "‘American Psycho’ at 25: Bret Easton Ellis on Patrick Bateman’s Legacy",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Bret Easton Ellis Answers Critics of 'American Psycho'",
+        "url": "https://www.nytimes.com/1991/03/06/books/bret-easton-ellis-answers-critics-of-american-psycho.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "American Psycho",
+    "covers": [
+      8401686,
+      -1,
+      8738492,
+      10131374,
+      10417713,
+      10833656,
+      12305947,
+      12970895,
+      14060481,
+      14060482
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "ABANDON ALL HOPE YE WHO ENTER HERE is scrawled in blood red lettering on the side of the Chemical Bank near the corner of Eleventh and First and is in print large enough to be seen from the backseat of the cab as it lurches forward in the traffic leaving Wall Street and just as Timothy Price notices the words a bus pulls up, the advertisement for Les Miserables on its side blocking his view, but Price who is with Pierce & Pierce and twenty-six doesn't seem to care because he tells the driver he will give him five dollars to turn up the radio, \"Be My Baby\" on WYNN, and the driver, black, not American, does so."
+    },
+    "subject_places": [
+      "Wall Street (New York, N.Y.)",
+      "Manhattan (New York, N.Y.)",
+      "Manhattan",
+      "Wall Street",
+      "New York",
+      "London"
+    ],
+    "first_publish_date": "1991",
+    "subject_people": [
+      "Patrick Bateman",
+      "Evelyn Richards",
+      "Timothy Price",
+      "Paul Owen",
+      "Jean",
+      "Luis Carruthers",
+      "Courtney Lawrence",
+      "Craig McDermott",
+      "David Van Patten",
+      "Christie",
+      "Elizabeth",
+      "Marcus Halberstam",
+      "Donald Kimball",
+      "Alison Poole",
+      "Sean Bateman",
+      "Paul Denton",
+      "Christopher Armstrong",
+      "Bethany",
+      "Stash",
+      "Vanden",
+      "Al"
+    ],
+    "key": "/works/OL1812933W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL217475A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL4570461A"
+        }
+      }
+    ],
+    "subject_times": [
+      "1980s"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Gothic & Horror",
+      "Literary Fiction",
+      "postmodernism",
+      "id",
+      "schizophrenia",
+      "consumerism",
+      "stream of consciousness",
+      "cocaine",
+      "pop music",
+      "unreliable narrators",
+      "vanity",
+      "mutilation",
+      "SWAT teams",
+      "necrophilia",
+      "investment bankers",
+      "Fiction",
+      "Rapists",
+      "Serial murderers in fiction",
+      "Women in fiction",
+      "Crimes against Women",
+      "Rapists in fiction",
+      "Novela estadounidense",
+      "Serial murderers",
+      "Psychopaths",
+      "Cuentos de terror",
+      "Psychopaths in fiction",
+      "Women",
+      "Crimes against",
+      "Violence",
+      "Serial murders",
+      "Fiction, psychological",
+      "Bateman, pat (fictitious character), fiction",
+      "New york (n.y.), fiction",
+      "Samfundssatire",
+      "Sex",
+      "Vold",
+      "Psykologisk thriller",
+      "Yuppier",
+      "Women--crimes against",
+      "Women--crimes against--fiction",
+      "Serial murderers--fiction",
+      "Psychopaths--fiction",
+      "Rapists--fiction",
+      "Ps3555.l5937 a8 1991",
+      "813/.54",
+      "Psychological fiction",
+      "Rape",
+      "Torture",
+      "Capitalism",
+      "Sadism",
+      "Horror tales",
+      "Cannibalism"
+    ],
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL171T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 42,
+    "revision": 42,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:24:59.486929"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T01:17:42.924364"
+    }
+  }
+}

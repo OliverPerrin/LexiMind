@@ -1,0 +1,128 @@
+{
+  "url": "https://openlibrary.org/works/OL2096536W.json",
+  "retrievedAt": "2026-12-06T00:15:02.850426+00:00",
+  "sha256": "7b021c432063b31665d7f2eb59ecd52fa428583a117219e253120eaead96b736",
+  "data": {
+    "description": "*Watership Down* is the compelling tale of a group of wild rabbits struggling to hold onto their place in the world—soon to be a BBC and Netflix animated miniseries starring James McAvoy, Nicholas Hoult, and Oscar and Grammy award-winning Sir Ben Kingsley.\r\n\r\nA phenomenal worldwide bestseller for more than forty years, Richard Adams's *Watership Down* is a timeless classic and one of the most beloved novels of all time. Set in England's Downs, a once idyllic rural landscape, this stirring tale of adventure, courage and survival follows a band of very special creatures on their flight from the intrusion of man and the certain destruction of their home. Led by a stouthearted pair of brothers, they journey forth from their native Sandleford Warren through the harrowing trials posed by predators and adversaries, to a mysterious promised land and a more perfect society.",
+    "title": "Watership Down",
+    "covers": [
+      6450196,
+      41248,
+      1883455,
+      2916635,
+      6882844,
+      8733679,
+      1019607,
+      426570,
+      6781577,
+      8778705,
+      10509585,
+      102021,
+      13944940,
+      2254758,
+      1009570,
+      12115208,
+      12516062,
+      14896014
+    ],
+    "first_publish_date": "1972",
+    "key": "/works/OL2096536W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL800926A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Rabbits",
+      "Adventure and adventurers",
+      "Open Library Staff Picks",
+      "Fiction",
+      "Children's stories",
+      "Survival",
+      "Juvenile fiction",
+      "Adventure stories",
+      "English Fantasy fiction",
+      "Nature",
+      "Fantasy fiction",
+      "Effect of human beings on",
+      "Adventure fiction",
+      "Quests",
+      "Large type books",
+      "German fiction",
+      "Translations from English",
+      "Translations into German",
+      "English fiction",
+      "Children's fiction",
+      "Rabbits, fiction",
+      "Watership down (imaginary place), fiction",
+      "Classic fiction",
+      "Modern fiction",
+      "Child and youth fiction",
+      "Fiction, fantasy, general",
+      "Movies",
+      "Films",
+      "Animation",
+      "Cartoons",
+      "Leadership",
+      "Fantasy",
+      "English literature",
+      "England, fiction",
+      "English fiction Children's stories",
+      "Propaganda",
+      "War",
+      "Motion pictures"
+    ],
+    "subject_times": [
+      "20th century"
+    ],
+    "subject_people": [
+      "Hazel (fictional rabbit character)",
+      "Fiver (fictional rabbit character)",
+      "Bigwig (fictional rabbit character)",
+      "Captain Holly (fictional rabbit character)",
+      "General Woundwort (fictional rabbit character)",
+      "El-ahrairah (fictional rabbit character)",
+      "Rabscuttle (fictional rabbit character)",
+      "Kehaar (fictional seagull character)"
+    ],
+    "subject_places": [
+      "Sandleford Warren (England)",
+      "Watership Down (England)",
+      "Nuthanger Farm (England)",
+      "Efrafa (England)"
+    ],
+    "genres": [
+      "/tags/OL164T",
+      "/tags/OL169T",
+      "/tags/OL174T"
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q936801"
+      ]
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 40,
+    "revision": 40,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:53:25.941490"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:18:48.645133"
+    }
+  }
+}

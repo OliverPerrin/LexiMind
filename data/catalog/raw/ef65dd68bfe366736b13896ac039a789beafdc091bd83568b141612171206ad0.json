@@ -1,0 +1,126 @@
+{
+  "url": "https://openlibrary.org/works/OL16336633W.json",
+  "retrievedAt": "2026-12-06T00:08:53.356003+00:00",
+  "sha256": "a7b5d9cb42c3fa92aece310cefc1b3b94ef043d1dfb1ec95b4f2d560950f0cbd",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "When literature student Anastasia Steele goes to interview young entrepreneur Christian Grey, she encounters a man who is beautiful, brilliant, and intimidating. The unworldly, innocent Ana is startled to realize she wants this man and, despite his enigmatic reserve, finds she is desperate to get close to him. Unable to resist Ana’s quiet beauty, wit, and independent spirit, Grey admits he wants her, too—but on his own terms.\r\n \r\nShocked yet thrilled by Grey’s singular erotic tastes, Ana hesitates. For all the trappings of success—his multinational businesses, his vast wealth, his loving family—Grey is a man tormented by demons and consumed by the need to control. When the couple embarks on a daring, passionately physical affair, Ana discovers Christian Grey’s secrets and explores her own dark desires.\r\n\r\nErotic, amusing, and deeply moving, the Fifty Shades Trilogy is a tale that will obsess you, possess you, and stay with you forever.\r\n\r\nThis book is intended for mature audiences."
+    },
+    "covers": [
+      12648183,
+      -1,
+      12111193,
+      12123765,
+      12123781,
+      12128538,
+      12327941
+    ],
+    "key": "/works/OL16336633W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7093600A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "Fifty Shades of Grey",
+    "subjects": [
+      "Man-woman relationships, fiction",
+      "FICTION / Contemporary Women",
+      "Sexual dominance and submission",
+      "FICTION / Romance / Contemporary",
+      "Dominance (Psychology)",
+      "College students",
+      "Businessmen",
+      "Adultery",
+      "Contemporary Women",
+      "Contemporary",
+      "Romance",
+      "Fiction, erotica",
+      "nyt:trade-fiction-paperback=2012-03-25",
+      "New York Times bestseller",
+      "Sexual attraction",
+      "Fiction, erotica, general",
+      "Large type books",
+      "Businesspeople",
+      "Erotic stories",
+      "Love stories",
+      "Domination et soumission (Sexualite)",
+      "Romans, nouvelles",
+      "Vietnamese language materials",
+      "Gens d'affaires",
+      "Relations entre hommes et femmes",
+      "Domination et soumission (Sexualité)",
+      "English literature",
+      "erotic",
+      "Relaciones hombre-mujer",
+      "Ficción",
+      "Adulterio",
+      "Novela",
+      "Erotic fiction",
+      "NOVELA INGLESA",
+      "LITERATURA INGLESA",
+      "NOVELA EROTICA",
+      "Translations into Hindi",
+      "Histoires érotiques",
+      "Étudiants",
+      "Women college students",
+      "Authors",
+      "Self-realization",
+      "Dating violence",
+      "Fiction",
+      "Man-woman relationships",
+      "Novel"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_places": [
+      "Seattle",
+      "Portland"
+    ],
+    "subject_people": [
+      "Anastasia Steele",
+      "Christian Grey",
+      "Kate Kavanagh",
+      "José Rodriguez",
+      "Mia Grey",
+      "Elliot Grey"
+    ],
+    "subject_times": [
+      "2011",
+      "Two strangers falling in love at first sight but there’s a huge plot twist that will enhance the story"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL330466L"
+        },
+        "position": "1"
+      }
+    ],
+    "genres": [
+      "/tags/OL177T",
+      "/tags/OL168T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 70,
+    "revision": 70,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2011-12-27T18:28:43.771368"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T04:33:54.873079"
+    }
+  }
+}

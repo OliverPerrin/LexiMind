@@ -1,0 +1,106 @@
+{
+  "url": "https://openlibrary.org/works/OL17360811W.json",
+  "retrievedAt": "2026-12-06T00:16:12.032521+00:00",
+  "sha256": "a8b3a0832b6bae26f9c229202350906f5ff667774f1ccfbc12aa87d9de21a35a",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "The Eighth Story. Nineteen Years Later. Based on an original new story by J.K. Rowling, John Tiffany, and Jack Thorne, a new play by Jack Thorne, \"Harry Potter and the Cursed Child\" is the eighth story in the Harry Potter series and the first official Harry Potter story to be presented on stage. The play will receive its world premiere in London's West End on July 30, 2016. It was always difficult being Harry Potter and it isn't much easier now that he is an overworked employee of the Ministry of Magic, a husband and father of three school-age children. While Harry grapples with a past that refuses to stay where it belongs, his youngest son Albus must struggle with the weight of a family legacy he never wanted. As past and present fuse ominously, both father and son learn the uncomfortable truth: sometimes, darkness comes from unexpected places."
+    },
+    "title": "Harry Potter and the Cursed Child",
+    "covers": [
+      8763851,
+      9326661,
+      10551120,
+      -1,
+      12669658,
+      7876652,
+      12023661,
+      12475492
+    ],
+    "subject_places": [
+      "London"
+    ],
+    "subjects": [
+      "Drama",
+      "Fantasy",
+      "Magic",
+      "Juvenile Drama",
+      "Good and evil",
+      "Literature",
+      "Fantasiewelt",
+      "Diskontinuität",
+      "Zeitreise",
+      "Auferstehung",
+      "British and irish drama (dramatic works by one author)",
+      "Wizards",
+      "Drama, collections",
+      "Art",
+      "Potter, Harry (Fictitious character) -- Juvenile drama",
+      "Good and evil -- Juvenile drama",
+      "Magic -- Juvenile drama",
+      "Potter, Harry (Fictitious character) -- Drama",
+      "Potter, Harry (Fictitious character)",
+      "Wizards -- Drama",
+      "Fantasy drama"
+    ],
+    "subject_people": [
+      "Harry Potter",
+      "Hermine Granger",
+      "Ron Weasly"
+    ],
+    "key": "/works/OL17360811W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL5231739A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL7294929A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL23919A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1996"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "genres": [
+      "/tags/OL167T",
+      "/tags/OL169T",
+      "/tags/OL174T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 42,
+    "revision": 42,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2016-08-11T18:54:46.688344"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T09:39:02.982742"
+    }
+  }
+}

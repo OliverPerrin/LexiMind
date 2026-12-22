@@ -1,0 +1,114 @@
+{
+  "url": "https://openlibrary.org/works/OL1067314W.json",
+  "retrievedAt": "2026-12-06T00:12:33.154805+00:00",
+  "sha256": "d9f320dc6eb1094cf377e3129f66dcff2244f4dfa7670a5b861a228cd96c1179",
+  "data": {
+    "title": "Mein Kampf",
+    "covers": [
+      12724015,
+      3370902,
+      1011737,
+      756674,
+      8361171,
+      1986626,
+      4811145,
+      6618746,
+      1046218,
+      6258931,
+      871198,
+      5287757,
+      450275,
+      7895151,
+      8144683,
+      8274277,
+      8432152,
+      10969756,
+      8757701,
+      8956880,
+      10786162,
+      10970974
+    ],
+    "subject_places": [
+      "Germany",
+      "Allemagne"
+    ],
+    "subjects": [
+      "Politics and government",
+      "Nationalsozialistische Deutsche Arbeiter-Partei",
+      "National socialism",
+      "Political science, germany",
+      "Germany, history, 1933-1945",
+      "General",
+      "Famous Persons -- Autobiography",
+      "Politics -- Germany -- Autobiography",
+      "National Socialism -- Autobiography",
+      "Germany -- Politics and government -- 20th century",
+      "Germany",
+      "Germany -- Politics and government -- 1918-1933",
+      "Germany -- Politics and government -- 1933-1945",
+      "Germany, politics and government, 20th century",
+      "World War, 1914-1918",
+      "History",
+      "German language materials",
+      "National-socialisme",
+      "Political science",
+      "World history",
+      "Germany, politics and government, 1918-1933",
+      "Presidents & heads of state",
+      "Europe",
+      "Famous Persons",
+      "Autobiography",
+      "Politics",
+      "Heads of state",
+      "Biography",
+      "Nazi propaganda",
+      "content_warning:cover",
+      "Political and social views"
+    ],
+    "key": "/works/OL1067314W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL108070A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "20th century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": "1925 autobiographical book \"My Struggle\" (USA: \"My Battle\") by Nazi Party leader Adolf Hitler\r\n\r\nOn April 1, 1924, because of the sentence handed down by the People's Court of Munich, I had to begin that day, serving my term in the fortress at Landsberg on the Lech. Thus, after years of uninterrupted work, I was afforded for the first time an opportunity to embark on a task insisted upon by many and felt to be serviceable to the movement by myself. Therefore, I resolved not only to set forth, in two volumes, the object of our movement, but also to draw a picture of its development. From this more can be learned than from any purely doctrinary treatise. That also gave me the opportunity to describe my own development, as far as this is necessary for the understanding of the first as well as the second volume, and which may serve to destroy the evil legends created about my person by the Jewish press. - Preface.",
+    "links": [
+      {
+        "title": "Wikipedia entry",
+        "url": "http://en.wikipedia.org/wiki/Mein_Kampf",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_people": [
+      "Adolf Hitler (1889-1945)"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 30,
+    "revision": 30,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T20:21:11.441893"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-15T14:17:54.654890"
+    }
+  }
+}

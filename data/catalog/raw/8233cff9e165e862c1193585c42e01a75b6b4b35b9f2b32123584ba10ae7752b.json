@@ -1,0 +1,128 @@
+{
+  "url": "https://openlibrary.org/works/OL3368231W.json",
+  "retrievedAt": "2026-12-06T00:12:18.761112+00:00",
+  "sha256": "952f4eaefe7134785cea9c7390819cbaaf987b82a369c348c0dee0096df938e8",
+  "data": {
+    "first_publish_date": "1987",
+    "key": "/works/OL3368231W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL548174A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL8448154A"
+        }
+      }
+    ],
+    "subjects": [
+      "Humorous poetry",
+      "Children's poetry, American",
+      "Juvenile fiction",
+      "Trees",
+      "Children's fiction",
+      "Trees, fiction",
+      "Love, fiction",
+      "Emotions, fiction",
+      "Behavior, fiction",
+      "Conte",
+      "Interdisciplinarité",
+      "Fiction",
+      "Latin language materials",
+      "Generosity",
+      "Boys",
+      "Love",
+      "Sacrifice",
+      "Arboles",
+      "Ficción juvenil",
+      "Life",
+      "Classics",
+      "Accelerated Reader 1.6.",
+      "Family",
+      "Multigenerational",
+      "Social Themes",
+      "Emotions & Feelings",
+      "Picture books for children",
+      "Picture books",
+      "Love stories",
+      "Modern Literature",
+      "Latin language, readers",
+      "Children's stories",
+      "The giving tree",
+      "asl",
+      "tree",
+      "little boy",
+      "giving",
+      "Sign language",
+      "Mental healing"
+    ],
+    "title": "The Giving Tree",
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      655727,
+      4966774,
+      974086,
+      47585,
+      13779685,
+      31095,
+      4940139,
+      8981758,
+      6616663,
+      8789457,
+      24793,
+      6281292,
+      13438803,
+      8769238,
+      10433527,
+      12306483,
+      12370768,
+      13607052
+    ],
+    "subject_times": [
+      "1re a la 6e année"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "From Shel Silverstein, New York Times bestselling author of Where the Sidewalk Ends and A Light in the Attic, comes a poignant picture book about love and acceptance, cherished for over fifty years. This classic is perfect for both young readers and lifelong fans.\r\n\r\n\"Once there was a tree...and she loved a little boy.\"\r\n\r\nSo begins a story of unforgettable perception, beautifully written and illustrated by the gifted and versatile Shel Silverstein. This moving parable for all ages offers a touching interpretation of the gift of giving and a serene acceptance of another's capacity to love in return.\r\n\r\nEvery day the boy would come to the tree to eat her apples, swing from her branches, or slide down her trunk...and the tree was happy. But as the boy grew older he began to want more from the tree, and the tree gave and gave and gave. This is a tender story, touched with sadness, aglow with consolation.\r\n\r\nThe Giving Tree is a meaningful gift for milestone events such as graduations, birthdays, and baby showers.\r\n\r\nShel Silverstein's incomparable career as a bestselling children's book author and illustrator began with Lafcadio, the Lion Who Shot Back. He is also the creator of picture books including A Giraffe and a Half, Who Wants a Cheap Rhinoceros?, The Missing Piece, The Missing Piece Meets the Big O, and the perennial favorite The Giving Tree, and of classic poetry collections such as Where the Sidewalk Ends, A Light in the Attic, Falling Up, Every Thing On It, Don't Bump the Glump!, and Runny Babbit plus Runny Babbit Returns."
+    },
+    "dewey_number": [
+      "[Fic]"
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Once there was a tree ... and she loved a little boy."
+    },
+    "excerpts": [
+      {
+        "excerpt": "Once there was a tree ... and she loved a little boy."
+      }
+    ],
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL177T"
+    ],
+    "lc_classifications": [
+      "PZ7"
+    ],
+    "latest_revision": 9,
+    "revision": 9,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T03:23:34.077768"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T04:16:44.669955"
+    }
+  }
+}

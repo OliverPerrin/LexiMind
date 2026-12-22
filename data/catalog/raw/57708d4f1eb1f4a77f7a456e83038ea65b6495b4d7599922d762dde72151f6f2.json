@@ -1,0 +1,167 @@
+{
+  "url": "https://openlibrary.org/works/OL46241W.json",
+  "retrievedAt": "2026-12-06T00:11:42.322118+00:00",
+  "sha256": "13ebb1c9a71932a2ad4950bb3fcee583ddbbcaa0ed13eb89adc47351b72763b9",
+  "data": {
+    "title": "I, Robot",
+    "key": "/works/OL46241W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL34221A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": "I, Robot is a fixup novel of science fiction short stories or essays by American writer Isaac Asimov. The stories originally appeared in the American magazines Super Science Stories and Astounding Science Fiction between 1940 and 1950 and were then compiled into a book for stand-alone publication by Gnome Press in 1950, in an initial edition of 5,000 copies. The stories are woven together by a framing narrative in which the fictional Dr. Susan Calvin tells each story to a reporter (who serves as the narrator) in the 21st century. Although the stories can be read separately, they share a theme of the interaction of humans, robots, and morality, and when combined they tell a larger story of Asimov's fictional history of robotics.\r\n\r\n\r\n----------\r\n\r\nContains:\r\n\"Introduction\" \r\n\"Robbie\" (1940, 1950)\r\n\"Runaround\" (1942)\r\n\"Reason\" (1941)\r\n\"Catch That Rabbit\" (1944)\r\n\"Liar!\" (1941)\r\n\"Little Lost Robot\" (1947)\r\n\"Escape!\" (1945)\r\n\"Evidence\" (1946)\r\n\"The Evitable Conflict\" (1950)",
+    "links": [
+      {
+        "title": "I, Robot - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/I,_Robot",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "I, Robot | Summary, Characters, & Facts | Britannica",
+        "url": "https://www.britannica.com/topic/I-Robot",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "I, Robot - Isaac Asimov (1950) - BoekMeter.nl",
+        "url": "https://www.boekmeter.nl/book/18022",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/2275",
+        "url": "https://thegreatestbooks.org/items/2275",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "covers": [
+      12385229,
+      13113142,
+      14009130,
+      11195098,
+      7449753,
+      12509828
+    ],
+    "subject_places": [
+      "New York City",
+      "Museum of Science and Industry",
+      "Finmark Robot Corporation",
+      "Mercury",
+      "Hyper Base",
+      "Earth"
+    ],
+    "subjects": [
+      "smear campaigns",
+      "supercomputers",
+      "computers",
+      "Frankenstein complex",
+      "hyperspace",
+      "heisenbugs",
+      "asteroids",
+      "Shahada",
+      "space stations",
+      "space-based solar power",
+      "cognitive dissonance",
+      "selenium",
+      "morality",
+      "robotics",
+      "robopsychology",
+      "positronic brains",
+      "three laws of robotics",
+      "American Science fiction",
+      "Readers (Secondary)",
+      "Readers",
+      "Fiction",
+      "Science fiction",
+      "human-robot relations",
+      "Thriller",
+      "Long Now Manual for Civilization",
+      "Short stories",
+      "American Short stories",
+      "Artificial intelligence",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Fiction, science fiction, short stories",
+      "Roman",
+      "Fiction, science fiction, collections & anthologies",
+      "American literature",
+      "Robots in fiction",
+      "Children's fiction",
+      "High tech and hard science fiction",
+      "Robots",
+      "Science fiction, american"
+    ],
+    "subject_people": [
+      "Susan Calvin (Fictitious character)",
+      "Alfred Lanning (Fictitious character)",
+      "Robbie",
+      "Gloria",
+      "Mrs. Weston",
+      "Mr. Weston",
+      "Powell",
+      "Donovan",
+      "Robot SPD-13",
+      "Gilbert and Sullivan",
+      "QT-1",
+      "DV-5",
+      "Stephen Byerley",
+      "Francis Quinn",
+      "Peter Bogert",
+      "Gerald Black",
+      "RB-34",
+      "René Descartes",
+      "Gloria Weston"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "I looked at my notes and I didn't like them.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "subject_times": [
+      "21st Century",
+      "2015",
+      "1982",
+      "1998",
+      "2052"
+    ],
+    "genres": [
+      "/tags/OL179T",
+      "/tags/OL180T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 35,
+    "revision": 35,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T11:34:21.437031"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T05:27:51.528154"
+    }
+  }
+}

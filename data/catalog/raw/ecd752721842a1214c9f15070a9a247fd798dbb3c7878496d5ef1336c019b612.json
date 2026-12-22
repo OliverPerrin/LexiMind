@@ -1,0 +1,119 @@
+{
+  "url": "https://openlibrary.org/works/OL17356883W.json",
+  "retrievedAt": "2026-12-06T00:10:06.698288+00:00",
+  "sha256": "ced0639d263063d5eb55e85422f248efa13e8e3bfad20b487e93f1e9054f774e",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Mare Barrow's world is divided by blood--those with red and those with silver. Mare and her family are lowly Reds, destined to serve the Silver elite whose supernatural abilities make them nearly gods. Mare steals what she can to help her family survive, but when her best friend is conscripted into the army she gambles everything to win his freedom. A twist of fate leads her to the royal palace itself, where, in front of the king and all his nobles, she discovers a power of her own--an ability she didn't know she had. Except her blood is Red.\r\n\r\nTo hide this impossibility, the king forces her into the role of a lost Silver princess and betroths her to one of his own sons. As Mare is drawn further into the Silver world, she risks her new position to aid the Scarlet Guard--the leaders of a Red rebellion. Her actions put into motion a deadly and violent dance, pitting prince against prince--and Mare against her own heart.\r\n\r\nFrom debut author Victoria Aveyard comes a lush, vivid fantasy series where loyalty and desire can tear you apart and the only certainty is betrayal.\r\n\r\nThis description comes from the publisher."
+    },
+    "covers": [
+      7434883,
+      8791983,
+      10196229,
+      8846121,
+      12670731,
+      7388004,
+      8109715,
+      12224314,
+      12342305,
+      12370579,
+      12396580
+    ],
+    "key": "/works/OL17356883W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7276129A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "Red Queen",
+    "subjects": [
+      "Love & Romance",
+      "Ability",
+      "Resistance to Government",
+      "Juvenile fiction",
+      "Ungdomslitteratur",
+      "Cloth or Hardcover",
+      "Fantasy & Magic",
+      "Fiction",
+      "Royalty (kings queens princes princesses knights, etc.)",
+      "Fantasy",
+      "Blood",
+      "Science fiction",
+      "Princesses",
+      "Children's Books/All Ages",
+      "Teenage girls",
+      "Romance",
+      "Royalty",
+      "Children's fiction",
+      "Fantasy fiction",
+      "Princesses, fiction",
+      "Large type books",
+      "Courts and courtiers",
+      "Social classes",
+      "FICTION / Fantasy / Epic",
+      "nyt:young-adult-paperback=2016-06-26",
+      "New York Times bestseller",
+      "nyt:young-adult=2015-03-01",
+      "Coloring books",
+      "Adventure and adventurers, fiction",
+      "romance",
+      "frontier",
+      "Native Americans",
+      "loss",
+      "coming-of-age",
+      "revolution",
+      "Ranching",
+      "Redemption",
+      "Discrimination",
+      "Power",
+      "Betrayal",
+      "Young Adult",
+      "Love",
+      "Family",
+      "Adventure",
+      "Suspense",
+      "Mystery",
+      "Young adult fiction"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL334913L"
+        },
+        "position": "1"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL179T",
+      "/tags/OL177T",
+      "/tags/OL164T",
+      "/tags/OL175T",
+      "/tags/OL180T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 28,
+    "revision": 28,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2016-07-21T20:33:33.051229"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T08:38:01.474402"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "url": "https://openlibrary.org/works/OL731644W.json",
+  "retrievedAt": "2026-12-06T00:16:34.156791+00:00",
+  "sha256": "8b432702a60459525635477cfd65711e4d5b0dde850ba8958cfe5b09aac04b65",
+  "data": {
+    "description": "The year 2005 marks Ayn Rand's Centennial Year.The astounding story of a man that said that he would stop the motor of the world-and did. Tremendous in scope, breathtaking in its suspense, Atlas Shrugged is unlike any other book you have ever read.“A writer of great power. She has a subtle and ingenious mind and the capacity of writing brilliantly, beautifully, bitterly.”-The New York Times",
+    "covers": [
+      362277,
+      1469506,
+      5082712,
+      361784,
+      6832271,
+      8765606,
+      10672349,
+      10401483,
+      12350345,
+      13860343,
+      1467936,
+      539571,
+      1467937,
+      2303694,
+      4990278,
+      11274285
+    ],
+    "key": "/works/OL731644W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL59188A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "Atlas Shrugged",
+    "subjects": [
+      "Classic Literature",
+      "Fiction",
+      "Literature",
+      "Fiction, action & adventure",
+      "Fiction, science fiction, general",
+      "Egoism",
+      "Capitalism",
+      "Objectivism (Philosophy)",
+      "Capitalism in fiction",
+      "Egoism in fiction",
+      "Objectivity",
+      "Objectivity in fiction",
+      "Adventure stories",
+      "open_syllabus_project",
+      "Mystery story, Who is John Galt?",
+      "Egoism -- Fiction.",
+      "Capitalism -- Fiction.",
+      "Objectivism (Philosophy) -- Fiction.",
+      "Adventure stories.",
+      "Science fiction.",
+      "American fiction (fictional works by one author)",
+      "Egoism -- Fiction",
+      "Capitalism -- Fiction",
+      "Objectivity -- Fiction",
+      "Politics and government",
+      "Success",
+      "Power (Social sciences)",
+      "Individuality",
+      "Classical literature",
+      "Science fiction"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "Wikipedia Summary",
+        "url": "http://en.wikipedia.org/wiki/Atlas_Shrugged",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_people": [
+      "Dagny Taggart",
+      "John Galt",
+      "Hank Rearden",
+      "Francisco d'Anconia",
+      "James Taggart"
+    ],
+    "genres": [
+      "/tags/OL174T",
+      "/tags/OL164T",
+      "/tags/OL179T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 13,
+    "revision": 13,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T02:38:46.377873"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T02:07:11.130642"
+    }
+  }
+}

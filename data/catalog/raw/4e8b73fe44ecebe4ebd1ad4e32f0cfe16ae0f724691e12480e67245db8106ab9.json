@@ -1,0 +1,75 @@
+{
+  "url": "https://openlibrary.org/works/OL3510570W.json",
+  "retrievedAt": "2026-12-06T00:14:29.658387+00:00",
+  "sha256": "a46be7c2de3a0fadc9ad4c1e6f03770d51ef0d2ad5b728f5213f2601d7628d67",
+  "data": {
+    "subtitle": "Essays on Software Engineering",
+    "description": "Classic text on the human side of software engineering, containing essays on the management of software teams, projections about how computer languages and tools will evolve, and philosophical speculation. Unlike most other books about computing, Brooks' work has been remarkably enduring, remaining in print for at least four decades. The book is most famous for its statement of Brooks' Law: \"adding manpower to a late software project makes it later\".",
+    "title": "The Mythical Man-Month",
+    "covers": [
+      6915361,
+      136451,
+      8775413
+    ],
+    "subject_places": [
+      "La Brea",
+      "California"
+    ],
+    "first_publish_date": "1975",
+    "subject_people": [
+      "Frederick P. Brooks",
+      "David Parnas"
+    ],
+    "key": "/works/OL3510570W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL587176A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1960s",
+      "1970s"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Computer programming management",
+      "Addresses, essays, lectures",
+      "Software engineering",
+      "Electronic digital computers",
+      "Programming",
+      "Computer programming",
+      "MULTICS",
+      "Technologie logiciel",
+      "Gestion projet",
+      "Programmation (Informatique)",
+      "Gestion",
+      "Système exploitation 360",
+      "IBM 360",
+      "Management",
+      "Computer programming--management",
+      "Information technology projects"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 19,
+    "revision": 19,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T03:44:36.906534"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-15T02:47:16.374655"
+    }
+  }
+}

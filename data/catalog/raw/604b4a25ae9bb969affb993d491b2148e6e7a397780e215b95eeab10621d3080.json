@@ -1,0 +1,151 @@
+{
+  "url": "https://openlibrary.org/works/OL239940W.json",
+  "retrievedAt": "2026-12-06T00:11:14.737044+00:00",
+  "sha256": "5e0f7c85f0ab5ce6cd96d00edfd45ac1062ad3e514bbf9a5cd2ad137a8b22209",
+  "data": {
+    "title": "कामसूत्र",
+    "covers": [
+      8003766,
+      -1,
+      13448643,
+      13766249
+    ],
+    "subject_places": [
+      "India"
+    ],
+    "first_publish_date": "1883",
+    "key": "/works/OL239940W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL4328A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Sex customs",
+      "Love",
+      "Sexual intercourse",
+      "Sex",
+      "New York Times reviewed",
+      "Early works to 1800",
+      "Erotic art",
+      "Erotic literature",
+      "Indic Erotic literature",
+      "Sanskrit Erotic literature",
+      "Sex instruction",
+      "Specimens",
+      "Toy and movable books",
+      "Amor",
+      "Literatura erótica índica",
+      "Relaciones sexuales",
+      "Sexo",
+      "Obras anteriores a 1800",
+      "India, social life and customs",
+      "Erotic literature, Indic",
+      "Nonfiction",
+      "Sociology",
+      "kama sutra",
+      "sex positions",
+      "kama sutra illustrated",
+      "lovemaking",
+      "Classic Literature",
+      "Fiction",
+      "Vatsyayana",
+      "Mind and body",
+      "Fiction, historical, general",
+      "Sutras",
+      "Sex & sexuality",
+      "Hindu philosophy",
+      "human relations",
+      "Kamasutra",
+      "Hinduismus",
+      "Sexualverhalten",
+      "Interpersonal Relations",
+      "Sanskrit",
+      "Sexual Behavior",
+      "Erotische Literatur",
+      "Indic literature, translations into english",
+      "Amour",
+      "Sexualité",
+      "Relations sexuelles",
+      "Littérature érotique sanskrite",
+      "Traductions françaises",
+      "Sex Education",
+      "Éducation sexuelle",
+      "Vie sexuelle",
+      "Religious literature",
+      "Buddhism, sacred books",
+      "Hindu literature",
+      "Reference books",
+      "Sexual ethics",
+      "Conduct of life",
+      "Coitus",
+      "Littérature érotique",
+      "Morale sexuelle",
+      "History",
+      "Sexology",
+      "Seduction",
+      "Sexuality",
+      "Erotica"
+    ],
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "http://www.nytimes.com/2012/02/01/books/the-kama-sutra-newly-translated.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Hindu love manuals are full of advice at a practical level - although the positions described in some of them are practical only for the double-jointed or professional gymnasts - but there is a far more important message common to all the teachings."
+    },
+    "excerpts": [
+      {
+        "excerpt": "Hindu love manuals are full of advice at a practical level - although the positions described in some of them are practical only for the double-jointed or professional gymnasts - but there is a far more important message common to all the teachings."
+      },
+      {
+        "excerpt": "In the beginning, the Lord of Beings created men and women, and in the form of commandments in one hundred thousand chapters laid down rules for regulating their existence with regard to Dharma, Artha, and Kama."
+      }
+    ],
+    "subject_people": [
+      "Vātsyāyana"
+    ],
+    "description": "A work of philosophy, psychology, sociology, Hindu dogma, scientific inquiry, and sexology, the \"Kama Sutra\" has been a classic of world literature for more than 1700 years.",
+    "subject_times": [
+      "Ancient India",
+      "200 AD"
+    ],
+    "genres": [
+      "/tags/OL168T",
+      "/tags/OL174T",
+      "/tags/OL170T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      },
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 70,
+    "revision": 70,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-23T11:39:40.200658"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T00:42:45.921581"
+    }
+  }
+}

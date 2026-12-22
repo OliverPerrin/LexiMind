@@ -60,6 +60,13 @@ export function BookDialog({
       }}
     >
       <div className="dialog-inner">
+        {book.coverUrl && (
+          <div
+            className="cover-glow"
+            aria-hidden="true"
+            style={{ backgroundImage: `url(${book.coverUrl})` }}
+          />
+        )}
         <button
           className="dialog-close"
           onClick={onClose}
@@ -80,7 +87,6 @@ export function BookDialog({
           </button>
         </div>
         <div className="dialog-copy">
-          <p className="eyebrow">A NEW CHAPTER AWAITS</p>
           <h2 id="dialog-title">{book.title}</h2>
           <p className="dialog-author">
             {book.authors.join(", ")}
@@ -97,7 +103,7 @@ export function BookDialog({
           </p>
           {book.subjects.length > 0 && (
             <div className="dialog-subjects">
-              <h3>Between these pages</h3>
+              <h3>Follow a thread</h3>
               <div className="subject-tags">
                 {book.subjects.slice(0, 12).map((subject) => (
                   <a

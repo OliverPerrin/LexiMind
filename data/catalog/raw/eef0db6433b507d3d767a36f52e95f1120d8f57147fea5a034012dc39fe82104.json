@@ -1,0 +1,131 @@
+{
+  "url": "https://openlibrary.org/works/OL16282945W.json",
+  "retrievedAt": "2026-12-06T00:20:25.547299+00:00",
+  "sha256": "ea6c06a77ce67c3d03cf0c9348f9d615823338076b39b7eb24f46bf51dff76d2",
+  "data": {
+    "description": "Humans and androids crowd the raucous streets of New Beijing. A deadly plague ravages the population. From space, a ruthless lunar people watch, waiting to make their move. No one knows that Earth's fate hinges on one girl. . . .\r\nCinder, a gifted mechanic, is a cyborg. She's a second-class citizen with a mysterious past, reviled by her stepmother and blamed for her stepsister's illness. But when her life becomes intertwined with the handsome Prince Kai's, she suddenly finds herself at the center of an intergalactic struggle, and a forbidden attraction. Caught between duty and freedom, loyalty and betrayal, but mostly a forbidden love, she must uncover secrets about her past in order to protect her world's future.",
+    "covers": [
+      6998634,
+      7337497,
+      7803590,
+      7833811,
+      8567540,
+      8774373,
+      7337470,
+      10143886,
+      10907550,
+      8538540,
+      10199836
+    ],
+    "key": "/works/OL16282945W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7037383A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "Cinder",
+    "subjects": [
+      "Serie:The_Lunar_Chronicles",
+      "Extraterrestrial beings",
+      "Social classes",
+      "New York Times bestseller",
+      "Overpopulation",
+      "Kings and rulers",
+      "nyt:chapter_books=2011-12-31",
+      "Science Fiction",
+      "Plague",
+      "Honorariums",
+      "Stepfamilies",
+      "Fort Worth Library",
+      "Fiction",
+      "General",
+      "Cyborgs",
+      "Cybernetics",
+      "Fairy Tales & Folklore",
+      "Children's fiction",
+      "Stepfamilies, fiction",
+      "Extraterrestrial beings, fiction",
+      "Sunshine State Reader 2013-2014",
+      "Young adult fiction",
+      "Juvenile works",
+      "Young adult works",
+      "Fiction, general",
+      "Fiction, action & adventure",
+      "Juvenile fiction",
+      "Fantasy",
+      "Young Adult",
+      "Romance",
+      "Dystopia",
+      "Retellings",
+      "Fairy Tales",
+      "Young Adult Fantasy"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_people": [
+      "Linh Cinder",
+      "Queen Levana",
+      "Iko",
+      "Crescent Moon \"Cress\" Darnel",
+      "Dr. Dmitri Erland",
+      "Sybil Mira",
+      "Linh Adri",
+      "Linh Peony",
+      "Linh Pearl",
+      "Emperor Kai"
+    ],
+    "subject_places": [
+      "New Beijing",
+      "Eastern Commonwealth"
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q5120404"
+      ],
+      "librarything": [
+        "11538489"
+      ],
+      "goodreads": [
+        "15545385"
+      ],
+      "isfdb": [
+        "1342153"
+      ]
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL330935L"
+        },
+        "position": "1"
+      }
+    ],
+    "genres": [
+      "/tags/OL179T",
+      "/tags/OL164T",
+      "/tags/OL169T",
+      "/tags/OL177T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 29,
+    "revision": 29,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2011-11-16T08:42:44.586982"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T21:49:45.993251"
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "url": "https://openlibrary.org/works/OL45790W.json",
+  "retrievedAt": "2026-12-06T00:11:27.970205+00:00",
+  "sha256": "a88a30ace711dba6b41ccf2c30dcc795da1f72194512896495ca89abf1534792",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Charlie and the Chocolate Factory is a 1964 children's novel by British author Roald Dahl. The story features the adventures of young Charlie Bucket inside the chocolate factory of eccentric chocolatier Willy Wonka.\r\n\r\nCharlie and the Chocolate Factory was first published in the United States by Alfred A. Knopf, Inc. in 1964 and in the United Kingdom by George Allen & Unwin 11 months later. \r\n\r\nIn the 2012 survey published by SLJ, a monthly with primarily US audience, Charlie was the second of four books by Dahl among their Top 100 Chapter Books, one more than any other writer. Time magazine in the US included the novel in its list of the 100 Best Young-Adult Books of All Time."
+    },
+    "links": [
+      {
+        "title": "Charlie and the Chocolate Factory - Roald Dahl",
+        "url": "https://www.roalddahl.com/roald-dahl/stories/a-e/charlie-and-the-chocolate-factory",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Charlie and the Chocolate Factory - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charlie_and_the_Chocolate_Factory",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Charlie and the Chocolate Factory Book Review",
+        "url": "https://www.commonsensemedia.org/book-reviews/charlie-and-the-chocolate-factory",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "https://www.theguardian.com/childrens-books-site/2014/sep/13/top-10-charlie-and-the-chocolate-factory-roald-dahl-quentin-blake",
+        "title": "Top 10 characters that didn't make Roald Dahl's Charlie and the Chocolate Factory",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "thegreatestbooks.org/items/335",
+        "url": "https://thegreatestbooks.org/items/335",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Charlie and the Chocolate Factory",
+    "covers": [
+      12459564,
+      -1,
+      14301431,
+      108848,
+      13215767,
+      13923060,
+      13986519,
+      13986520
+    ],
+    "subject_places": [
+      "Willy Wonka's Chocolate Factory",
+      "Loompaland",
+      "Chocolate Room",
+      "Inventing Room",
+      "Nut Room",
+      "Television Room",
+      "new york"
+    ],
+    "subjects": [
+      "Childrens Media Tie-In Books",
+      "Children's Middle Grade Action & Adventure Books",
+      "Children's Picture Books",
+      "Avarice",
+      "Behavior",
+      "Chocolat",
+      "Chocolate",
+      "Chocolate factories",
+      "Conducta",
+      "Conduct of life",
+      "Cuentos humorísticos",
+      "Eccentrics and eccentricities",
+      "Factories",
+      "Fantasy",
+      "Ficción juvenil",
+      "Fiction",
+      "Grandparent and child",
+      "Human behavior",
+      "Humorous fiction",
+      "Humorous stories",
+      "Humourous stories",
+      "Juvenile fiction",
+      "Juvenile works",
+      "Literatura juvenil",
+      "Romans",
+      "Spanish language materials",
+      "Wonka Bars",
+      "Willy Wonka (Fictitious character)",
+      "Charlie Bucket (Fictitious character)",
+      "Children's fiction",
+      "Behavior, fiction",
+      "Fiction, fantasy, general",
+      "Literature and fiction, juvenile",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Morale pratique",
+      "Industrie",
+      "Behavior -- Fiction",
+      "Chocolate industry",
+      "Candy industry",
+      "Accelerated Reader",
+      "Plays",
+      "Children's plays",
+      "Literatura angielska dla młodzieży",
+      "Tłumaczenia polskie",
+      "Open Library Staff Picks",
+      "Récits humoristiques",
+      "Fantasy fiction",
+      "Candy",
+      "Short stories",
+      "Young adult fiction",
+      "Juvenile literature"
+    ],
+    "subject_people": [
+      "Charlie Bucket",
+      "Willy Wonka",
+      "Augustus Gloop",
+      "Veruca Salt",
+      "Violet Beauregarde",
+      "Mike Teavee",
+      "Grandpa Joe",
+      "Oompa-Loompas",
+      "Willy Wonka (Fictitious character)"
+    ],
+    "key": "/works/OL45790W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL34184A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        },
+        "excerpt": "These two very old people are the father and mother of Mr. Bucket."
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subject_times": [
+      "2011"
+    ],
+    "location": "/works/OL20654253W",
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL172T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 72,
+    "revision": 72,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T11:34:21.437031"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T09:14:02.186585"
+    }
+  }
+}

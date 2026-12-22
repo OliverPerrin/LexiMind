@@ -1,0 +1,90 @@
+{
+  "url": "https://openlibrary.org/works/OL2347897W.json",
+  "retrievedAt": "2026-12-06T00:14:46.276204+00:00",
+  "sha256": "fcda68888a716db88d8a489416a5adfa96eb4e6f1ba1e13c57fc61bec8a94fa1",
+  "data": {
+    "title": "The Anarchist Cookbook",
+    "key": "/works/OL2347897W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL317784A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL1399044A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL4876553A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "dewey_number": [
+      "335.83"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      740051,
+      10190145,
+      -1
+    ],
+    "subject_places": [
+      "United States"
+    ],
+    "subjects": [
+      "Anarchism",
+      "Cookery (Hashish)",
+      "Drug abuse",
+      "Explosives",
+      "Firearms",
+      "Cooking (Hashish)",
+      "Drug addiction",
+      "Substance-Related Disorders",
+      "Explosive Agents",
+      "Anarchisme",
+      "Toxicomanie",
+      "Explosifs",
+      "Armes à feu",
+      "Explosive",
+      "Small arms",
+      "Explosieven (chemie)",
+      "Drugs"
+    ],
+    "identifiers": {
+      "librarything": [
+        "5928"
+      ],
+      "wikidata": [
+        "Q126687634"
+      ]
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "The Anarchist Cookbook will shock, it will disturb, it will provoke. It places in historical perspective an era when \"Turn on, Burn down, Blow up\" are revolutionary slogans of the day. Says the author\" \"This book... is not written for the members of fringe political groups, such as the Weatherman, or The Minutemen. Those radical groups don't need this book. They already know everything that's in here. If the real people of America, the silent majority, are going to survive, they must educate themselves. That is the purpose of this book.\" In what the author considers a survival guide, there is explicit information on the uses and effects of drugs, ranging from pot to heroin to peanuts. There i detailed advice concerning electronics, sabotage, and surveillance, with data on everything from bugs to scramblers. There is a comprehensive chapter on natural, non-lethal, and lethal weapons, running the gamut from cattle prods to sub-machine guns to bows and arrows. The section on explosives and booby traps ranges from TNT to whistle traps. One hundred and eleven drawings supplement the recipes. \"This book is for anarchists,\" says William Powell, \"Those who feel able to discipline themselves on all the subjects from drugs, to weapons, to explosives) that are currently illegal in this country.\" Techniques, disciplines, precautions, and warnings pervade what may be the most disquieting \"how-to\" book of contemporary times."
+    },
+    "latest_revision": 10,
+    "revision": 10,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T23:29:34.386506"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-06-16T21:21:21.501283"
+    }
+  }
+}

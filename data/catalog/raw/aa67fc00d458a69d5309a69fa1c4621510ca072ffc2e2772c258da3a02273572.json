@@ -1,0 +1,108 @@
+{
+  "url": "https://openlibrary.org/works/OL17778665W.json",
+  "retrievedAt": "2026-12-06T00:15:32.175315+00:00",
+  "sha256": "1b9483bd248c61622869f569514742c5c0e66a754e29d67429b1f90a512b5ab5",
+  "data": {
+    "subtitle": "The Osage Murders and the Birth of the FBI",
+    "title": "Killers of the Flower Moon",
+    "covers": [
+      8055064,
+      8420410,
+      12071057,
+      8755909,
+      8830539,
+      10834803
+    ],
+    "subject_places": [
+      "Oklahoma",
+      "Osage County",
+      "Osage County (Okla.)",
+      "United States"
+    ],
+    "subjects": [
+      "Case studies",
+      "United States. Federal Bureau of Investigation",
+      "Osage Indians",
+      "Murder",
+      "Native American",
+      "United States",
+      "20th Century",
+      "Crimes against Osage Indians",
+      "Homicide investigation",
+      "Crimes against",
+      "United states, federal bureau of investigation",
+      "Murder, oklahoma",
+      "Oklahoma, history",
+      "Indians of north america, west (u.s.)",
+      "Indians of north america, history",
+      "nyt:combined-print-and-e-book-nonfiction=2017-05-07",
+      "New York Times bestseller",
+      "New York Times reviewed",
+      "HISTORY / Native American",
+      "HISTORY / United States / 20th Century",
+      "TRUE CRIME / Murder",
+      "United States Federal Bureau of Investigation",
+      "Large type books",
+      "nyt:paperback-nonfiction=2018-04-22",
+      "United states, history",
+      "History",
+      "True Crime"
+    ],
+    "key": "/works/OL17778665W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL5124799A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL3203001A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "20th century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/2017/04/28/books/review/killers-of-the-flower-moon-david-grann.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "In the 1920s, the richest people per capita in the world were members of the Osage Nation in Oklahoma. After oil was discovered beneath their land, the Osage rode in chauffeured automobiles, built mansions, and sent their children to study in Europe.\r\n\r\nThen, one by one, the Osage began to be killed off. The family of an Osage woman, Mollie Burkhart, became a prime target. One of her relatives was shot. Another was poisoned. And it was just the beginning, as more and more Osage were dying under mysterious circumstances, and many of those who dared to investigate the killings were themselves murdered.\r\n\r\nAs the death toll rose, the newly created FBI took up the case, and the young director, J. Edgar Hoover, turned to a former Texas Ranger named Tom White to try to unravel the mystery. White put together an undercover team, including a Native American agent who infiltrated the region, and together with the Osage began to expose one of the most chilling conspiracies in American history."
+    },
+    "genres": [
+      "/tags/OL166T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 20,
+    "revision": 20,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2017-08-27T03:06:18.008476"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:51:17.440070"
+    }
+  }
+}

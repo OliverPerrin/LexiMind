@@ -1,0 +1,213 @@
+{
+  "url": "https://openlibrary.org/works/OL82565W.json",
+  "retrievedAt": "2026-12-06T00:10:01.175018+00:00",
+  "sha256": "e06fe9f57b3d498bf7eff6e6390c3ed1c5a30f5fab2258420851051e943f75fc",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "One summer night, when Dumbledore arrives at Privet Drive to collect Harry Potter, his wand hand is blackened and shriveled, but he will not reveal why.\r\n\r\nRumours and suspicion spread through the wizarding world – it feels as if even Hogwarts itself might be under threat.\r\n\r\nHarry is convinced that Malfoy bears the Dark Mark: could there be a Death Eater amongst them?\r\n\r\nHe will need powerful magic and true friends as, with the help of Dumbledore, he investigates Voldemort’s darkest secrets.\r\n\r\n([source][2])\r\n\r\nPreceded by: [Harry Potter and the Order of the Phoenix][1]\r\nFollowed by: [Harry Potter and the Deathly Hallows][3]\r\n\r\n\r\n----------\r\nContains:\r\n[Harry Potter and the Half-Blood Prince [3/4]](https://openlibrary.org/works/OL27299760W)\r\n[Harry Potter and the Half-Blood Prince [4/4]](https://openlibrary.org/works/OL27294904W)\r\n\r\n  [1]: https://openlibrary.org/works/OL13716955W/Harry_Potter_and_the_Order_of_the_Phoenix\r\n  [2]: https://www.jkrowling.com/book/harry-potter-half-blood-prince/\r\n  [3]: https://openlibrary.org/works/OL82586W/Harry_Potter_and_the_Deathly_Hallows"
+    },
+    "links": [
+      {
+        "title": "jkrowling.com/book/harry-potter-half-blood-prince/",
+        "url": "https://www.jkrowling.com/book/harry-potter-half-blood-prince/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Half-Blood_Prince",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Into the gloom - review | the Guardian",
+        "url": "https://www.theguardian.com/books/2005/jul/23/booksforchildrenandteenagers.harrypotter",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Amazon",
+        "url": "https://www.amazon.com/dp/1526618265/ref=olp-opf-redir?aod=1&tag=wwwcampusboocom587-20&condition=new",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Harry Potter and the Half-Blood Prince",
+    "covers": [
+      10716273,
+      9326621,
+      8477902,
+      10302716,
+      10451528,
+      -1,
+      10553979,
+      10553980,
+      10601051,
+      10668046,
+      10693058,
+      10693059,
+      10847006,
+      12540780,
+      11971220,
+      14252161,
+      13878787,
+      15091536,
+      13193683,
+      15091538,
+      13247391,
+      10453751,
+      14178442,
+      12296869
+    ],
+    "subject_places": [
+      "England",
+      "Hogwarts School of Witchcraft and Wizardry",
+      "Privet Drive",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary organization)"
+    ],
+    "subjects": [
+      "foster homes",
+      "adolescence",
+      "Quill Award winner",
+      "Scottish Children’s Book Award winner",
+      "British Book of the Year Award winner",
+      "Fiction",
+      "Juvenile fiction",
+      "Magic",
+      "Schools",
+      "Witches",
+      "Wizards",
+      "New York Times bestseller",
+      "Fantasy fiction",
+      "nyt:series_books=2006-07-15",
+      "nyt:series_books=2006-09-16",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Sorciers",
+      "Roman fantastique",
+      "Merveilleux",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary place)",
+      "Harry Potter (Fictitious character)",
+      "Hogwarts School of Witchcraft and Wizardry (Imaginary organization)",
+      "Magos",
+      "Magia",
+      "Ficción juvenil",
+      "Escuelas",
+      "Novela fantástica",
+      "England",
+      "School stories",
+      "Family",
+      "Harry Potter (Fictional character)",
+      "Orphans & Foster Homes",
+      "Social Themes",
+      "Fantasy",
+      "Fantasy & Magic",
+      "Friendship",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "England, fiction",
+      "Magic, fiction",
+      "Schools, fiction",
+      "Children's fiction",
+      "Potter, harry (fictitious character), fiction",
+      "Wizards, fiction",
+      "Hogwarts school of witchcraft and wizardry (imaginary organization), fiction",
+      "Large type books",
+      "Bengali Detective and mystery stories",
+      "Hermione Granger (Fictitious character)",
+      "Ron Weasley (Fictitious character)",
+      "Good and evil",
+      "Fantasiewelt",
+      "Phantastische Literatur",
+      "Englisch",
+      "Magic - Fiction",
+      "Fiction, fantasy, general",
+      "Warlocks",
+      "Potter, Harry (Personnage fictif)",
+      "Magiciens",
+      "Écoles",
+      "Poudlard (Organisation imaginaire)",
+      "Coming of age",
+      "Bildungsromans",
+      "Protected DAISY",
+      "Adventure and adventurers, fiction",
+      "Friendship, fiction",
+      "Magie",
+      "Romans",
+      "Orphans"
+    ],
+    "subject_people": [
+      "Harry Potter",
+      "Dumbledore",
+      "Lord Voldemort",
+      "Draco Malfoy",
+      "Hermione Granger",
+      "Ron Weasley",
+      "Tom Riddle",
+      "Harry Potter (Fictitious character)",
+      "Hermine Granger",
+      "Ron Weasly"
+    ],
+    "key": "/works/OL82565W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL23919A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "It was nearing midnight and the Prime Minister was sitting alone in his office, reading a long memo that was slipping through his brain without leaving the slightest trace of meaning behind.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "It was nearing midnight and the Prime Minister was sitting alone in his office, reading a long memo that was slipping through his brain without leaving the slightest trace of meaning behind."
+    },
+    "first_publish_date": "2005",
+    "location": "/works/OL82565W",
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL326110L"
+        },
+        "position": "6"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL164T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 54,
+    "revision": 54,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T07:07:29.461716"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T23:04:41.815841"
+    }
+  }
+}

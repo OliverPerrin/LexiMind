@@ -1,0 +1,131 @@
+{
+  "url": "https://openlibrary.org/works/OL16821606W.json",
+  "retrievedAt": "2026-12-06T00:10:36.536218+00:00",
+  "sha256": "b55f52d3749208887af2a9299429db6bca0aa58b03f469bf7346bf4006889fe3",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "From the highly acclaimed, multiple award-winning Anthony Doerr, a stunningly ambitious and beautiful novel about a blind French girl and a German boy whose paths collide in occupied France as both try to survive the devastation of World War II. Marie Laure lives with her father in Paris within walking distance of the Museum of Natural History where he works as the master of the locks (there are thousands of locks in the museum). When she is six, she goes blind, and her father builds her a model of their neighborhood, every house, every manhole, so she can memorize it with her fingers and navigate the real streets with her feet and cane. When the Germans occupy Paris, father and daughter flee to Saint-Malo on the Brittany coast, where Marie-Laure's agoraphobic great uncle lives in a tall, narrow house by the sea wall. In another world in Germany, an orphan boy, Werner, grows up with his younger sister, Jutta, both enchanted by a crude radio Werner finds. He becomes a master at building and fixing radios, a talent that wins him a place at an elite and brutal military academy and, ultimately, makes him a highly specialized tracker of the Resistance. Werner travels through the heart of Hitler Youth to the far-flung outskirts of Russia, and finally into Saint-Malo, where his path converges with Marie-Laure. Doerr's gorgeous combination of soaring imagination with observation is electric. Deftly interweaving the lives of Marie-Laure and Werner, Doerr illuminates the ways, against all odds, people try to be good to one another. Ten years in the writing, All the Light We Cannot See is his most ambitious and dazzling work"
+    },
+    "title": "All the Light We Cannot See",
+    "covers": [
+      14559680
+    ],
+    "subject_places": [
+      "Paris",
+      "Saint-Malo",
+      "Germany",
+      "Russia",
+      "France",
+      "Saint-Malo (France)",
+      "Francia"
+    ],
+    "subjects": [
+      "Blind",
+      "FICTION / General",
+      "Fiction",
+      "Youth",
+      "World War, 1939-1945",
+      "FICTION / Literary",
+      "FICTION / Historical",
+      "History",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "Large type books",
+      "Fiction, historical",
+      "World war, 1939-1945, fiction",
+      "Germany, fiction",
+      "France, fiction",
+      "Literary",
+      "General",
+      "Historical",
+      "Amerikanisches Englisch",
+      "nyt:trade-fiction-paperback=2017-04-23",
+      "New York Times bestseller",
+      "nyt:hardcover-fiction=2014-05-25",
+      "New York Times reviewed",
+      "nyt:e-book-fiction=2014-06-08",
+      "Juventud",
+      "Guerra Mundial II, 1939-1945",
+      "Ciegos",
+      "Historia",
+      "Novela",
+      "Novela histórica",
+      "Survival",
+      "American fiction",
+      "Friendship",
+      "Fiction, historical, general",
+      "18.06 Anglo-American literature",
+      "Berliner Mauer",
+      "Bildungsromans",
+      "Fathers and daughters",
+      "People with disabilities",
+      "Historical fiction",
+      "Children",
+      "Roman",
+      "Tweede Wereldoorlog",
+      "Personnes aveugles",
+      "Romans, nouvelles",
+      "Guerre mondiale, 1939-1945",
+      "Jeunesse",
+      "German Occupation of France (1940-1945) fast (OCoLC)fst01353176",
+      "World War (1939-1945) fast (OCoLC)fst01180924",
+      "Portuguese language materials",
+      "Enfants aveugles",
+      "Enfants et guerre",
+      "Histoire",
+      "France",
+      "World war 2"
+    ],
+    "key": "/works/OL16821606W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL1392722A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "World War II",
+      "German occupation, 1940-1945",
+      "Ocupación alemana, 1940-1945",
+      "Francia",
+      "Alemania"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/2014/05/11/books/review/all-the-light-we-cannot-see-by-anthony-doerr.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL170T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 58,
+    "revision": 58,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2014-07-18T17:39:25.491914"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T22:06:13.732258"
+    }
+  }
+}

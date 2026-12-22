@@ -1,6 +1,6 @@
 # Annotation packet and record schemas
 
-The [packet](../../research/preparation/annotation_packet.json) references all 102
+The [packet](../../research/preparation/annotation_packet.json) references all 501
 catalogue works and both draft rubrics. Queries and judgments are empty. It contains
 no train/test assignment, copied descriptions, rater roster or generated labels.
 Future collection uses the [relevance](../recommendation_judgments.md) and

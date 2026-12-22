@@ -1,0 +1,165 @@
+{
+  "url": "https://openlibrary.org/works/OL17332479W.json",
+  "retrievedAt": "2026-12-06T00:08:24.616657+00:00",
+  "sha256": "5ba76f5d65847a53b0912b36c7662e87a57a49427b434ba6938f3f592121d508",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "BOOK ONE of the [Six of Crows Duology](https://openlibrary.org/works/OL19758128W/Six_of_Crows_Crooked_Kingdom)\r\n\r\nSix of Crows is a fantasy novel written by the Israeli-American author Leigh Bardugo published by Henry Holt and Co. in 2015. The story follows a thieving crew and is primarily set in the city of Ketterdam, loosely inspired by Dutch Republic–era Amsterdam. The plot is told from third-person viewpoints of seven different characters.\r\n\r\nThe novel is followed by [Crooked Kingdom](https://openlibrary.org/works/OL17597665W) (2016) and is part of the Grishaverse. \r\n\r\nFollowed by: [Crooked Kingdom][2]\r\n\r\n\r\n  [2]: https://openlibrary.org/works/OL17597665W/Crooked_Kingdom"
+    },
+    "links": [
+      {
+        "title": "Six of Crows - Leigh Bardugo | Author",
+        "url": "https://www.leighbardugo.com/book/six-of-crows/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Six of Crows - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Six_of_Crows",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "https://thegrishaverse.fandom.com/wiki/Six_of_Crows",
+        "title": "Six of Crows | The Grishaverse | FANDOM powered by Wikia",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Six of Crows, Book 1 Book Review - Common Sense Media",
+        "url": "https://www.commonsensemedia.org/book-reviews/six-of-crows-book-1",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "https://www.bookbub.com/blog/six-of-crows-tv-show-netflix-grishaverse",
+        "title": "Leigh Bardugo’s Grishaverse Is Coming to Netflix!",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Six of Crows",
+    "covers": [
+      12667417,
+      12109590,
+      12124294,
+      13284653,
+      13122069
+    ],
+    "subject_places": [
+      "Ketterdam",
+      "Ice Court",
+      "the Menagerie",
+      "Hellgate Prison",
+      "White island",
+      "Fjerda",
+      "Ravka",
+      "Wandering Isle"
+    ],
+    "subjects": [
+      "Young adult fiction",
+      "Fantasy fiction",
+      "Fiction",
+      "Young adult works",
+      "Juvenile works",
+      "Science fiction",
+      "Juvenile fiction",
+      "LGBTQ novels",
+      "YA fiction",
+      "heist",
+      "Brigands and robbers",
+      "Thriller",
+      "Action & Adventure",
+      "Magic",
+      "Gangs",
+      "Robbers and outlaws, fiction",
+      "nyt:young-adult-e-book=2015-10-18",
+      "New York Times bestseller",
+      "Series:Six-of-Crows",
+      "General",
+      "Series:Grishaverse",
+      "Imaginary wars and battles",
+      "Mystery",
+      "Fantasy"
+    ],
+    "subject_people": [
+      "Kaz Brekker",
+      "Dregs",
+      "Inej Ghafa",
+      "Wylan van Eck",
+      "Jan Van Eck",
+      "Matthias Helvar",
+      "drüskelle",
+      "Grisha",
+      "Nina Zenik",
+      "Dime Lions",
+      "Jesper Fahey",
+      "Pekka Rollins",
+      "Anya",
+      "Councilman Hoede",
+      "Bo Yul-Bayur",
+      "Jordie",
+      "Kuwei Yul-Bo",
+      "Inej",
+      "Jesper"
+    ],
+    "key": "/works/OL17332479W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7032054A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        },
+        "excerpt": "Joost had two problems: the moon and his mustache."
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL331108L"
+        },
+        "position": "1"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL179T",
+      "/tags/OL175T",
+      "/tags/OL180T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 48,
+    "revision": 48,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2016-04-11T14:51:20.583408"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:34:41.017478"
+    }
+  }
+}

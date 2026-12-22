@@ -1,0 +1,91 @@
+{
+  "url": "https://openlibrary.org/works/OL261159W.json",
+  "retrievedAt": "2026-12-06T00:12:22.114968+00:00",
+  "sha256": "bf56a3b73182ec24e7e602d42ff7859024a060ae838872dc48f20f30554a0af2",
+  "data": {
+    "description": "The book begins by introducing Fox and Knox (sometimes called \"Mr. Fox\" and \"Mr. Knox\") along with some props (a box and a pair of socks). After taking those four rhyming items through several permutations, more items are added (chicks, bricks, blocks, clocks), and so on. As the book progresses the Fox describes each situation with rhymes that progress in complexity, with Knox periodically complaining of the difficulty of the tongue-twisters. Finally, after the Fox gives an extended dissertation on Tweetle Beetles who fight (battle) with paddles while standing in a puddle inside a bottle (a Tweetle Beetle Bottle Puddle Paddle Battle Muddle), Knox acts on his frustration by stuffing Fox into the bottle, reciting a tongue-twister of his own: When a fox is in the bottle where the tweetle beetles battle with their paddles in a puddle on a noodle-eating poodle, THIS is what they call... a tweetle beetle noodle poodle bottled paddled muddled duddled fuddled wuddled fox in socks, sir! Knox then declares that the game is finished, thanking the Fox for the fun, and walks away while the beetles, a poodle, and the stunned Fox watch. - Wikipedia.",
+    "title": "Fox in Socks",
+    "covers": [
+      8832133,
+      224,
+      11348,
+      7363354,
+      255151,
+      7250538,
+      7681814,
+      7750514,
+      14081,
+      10756595
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Fox Socks Box Knox"
+    },
+    "first_publish_date": "May 6, 2003",
+    "key": "/works/OL261159W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL2622837A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "excerpt": "Fox Socks Box Knox"
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Juvenile fiction",
+      "Foxes",
+      "Fiction",
+      "Nonsense verses",
+      "Juvenile literature",
+      "Tongue twisters",
+      "Beginner",
+      "Concepts",
+      "Littérature pour la jeunesse anglaise",
+      "Reader",
+      "Animals",
+      "Sounds",
+      "Rhymes",
+      "Book in rhymes",
+      "Read-Along",
+      "Rhyme",
+      "Board books",
+      "Children's fiction",
+      "Humorous stories",
+      "Juvenile poetry",
+      "Character books",
+      "Picture books",
+      "Children: Kindergarten",
+      "Children's stories",
+      "Foxes, fiction",
+      "Child and youth fiction"
+    ],
+    "subject_times": [
+      "1965"
+    ],
+    "genres": [
+      "/tags/OL169T",
+      "/tags/OL174T",
+      "/tags/OL172T"
+    ],
+    "latest_revision": 30,
+    "revision": 30,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-24T05:55:18.367086"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T15:39:41.952189"
+    }
+  }
+}

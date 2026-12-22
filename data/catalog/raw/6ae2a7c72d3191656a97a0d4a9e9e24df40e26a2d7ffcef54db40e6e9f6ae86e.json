@@ -1,0 +1,129 @@
+{
+  "url": "https://openlibrary.org/works/OL86707W.json",
+  "retrievedAt": "2026-12-06T00:12:13.235794+00:00",
+  "sha256": "4b6a601196109650562ddd03d7c45c4ce924b17f57b78d2ac002ba7d7d8cb494",
+  "data": {
+    "description": "Stellaluna is a 1993 children's book by Janell Cannon about a young fruit bat, Stellaluna, who becomes separated from her mother and finds her way to a nest of birds. She is adopted by them and learns bird-like behavior. Eventually, Stellaluna finds other bats and reunites with her mother, and she learns how to behave like a bat. She introduces the birds to her bat family. Stellaluna and the birds decide that, despite their many differences, they are still friends.\r\n\r\nStellaluna was a New York Times bestseller, appeared on the National Education Association's list of \"Teachers' Top 100 Books for Children\", and won several awards, including the 1996 Grammy Award for Best Spoken Word Album for Children.",
+    "links": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Stellaluna",
+        "title": "Stellaluna - Wikipedia",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Stellaluna - Storyline Online",
+        "url": "https://www.storylineonline.net/books/stellaluna/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "https://www.rom.on.ca/en/rom-at-home/rom-storytime/stellaluna-by-janell-cannon",
+        "title": "ROM Storytime: “Stellaluna” by Janell Cannon | Royal Ontario ...",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "Stellaluna",
+    "covers": [
+      11026591,
+      10515731,
+      10500690,
+      10832478
+    ],
+    "first_publish_date": "1990",
+    "subject_people": [
+      "Stellaluna",
+      "Pip",
+      "Flitter",
+      "Flap",
+      "Mother Bat"
+    ],
+    "key": "/works/OL86707W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL31906A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        },
+        "excerpt": "In a warm and sultry forest far, far away, there once lived a mother fruit bat and her new baby."
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Juvenile Fiction",
+      "Aves",
+      "Bats",
+      "Birds",
+      "Ficción juvenil",
+      "Fiction",
+      "Juvenile software",
+      "Murciélagos",
+      "Software",
+      "Specimens",
+      "Toy and movable books",
+      "Picture books",
+      "Friendship",
+      "Board books",
+      "Spanish: Kindergarten",
+      "Short Stories",
+      "Children's 4-8 - Picturebooks",
+      "Children's Books/Ages 4-8 Fiction",
+      "Spanish: Grades 2-3",
+      "Spanish: Grades 1-2",
+      "Animals - Mammals",
+      "Animals - Birds",
+      "Children's fiction",
+      "Bats, fiction",
+      "Birds, fiction",
+      "Friendship, fiction",
+      "Juvenile literature",
+      "Action & Adventure",
+      "Animals",
+      "Baby Animals",
+      "Family",
+      "Adoption",
+      "Chauves-souris",
+      "Ouvrages pour la jeunesse",
+      "Oiseaux",
+      "Fiction, general",
+      "Jews",
+      "Persecutions",
+      "Holocaust, Jewish (1939-1945)",
+      "Personal narratives",
+      "Ethnic relations",
+      "collection:Name",
+      "Owls"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 55,
+    "revision": 55,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-17T11:24:20.769455"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-23T21:11:23.235582"
+    }
+  }
+}

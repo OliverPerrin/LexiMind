@@ -1,0 +1,94 @@
+{
+  "url": "https://openlibrary.org/works/OL3636266W.json",
+  "retrievedAt": "2026-12-06T00:15:44.665759+00:00",
+  "sha256": "07c0069cc6683a952bd3fa5d0047522f3372f56ac7b0e3ee687a25d1ac793547",
+  "data": {
+    "subtitle": "the case of Dennis Nilsen",
+    "title": "Killing for Company",
+    "covers": [
+      280676,
+      11661246,
+      7102041
+    ],
+    "subject_places": [
+      "England",
+      "London",
+      "England London"
+    ],
+    "first_publish_date": "1985",
+    "subject_people": [
+      "Dennis Andrew Nilsen (1945-)",
+      "Dennis Nilsen",
+      "Dennis Nilsen (1945-)"
+    ],
+    "key": "/works/OL3636266W",
+    "authors": [
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL620954A"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Sex crimes",
+      "Serial murders",
+      "Gay murderers",
+      "Criminals",
+      "Case studies",
+      "Murderers",
+      "Serial murderers",
+      "Murder",
+      "Biography",
+      "New York Times reviewed",
+      "Murder, great britain",
+      "Sex crimes, great britain",
+      "Mass murder",
+      "Crime",
+      "Homicide",
+      "Etiology",
+      "History",
+      "LGBTQ true crime",
+      "Great britain, biography",
+      "Sociology",
+      "Criminal psychology"
+    ],
+    "links": [
+      {
+        "url": "http://www.nytimes.com/1986/07/13/books/in-short-nonfiction-165486.html",
+        "title": "New York Times review",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "url": "http://www.nytimes.com/1993/11/26/books/books-of-the-times-the-portrait-of-a-british-serial-killer.html",
+        "title": "New York Times review",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_times": [
+      "20th century"
+    ],
+    "genres": [
+      "/tags/OL166T"
+    ],
+    "latest_revision": 17,
+    "revision": 17,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T04:02:51.453196"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:28:19.850214"
+    }
+  }
+}

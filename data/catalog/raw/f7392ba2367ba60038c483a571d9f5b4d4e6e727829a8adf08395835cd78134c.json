@@ -1,0 +1,79 @@
+{
+  "url": "https://openlibrary.org/works/OL71056W.json",
+  "retrievedAt": "2026-12-06T00:14:15.250144+00:00",
+  "sha256": "e1d76f9df90eae2987d9a22e37e70efa60fa335bc39c7137601ba194bf552d41",
+  "data": {
+    "subjects": [
+      "Apologetics",
+      "Doctrinal Theology",
+      "Popular works",
+      "Christianity",
+      "Christian ethics",
+      "Anglican authors",
+      "Theology, doctrinal, popular works",
+      "Christian ethics, anglican authors",
+      "Large type books",
+      "History",
+      "Teología dogmática",
+      "Obras populares",
+      "Apologética",
+      "Teología moral",
+      "Historia",
+      "Theology, doctrinal",
+      "Essays"
+    ],
+    "key": "/works/OL71056W",
+    "title": "Mere Christianity",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL31574A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      6538891,
+      30364,
+      32293,
+      -1,
+      10581887,
+      11190589,
+      11447879
+    ],
+    "excerpts": [
+      {
+        "pages": "54",
+        "excerpt": "I am trying here to prevent anyone saying the really foolish thing that people often say about Him: ‘I’m ready to accept Jesus as a great moral teacher, but I don’t accept his claim to be God.’ That is the one thing we must not say. A man who was merely a man and said the sort of things Jesus said would not be a great moral teacher. He would either be a lunatic — on the level with the man who says he is a poached egg — or else he would be the Devil of Hell. You must make your choice. Either this man was, and is, the Son of God, or else a madman or something worse. You can shut him up for a fool, you can spit at him and kill him as a demon or you can fall at his feet and call him Lord and God, but let us not come with any patronising nonsense about his being a great human teacher. He has not left that open to us. He did not intend to.",
+        "comment": "Lewis's famous false trilemma",
+        "author": {
+          "key": "/people/robinlionheart"
+        }
+      }
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "First broadcast as informal radio \"talks\" and later published as three separate books, The Case for Christianity, Christian Behaviour, and Beyond Personality are presented together in Mere Christianity. In his remarkably direct and accessible style, the renowned Christian apologist shows how the power of Christianity manifests itself -- not in any single denomination but as \"mere\" Christianity, a total force. For Lewis sets out to prove only that \"in the center of each there is something, or a Someone, who against all divergencies of belief, all differences of temperament, all memories of mutual persecution, speaks with the same voice.\" - Back cover."
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 32,
+    "revision": 32,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-16T06:47:05.979819"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T09:06:56.982414"
+    }
+  }
+}

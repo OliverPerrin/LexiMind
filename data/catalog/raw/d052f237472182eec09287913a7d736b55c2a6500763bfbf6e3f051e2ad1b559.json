@@ -1,0 +1,118 @@
+{
+  "url": "https://openlibrary.org/works/OL17610986W.json",
+  "retrievedAt": "2026-12-06T00:10:12.189392+00:00",
+  "sha256": "bd83eedf515a5facc4c521ed98d6f43129023ebfa2b2faecb617e7e58fc5d3b2",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "**Get ready for Action, Suspense, Romance... and Laffs!**\r\n\r\nGeorge and Harold have created a new breed of justice. When Greg the police dog and his cop companion are injured on the job, a life-saving surgery changes the course of history, and Dog Man is born. With the head of a dog and the body of a human, this heroic hound digs into deception, claws after crooks, rolls over robbers, and scampers after squirrels. Will he be able to resist the call of the wild to answer the call of duty?\r\n\r\n\r\n----------\r\n###German-language description:\r\nEs gibt einen neuen Superhelden in der Stadt. Dog Man ist halb Hund, halb Polizist und voller Tatendrang! Mach dich bereit für Spannung und jede Menge Spaß!\r\n\r\n- Farbige Illustrationen auf jeder Seite.\r\n- Neuer Comic-Trend, der auch Lesemuffel motiviert.\r\n- Dav Pilkey ist einer der meistegelesenen Autoren weltweit bei Lesern im Grundschulalter.\r\n- Auch Kinder von 8 bis 11 Jahren werden so zu Viellesern!\r\n- Lesen macht Spaß mit dem Graphic Novel Mega-Bestseller!"
+    },
+    "title": "Dog Man",
+    "covers": [
+      7894142,
+      9276734,
+      10320326,
+      12818414,
+      11975539,
+      11401979,
+      12302823
+    ],
+    "subjects": [
+      "Juvenile fiction",
+      "Police",
+      "Children's fiction",
+      "Police, fiction",
+      "Dogs, fiction",
+      "Cats, fiction",
+      "Humorous stories",
+      "Adventure and adventurers, fiction",
+      "nyt:childrens-middle-grade-hardcover=2016-09-18",
+      "New York Times bestseller",
+      "nyt:graphic-books-and-manga=2021-09-12",
+      "Graphic novels",
+      "Dogs",
+      "Fiction",
+      "Cats",
+      "Perros",
+      "Adventure and adventurers",
+      "Policia",
+      "Ficción juvenil",
+      "Spanish language materials",
+      "nyt:childrens-middle-grade-e-book=2016-09-18",
+      "Comic books, strips",
+      "Crime",
+      "Tier",
+      "Hund",
+      "Polizist",
+      "Tatendrang",
+      "Spannung",
+      "Spaß",
+      "Verbrechen",
+      "aufklären",
+      "Comic",
+      "Graphic novel"
+    ],
+    "subject_people": [
+      "Two brave cops (a dog and a man)",
+      "petey the evil cat",
+      "the chief",
+      "and the other cops"
+    ],
+    "key": "/works/OL17610986W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL24815A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "identifiers": {
+      "wikidata": [
+        "Q56302682"
+      ]
+    },
+    "links": [
+      {
+        "title": "Antolin - Leseförderung von Klasse 1 bis 10",
+        "url": "https://antolin.westermann.de/booksearch.do?qs=1&jq_book_id=&qs_keywords=dog+man+01&keywords=dog+man+1",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL329664L"
+        },
+        "position": "1"
+      }
+    ],
+    "genres": [
+      "/tags/OL172T",
+      "/tags/OL164T",
+      "/tags/OL166T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 23,
+    "revision": 23,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2017-01-17T18:13:40.515509"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T00:48:47.391504"
+    }
+  }
+}

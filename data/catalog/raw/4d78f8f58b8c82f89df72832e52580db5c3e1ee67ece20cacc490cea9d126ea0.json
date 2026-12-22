@@ -1,0 +1,146 @@
+{
+  "url": "https://openlibrary.org/works/OL16664287W.json",
+  "retrievedAt": "2026-12-06T00:20:12.255506+00:00",
+  "sha256": "d007d39e27721d4b3b9c060986ecf42c7e891a5fd92a0c9e454b1ebc5acef4e9",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Annabeth is terrified. Just when she's about to be reunited with Percy—after six months of being apart, thanks to Hera—it looks like Camp Jupiter is preparing for war. As Annabeth and her friends Jason, Piper, and Leo fly in on the Argo II, she can't blame the Roman demigods for thinking the ship is a Greek weapon. With its steaming bronze dragon figurehead, Leo's fantastical creation doesn't appear friendly. Annabeth hopes that the sight of their praetor Jason on deck will reassure the Romans that the visitors from Camp Half-Blood are coming in peace.\r\n\r\nAnd that's only one of her worries. In her pocket, Annabeth carries a gift from her mother that came with an unnerving command: Follow the Mark of Athena. Avenge me. Annabeth already feels weighed down by the prophecy that will send seven demigods on a quest to find—and close—the Doors of Death. What more does Athena want from her?\r\n\r\nAnnabeth's biggest fear, though, is that Percy might have changed. What if he's now attached to Roman ways? Does he still need his old friends? As the daughter of the goddess of war and wisdom, Annabeth knows she was born to be a leader—but never again does she want to be without Seaweed Brain by her side\r\n\r\nNarrated by four different demigods, The Mark of Athena is an unforgettable journey across land and sea to Rome, where important discoveries, surprising sacrifices, and unspeakable horrors await. Climb aboard the Argo II, if you dare. . ."
+    },
+    "title": "The Mark of Athena",
+    "covers": [
+      12848680,
+      13011715,
+      7225437,
+      7237877,
+      8458069,
+      8760622,
+      10368048,
+      8478347,
+      12460015,
+      7272535,
+      12110740,
+      13826978,
+      13707048,
+      13831296,
+      15087682
+    ],
+    "subject_places": [
+      "Greece",
+      "Rome",
+      "Italy",
+      "Long Island",
+      "Atlanta",
+      "Georgia",
+      "San Francisco",
+      "California",
+      "Salt Lake City",
+      "Long Island (N.Y.)"
+    ],
+    "subjects": [
+      "Serie:The_Heroes_of_Olympus",
+      "Greek Gods",
+      "Camps",
+      "Action & Adventure",
+      "Greek Mythology",
+      "Juvenile fiction",
+      "Roman Mythology",
+      "Fiction",
+      "Prophecy",
+      "General",
+      "Legends, Myths, Fables",
+      "nyt:series-books=2012-10-21",
+      "New York Times bestseller",
+      "Children's fiction",
+      "Camps, fiction",
+      "Fantasy fiction",
+      "Giants, fiction",
+      "Greeks, fiction",
+      "Fantasy",
+      "Mythologie romaine",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Mythologie grecque",
+      "Géants",
+      "Colonies de vacances",
+      "Mitología romana",
+      "Novela juvenil",
+      "Mitología griega",
+      "Gigantes",
+      "Campamentos",
+      "Materiales en español",
+      "War stories",
+      "Teenagers",
+      "American Adventure stories",
+      "Egyptian Mythology",
+      "Hera (Greek deity)",
+      "Gaia (Greek deity)"
+    ],
+    "subject_people": [
+      "Percy Jackson",
+      "Annabeth Chase",
+      "Jason Grace",
+      "Piper McLean",
+      "Hazel Levesque",
+      "Frank Zhang",
+      "Leo Valdez",
+      "Nico di Angelo",
+      "Octavian",
+      "Reyna Avila Ramírez-Arellano",
+      "Hera (Greek deity)",
+      "Athena (Greek deity)",
+      "Gaia (Greek deity)"
+    ],
+    "key": "/works/OL16664287W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL30765A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "Modern Times",
+      "21st-Century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "identifiers": {
+      "wikidata": [
+        "Q3283718"
+      ],
+      "librarything": [
+        "12012204"
+      ]
+    },
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL334593L"
+        },
+        "position": "3"
+      }
+    ],
+    "genres": [
+      "/tags/OL169T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 38,
+    "revision": 38,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2012-06-14T02:35:42.565538"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-17T09:11:32.738384"
+    }
+  }
+}

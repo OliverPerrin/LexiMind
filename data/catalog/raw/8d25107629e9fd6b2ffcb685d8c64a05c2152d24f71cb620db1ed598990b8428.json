@@ -1,0 +1,107 @@
+{
+  "url": "https://openlibrary.org/works/OL27818823W.json",
+  "retrievedAt": "2026-12-06T00:07:39.674387+00:00",
+  "sha256": "58abaaf297b351e87b48a88d2e937a06435953088fd691669dca1c14495f8461",
+  "data": {
+    "type": {
+      "key": "/type/work"
+    },
+    "title": "Twisted Lies",
+    "subjects": [
+      "Romance",
+      "dark romance",
+      "forbidden love",
+      "enemies to lovers",
+      "bad boy",
+      "strong heroine",
+      "academia",
+      "family drama",
+      "secrets",
+      "lies",
+      "American literature",
+      "Fiction, romance, general",
+      "Fiction, general",
+      "Serie:Twisted",
+      "Contemporary Romance",
+      "Contemporary",
+      "Forced Proximity",
+      "Smut",
+      "Billionaire Romance",
+      "Adult",
+      "Fiction",
+      "College",
+      "Fake dating",
+      "Revenge",
+      "Betrayal",
+      "Thriller",
+      "Suspense",
+      "Mystery"
+    ],
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL9180803A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "key": "/works/OL27818823W",
+    "description": {
+      "type": "/type/text",
+      "value": "He'll do anything to have her...including lie.\r\n\r\nCharming, deadly, and smart enough to hide it, Christian Harper is a monster dressed in the perfectly tailored suits of a gentleman.\r\n\r\nHe has little use for morals and even less use for love, but he can’t deny the strange pull he feels toward the woman living just one floor below him.\r\n\r\nShe’s the object of his darkest desires, the only puzzle he can’t solve. And when the opportunity to get closer to her arises, he breaks his own rules to offer her a deal she can’t refuse.\r\n\r\nEvery monster has their weakness. She’s his.\r\n\r\nHis obsession.\r\n\r\nHis addiction.\r\n\r\nHis only exception.\r\n\r\n---\r\n\r\nSweet, shy, and introverted despite her social media fame, Stella Alonso is a romantic who keeps her heart in a cage.\r\n\r\nBetween her two jobs, she has little time or desire for a relationship.\r\n\r\nBut when a threat from her past drives her into the arms—and house—of the most dangerous man she’s ever met, she’s tempted to let herself feel something for the first time in a long time.\r\n\r\nBecause despite Christian’s cold nature, he makes her feel everything when she’s with him.\r\n\r\nPassionate.\r\n\r\nProtected.\r\n\r\nTruly wanted.\r\n\r\nTheirs is a love twisted with secrets and tainted by lies…and when the truths are finally revealed, they could shatter everything.\r\n\r\nTwisted Lies is a steamy fake dating romance. It's the fourth and final book in the Twisted series but can be read as a standalone.\r\n\r\nWarning: The story contains explicit content, violence, profanity, and topics that may be sensitive to some readers. Please see inside the book for a detailed list. Recommended for 18+."
+    },
+    "covers": [
+      14425197,
+      12816871,
+      14646435
+    ],
+    "identifiers": {
+      "librarything": [
+        "28391286"
+      ]
+    },
+    "subject_people": [
+      "Ava Chen",
+      "Alex Volkov",
+      "Christian Harper",
+      "Stella Alonso",
+      "Dante Russo"
+    ],
+    "series": [
+      {
+        "series": {
+          "key": "/series/OL327005L"
+        },
+        "position": "4"
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL175T"
+      },
+      {
+        "key": "/tags/OL177T"
+      },
+      {
+        "key": "/tags/OL180T"
+      }
+    ],
+    "latest_revision": 32,
+    "revision": 32,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2022-05-25T21:01:28.526364"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:17:25.191881"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "url": "https://openlibrary.org/works/OL15187506W.json",
+  "retrievedAt": "2026-12-06T00:16:36.515440+00:00",
+  "sha256": "bd005c1bbe0f2cce960871dc534a06df5a883d08ea59f8b4aafd6cae8328fbb6",
+  "data": {
+    "description": "The election of Barack Obama has brought worldwide attention not only to what his policies will be, but to what kind of First Lady Michelle Obama will be. Throughout the long campaign season, Michelle Robinson Obama garnered a good amount of attention, kudos and criticism about her words, actions, even her appearance, but few people know what kind of role she will play once she settles into the White House. One clue is to examine her words and statements of the past, and the proposed book Michelle Obama In Her Own Words will show readers who are eager to learn more about America's new history-making First Lady. Michelle Obama In Her Own Words will be a book that contains 200-250 quotations arranged in approximately 75 different categories. A short introduction and biography of the new First Lady will precede the quotes. Drawing on quotations from a variety of newspaper and magazine articles, transcripts, speeches, and TV interviews and profiles, the quotations date from Michelle's career as a high-powered corporate lawyer in Chicago and her high-powered executive jobs in the Chicago Mayor's office and at the University of Chicago, up through the election of November 5th, 2008.",
+    "covers": [
+      6444263,
+      8824664,
+      10119332,
+      10123785,
+      10865997,
+      12919039
+    ],
+    "key": "/works/OL15187506W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL7119254A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL8093589A"
+        }
+      }
+    ],
+    "title": "Michelle Obama in Her Own Words",
+    "subjects": [
+      "Biography & Autobiography",
+      "Nonfiction",
+      "Politics",
+      "Presidents' spouses",
+      "Legislators' spouses",
+      "Quotations",
+      "African American women lawyers",
+      "Obama, michelle, 1964-",
+      "Presidents' spouses, united states",
+      "United states, history",
+      "Presidentes",
+      "Abogadas afronorteamericanas",
+      "Esposas",
+      "Biography",
+      "Biografía",
+      "state & local history",
+      "African American & Black",
+      "Cultural, Ethnic & Regional",
+      "Feminists",
+      "Lawyers, illinois, biography",
+      "African americans, biography",
+      "Women, united states, biography",
+      "nyt:combined-print-and-e-book-nonfiction=2018-12-02",
+      "New York Times bestseller",
+      "New York Times reviewed",
+      "BIOGRAPHY & AUTOBIOGRAPHY / Women",
+      "HISTORY / United States / State & Local / General",
+      "Speeches, addresses, etc.",
+      "United states, politics and government, 2001-2009",
+      "Conduct of life, quotations, maxims, etc.",
+      "History",
+      "Women",
+      "African American lawyers",
+      "Personal memoirs",
+      "African American women"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "links": [
+      {
+        "title": "Becoming by Michelle Obama | Crown Publishing",
+        "url": "https://becomingmichelleobama.com/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Becoming (book) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Becoming_(book)",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Reading Michelle Obama’s “Becoming” as a Motherhood Memoir",
+        "url": "https://www.newyorker.com/culture/cultural-comment/reading-michelle-obamas-becoming-as-a-motherhood-memoir",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Becoming by Michelle Obama review – race, marriage and the ugly side of politics",
+        "url": "https://www.theguardian.com/books/2018/nov/14/michelle-obama-becoming-review-undoubtedly-political-book",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Michelle Obama's memoir Becoming sells 10 million copies - BBC News",
+        "url": "https://www.bbc.com/news/business-47704987",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/2018/12/06/books/review/michelle-obama-becoming-memoir.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "subject_places": [
+      "United States",
+      "Chicago",
+      "Princeton University",
+      "Harvard Law School",
+      "Illinois",
+      "Estados Unidos"
+    ],
+    "subject_people": [
+      "Michelle Obama",
+      "Michelle Obama (1964-)",
+      "Barack Obama",
+      "Valerie Jarrett"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 18,
+    "revision": 18,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2010-07-01T02:52:39.457991"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T09:06:15.955335"
+    }
+  }
+}

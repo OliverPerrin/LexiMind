@@ -1,0 +1,122 @@
+{
+  "url": "https://openlibrary.org/works/OL2897798W.json",
+  "retrievedAt": "2026-12-06T00:09:52.321522+00:00",
+  "sha256": "993561bfff0ba83770a7510209a213d77ef3741e596d65c5872f35f9386887ce",
+  "data": {
+    "first_publish_date": "1987",
+    "key": "/works/OL2897798W",
+    "title": "Watchmen",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL440715A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL62672A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL324142A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "type": {
+          "key": "/type/author_role"
+        },
+        "author": {
+          "key": "/authors/OL2710839A"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Watchmen (Comic strip)",
+      "Graphic novels",
+      "Comic books, strips",
+      "New York Times bestseller",
+      "nyt:paperback_graphic_books=2009-03-15",
+      "Comics & graphic novels, science fiction",
+      "Superheroes",
+      "Crimes against",
+      "Comics & graphic novels, superheroes",
+      "Good and evil",
+      "Fiction",
+      "Bandes dessinées",
+      "Comicroman",
+      "Heroes",
+      "Bandes dessinees",
+      "Comic books, strips, etc",
+      "Pn6737.m66 w38 2005b",
+      "Comics & graphic novels, science fiction, general",
+      "Homicide",
+      "Superhero graphic novels",
+      "Comics & graphic novels, crime & mystery",
+      "Comics & Graphic Novels",
+      "Science fiction",
+      "Fantasy",
+      "Comic books",
+      "Classics",
+      "Dystopias"
+    ],
+    "covers": [
+      7774899,
+      8781124,
+      9155301,
+      10286128,
+      10457573,
+      10530760,
+      10530761,
+      12126295,
+      13803849,
+      13486197,
+      10107982,
+      285437,
+      8588099,
+      13766821
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "\"This book examines each of the series' twelve issues in unprecedented detail, moving page by page and panel by panel to reveal the hidden foundations of this milestone in modern storytelling. Edited with notes by Leslie S. Klinger, this new edition draws upon critical and scholastic commentary, in-depth interviews with Dave Gibbons, and previously unseen original source material. Klinger provides the reader with a unique and comprehensive view of Watchmen as both a singular artistic achievement and a transformative event in the history of comics as a medium. Set in a world in which history has been forever altered by the existence of superheroes, Alan Moore and Dave Gibbons' monumental graphic novel Watchmen is one of the most influential comic book series of all time. Following two generations of masked crime-fighters from the end of World War II to the height of the Cold War, this compelling tale unfolds from a simple murder mystery into an epic saga of power, corruption and the ultimate meaning of humanity. More than 30 years after it was first published, Moore and Gibbons' masterpiece continues to inspire and entertain readers around the world. Named one of Time magazine's 100 best English-language novels of the 20th century, Watchmen has won countless critical accolades and honors, including the Eisner Award and the Hugo Award\"--"
+    },
+    "subject_places": [
+      "New York (State)"
+    ],
+    "subject_times": [
+      "Cold war"
+    ],
+    "genres": [
+      "/tags/OL179T",
+      "/tags/OL169T",
+      "/tags/OL174T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 42,
+    "revision": 42,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T00:58:49.974872"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:29:09.733566"
+    }
+  }
+}

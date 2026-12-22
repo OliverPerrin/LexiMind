@@ -1,0 +1,296 @@
+{
+  "url": "https://openlibrary.org/works/OL32466W.json",
+  "retrievedAt": "2026-12-06T00:11:50.042946+00:00",
+  "sha256": "ef1fbd8c54016bfc5af35baab9d00b1d707cd16dba28d497f9997843fa3dce0b",
+  "data": {
+    "first_publish_date": "1986",
+    "key": "/works/OL32466W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL24638A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "title": "A Christmas Carol",
+    "lc_classifications": [
+      "PZ7",
+      "PZ7.C76186 Ch 1993",
+      "PR4572 .A1 2003"
+    ],
+    "dewey_number": [
+      "823/.914",
+      "[E]"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "Children's fiction",
+      "Christmas, fiction",
+      "Christmas",
+      "Drama",
+      "Ghosts",
+      "British and irish fiction (fictional works by one author)",
+      "London (england), fiction",
+      "Scrooge, Ebenezer (fictitious character), fiction",
+      "Christmas stories",
+      "Ghost stories",
+      "Fiction",
+      "Histoires de Noël",
+      "Histoires de fantômes",
+      "Romans, nouvelles",
+      "England, fiction",
+      "Ghosts, fiction",
+      "Ebenezer Scrooge (Fictitious character)",
+      "Social conditions",
+      "Juvenile fiction",
+      "Fiction, ghost",
+      "Fiction, general",
+      "Misers",
+      "Poor families",
+      "Sick children",
+      "Ghosts -- Fiction",
+      "England -- Fiction",
+      "Fiction, religious",
+      "English literature",
+      "Repentance",
+      "Criticism and interpretation",
+      "English Christmas stories",
+      "Poor",
+      "Empathy",
+      "Adaptations",
+      "Recluses",
+      "Recitations",
+      "Generosity",
+      "London(England)",
+      "Children's stories",
+      "Manners and customs",
+      "Social life and customs",
+      "Trials (Breach of promise)",
+      "England",
+      "Juvenile literature",
+      "Scrooge, Ebenezer (Fictitious character)",
+      "Short stories",
+      "Drama (dramatic works by one author)",
+      "Fiction, historical",
+      "Child and youth non-fiction",
+      "Children's songs",
+      "Holidays, fiction",
+      "Parody",
+      "General",
+      "Zombies",
+      "Literature and fiction, juvenile",
+      "Literature and fiction, historical fiction",
+      "Fantasy fiction",
+      "Christmas, juvenile literature",
+      "Conduct of life",
+      "English Ghost stories",
+      "Classics",
+      "Christmas carol (Dickens, Charles)",
+      "Fiction, historical, general",
+      "Great britain, fiction",
+      "Fiction, suspense",
+      "Avarice",
+      "Fiction, christian, general",
+      "Literature and fiction, horror and ghost stories",
+      "Christmas, poetry",
+      "Fiction, fantasy, general",
+      "Family",
+      "Christmas trees",
+      "Redemption",
+      "Nineteenth century,",
+      "Romans, nouvelles, etc. pour la jeunesse",
+      "Mœurs et coutumes",
+      "British and irish drama (dramatic works by one author)",
+      "Fiction, short stories (single author)",
+      "Literature, collections",
+      "Classic Literature",
+      "Fiction, holidays",
+      "Fiction, classics",
+      "Family, fiction",
+      "Sick, fiction",
+      "Fiction, visionary & metaphysical",
+      "Victorian London",
+      "Greed",
+      "Spirituality",
+      "Morality Tale"
+    ],
+    "covers": [
+      12875748,
+      5174687,
+      1939183,
+      2418026,
+      120400,
+      1286735,
+      10565542,
+      8795617,
+      -1,
+      381654,
+      2418404,
+      14451080,
+      14450131,
+      513450,
+      13662564,
+      3206391,
+      6665954,
+      14451078,
+      12352901,
+      13129818,
+      13573566,
+      13611606,
+      13299222,
+      13433417,
+      13715731,
+      14555872,
+      14558000,
+      10848538,
+      12444953,
+      13446697,
+      13622143,
+      14116186,
+      14116187,
+      10493655,
+      3181936,
+      11948332,
+      12531908,
+      11119995,
+      13469306,
+      13989424,
+      14141169,
+      14244096,
+      14244094,
+      14244095,
+      14244097,
+      14036577,
+      14036578,
+      13989425,
+      14141168,
+      13500443,
+      14528575,
+      14929782,
+      14895543,
+      13813604
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Marley was dead, to begin with."
+    },
+    "subject_places": [
+      "Great Britain",
+      "England",
+      "London (England)",
+      "Inglaterra",
+      "London",
+      "United States",
+      "London (England),",
+      "Angleterre",
+      "The City",
+      "Camden Town",
+      "Cornhill"
+    ],
+    "subject_times": [
+      "19th century",
+      "Siglo XIX",
+      "18th century",
+      "19e siècle",
+      "19 w.",
+      "1843",
+      "Victorian Era",
+      "Christmas Eve"
+    ],
+    "subject_people": [
+      "Charles Dickens (1812-1870)",
+      "Hesba Stretton (1832-1911)",
+      "Ebenezer Scrooge",
+      "Gustave (1832-1883) Doré",
+      "Bob Cratchit",
+      "Tiny Tim",
+      "Jacob Marley",
+      "Ghost of Christmas Past",
+      "Ghost of Christmas Present",
+      "Ghost of Christmas Yet to Come"
+    ],
+    "links": [
+      {
+        "title": "Review of A Christmas Carol by Charles Dickens",
+        "url": "https://love-books-review.com/blog/a-christmas-carol/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "A Christmas Carol in Prose-Ebookzy",
+        "url": "https://ebookzy.com/a-christmas-carol-in-prose-being-a-ghost-story-of-christmas/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "A Christmas Carol-Ebookzy",
+        "url": "https://ebookzy.com/a-christmas-carol/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Internet Archive (public domain text)",
+        "url": "https://archive.org/details/a_christmas_carol_charles_dickens_zebabooks",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Edition information at Zeba Books",
+        "url": "https://zebabooks.org/book/a-christmas-carol/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Amazon.com",
+        "url": "https://www.amazon.com/dp/9389157978",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "excerpts": [
+      {
+        "pages": "37",
+        "excerpt": "\"If they would rather die,\" said Scrooge, \"they had better do it, and decrease the surplus population. Besides—excuse me—I don’t know that.\"",
+        "comment": "This line represents Scrooge at his most callous. It highlights the Malthusian social theories of the time that Dickens was actively protesting against, making it a crucial quote for the book’s social message.",
+        "author": {
+          "key": "/people/zeba_books"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL167T",
+      "/tags/OL171T",
+      "/tags/OL170T",
+      "/tags/OL169T",
+      "/tags/OL174T",
+      "/tags/OL180T"
+    ],
+    "description": "A reprinting of the 1843 first edition, complete with the original illustrations, is supplemented by over eighty related sketches and annotations on and analyses of the text and historical notes on the writing of \"The Christmas Carol.\"",
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 27,
+    "revision": 27,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-08T02:04:21.803530"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T03:03:51.744527"
+    }
+  }
+}

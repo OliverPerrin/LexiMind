@@ -1,0 +1,98 @@
+{
+  "url": "https://openlibrary.org/works/OL2917168W.json",
+  "retrievedAt": "2026-12-06T00:12:59.583044+00:00",
+  "sha256": "e3cae06c4a18d86e747d21411e777bb5376a01ee458ea999f181a91b35f52730",
+  "data": {
+    "title": "The Power of Positive Thinking",
+    "covers": [
+      14570194,
+      627347,
+      14899869
+    ],
+    "first_publish_date": "July 1998",
+    "key": "/works/OL2917168W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL444324A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "Believe in yourself!"
+    },
+    "excerpts": [
+      {
+        "excerpt": "Believe in yourself!"
+      }
+    ],
+    "subjects": [
+      "Applied Psychology",
+      "Aspectos religiosos",
+      "Christianity",
+      "Conduct of life",
+      "Conducta (Etica)",
+      "Cristianismo",
+      "Exito",
+      "Miniature books",
+      "Pastoral psychology",
+      "Paz del espíritu",
+      "Peace of mind",
+      "Pensamiento",
+      "Psicología aplicada",
+      "Religious aspects of Peace of mind",
+      "Religious aspects of Success",
+      "Self-actualization",
+      "Self-culture",
+      "Specimens",
+      "Success",
+      "Thought and thinking",
+      "Attitude",
+      "Ensayos, conferencias",
+      "Teología moral",
+      "Etica cristiana",
+      "Self-actualization (Psychology)",
+      "Психология",
+      "SELF-HELP",
+      "Personal Growth",
+      "Success, religious aspects",
+      "Christian life",
+      "Large type books",
+      "Morale pratique",
+      "Conducta (Ética)",
+      "Éxito",
+      "Religious aspects",
+      "Christian teenagers",
+      "Religious life",
+      "Youth, conduct of life",
+      "Success, psychological aspects",
+      "Asia, history"
+    ],
+    "description": {
+      "type": "/type/text",
+      "value": "In this phenomenal bestseller, “written with the sole objective of helping the reader achieve a happy, satisfying, and worthwhile life,” Dr. Peale demonstrates the power of faith in action. With the practical techniques outlined in this book, you can energize your life—and give yourself the initiative needed to carry out your ambitions and hopes. You’ll learn how to:\r\n\r\n· Believe in yourself and in everything you do\r\n· Build new power and determination\r\n· Develop the power to reach your goals\r\n· Break the worry habit and achieve a relaxed life\r\n· Improve your personal and professional relationships\r\n· Assume control over your circumstances\r\n· Be kind to yourself"
+    },
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 15,
+    "revision": 15,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-10T01:03:36.625536"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:18.012570"
+    }
+  }
+}

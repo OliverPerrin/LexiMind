@@ -1,0 +1,56 @@
+{
+  "url": "https://openlibrary.org/works/OL19761410W.json",
+  "retrievedAt": "2026-12-06T00:13:27.660070+00:00",
+  "sha256": "3842aa4459156e344cbb04dded7ba566f664f89e6aef7de7986544acc9a93e5e",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "\"From the #1 New York Times-bestselling author of The 48 Laws of Power comes the definitive new book on decoding the behavior of the people around you  Robert Greene is a master guide for millions of readers, distilling ancient wisdom and philosophy into essential texts for seekers of power, understanding and mastery. Now he turns to the most important subject of all - understanding people's drives and motivations, even when they are unconscious of them themselves.  We are social animals. Our very lives depend on our relationships with people. Knowing why people do what they do is the most important tool we can possess, without which our other talents can only take us so far. Drawing from the ideas and examples of Pericles, Queen Elizabeth I, Martin Luther King Jr, and many others, Greene teaches us how to detach ourselves from our own emotions and master self-control, how to develop the empathy that leads to insight, how to look behind people's masks, and how to resist conformity to develop your singular sense of purpose. Whether at work, in relationships, or in shaping the world around you, The Laws of Human Nature offers brilliant tactics for success, self-improvement, and self-defense\"--\r\n\r\n\"Robert Greene is a master guide for millions of readers, distilling ancient wisdom and philosophy into essential texts for seekers of power, understanding and mastery. Now he turns to the most important subject of all - understanding people's drives and motivations, even when they are unconscious of them themselves. We are social animals. Our very lives depend on our relationships with people. Knowing why people do what they do is the most important tool we can possess, without which our other talents can only take us so far. Drawing from the ideas and examples of Pericles, Queen Elizabeth I, Martin Luther King Jr, and many others, Greene teaches us how to detach ourselves from our own emotions and master self-control, how to develop the empathy that leads to insight, how to look behind people's masks, and how to resist conformity to develop your singular sense of purpose. Whether at work, in relationships, or in shaping the world around you, The Laws of Human Nature offers brilliant tactics for success, self-improvement, and self-defense\"--"
+    },
+    "subjects": [
+      "Self-actualization (Psychology)",
+      "Motivation (Psychology)",
+      "Self-control",
+      "Success",
+      "nyt:advice-how-to-and-miscellaneous=2018-11-11",
+      "New York Times bestseller",
+      "Psychology"
+    ],
+    "key": "/works/OL19761410W",
+    "title": "The Laws of Human Nature",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL236414A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      10170095,
+      10831093,
+      12366668,
+      13253777
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 15,
+    "revision": 15,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2019-05-31T08:34:29.515462"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-16T20:21:18.012570"
+    }
+  }
+}

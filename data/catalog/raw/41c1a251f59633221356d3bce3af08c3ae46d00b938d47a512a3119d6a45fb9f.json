@@ -1,0 +1,179 @@
+{
+  "url": "https://openlibrary.org/works/OL1992198W.json",
+  "retrievedAt": "2026-12-06T00:10:18.814790+00:00",
+  "sha256": "fb448a3a0f59c37fee20af5f371f2576f96ce563bad6c06c4f1e81116e399f7b",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "On November 15, 1959, in the small town of Holcomb, Kansas, four members of the Clutter family were savagely murdered by blasts from a shotgun held a few inches from their faces. There was no apparent motive for the crime, and there were almost no clues."
+    },
+    "title": "In Cold Blood",
+    "covers": [
+      228066,
+      100114,
+      1013700,
+      107798,
+      420662,
+      8681369,
+      10415089,
+      10765669,
+      10443734,
+      1047236,
+      10443735,
+      967087,
+      6927050,
+      12331868,
+      14478577,
+      8143783,
+      12326756,
+      13959444,
+      13959443,
+      14057491,
+      14057490,
+      13558374,
+      13558375,
+      13952136,
+      14986409
+    ],
+    "subject_places": [
+      "Holcomb",
+      "Kansas",
+      "Holcomb Kansas"
+    ],
+    "first_publish_date": "September 3, 1998",
+    "subject_people": [
+      "Clutter Family",
+      "Truman Capote",
+      "Dick Hickock",
+      "Familia Clutter",
+      "Perry Edward Smith",
+      "Perry Edward Smith (1928-1965)",
+      "Perry Smith (1928-1965)",
+      "Peter Edward Smith (1928 or 9-1965)",
+      "Richard Eugene Hickock",
+      "Richard Eugene Hickock (1931 or 2-1965)",
+      "Richard Eugene Hickock (1931-1965)",
+      "Richard Eugene Hickok (1931 or 2-1965)",
+      "Perry Edward Smith (1928 or 29-1965)"
+    ],
+    "key": "/works/OL1992198W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL239800A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "1959",
+      "November",
+      "15th"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "True",
+      "Crime",
+      "Murder",
+      "Mystery",
+      "Cas, Études de",
+      "Meurtre",
+      "Análisis de casos",
+      "Asesinato",
+      "Case studies",
+      "Murder -- Kansas -- Case studies.",
+      "Smith, Perry Edward, 1928-1965",
+      "Kansas",
+      "Hickock, Richard Eugene, 1931-1965",
+      "Murder, kansas",
+      "Criminology and law enforcement",
+      "Large type books",
+      "American",
+      "Bäuerliche Familie",
+      "Roman",
+      "Deutsch",
+      "Ausgabe",
+      "Mord",
+      "Amerikanisch",
+      "Criminal investigation, united states",
+      "Investigation",
+      "Fiction, coming of age",
+      "Fiction, humorous, general",
+      "Ukraine, fiction",
+      "World war, 1939-1945, fiction",
+      "Authors, fiction",
+      "Grandparents, fiction",
+      "Fiction, family life",
+      "Fiction, jewish",
+      "Jews, fiction",
+      "Fiction",
+      "Etudes de Cas",
+      "Clutter family",
+      "Homicide",
+      "Murder--kansas--case studies",
+      "Literatura norte-americana",
+      "Romance",
+      "Asesinato--kansas--estudio de casos",
+      "Hv6533.k3 c3 1993",
+      "364.1/523/0978144",
+      "True Crime"
+    ],
+    "first_sentence": {
+      "type": "/type/text",
+      "value": "problems. However, the last seven years have been years of droughtless beneficence."
+    },
+    "cover_edition": {
+      "key": "/books/OL11756580M"
+    },
+    "links": [
+      {
+        "title": "In Cold Blood by Truman Capote",
+        "url": "https://love-books-review.com/blog/in-cold-blood-by-truman-capote/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q1142887"
+      ],
+      "librarything": [
+        "3514"
+      ]
+    },
+    "excerpts": [
+      {
+        "excerpt": "The village of Holcomb stands on the high wheat plains of western Kansas, a lonesome area that other Kansans call \"out there.\"",
+        "author": {
+          "key": "/people/mmaiquez5197"
+        }
+      }
+    ],
+    "genres": [
+      "/tags/OL166T",
+      "/tags/OL175T",
+      "/tags/OL172T",
+      "/tags/OL177T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 38,
+    "revision": 38,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-12-09T22:40:43.517890"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T07:51:36.162255"
+    }
+  }
+}

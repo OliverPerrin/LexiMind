@@ -1,0 +1,232 @@
+{
+  "url": "https://openlibrary.org/works/OL38663W.json",
+  "retrievedAt": "2026-12-06T00:11:44.502015+00:00",
+  "sha256": "14b38d826fa221f4a438cf0b7868b931216b864f0bdf0b0f1388d71aef9ba244",
+  "data": {
+    "description": {
+      "type": "/type/text",
+      "value": "Heart of Darkness (1899) is a novella by Polish-English novelist Joseph Conrad, about a voyage up the Congo River into the Congo Free State, in the heart of Africa, by the story's narrator Charles Marlow. Marlow tells his story to friends aboard a boat anchored on the River Thames. Joseph Conrad is one of the greatest English writers, and Heart of Darkness is considered his best.  His readers are brought to face our psychological selves to answer, ‘Who is the true savage?’. Originally published in 1902, Heart of Darkness remains one of this century’s most enduring works of fiction. Written several years after Joseph Conrad’s grueling sojourn in the Belgian Congo, the novel is a complex meditation on colonialism, evil, and the thin line between civilization and barbarity."
+    },
+    "title": "Heart of Darkness",
+    "covers": [
+      12307847,
+      5048643,
+      6422739,
+      6509396,
+      6287123,
+      6964858,
+      6978548,
+      368428,
+      6509343,
+      1167428,
+      8592009,
+      9177579,
+      10302462,
+      12698918,
+      10460237,
+      11262669,
+      11995092,
+      12180499,
+      5014084,
+      10957236,
+      11560037,
+      12062081,
+      3025007,
+      1260604,
+      100117,
+      8658109,
+      8014501,
+      8085663,
+      8658108,
+      8658110,
+      8658111,
+      9067552,
+      10324785,
+      10440776,
+      11041174,
+      1017055,
+      12361370,
+      971353,
+      1055910,
+      3335238,
+      4902307,
+      3349704,
+      7664752,
+      8761243,
+      13479168,
+      13725171,
+      14047927,
+      14047928,
+      14150368,
+      3333123,
+      13479169,
+      13720608,
+      13943847,
+      8101964,
+      10460538,
+      12333743,
+      12339709,
+      12880654
+    ],
+    "subject_places": [
+      "Africa",
+      "Congo (Democratic Republic)",
+      "Congo River",
+      "África",
+      "Afrique",
+      "Zentralafrika"
+    ],
+    "subjects": [
+      "form:novella",
+      "genre:historical fiction",
+      "Fiction",
+      "Romance",
+      "Degeneration",
+      "Literature",
+      "Description and travel",
+      "Diaries",
+      "Sailors",
+      "Short stories",
+      "English literature",
+      "Suffering",
+      "Trading posts",
+      "Classic Literature",
+      "Travel",
+      "Discovery and exploration",
+      "Mystery",
+      "Open Library Staff Picks",
+      "Drama",
+      "Fugitives from justice",
+      "English Psychological fiction",
+      "LITERATURA INGLESA (HISTÓRIA E CRÍTICA)",
+      "Ship captains",
+      "Conrad, Joseph, 1857-1924. Heart of darkness",
+      "Heart of darkness (Conrad)",
+      "Journeys",
+      "History and criticism",
+      "Imperialism",
+      "Europeans",
+      "Long Now Manual for Civilization",
+      "Romans",
+      "Souffrance",
+      "Literatura inglesa",
+      "Europeens",
+      "Medicine in Literature",
+      "Heart of darkness (Conrad, Joseph)",
+      "Aufsatzsammlung",
+      "Critique",
+      "Roman anglais",
+      "British and irish fiction (fictional works by one author)",
+      "Africa, fiction",
+      "Fiction, psychological",
+      "Conrad, joseph, 1857-1924",
+      "English fiction",
+      "Voyages and travels",
+      "Psychological aspects",
+      "Sea stories",
+      "Doppelgängers",
+      "Fiction, general",
+      "Discoveries in geography",
+      "English language, textbooks for foreign speakers",
+      "Dictionaries",
+      "English language",
+      "Spanish",
+      "French",
+      "In literature",
+      "Imperialism in literature",
+      "Korean",
+      "Chinese",
+      "German",
+      "Européens",
+      "Study guides",
+      "Examinations",
+      "Fiction, historical, general",
+      "Psychological fiction",
+      "Adaptations",
+      "Conrad, joseph, 1857-1924, juvenile literature",
+      "Literary criticism",
+      "European",
+      "Good and evil",
+      "Detective and mystery stories",
+      "Imperialismo",
+      "Europeos",
+      "Degeneración",
+      "Ficción",
+      "Romans, nouvelles",
+      "Sufrimiento",
+      "Novela",
+      "Inquisition",
+      "Jews",
+      "Persecutions",
+      "History",
+      "Comptoirs (Établissements de commerce)",
+      "Dégénérescence",
+      "Impérialisme",
+      "Kolonialismus"
+    ],
+    "subject_people": [
+      "Joseph Conrad (1857-1924)"
+    ],
+    "key": "/works/OL38663W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL19441A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "19th century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "identifiers": {
+      "wikidata": [
+        "Q129778"
+      ],
+      "goodreads": [
+        "2877220"
+      ],
+      "librarything": [
+        "2575"
+      ],
+      "musicbrainz": [
+        "1a240667-0f97-4531-a293-b98ea0d10b66"
+      ],
+      "bookbrainz": [
+        "47a1eab2-d91f-4c81-bbda-700e8a235ea0"
+      ]
+    },
+    "genres": [
+      "/tags/OL177T",
+      "/tags/OL174T",
+      "/tags/OL175T",
+      "/tags/OL167T",
+      "/tags/OL170T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "content_formats": [
+      {
+        "key": "/tags/OL128T"
+      }
+    ],
+    "latest_revision": 79,
+    "revision": 79,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T08:11:36.189237"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-25T13:46:22.833717"
+    }
+  }
+}

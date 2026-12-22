@@ -1,0 +1,111 @@
+{
+  "url": "https://openlibrary.org/works/OL17641518W.json",
+  "retrievedAt": "2026-12-06T00:15:21.874121+00:00",
+  "sha256": "04f0cc892ffe6761c1386a1bf4295d117b2b76d0a841b48bb612b88ec2a89e6d",
+  "data": {
+    "subjects": [
+      "Civilization, modern, 21st century",
+      "Science and civilization",
+      "Technology and civilization",
+      "Forecasting",
+      "Tecnología y civilización",
+      "Ciencia y civilización",
+      "En el futuro",
+      "Modern Civilization",
+      "The Future",
+      "Civilización moderna",
+      "Human beings",
+      "History",
+      "nyt:combined-print-and-e-book-nonfiction=2017-03-12",
+      "New York Times bestseller",
+      "New York Times reviewed",
+      "Inteligencia artificial",
+      "Biónica",
+      "Science",
+      "Social aspects",
+      "Technology",
+      "Civilisation",
+      "Sciences",
+      "Aspect social",
+      "Technologie",
+      "Futur",
+      "Modern History",
+      "Humanism",
+      "Civilization",
+      "Technological forecasting",
+      "Philosophical anthropology",
+      "Nature",
+      "Effect of human beings on",
+      "Future, The",
+      "Human beings -- History",
+      "History, Modern -- 21st century",
+      "Civilization, Modern -- 21st century",
+      "Civilization, Modern",
+      "History, Modern",
+      "Civilization, modern--21st century",
+      "Human activities--history",
+      "Civilization--history",
+      "Cb428 .h368513 2016",
+      "Cb428",
+      "909.83",
+      "Human Activities"
+    ],
+    "key": "/works/OL17641518W",
+    "title": "ההיסטוריה של המחר",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL3778242A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "covers": [
+      7914168,
+      8380801,
+      8595221,
+      8845972,
+      10357100,
+      10615204,
+      11075379,
+      10077475,
+      11412468,
+      12370424,
+      10551907,
+      12261605,
+      12554146
+    ],
+    "subject_times": [
+      "21st century"
+    ],
+    "links": [
+      {
+        "title": "New York Times review",
+        "url": "https://www.nytimes.com/2017/03/13/books/review/yuval-noah-harari-homo-deus.html",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL184T"
+      }
+    ],
+    "latest_revision": 29,
+    "revision": 29,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2017-04-27T09:11:30.682973"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-22T09:32:35.346885"
+    }
+  }
+}

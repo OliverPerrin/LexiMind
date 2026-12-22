@@ -1,0 +1,249 @@
+{
+  "url": "https://openlibrary.org/works/OL23166W.json",
+  "retrievedAt": "2026-12-06T00:10:34.303031+00:00",
+  "sha256": "eaf67a94ce7d06b2c725d2acc6c275c0d65ae34d85a807c44a8481856640b9da",
+  "data": {
+    "description": "Steinbeck considered East of Eden to be his masterpiece. In his journal, Journal of a Novel (often read as a companion to the novel) he notes that “this is the book I have always wanted and have worked and prayed to be able to write Set primarily in the Salinas Valley in the early twentieth century, the novel traces three generations of two families – the Trasks and the Hamiltons – as they grapple with the ever-present forces of good and evil. From this plot emerged some of Steinbeck’s most fascinating characters – many of whom are modeled after people in his own life.\r\n\r\nPart allegory, part autobiography, and part epic, East of Eden was an ambitious project from the start – a gift to Steinbeck’s sons that was meant to teach them about identity, grief, and what it means to be human. Tinged with biblical echoes of the fall of Adam and Eve and the rivalry of Cain and Abel, this sprawling saga has captivated audiences everywhere for generations. It is through the popularization of East of Eden that the Salinas Valley was truly transformed into “the valley of the world”; a place where everyone is able to find a piece of themselves in the golden, rolling hills.\r\n([source](http://www.steinbeck.org/about-john/his-works/))\r\n\r\n---\r\n\r\nContains:\r\n\r\n- [East of Eden 1/2](https://openlibrary.org/works/OL17811975W/East_of_Eden_1_2)\r\n- [East of Eden 2/2](https://openlibrary.org/works/OL18023025W/East_of_Eden_2_2)\r\n\r\n---\r\n\r\nAlso contained in:\r\n\r\n- [East of Eden / The Wayward Bus](https://openlibrary.org/works/OL15138391W/East_of_Eden_The_Wayward_Bus)\r\n- [The Grapes of Wrath / The Moon is Down / Cannery Row / East of Eden / Of Mice and Men](https://openlibrary.org/works/OL23165W/The_Grapes_of_Wrath_The_Moon_is_Down_Cannery_Row_East_of_Eden_Of_Mice_and_Men)\r\n- [Novels 1942-1952](https://openlibrary.org/works/OL15334093W/Novels_1942-1952)\r\n- [Reader's Digest Condensed Books: Spring 1953 Selections](https://openlibrary.org/works/OL15158232W)",
+    "links": [
+      {
+        "title": "His Works - National Steinbeck Center",
+        "url": "http://www.steinbeck.org/about-john/his-works/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "East of Eden (novel)",
+        "url": "https://en.wikipedia.org/wiki/East_of_Eden_(novel)",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "A Thematic Analysis of John Steinbeck's East of Eden",
+        "url": "https://owlcation.com/humanities/A-Thematic-Analysis-of-John-Steinbecks-East-of-Eden",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "East of Eden | novel by Steinbeck | Britannica.com",
+        "url": "https://www.britannica.com/topic/East-of-Eden-novel",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "inventaire.io",
+        "url": "https://inventaire.io/entity/wd:Q849701",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "VIAF ID: 207058296",
+        "url": "https://viaf.org/viaf/207058296/",
+        "type": {
+          "key": "/type/link"
+        }
+      },
+      {
+        "title": "Steinbeck’s Epic East of Eden",
+        "url": "https://love-books-review.com/blog/east-of-eden-john-steinbeck/",
+        "type": {
+          "key": "/type/link"
+        }
+      }
+    ],
+    "title": "East of Eden",
+    "covers": [
+      11386937,
+      12932424,
+      13793187,
+      14042242,
+      14042243,
+      14950084,
+      1288662,
+      11116741
+    ],
+    "subject_places": [
+      "California",
+      "Salinas River Valley",
+      "Salinas, Valle del Río (California)",
+      "Salinas",
+      "Connecticut",
+      "Massachusetts",
+      "Northern California",
+      "Stanford University",
+      "San Francisco",
+      "Salinas River Valley (Calif.)",
+      "Californie",
+      "Vallée du Salinas",
+      "Salinas, Vallée du (Calif.)"
+    ],
+    "excerpts": [
+      {
+        "excerpt": "The Salinas Valley is in Norther California.",
+        "comment": "first sentence",
+        "author": {
+          "key": "/people/seabelis"
+        }
+      }
+    ],
+    "first_publish_date": "1952",
+    "subject_people": [
+      "The Trasks",
+      "The Hamiltons",
+      "Cain",
+      "Abel",
+      "Charles Trask",
+      "Adam Trask",
+      "Cyrus Trask",
+      "Cathy Ames",
+      "Caleb Trask",
+      "Aron Trask",
+      "Abra Bacon",
+      "Samuel Hamilton",
+      "Liza Hamilton",
+      "George Hamilton",
+      "Will Hamilton",
+      "Tom Hamilton",
+      "Joe Hamilton",
+      "Lizzie Hamilton",
+      "Una Hamilton",
+      "Dessie",
+      "Olive Hamilton",
+      "Mollie Hamilton",
+      "Mr. Edwards",
+      "Faye",
+      "Ethel",
+      "Joe Valery"
+    ],
+    "key": "/works/OL23166W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL25788A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "subject_times": [
+      "19th century",
+      "20th century"
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "subjects": [
+      "migrant labor",
+      "historical fiction",
+      "depravity",
+      "beneficence",
+      "the struggle for acceptance",
+      "self-destruction",
+      "Fiction",
+      "Twins",
+      "Novela hogareña",
+      "Hermanos",
+      "Brothers",
+      "Fathers and sons",
+      "Classic Literature",
+      "Open Library Staff Picks",
+      "Sibling rivalry",
+      "Padre e hijo",
+      "Novela histórica",
+      "Rivaldad entre hermanos",
+      "open_syllabus_project",
+      "Niños de prostitutas",
+      "Rural families",
+      "Children of prostitutes",
+      "Ficción",
+      "Father-son relationship",
+      "Reading Level-Grade 7",
+      "Reading Level-Grade 6",
+      "Reading Level-Grade 9",
+      "Reading Level-Grade 8",
+      "Reading Level-Grade 11",
+      "Reading Level-Grade 10",
+      "Reading Level-Grade 12",
+      "American fiction (fictional works by one author)",
+      "Fathers and sons, fiction",
+      "California, fiction",
+      "American literature",
+      "Large type books",
+      "Children's fiction",
+      "Poor",
+      "History",
+      "Murder",
+      "Revenge",
+      "Jealousy",
+      "Rich people",
+      "Social life and customs",
+      "Pauvres",
+      "Romans, nouvelles",
+      "Histoire",
+      "Meurtre",
+      "Vengeance",
+      "Jalousie",
+      "Riches",
+      "Pères et fils",
+      "Mœurs et coutumes",
+      "Manners and customs",
+      "World War, 1939-1945",
+      "Novela",
+      "Vida social y costumbres",
+      "Guerra Mundial II, 1939-1945",
+      "Problem youth",
+      "Brithers",
+      "Guilt",
+      "Domestic fiction",
+      "Classics",
+      "Literary Fiction",
+      "Freedom",
+      "Love"
+    ],
+    "genres": [
+      {
+        "key": "/tags/OL170T"
+      },
+      {
+        "key": "/tags/OL174T"
+      }
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "identifiers": {
+      "wikidata": [
+        "Q849701"
+      ],
+      "bookbrainz": [
+        "71a0d33d-970b-46bc-ac6b-d557cac38a88"
+      ],
+      "librarything": [
+        "2499"
+      ],
+      "goodreads": [
+        "2574991"
+      ],
+      "isfdb": [
+        "12302"
+      ]
+    },
+    "latest_revision": 115,
+    "revision": 115,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-08T21:50:57.551649"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-12-05T11:05:56.454247"
+    }
+  }
+}

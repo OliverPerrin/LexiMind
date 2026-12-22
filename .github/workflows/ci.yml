@@ -46,7 +46,8 @@ jobs:
       - run: python -m ruff check .
       - run: python -m ruff format --check .
       - run: python -m mypy src/ --ignore-missing-imports
-      - run: python -m pytest tests/test_catalog tests/test_research -q
+      # The merge-study tests need NumPy, scikit-learn and Torch, so they run in the model job.
+      - run: python -m pytest tests/test_catalog tests/test_research -q --ignore=tests/test_research/test_merge_study.py
 
   model:
     runs-on: ubuntu-24.04
@@ -82,4 +83,4 @@ jobs:
 
     - name: Run tests
       run: |
-        .venv-ci/bin/python -m pytest tests/test_models tests/test_data tests/test_training tests/test_inference tests/test_utils -x -q --tb=short
+        .venv-ci/bin/python -m pytest tests/test_models tests/test_data tests/test_training tests/test_inference tests/test_utils tests/test_research/test_merge_study.py -x -q --tb=short

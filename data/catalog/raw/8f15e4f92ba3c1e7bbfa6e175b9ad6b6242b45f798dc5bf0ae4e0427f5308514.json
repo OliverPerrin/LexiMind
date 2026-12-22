@@ -1,0 +1,186 @@
+{
+  "url": "https://openlibrary.org/works/OL58402W.json",
+  "retrievedAt": "2026-12-06T00:11:40.098463+00:00",
+  "sha256": "66ad715da02d3e9f7ae8d2b6b43060d2de88ce8fa54ac0c75f3bc5b19fcd5d8f",
+  "data": {
+    "title": "Guess How Much I Love You",
+    "covers": [
+      13282906,
+      12549679,
+      7535044,
+      1314791,
+      8291156,
+      515296,
+      10760336,
+      755946,
+      10232586,
+      10750465,
+      7535064,
+      8013763,
+      8014119,
+      482226,
+      8327473,
+      8469772,
+      8585540,
+      8672354,
+      9139947,
+      11321873,
+      12629477,
+      9079996,
+      516361,
+      516028,
+      516519,
+      516821,
+      516235,
+      10093002,
+      7773528,
+      11456506,
+      516600,
+      10314398,
+      7777664,
+      9404280,
+      10331711,
+      9397595,
+      10093624,
+      10104834,
+      9374880,
+      9374991,
+      9827611,
+      10100415,
+      10326231,
+      11456505,
+      11456507,
+      11456508
+    ],
+    "key": "/works/OL58402W",
+    "authors": [
+      {
+        "author": {
+          "key": "/authors/OL34796A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      },
+      {
+        "author": {
+          "key": "/authors/OL222412A"
+        },
+        "type": {
+          "key": "/type/author_role"
+        }
+      }
+    ],
+    "type": {
+      "key": "/type/work"
+    },
+    "description": {
+      "type": "/type/text",
+      "value": "Welcome the family classic with an elegant, refreshed cover — the quintessential picture book, just waiting to be shared.\r\n\r\nSometimes, when you love someone very, very much, you want to find a way of describing how much you treasure them. But, as Little Nutbrown Hare and Big Nutbrown Hare discover, love is not an easy thing to measure! For two decades, Sam McBratney’s timelessly endearing story, beautifully rendered in Anita Jeram’s exquisite watercolors, has captured the deep and tender bond between parent and child. Guess How Much I Love You is one of the world’s best-loved picture books."
+    },
+    "subjects": [
+      "Fiction",
+      "Juvenile fiction",
+      "Love",
+      "Fathers and sons",
+      "Bedtime",
+      "Hares",
+      "Ficción juvenil",
+      "Padre e hijo",
+      "Hora de acostarse",
+      "Amor",
+      "Specimens",
+      "Conejos",
+      "Amour",
+      "Ouvrages pour la jeunesse",
+      "Vietnamese language materials",
+      "Bilingual",
+      "Board books",
+      "Children's picture book",
+      "Pictorial works",
+      "Animals",
+      "Rabbits",
+      "Children's picture books",
+      "Children's stories, English",
+      "Translations into German",
+      "Drama",
+      "Juvenile films",
+      "Parent and child",
+      "Spring",
+      "Children's fiction",
+      "Fathers and sons, fiction",
+      "Bedtime, fiction",
+      "Love, fiction",
+      "Rabbits, fiction",
+      "Colors",
+      "Emotions, fiction",
+      "Picture books",
+      "Toy and movable books",
+      "Parent and infant",
+      "Romance-language fiction",
+      "Blind",
+      "Books and reading",
+      "Love stories",
+      "Adventure and adventurers, fiction",
+      "Russian language",
+      "Russian language materials",
+      "Children's books",
+      "Eltern",
+      "Kind",
+      "Liebe",
+      "Feldhase",
+      "Children's Books/Ages 4-8 Fiction",
+      "Social Issues - Emotions & Feelings",
+      "Children: Preschool",
+      "Animals - Rabbits",
+      "Family - General",
+      "Juvenile Fiction / Classics",
+      "Classics",
+      "Children's Books/Baby-Preschool",
+      "Children: Kindergarten",
+      "Bedtime & Dreams",
+      "Family - Parents",
+      "Children's Baby - Boardbooks",
+      "Juvenile Fiction / Bedtime & Dreams",
+      "Preschool Picture Story Books",
+      "Juvenile Fiction / Social Situations / Emotions & Feelings",
+      "Translations into Irish",
+      "American fiction",
+      "Social Situations - Emotions & Feelings",
+      "Children's Audio - 4-8",
+      "Toys, Dolls, & Puppets",
+      "Audio - Children's",
+      "France, fiction",
+      "Orphans, fiction",
+      "Child and youth fiction",
+      "Non-classifiable",
+      "Animals, fiction",
+      "Picture books for children",
+      "Humorous stories"
+    ],
+    "first_publish_date": "December 18, 1996",
+    "location": "/works/OL58402W",
+    "genres": [
+      "/tags/OL167T",
+      "/tags/OL177T",
+      "/tags/OL164T",
+      "/tags/OL174T",
+      "/tags/OL172T"
+    ],
+    "literary_forms": [
+      {
+        "key": "/tags/OL183T"
+      }
+    ],
+    "latest_revision": 35,
+    "revision": 35,
+    "created": {
+      "type": "/type/datetime",
+      "value": "2009-10-15T22:04:12.914796"
+    },
+    "last_modified": {
+      "type": "/type/datetime",
+      "value": "2026-11-24T06:57:01.052425"
+    }
+  }
+}
