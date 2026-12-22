@@ -1,6 +1,12 @@
 # Book-discovery deployment
 
-Production: **https://leximind-five.vercel.app** — verified 27 September 2026.
+Production: **https://leximind-five.vercel.app**
+
+**Current release, 5 December 2026:** the redesigned site with **501 works, 486 of
+them with descriptions**, from commit `d59ca39`, deployed from `web/` with
+`vercel deploy --prod`. The project does not deploy automatically from GitHub.
+
+The rest of this page records the 27 September 2026 release.
 
 - Application commit: `167e4f1560e3f0a0c2339c39fb37acf3cfbff3a6` on `main`.
 - Vercel deployment: `dpl_4oQvT1uaox3s6AziamCzwzLj7rfc`, production, ready.

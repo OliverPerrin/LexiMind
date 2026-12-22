@@ -55,7 +55,7 @@ Open http://localhost:3000.
 
 Recommendations are content-based: weighted TF-IDF similarity over descriptions, overlap in subjects and genres, and a small adjustment so results are not dominated by one author or genre. This is a baseline, not a neural search model, and the scores are ranking values, not ratings.
 
-The catalogue holds 120 works identified in Open Library, 113 of them with sourced descriptions. No description is generated. Source records, hashes and review decisions are kept by the [catalogue importer](data/catalog/README.md).
+The catalogue holds 501 works identified in Open Library, 486 of them with sourced descriptions. No description is generated. Source records, hashes and review decisions are kept by the [catalogue importer](data/catalog/README.md).
 
 ### The model
 
