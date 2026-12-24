@@ -51,6 +51,13 @@ from .io import file_hash, read_json
 ROOT = Path(__file__).resolve().parents[2]
 CONFIG = ROOT / "configs/research/merge_study.json"
 CHECKPOINT, CHECKPOINT_SECONDS = "checkpoint.pt", 120
+# The code as it was when this process started; edits and pulls during a long sweep come later.
+SOURCE_SHA256 = hashlib.sha256(
+    "".join(
+        f"{path.relative_to(ROOT)} {file_hash(path)}\n"
+        for path in sorted((ROOT / "src").rglob("*.py"))
+    ).encode()
+).hexdigest()
 SPLITS = ("train", "dev_select", "dev_report", "test")
 MERGES = ("task_arithmetic", "ties")
 PROTOCOL = ("tasks", "model", "training", "budget", "merge")
@@ -383,17 +390,17 @@ def protocol_digest(config: dict, kind: str, root: Path = ROOT) -> str:
     return hashlib.sha256(json.dumps(value, sort_keys=True).encode()).hexdigest()
 
 
-def _git(*command: str) -> str:
-    done = subprocess.run(["git", *command], cwd=ROOT, capture_output=True, text=True)
-    return done.stdout.strip()
-
-
 def _provenance(config: dict, kind: str, root: Path) -> dict:
+    def git(*command: str) -> str:
+        done = subprocess.run(["git", *command], cwd=ROOT, capture_output=True, text=True)
+        return done.stdout.strip()
+
     return {
         "study_id": config["study_id"],
         "protocol_sha256": protocol_digest(config, kind, root),
-        "commit": _git("rev-parse", "HEAD"),
-        "uncommitted_code": bool(_git("status", "--porcelain", "--", "src", "configs", "scripts")),
+        "source_sha256": SOURCE_SHA256,
+        "commit": git("rev-parse", "HEAD"),
+        "uncommitted_code": bool(git("status", "--porcelain", "--", "src", "configs", "scripts")),
     }
 
 
@@ -416,8 +423,8 @@ def _new_run(path: Path) -> Iterator[Path]:
         if left.name != CHECKPOINT:
             shutil.rmtree(left) if left.is_dir() else left.unlink()
     yield partial
-    (partial / CHECKPOINT).unlink(missing_ok=True)
     partial.rename(path)
+    (path / CHECKPOINT).unlink(missing_ok=True)
 
 
 def _save_split(path: Path, split: str, probabilities: dict) -> None:
@@ -739,8 +746,12 @@ def _set_random_state(state: dict) -> None:
 def _save_checkpoint(path: Path, state: dict) -> None:
     import torch
 
-    torch.save(state, path.with_suffix(".tmp"))
-    os.replace(path.with_suffix(".tmp"), path)  # An interruption never leaves half a file.
+    # An interruption, or a power cut, never leaves half a file under the final name.
+    with path.with_suffix(".tmp").open("wb") as stream:
+        torch.save(state, stream)
+        stream.flush()
+        os.fsync(stream.fileno())
+    os.replace(path.with_suffix(".tmp"), path)
 
 
 def _load_checkpoint(path: Path, identity: dict) -> dict | None:
@@ -749,8 +760,15 @@ def _load_checkpoint(path: Path, identity: dict) -> dict | None:
 
     if not path.exists():
         return None
-    state: dict = torch.load(path, map_location="cpu", weights_only=True)
-    return state if state["identity"] == identity else None
+    try:
+        state: dict = torch.load(path, map_location="cpu", weights_only=True)
+        same = state["identity"] == identity
+    except Exception as error:  # A damaged file must not block every later attempt.
+        print(f"  ignoring an unreadable checkpoint: {error!r}", flush=True)
+        return None
+    if not same:
+        print("  ignoring a checkpoint from another run or version of the code", flush=True)
+    return state if same else None
 
 
 def train(
@@ -824,7 +842,8 @@ def train(
     identity = {
         "protocol_sha256": protocol_digest(config, "neural", root),
         "run": [arm, seed, updates, microbatch, torch_device.type, *pattern],
-        "source": _git("rev-parse", "HEAD:src"),  # A run never mixes two versions of the code.
+        "source_sha256": SOURCE_SHA256,  # A run never mixes two versions of the code.
+        "runtime_sha256": hashlib.sha256(str(cfg).encode()).hexdigest(),
     }
     first, seconds, resumed = 0, 0.0, 0
     trained = {name: p for name, p in model.named_parameters() if p.requires_grad}
