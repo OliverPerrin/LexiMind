@@ -10,7 +10,7 @@ export default function About() {
   return (
     <>
       <SiteHeader>
-        <Link href="/" className="text-link header-back">
+        <Link href="/" prefetch={false} className="text-link header-back">
           Back to discovery
           <Icon name="arrow" />
         </Link>
@@ -77,7 +77,7 @@ export default function About() {
           should feel like. The research models are not currently used to assign
           emotions or make recommendations here.
         </p>
-        <Link href="/" className="button button-primary">
+        <Link href="/" prefetch={false} className="button button-primary">
           Find your next read
           <Icon name="arrow" />
         </Link>

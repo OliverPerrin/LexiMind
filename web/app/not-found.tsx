@@ -13,7 +13,7 @@ export default function NotFound() {
         That book or page isn’t in this catalogue. There are plenty of other
         stories waiting on the shelf.
       </p>
-      <Link href="/" className="button button-primary">
+      <Link href="/" prefetch={false} className="button button-primary">
         Back to discovery
         <Icon name="arrow" />
       </Link>
