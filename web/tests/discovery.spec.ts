@@ -1,15 +1,5 @@
 import { test, expect } from "@playwright/test";
 
-// Pages load up to 191 covers, and waiting on Open Library made these tests slow and flaky.
-test.beforeEach(async ({ page }) => {
-  await page.route("https://covers.openlibrary.org/**", (route) =>
-    route.fulfill({
-      contentType: "image/svg+xml",
-      body: '<svg xmlns="http://www.w3.org/2000/svg" width="180" height="270"/>',
-    }),
-  );
-});
-
 test("search, empty state and resetting filters", async ({ page }) => {
   await page.goto("/");
   await expect(
