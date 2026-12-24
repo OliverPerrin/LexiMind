@@ -36,6 +36,7 @@ import zipfile
 from collections import Counter
 from collections.abc import Iterator
 from contextlib import contextmanager
+from itertools import chain
 from pathlib import Path
 from typing import Any
 
@@ -649,7 +650,49 @@ def _encode(tokenizer, rows: list[dict], max_length: int) -> list[list[int]]:
     return ids
 
 
-def _batch(ids: list[list[int]], indices, pad: int, device):
+def _tokenizer_identity(tokenizer) -> str | None:
+    """Everything that decides a text's token ids, or None for a tokenizer that cannot say."""
+    import tokenizers
+
+    backend = getattr(tokenizer._tokenizer, "backend_tokenizer", None)
+    if backend is None:
+        return None
+    state = json.loads(backend.to_str())
+    # Encoding sets these two as it goes; the caller's max_length is part of the cache key.
+    del state["truncation"], state["padding"]
+    content = json.dumps([tokenizers.__version__, state], sort_keys=True)
+    return hashlib.sha256(content.encode()).hexdigest()
+
+
+def _token_ids(config: dict, tokenizer, source: str, split: str, rows: list[dict], root: Path):
+    """Token ids for the rows ``load`` just checked, kept beside them for the next run.
+
+    Tokenizing took most of the 26 seconds each book run spent starting on the RTX 4070 machine.
+    """
+    max_length = config["model"]["max_length"]
+    identity = _tokenizer_identity(tokenizer)
+    if identity is None:
+        return _encode(tokenizer, rows, max_length)
+    cache = root / config["data"]["cache"]
+    content = read_json(cache / "summary.json")["sources"][source][split]["sha256"]
+    key = hashlib.sha256(f"{content} {identity} {max_length}".encode()).hexdigest()
+    path = cache / "tokens" / f"{source}_{split}-{key[:16]}.npz"
+    try:
+        with np.load(path) as saved:  # The archive's checksums catch a damaged file.
+            tokens, lengths = saved["tokens"], saved["lengths"]
+    except (OSError, ValueError, KeyError, EOFError, RuntimeError, zipfile.BadZipFile):
+        ids = _encode(tokenizer, rows, max_length)
+        lengths = np.array([len(row) for row in ids], dtype=np.int64)
+        tokens = np.fromiter(chain.from_iterable(ids), dtype=np.int32, count=lengths.sum())
+        path.parent.mkdir(exist_ok=True)
+        partial = path.with_name(f"{path.name}.{os.getpid()}.partial")
+        with partial.open("wb") as file:
+            np.savez(file, tokens=tokens, lengths=lengths)
+        partial.replace(path)
+    return np.split(tokens, np.cumsum(lengths)[:-1])
+
+
+def _batch(ids, indices, pad: int, device):
     import torch
 
     width = -(-max(len(ids[i]) for i in indices) // 8) * 8
@@ -714,7 +757,7 @@ def _predict_split(
     for source in sorted({config["tasks"][task]["source"] for task in tasks}):
         if (source, split) not in encoded:
             rows = load(config, source, split, root)
-            encoded[source, split] = _encode(tokenizer, rows, config["model"]["max_length"])
+            encoded[source, split] = _token_ids(config, tokenizer, source, split, rows, root)
         ids = encoded[source, split]
         source_tasks = [task for task in tasks if config["tasks"][task]["source"] == source]
         result |= predict(
@@ -847,7 +890,7 @@ def train(
         rows = load(config, source, "train", root)
         source_tasks = [task for task in tasks if config["tasks"][task]["source"] == source]
         streams[source] = {
-            "ids": _encode(tokenizer, rows, config["model"]["max_length"]),
+            "ids": _token_ids(config, tokenizer, source, "train", rows, root),
             "order": [],
             "truth": {
                 task: torch.from_numpy(targets(rows, task, vocab[task])).float()

@@ -249,6 +249,66 @@ def study(tmp_path, monkeypatch):
     return config, tmp_path / "study"
 
 
+class CountingTokenizer(StubTokenizer):
+    """A stub that describes itself like a fast tokenizer and counts the texts it encodes."""
+
+    def __init__(self, version="1"):
+        self.texts = 0
+        stub, state = super()._tokenizer, {"truncation": None, "padding": None, "model": version}
+
+        def encode(texts, truncation, max_length):
+            self.texts += len(texts)
+            state["truncation"] = max_length  # Fast tokenizers remember the last call.
+            return stub(texts, truncation, max_length)
+
+        encode.backend_tokenizer = SimpleNamespace(to_str=lambda: json.dumps(state))
+        self._tokenizer = encode
+
+
+def test_token_ids_are_reused_only_for_the_same_rows_tokenizer_and_length(study, tmp_path):
+    config, _ = study
+    rows = load(config, "bgc", "train")
+
+    def ids(tokenizer, settings=config):
+        found = merge_study._token_ids(settings, tokenizer, "bgc", "train", rows, merge_study.ROOT)
+        return [list(row) for row in found]
+
+    first, again = CountingTokenizer(), CountingTokenizer()
+    expected = merge_study._encode(StubTokenizer(), rows, config["model"]["max_length"])
+    assert ids(first) == expected and first.texts == len(rows)
+    assert ids(first) == expected and first.texts == len(rows)
+    assert ids(again) == expected and again.texts == 0
+
+    other = CountingTokenizer("2")
+    assert ids(other) == expected and other.texts == len(rows)
+    shorter = deepcopy(config)
+    shorter["model"]["max_length"] = 2
+    assert ids(again, shorter) == [row[:2] for row in expected] and again.texts == len(rows)
+
+    # Other prepared rows get their own file, and a damaged file is tokenized again.
+    summary = tmp_path / "cache/summary.json"
+    content = summary.read_text()
+    changed = json.loads(content)
+    changed["sources"]["bgc"]["train"]["sha256"] = "0" * 64
+    summary.write_text(json.dumps(changed))
+    fresh = CountingTokenizer()
+    assert ids(fresh) == expected and fresh.texts == len(rows)
+    summary.write_text(content)
+    files = list((tmp_path / "cache/tokens").iterdir())
+    assert len(files) == 4 and not [file for file in files if file.suffix != ".npz"]
+    for file in files:
+        whole = file.read_bytes()
+        file.write_bytes(whole.replace(b"PK\x01\x02", b"PK\x01\x03") + b"\0")
+    repaired = CountingTokenizer()
+    assert ids(repaired) == expected and repaired.texts == len(rows)
+    for file in files:
+        damaged = bytearray(file.read_bytes())
+        damaged[len(damaged) // 3] ^= 0xFF
+        file.write_bytes(damaged)
+    repaired = CountingTokenizer()
+    assert ids(repaired) == expected and repaired.texts == len(rows)
+
+
 def test_miniature_study_resumes_reloads_and_reports_paired_contrasts(study, monkeypatch):
     config, output = study
     lexical(config, output)
