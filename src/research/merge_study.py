@@ -52,6 +52,7 @@ SPLITS = ("train", "dev_select", "dev_report", "test")
 MERGES = ("task_arithmetic", "ties")
 PROTOCOL = ("tasks", "model", "training", "budget", "merge")
 EVAL_BATCH = 64
+LEXICAL_JOBS = 4  # All cores slowed tests sixfold and training by a third on shared machines.
 
 
 # --------------------------------------------------------------------- data
@@ -449,12 +450,12 @@ def _features(config: dict, source: str, splits: tuple[str, ...], root: Path):
     return rows, features
 
 
-def _fit_lexical(spec: dict, c: float, features, truth: np.ndarray):
+def _fit_lexical(spec: dict, c: float, features, truth: np.ndarray, jobs: int):
     from sklearn.linear_model import LogisticRegression
     from sklearn.multiclass import OneVsRestClassifier
 
     if spec["type"] == "multi_label":
-        model = OneVsRestClassifier(LogisticRegression(C=c, solver="liblinear"), n_jobs=-1)
+        model = OneVsRestClassifier(LogisticRegression(C=c, solver="liblinear"), n_jobs=jobs)
         return model.fit(features, truth)
     # Annotator counts become sample weights: a soft-label cross-entropy.
     row, label = np.nonzero(truth)
@@ -463,7 +464,7 @@ def _fit_lexical(spec: dict, c: float, features, truth: np.ndarray):
     )
 
 
-def lexical(config: dict, output: Path, root: Path = ROOT) -> dict:
+def lexical(config: dict, output: Path, root: Path = ROOT, jobs: int = LEXICAL_JOBS) -> dict:
     """TF-IDF logistic regression per task; C is chosen on dev_select."""
     evaluation = config["evaluation"]
     splits = (evaluation["selection_split"], evaluation["report_split"])
@@ -482,7 +483,7 @@ def lexical(config: dict, output: Path, root: Path = ROOT) -> dict:
                 ones = np.ones((1, len(select)))
                 best = None
                 for c in config["lexical"]["C_grid"]:
-                    model = _fit_lexical(spec, c, features["train"], train)
+                    model = _fit_lexical(spec, c, features["train"], train, jobs)
                     probs = model.predict_proba(features[splits[0]])
                     if spec["type"] == "multi_label":
                         support = evaluation["min_label_support"]
@@ -502,7 +503,9 @@ def lexical(config: dict, output: Path, root: Path = ROOT) -> dict:
     return result
 
 
-def _predict_lexical(config: dict, run: dict, split: str, root: Path) -> dict[str, np.ndarray]:
+def _predict_lexical(
+    config: dict, run: dict, split: str, root: Path, jobs: int
+) -> dict[str, np.ndarray]:
     """Refit each task at its chosen C and predict one more split."""
     vocab = vocabulary(config, root)
     result = {}
@@ -512,7 +515,7 @@ def _predict_lexical(config: dict, run: dict, split: str, root: Path) -> dict[st
             spec = config["tasks"][task]
             if spec["source"] == source:
                 truth = targets(rows["train"], task, vocab[task])
-                model = _fit_lexical(spec, run["C"][task], features["train"], truth)
+                model = _fit_lexical(spec, run["C"][task], features["train"], truth, jobs)
                 result[task] = model.predict_proba(features[split]).astype(np.float32)
     return result
 
@@ -770,7 +773,7 @@ def train(
         indices, stream["order"] = stream["order"][:batch_size], stream["order"][batch_size:]
         # Chunks of similar length need little padding and leave the batch gradient unchanged.
         indices.sort(key=lambda i: len(stream["ids"][i]))
-        seen = dict.fromkeys(stream["truth"], 0.0)
+        seen: dict[str, list] = {task: [] for task in stream["truth"]}
         for begin in range(0, batch_size, microbatch):
             chunk = indices[begin : begin + microbatch]
             tokens, mask = _batch(stream["ids"], chunk, tokenizer.pad_token_id, torch_device)
@@ -791,8 +794,11 @@ def train(
                 }
             torch.stack(list(losses.values())).sum().backward()
             for task, loss in losses.items():
-                seen[task] += loss.item()
-        for task, value in seen.items():
+                seen[task].append(loss.detach())
+        # One transfer per update: reading every chunk's loss made the GPU finish it first.
+        chunks = torch.stack([torch.stack(values) for values in seen.values()]).tolist()
+        for task, values in zip(seen, chunks, strict=True):
+            value = sum(values)
             if not math.isfinite(value):
                 raise FloatingPointError(f"Nonfinite {task} loss at update {step}")
             running[task].append(value)
@@ -972,7 +978,14 @@ def sweep(
                     train(config, arm, spec, seed, device, partial, root, microbatch)
 
 
-def evaluate(config: dict, output: Path, split: str, device: str, root: Path = ROOT) -> None:
+def evaluate(
+    config: dict,
+    output: Path,
+    split: str,
+    device: str,
+    root: Path = ROOT,
+    jobs: int = LEXICAL_JOBS,
+) -> None:
     """Predict one more split with every finished run, without any retraining."""
     from src.models.adapters import materialize_merge, merge_deltas
 
@@ -983,7 +996,7 @@ def evaluate(config: dict, output: Path, split: str, device: str, root: Path = R
             continue
         print(f"{path}: {split}", flush=True)
         if run["kind"] == "lexical":
-            probabilities = _predict_lexical(config, run, split, root)
+            probabilities = _predict_lexical(config, run, split, root, jobs)
         else:
             runtime = runtime or _runtime(config, device, root)
             cfg, torch_device, snapshot, tokenizer = runtime
@@ -1186,6 +1199,13 @@ def configure_parser(parser: argparse.ArgumentParser) -> None:
         command.add_argument(
             "study", type=Path, help="Study directory, e.g. outputs/merge-study/v2"
         )
+    for command in (lexical_parser, evaluate_parser):
+        command.add_argument(
+            "--jobs",
+            type=int,
+            default=LEXICAL_JOBS,
+            help="CPU processes for the TF-IDF fits; -1 takes every core (default: %(default)s)",
+        )
     run_parser.add_argument("--stage", choices=["primary", "secondary"], default="primary")
     run_parser.add_argument("--seeds", type=int, nargs="+", help="Default: the five study seeds")
     run_parser.add_argument("--device", choices=["cuda", "mps"], required=True)
@@ -1220,12 +1240,12 @@ def run(args: argparse.Namespace, parser: argparse.ArgumentParser) -> int:
             for split, value in splits.items():
                 print(f"{source} {split}: {value['rows']} rows, sha256 {value['sha256']}")
     elif args.action == "lexical":
-        print(json.dumps(lexical(config, args.study)))
+        print(json.dumps(lexical(config, args.study, jobs=args.jobs)))
     elif args.action == "run":
         seeds = args.seeds or config["seeds"]
         sweep(config, args.study, seeds, args.stage, args.device, microbatch=args.microbatch)
     elif args.action == "evaluate":
-        evaluate(config, args.study, args.split, args.device)
+        evaluate(config, args.study, args.split, args.device, jobs=args.jobs)
     else:
         summary = report(config, args.study, args.split)
         args.output.parent.mkdir(parents=True, exist_ok=True)
