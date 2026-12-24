@@ -35,14 +35,14 @@ export default async function BookPage({ params }: Props) {
         Skip to book details
       </a>
       <SiteHeader>
-        <Link href="/" className="text-link header-back">
+        <Link href="/" prefetch={false} className="text-link header-back">
           Back to discovery
           <Icon name="arrow" />
         </Link>
       </SiteHeader>
       <main className="page-width book-page">
         <nav className="book-breadcrumb" aria-label="Breadcrumb">
-          <Link href="/">The library</Link>
+          <Link href="/" prefetch={false}>The library</Link>
           <span aria-hidden="true">/</span>
           <span>{book.title}</span>
         </nav>
@@ -82,6 +82,7 @@ export default async function BookPage({ params }: Props) {
                     <Link
                       key={subject}
                       href={`/?subject=${encodeURIComponent(subject)}`}
+                      prefetch={false}
                       aria-label={`Browse books about ${subject}`}
                     >
                       {subject}
@@ -94,6 +95,7 @@ export default async function BookPage({ params }: Props) {
               <Link
                 className="button button-primary"
                 href={`/?book=${book.id}`}
+                prefetch={false}
               >
                 <Icon name="bookmark" width="17" height="17" />
                 Open in discovery
@@ -101,6 +103,7 @@ export default async function BookPage({ params }: Props) {
               <Link
                 className="button button-secondary"
                 href={`/?similar=${book.id}`}
+                prefetch={false}
               >
                 Find similar books
                 <Icon name="arrow" width="17" height="17" />

@@ -53,7 +53,7 @@ export function Wordmark() {
 
 export function Logo() {
   return (
-    <Link href="/" className="brand" aria-label="LexiMind home">
+    <Link href="/" prefetch={false} className="brand" aria-label="LexiMind home">
       <LogoMark />
       <Wordmark />
     </Link>
