@@ -164,7 +164,8 @@ python scripts/research.py merge-study report outputs/merge-study/v2 \
 ```
 
 `run` skips finished runs, so it can be stopped at any time and restarted with the
-same command; only the run in progress is lost. Every run records its commit, its
+same command. A training run resumes from a checkpoint at most two minutes old; an
+interrupted merge starts again. Every run records its commit, its
 protocol and its data hashes, and the report refuses runs made under another
 protocol. The report leaves the pilot seed out of the study averages.
 

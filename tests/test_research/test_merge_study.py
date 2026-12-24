@@ -321,7 +321,8 @@ def test_interrupted_training_resumes_exactly(study, monkeypatch):
     assert not list(output.rglob("checkpoint*"))
 
 
-def test_a_checkpoint_from_another_run_is_ignored(study, monkeypatch):
+@pytest.mark.parametrize("change", ["seed", "source", "damage"])
+def test_a_checkpoint_that_does_not_match_is_ignored(study, monkeypatch, change):
     config, output = study
     spec = plan(config, "primary")["full/genre"]
     with merge_study._new_run(output / "expected") as partial:
@@ -330,12 +331,19 @@ def test_a_checkpoint_from_another_run_is_ignored(study, monkeypatch):
     partial.mkdir()
     with monkeypatch.context() as patch, pytest.raises(OSError):
         patch.setattr(merge_study, "_write_run", lambda *_: (_ for _ in ()).throw(OSError))
-        merge_study.train(config, "full/genre", spec, 29, "cpu", partial)
+        if change == "source":
+            patch.setattr(merge_study, "SOURCE_SHA256", "other code")
+        seed = 29 if change == "seed" else 17
+        merge_study.train(config, "full/genre", spec, seed, "cpu", partial)
     assert (partial / "checkpoint.pt").exists()
+    if change == "damage":
+        content = (partial / "checkpoint.pt").read_bytes()
+        (partial / "checkpoint.pt").write_bytes(content[: len(content) // 2])
     with merge_study._new_run(output / "genre") as path:
         merge_study.train(config, "full/genre", spec, 17, "cpu", path)
     first, second = (torch.load(output / name / "adapter.pt") for name in ("expected", "genre"))
     assert all(torch.equal(first[name], second[name]) for name in first)
+    assert json.loads((output / "genre/run.json").read_text())["resumed"] == 0
 
 
 def test_batched_predictions_return_in_row_order(study):
