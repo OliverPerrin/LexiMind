@@ -773,7 +773,7 @@ def train(
         indices, stream["order"] = stream["order"][:batch_size], stream["order"][batch_size:]
         # Chunks of similar length need little padding and leave the batch gradient unchanged.
         indices.sort(key=lambda i: len(stream["ids"][i]))
-        seen = dict.fromkeys(stream["truth"], 0.0)
+        seen: dict[str, list] = {task: [] for task in stream["truth"]}
         for begin in range(0, batch_size, microbatch):
             chunk = indices[begin : begin + microbatch]
             tokens, mask = _batch(stream["ids"], chunk, tokenizer.pad_token_id, torch_device)
@@ -794,8 +794,11 @@ def train(
                 }
             torch.stack(list(losses.values())).sum().backward()
             for task, loss in losses.items():
-                seen[task] += loss.item()
-        for task, value in seen.items():
+                seen[task].append(loss.detach())
+        # One transfer per update: reading every chunk's loss made the GPU finish it first.
+        chunks = torch.stack([torch.stack(values) for values in seen.values()]).tolist()
+        for task, values in zip(seen, chunks, strict=True):
+            value = sum(values)
             if not math.isfinite(value):
                 raise FloatingPointError(f"Nonfinite {task} loss at update {step}")
             running[task].append(value)
