@@ -125,6 +125,24 @@ def test_tied_scores_form_one_threshold_like_scikit_learn():
     assert observed == pytest.approx(average_precision_score(truth[:, 0], probs[:, 0]))
 
 
+def test_resampled_average_precision_matches_scikit_learn_with_ties_and_absent_labels():
+    rng = np.random.default_rng(11)
+    truth = rng.random((90, 4)) < [0.3, 0.1, 0.03, 0.5]
+    probs = np.round(rng.random(truth.shape) * 0.6 + truth * 0.3, 1)  # Many tied scores.
+    weights = group_weights([str(i // 3) for i in range(len(truth))], 60, seed=2)
+    observed = metrics(probs, truth, 0.5, weights)["macro_ap"]
+    missing = 0
+    for row, value in zip(weights, observed, strict=True):
+        # A resample can lose every positive of a rare label, which then leaves its average.
+        kept = [j for j in range(truth.shape[1]) if row[truth[:, j]].sum()]
+        missing += len(kept) < truth.shape[1]
+        expected = [
+            average_precision_score(truth[:, j], probs[:, j], sample_weight=row) for j in kept
+        ]
+        assert value == pytest.approx(np.mean(expected), abs=1e-12)
+    assert missing
+
+
 def test_distribution_metrics_score_unique_majorities_and_agreement():
     counts = np.array([[3, 0, 1], [1, 1, 0], [0, 2, 0], [0, 0, 4]], dtype=float)
     probs = np.array([[0.6, 0.3, 0.1], [0.2, 0.7, 0.1], [0.1, 0.8, 0.1], [0.5, 0.2, 0.3]])
