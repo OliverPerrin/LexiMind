@@ -390,6 +390,18 @@ def _compatible(specialists: Sequence[EffectiveDelta]) -> tuple[EffectiveDelta, 
 
 
 @torch.no_grad()
+def _keep_largest(vector: torch.Tensor, keep: int) -> torch.Tensor:
+    """Zero all but the ``keep`` largest magnitudes; at the cutoff, earlier entries win.
+
+    Selects exactly what a stable descending sort would, without sorting the vector.
+    """
+    size = vector.abs()
+    cutoff = size.kthvalue(size.numel() - keep + 1).values
+    kept = size > cutoff
+    kept[(size == cutoff).nonzero().squeeze(1)[: keep - int(kept.sum())]] = True
+    return torch.where(kept, vector, 0.0)
+
+
 def merge_deltas(
     specialists: Sequence[EffectiveDelta],
     *,
@@ -432,8 +444,7 @@ def merge_deltas(
         merged = (working * working.new_tensor(coefficients)[:, None]).sum(dim=0) * scale
     else:
         keep = math.ceil(density * working.shape[1])
-        indices = working.abs().argsort(dim=1, descending=True, stable=True)[:, :keep]
-        trimmed = torch.zeros_like(working).scatter_(1, indices, working.gather(1, indices))
+        trimmed = torch.stack([_keep_largest(row, keep) for row in working])
         elected = trimmed.sum(dim=0).sign()
         aligned = (trimmed.sign() == elected) & (trimmed != 0)
         merged = (trimmed * aligned).sum(dim=0) / aligned.sum(dim=0).clamp(min=1) * scale
