@@ -266,6 +266,54 @@ def group_weights(groups: list[str], resamples: int, seed: int) -> np.ndarray:
     return weights
 
 
+def _f1(
+    predicted: np.ndarray, truth: np.ndarray, weights: np.ndarray
+) -> tuple[np.ndarray, np.ndarray]:
+    """Micro-F1 and macro-F1 for each weight row."""
+    with np.errstate(all="ignore"):  # macOS Accelerate raises spurious matmul FP flags.
+        tp = weights @ (predicted & truth).astype(np.float64)
+        fp = weights @ (predicted & ~truth).astype(np.float64)
+        fn = weights @ (~predicted & truth).astype(np.float64)
+        if not (np.isfinite(tp).all() and np.isfinite(fp).all() and np.isfinite(fn).all()):
+            raise FloatingPointError("Nonfinite weighted confusion counts")
+        micro = 2 * tp.sum(1) / (2 * tp.sum(1) + fp.sum(1) + fn.sum(1))
+        macro = np.nanmean(2 * tp / (2 * tp + fp + fn), axis=1)
+    return micro, macro
+
+
+def _average_precision(scores: np.ndarray, hits: np.ndarray, by_row: np.ndarray) -> np.ndarray:
+    """One label's average precision for each column of ``by_row``, the transposed weights.
+
+    Precision only counts at thresholds that gain a positive. Summing the weight between those
+    thresholds first leaves a few short running totals, where a running total over every row
+    for every resample made the report ten times slower.
+    """
+    from scipy.sparse import csr_array
+
+    # Tied scores form one threshold, as in scikit-learn's average precision.
+    thresholds: np.ndarray = np.unique(scores[hits])
+    precision: np.ndarray = np.full(by_row.shape[1], np.nan)
+    if not len(thresholds):
+        return precision
+
+    def totals(rows: np.ndarray) -> np.ndarray:
+        """Weight of ``rows`` that each threshold adds to the one above it, highest first."""
+        above = np.asarray(np.searchsorted(thresholds, scores[rows], side="right"))
+        step = len(thresholds) - above
+        kept = step < len(thresholds)
+        entries = (np.ones(kept.sum()), (step[kept], rows[kept]))
+        added: np.ndarray = csr_array(entries, shape=(len(thresholds), len(scores))) @ by_row
+        return added
+
+    gained = totals(np.flatnonzero(hits))
+    seen: np.ndarray = np.cumsum(totals(np.arange(len(scores))), axis=0)
+    found: np.ndarray = np.cumsum(gained, axis=0)
+    with np.errstate(all="ignore"):
+        at_thresholds = np.divide(gained * found, seen, out=np.zeros_like(seen), where=seen > 0)
+        precision = at_thresholds.sum(axis=0) / found[-1]
+    return precision
+
+
 def metrics(
     probs: np.ndarray,
     truth: np.ndarray,
@@ -276,27 +324,13 @@ def metrics(
     """Micro/macro-F1 and macro-AP for each weight row over labels with enough positives."""
     supported = truth.sum(axis=0) >= min_support
     probs, truth = probs[:, supported], truth[:, supported]
-    predicted = probs >= threshold
-    with np.errstate(all="ignore"):  # macOS Accelerate raises spurious matmul FP flags.
-        tp = weights @ (predicted & truth).astype(np.float64)
-        fp = weights @ (predicted & ~truth).astype(np.float64)
-        fn = weights @ (~predicted & truth).astype(np.float64)
-        if not (np.isfinite(tp).all() and np.isfinite(fp).all() and np.isfinite(fn).all()):
-            raise FloatingPointError("Nonfinite weighted confusion counts")
-        micro = 2 * tp.sum(1) / (2 * tp.sum(1) + fp.sum(1) + fn.sum(1))
-        macro = np.nanmean(2 * tp / (2 * tp + fp + fn), axis=1)
-        precision = []
-        for label in range(truth.shape[1]):
-            order = np.argsort(-probs[:, label], kind="stable")
-            scores, hits = probs[order, label], truth[order, label]
-            weighted = weights[:, order]
-            # Tied scores form one threshold, as in scikit-learn's average precision.
-            ends = np.r_[scores[1:] != scores[:-1], True]
-            found = np.cumsum(weighted * hits, axis=1)[:, ends]
-            seen = np.cumsum(weighted, axis=1)[:, ends]
-            gained = np.diff(found, axis=1, prepend=0)
-            at_ends = np.divide(gained * found, seen, out=np.zeros_like(seen), where=seen > 0)
-            precision.append(at_ends.sum(1) / found[:, -1])
+    micro, macro = _f1(probs >= threshold, truth, weights)
+    by_row = np.ascontiguousarray(weights.T)
+    precision = [
+        _average_precision(probs[:, label], truth[:, label], by_row)
+        for label in range(truth.shape[1])
+    ]
+    with np.errstate(all="ignore"):
         average_precision = np.nanmean(np.stack(precision, axis=1), axis=1)
     return {"micro_f1": micro, "macro_f1": macro, "macro_ap": average_precision}
 
@@ -327,8 +361,9 @@ def distribution_metrics(probs: np.ndarray, counts: np.ndarray, weights: np.ndar
 def select_threshold(
     probs: np.ndarray, truth: np.ndarray, grid: list[float], min_support: int = 1
 ) -> float:
-    ones = np.ones((1, len(truth)))
-    scores = [metrics(probs, truth, t, ones, min_support)["micro_f1"][0] for t in grid]
+    ones, supported = np.ones((1, len(truth))), truth.sum(axis=0) >= min_support
+    probs, truth = probs[:, supported], truth[:, supported]
+    scores = [_f1(probs >= t, truth, ones)[0][0] for t in grid]
     return float(grid[int(np.argmax(scores))])
 
 
