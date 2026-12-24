@@ -37,6 +37,7 @@ from collections import Counter
 from collections.abc import Iterator
 from contextlib import contextmanager
 from pathlib import Path
+from typing import Any
 
 import numpy as np
 
@@ -62,6 +63,7 @@ SPLITS = ("train", "dev_select", "dev_report", "test")
 MERGES = ("task_arithmetic", "ties")
 PROTOCOL = ("tasks", "model", "training", "budget", "merge")
 EVAL_BATCH = 64
+LEXICAL_JOBS = 4  # All cores slowed tests sixfold and training by a third on shared machines.
 
 
 # --------------------------------------------------------------------- data
@@ -465,12 +467,12 @@ def _features(config: dict, source: str, splits: tuple[str, ...], root: Path):
     return rows, features
 
 
-def _fit_lexical(spec: dict, c: float, features, truth: np.ndarray):
+def _fit_lexical(spec: dict, c: float, features, truth: np.ndarray, jobs: int):
     from sklearn.linear_model import LogisticRegression
     from sklearn.multiclass import OneVsRestClassifier
 
     if spec["type"] == "multi_label":
-        model = OneVsRestClassifier(LogisticRegression(C=c, solver="liblinear"), n_jobs=-1)
+        model = OneVsRestClassifier(LogisticRegression(C=c, solver="liblinear"), n_jobs=jobs)
         return model.fit(features, truth)
     # Annotator counts become sample weights: a soft-label cross-entropy.
     row, label = np.nonzero(truth)
@@ -479,7 +481,7 @@ def _fit_lexical(spec: dict, c: float, features, truth: np.ndarray):
     )
 
 
-def lexical(config: dict, output: Path, root: Path = ROOT) -> dict:
+def lexical(config: dict, output: Path, root: Path = ROOT, jobs: int = LEXICAL_JOBS) -> dict:
     """TF-IDF logistic regression per task; C is chosen on dev_select."""
     evaluation = config["evaluation"]
     splits = (evaluation["selection_split"], evaluation["report_split"])
@@ -498,7 +500,7 @@ def lexical(config: dict, output: Path, root: Path = ROOT) -> dict:
                 ones = np.ones((1, len(select)))
                 best = None
                 for c in config["lexical"]["C_grid"]:
-                    model = _fit_lexical(spec, c, features["train"], train)
+                    model = _fit_lexical(spec, c, features["train"], train, jobs)
                     probs = model.predict_proba(features[splits[0]])
                     if spec["type"] == "multi_label":
                         support = evaluation["min_label_support"]
@@ -518,7 +520,9 @@ def lexical(config: dict, output: Path, root: Path = ROOT) -> dict:
     return result
 
 
-def _predict_lexical(config: dict, run: dict, split: str, root: Path) -> dict[str, np.ndarray]:
+def _predict_lexical(
+    config: dict, run: dict, split: str, root: Path, jobs: int
+) -> dict[str, np.ndarray]:
     """Refit each task at its chosen C and predict one more split."""
     vocab = vocabulary(config, root)
     result = {}
@@ -528,7 +532,7 @@ def _predict_lexical(config: dict, run: dict, split: str, root: Path) -> dict[st
             spec = config["tasks"][task]
             if spec["source"] == source:
                 truth = targets(rows["train"], task, vocab[task])
-                model = _fit_lexical(spec, run["C"][task], features["train"], truth)
+                model = _fit_lexical(spec, run["C"][task], features["train"], truth, jobs)
                 result[task] = model.predict_proba(features[split]).astype(np.float32)
     return result
 
@@ -666,11 +670,17 @@ def predict(config, model, ids, tasks, pad, device, batch_size) -> dict[str, np.
     return {task: np.concatenate(values)[inverse] for task, values in outputs.items()}
 
 
-def _predict_split(config, model, tokenizer, tasks, split, device, batch_size, root) -> dict:
+def _predict_split(
+    config, model, tokenizer, tasks, split, device, batch_size, root, encoded: dict | None = None
+) -> dict:
+    """Predict one split; pass the same ``encoded`` dict again to reuse its token ids."""
     result: dict[str, np.ndarray] = {}
+    encoded = {} if encoded is None else encoded
     for source in sorted({config["tasks"][task]["source"] for task in tasks}):
-        rows = load(config, source, split, root)
-        ids = _encode(tokenizer, rows, config["model"]["max_length"])
+        if (source, split) not in encoded:
+            rows = load(config, source, split, root)
+            encoded[source, split] = _encode(tokenizer, rows, config["model"]["max_length"])
+        ids = encoded[source, split]
         source_tasks = [task for task in tasks if config["tasks"][task]["source"] == source]
         result |= predict(
             config, model, ids, source_tasks, tokenizer.pad_token_id, device, batch_size
@@ -1001,7 +1011,7 @@ def merge(
     root: Path = ROOT,
 ) -> dict:
     """Merge one seed's specialists; density and scale are chosen on dev_select."""
-    from dataclasses import replace
+    import torch
 
     from src.models.adapters import materialize_merge, merge_deltas
 
@@ -1024,26 +1034,32 @@ def merge(
         for source in {spec["source"] for spec in config["tasks"].values()}
     }
 
-    def predictions(merged, split):
-        model = materialize_merge(base, merged, private_tasks=tasks).to(torch_device)
+    settings, best, searched = config["merge"][method], None, []
+    model: Any = None
+    encoded: dict = {}
+
+    def predictions(shared, scale, split):
+        # Candidates differ only in the shared weights, so one checked model serves them all.
+        with torch.no_grad():
+            for name, value in shared.items():
+                model.get_parameter(name).copy_(base.get_parameter(name) + value * scale)
         return _predict_split(
-            config, model, tokenizer, tasks, split, torch_device, EVAL_BATCH, root
+            config, model, tokenizer, tasks, split, torch_device, EVAL_BATCH, root, encoded
         )
 
-    settings, best, searched = config["merge"][method], None, []
     for density in settings["densities"]:
         unit = merge_deltas(deltas, method=method, density=density)
+        if model is None:
+            model = materialize_merge(base, unit, private_tasks=tasks).to(torch_device)
         for scale in settings["scales"]:
-            shared = {name: value * scale for name, value in unit.shared.items()}
-            merged = replace(unit, shared=shared, scale=scale)
-            selected = predictions(merged, select_split)
+            selected = predictions(unit.shared, scale, select_split)
             score = primary_score(config, selected, rows, vocab)
             searched.append({"density": density, "scale": scale, "score": score})
             print(f"  {method} density {density} scale {scale}: {score:.4f}", flush=True)
             if best is None or score > best[0]:
-                best = (score, merged, selected)
+                best = (score, density, scale, unit.shared, selected)
     assert best is not None
-    _, merged, selected = best
+    _, density, scale, shared, selected = best
     sources = sum((Counter(run["examples_by_source"]) for run in specialists), Counter())
     result = {
         "kind": "merged",
@@ -1051,9 +1067,9 @@ def merge(
         "tasks": tasks,
         "seed": seed,
         "method": method,
-        "density": merged.density,
-        "scale": merged.scale,
-        "scale_at_grid_edge": merged.scale in (min(settings["scales"]), max(settings["scales"])),
+        "density": density,
+        "scale": scale,
+        "scale_at_grid_edge": scale in (min(settings["scales"]), max(settings["scales"])),
         "updates": sum(run["updates"] for run in specialists),
         "examples": sum(run["examples"] for run in specialists),
         "examples_by_source": dict(sources),
@@ -1063,7 +1079,9 @@ def merge(
         **_provenance(config, "merged", root),
     }
     _write_run(
-        output, result, {select_split: selected, report_split: predictions(merged, report_split)}
+        output,
+        result,
+        {select_split: selected, report_split: predictions(shared, scale, report_split)},
     )
     return result
 
@@ -1095,18 +1113,26 @@ def sweep(
                     train(config, arm, spec, seed, device, partial, root, microbatch)
 
 
-def evaluate(config: dict, output: Path, split: str, device: str, root: Path = ROOT) -> None:
+def evaluate(
+    config: dict,
+    output: Path,
+    split: str,
+    device: str,
+    root: Path = ROOT,
+    jobs: int = LEXICAL_JOBS,
+) -> None:
     """Predict one more split with every finished run, without any retraining."""
     from src.models.adapters import materialize_merge, merge_deltas
 
     runtime = None
+    encoded: dict = {}
     for path in _run_paths(output):
         run = _read_run(config, path, root)
         if (path / f"{split}.npz").exists():
             continue
         print(f"{path}: {split}", flush=True)
         if run["kind"] == "lexical":
-            probabilities = _predict_lexical(config, run, split, root)
+            probabilities = _predict_lexical(config, run, split, root, jobs)
         else:
             runtime = runtime or _runtime(config, device, root)
             cfg, torch_device, snapshot, tokenizer = runtime
@@ -1131,6 +1157,7 @@ def evaluate(config: dict, output: Path, split: str, device: str, root: Path = R
                 torch_device,
                 EVAL_BATCH,
                 root,
+                encoded,
             )
         _save_split(path, split, probabilities)
 
@@ -1309,6 +1336,13 @@ def configure_parser(parser: argparse.ArgumentParser) -> None:
         command.add_argument(
             "study", type=Path, help="Study directory, e.g. outputs/merge-study/v2"
         )
+    for command in (lexical_parser, evaluate_parser):
+        command.add_argument(
+            "--jobs",
+            type=int,
+            default=LEXICAL_JOBS,
+            help="CPU processes for the TF-IDF fits; -1 takes every core (default: %(default)s)",
+        )
     run_parser.add_argument("--stage", choices=["primary", "secondary"], default="primary")
     run_parser.add_argument("--seeds", type=int, nargs="+", help="Default: the five study seeds")
     run_parser.add_argument("--device", choices=["cuda", "mps"], required=True)
@@ -1343,12 +1377,12 @@ def run(args: argparse.Namespace, parser: argparse.ArgumentParser) -> int:
             for split, value in splits.items():
                 print(f"{source} {split}: {value['rows']} rows, sha256 {value['sha256']}")
     elif args.action == "lexical":
-        print(json.dumps(lexical(config, args.study)))
+        print(json.dumps(lexical(config, args.study, jobs=args.jobs)))
     elif args.action == "run":
         seeds = args.seeds or config["seeds"]
         sweep(config, args.study, seeds, args.stage, args.device, microbatch=args.microbatch)
     elif args.action == "evaluate":
-        evaluate(config, args.study, args.split, args.device)
+        evaluate(config, args.study, args.split, args.device, jobs=args.jobs)
     else:
         summary = report(config, args.study, args.split)
         args.output.parent.mkdir(parents=True, exist_ok=True)

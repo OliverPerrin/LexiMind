@@ -12,6 +12,7 @@ from torch import nn
 from src.models.adapters import (
     LoRAConfig,
     LoRALinear,
+    _keep_largest,
     attach_lora,
     extract_effective_delta,
     materialize_merge,
@@ -225,6 +226,16 @@ def test_ties_sign_conflicts_zero_votes_and_aligned_nonzero_means():
     torch.testing.assert_close(
         trimmed.shared[SHARED[0] + ".weight"][0], torch.tensor([-5.0, 3.0, 0.0, 0.0])
     )
+
+
+def test_keeping_the_largest_entries_matches_a_stable_sort():
+    generator = torch.Generator().manual_seed(4)
+    for levels in (2, 5, 1000):  # Few distinct magnitudes force ties at the cutoff.
+        vector = torch.randint(-levels, levels + 1, (257,), generator=generator).float()
+        for keep in (1, 64, 200, 257):
+            order = vector.abs().argsort(descending=True, stable=True)[:keep]
+            expected = torch.zeros_like(vector).scatter_(0, order, vector[order])
+            assert torch.equal(_keep_largest(vector, keep), expected)
 
 
 def test_ties_trims_globally_across_projections_with_deterministic_magnitude_ties():
