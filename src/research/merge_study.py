@@ -35,6 +35,7 @@ from collections import Counter
 from collections.abc import Iterator
 from contextlib import contextmanager
 from pathlib import Path
+from typing import Any
 
 import numpy as np
 
@@ -637,11 +638,17 @@ def predict(config, model, ids, tasks, pad, device, batch_size) -> dict[str, np.
     return {task: np.concatenate(values)[inverse] for task, values in outputs.items()}
 
 
-def _predict_split(config, model, tokenizer, tasks, split, device, batch_size, root) -> dict:
+def _predict_split(
+    config, model, tokenizer, tasks, split, device, batch_size, root, encoded: dict | None = None
+) -> dict:
+    """Predict one split; pass the same ``encoded`` dict again to reuse its token ids."""
     result: dict[str, np.ndarray] = {}
+    encoded = {} if encoded is None else encoded
     for source in sorted({config["tasks"][task]["source"] for task in tasks}):
-        rows = load(config, source, split, root)
-        ids = _encode(tokenizer, rows, config["model"]["max_length"])
+        if (source, split) not in encoded:
+            rows = load(config, source, split, root)
+            encoded[source, split] = _encode(tokenizer, rows, config["model"]["max_length"])
+        ids = encoded[source, split]
         source_tasks = [task for task in tasks if config["tasks"][task]["source"] == source]
         result |= predict(
             config, model, ids, source_tasks, tokenizer.pad_token_id, device, batch_size
@@ -884,7 +891,7 @@ def merge(
     root: Path = ROOT,
 ) -> dict:
     """Merge one seed's specialists; density and scale are chosen on dev_select."""
-    from dataclasses import replace
+    import torch
 
     from src.models.adapters import materialize_merge, merge_deltas
 
@@ -907,26 +914,32 @@ def merge(
         for source in {spec["source"] for spec in config["tasks"].values()}
     }
 
-    def predictions(merged, split):
-        model = materialize_merge(base, merged, private_tasks=tasks).to(torch_device)
+    settings, best, searched = config["merge"][method], None, []
+    model: Any = None
+    encoded: dict = {}
+
+    def predictions(shared, scale, split):
+        # Candidates differ only in the shared weights, so one checked model serves them all.
+        with torch.no_grad():
+            for name, value in shared.items():
+                model.get_parameter(name).copy_(base.get_parameter(name) + value * scale)
         return _predict_split(
-            config, model, tokenizer, tasks, split, torch_device, EVAL_BATCH, root
+            config, model, tokenizer, tasks, split, torch_device, EVAL_BATCH, root, encoded
         )
 
-    settings, best, searched = config["merge"][method], None, []
     for density in settings["densities"]:
         unit = merge_deltas(deltas, method=method, density=density)
+        if model is None:
+            model = materialize_merge(base, unit, private_tasks=tasks).to(torch_device)
         for scale in settings["scales"]:
-            shared = {name: value * scale for name, value in unit.shared.items()}
-            merged = replace(unit, shared=shared, scale=scale)
-            selected = predictions(merged, select_split)
+            selected = predictions(unit.shared, scale, select_split)
             score = primary_score(config, selected, rows, vocab)
             searched.append({"density": density, "scale": scale, "score": score})
             print(f"  {method} density {density} scale {scale}: {score:.4f}", flush=True)
             if best is None or score > best[0]:
-                best = (score, merged, selected)
+                best = (score, density, scale, unit.shared, selected)
     assert best is not None
-    _, merged, selected = best
+    _, density, scale, shared, selected = best
     sources = sum((Counter(run["examples_by_source"]) for run in specialists), Counter())
     result = {
         "kind": "merged",
@@ -934,9 +947,9 @@ def merge(
         "tasks": tasks,
         "seed": seed,
         "method": method,
-        "density": merged.density,
-        "scale": merged.scale,
-        "scale_at_grid_edge": merged.scale in (min(settings["scales"]), max(settings["scales"])),
+        "density": density,
+        "scale": scale,
+        "scale_at_grid_edge": scale in (min(settings["scales"]), max(settings["scales"])),
         "updates": sum(run["updates"] for run in specialists),
         "examples": sum(run["examples"] for run in specialists),
         "examples_by_source": dict(sources),
@@ -946,7 +959,9 @@ def merge(
         **_provenance(config, "merged", root),
     }
     _write_run(
-        output, result, {select_split: selected, report_split: predictions(merged, report_split)}
+        output,
+        result,
+        {select_split: selected, report_split: predictions(shared, scale, report_split)},
     )
     return result
 
@@ -990,6 +1005,7 @@ def evaluate(
     from src.models.adapters import materialize_merge, merge_deltas
 
     runtime = None
+    encoded: dict = {}
     for path in _run_paths(output):
         run = _read_run(config, path, root)
         if (path / f"{split}.npz").exists():
@@ -1021,6 +1037,7 @@ def evaluate(
                 torch_device,
                 EVAL_BATCH,
                 root,
+                encoded,
             )
         _save_split(path, split, probabilities)
 
