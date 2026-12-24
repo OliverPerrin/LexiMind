@@ -346,6 +346,27 @@ def test_a_checkpoint_that_does_not_match_is_ignored(study, monkeypatch, change)
     assert json.loads((output / "genre/run.json").read_text())["resumed"] == 0
 
 
+def test_chunks_cover_the_batch_within_the_memory_bound_and_keep_the_gradient(study):
+    lengths = [3, 9, 20, 40, 41, 100, 300, 512]
+    chunks = merge_study._chunks(lengths, 1, 512)
+    assert chunks[:2] == [range(7, 8), range(6, 7)] and len(chunks) < len(lengths)
+    assert sorted(i for chunk in chunks for i in chunk) == list(range(8))
+    assert all(len(c) * -(-lengths[c[-1]] // 8) * 8 <= 512 for c in chunks)
+    assert merge_study._chunks([5] * 32, 8, 512) == [range(0, 32)]  # Short texts share one pass.
+
+    config, output = study
+    config["model"]["lora"]["dropout"] = config["model"]["head"]["dropout"] = 0.0
+    config["model"]["max_length"] = 8  # One pass now holds one text or the whole batch of four.
+    spec = plan(config, "primary")["full/joint"]
+    adapters = []
+    for microbatch in (1, 4):  # Without dropout, how a batch is split must not matter.
+        with merge_study._new_run(output / f"chunk-{microbatch}") as partial:
+            merge_study.train(config, "full/joint", spec, 17, "cpu", partial, microbatch=microbatch)
+        adapters.append(torch.load(output / f"chunk-{microbatch}" / "adapter.pt"))
+    for name, value in adapters[0].items():
+        torch.testing.assert_close(value, adapters[1][name], atol=1e-4, rtol=1e-3)
+
+
 def test_batched_predictions_return_in_row_order(study):
     config, _ = study
     cfg, device, _, tokenizer = merge_study._runtime(config, "cpu", None)

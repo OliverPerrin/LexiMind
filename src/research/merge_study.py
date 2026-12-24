@@ -625,6 +625,22 @@ def _batch(ids: list[list[int]], indices, pad: int, device):
     return tokens, tokens != pad
 
 
+def _chunks(lengths: list[int], microbatch: int, max_length: int) -> list[range]:
+    """Split a batch sorted by length into runs of similar texts, longest first.
+
+    Each chunk holds at most as many padded tokens as ``microbatch`` texts of ``max_length``,
+    so memory is bounded as before, but short texts share one pass. A pass costs about 50 ms
+    of CPU time on the RTX 4070 machine however short its texts are.
+    """
+    chunks, end = [], len(lengths)
+    while end:
+        width = -(-lengths[end - 1] // 8) * 8
+        size = min(end, max(1, microbatch * max_length // width))
+        chunks.append(range(end - size, end))
+        end -= size
+    return chunks
+
+
 def predict(config, model, ids, tasks, pad, device, batch_size) -> dict[str, np.ndarray]:
     """Sigmoid probabilities for multi-label tasks and softmax for distribution tasks."""
     import torch
@@ -864,9 +880,10 @@ def train(
         indices, stream["order"] = stream["order"][:batch_size], stream["order"][batch_size:]
         # Chunks of similar length need little padding and leave the batch gradient unchanged.
         indices.sort(key=lambda i: len(stream["ids"][i]))
+        lengths = [len(stream["ids"][i]) for i in indices]
         seen: dict[str, list] = {task: [] for task in stream["truth"]}
-        for begin in range(0, batch_size, microbatch):
-            chunk = indices[begin : begin + microbatch]
+        for members in _chunks(lengths, microbatch, config["model"]["max_length"]):
+            chunk = [indices[i] for i in members]
             tokens, mask = _batch(stream["ids"], chunk, tokenizer.pad_token_id, torch_device)
             with torch.autocast(
                 torch_device.type, dtype=torch.bfloat16, enabled=torch_device.type == "cuda"
@@ -1330,7 +1347,7 @@ def configure_parser(parser: argparse.ArgumentParser) -> None:
     run_parser.add_argument("--seeds", type=int, nargs="+", help="Default: the five study seeds")
     run_parser.add_argument("--device", choices=["cuda", "mps"], required=True)
     run_parser.add_argument(
-        "--microbatch", type=int, help="Gradient-accumulation chunk; must divide the batch"
+        "--microbatch", type=int, help="Memory bound: full-length texts per pass; divides the batch"
     )
     evaluate_parser.add_argument("--split", default="test", choices=SPLITS[1:])
     evaluate_parser.add_argument("--device", choices=["cuda", "mps"], required=True)
