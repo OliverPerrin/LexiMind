@@ -204,7 +204,7 @@ def study(tmp_path, monkeypatch):
     config["model"]["lora"]["rank"] = 2
     config["training"] |= {"batch_size": 4, "microbatch": 2, "lr": 0.02}
     config["budget"]["specialist_updates"] = {"full": 8, "quarter": 2}
-    config["merge"]["ties"] = {"densities": [0.5], "scales": [0.5, 1.0]}
+    config["merge"]["ties"] = {"densities": [0.2, 0.5], "scales": [0.5, 1.0]}
     config["merge"]["task_arithmetic"]["scales"] = [0.5, 1.0]
     config["seeds"] = [17, 29]
     config["lexical"] |= {"C_grid": [1, 4], "min_df": 1}
@@ -266,7 +266,7 @@ def test_miniature_study_resumes_reloads_and_reports_paired_contrasts(study, mon
     assert summary["seeds"] == [17, 29] and not summary["pilot"]
     costs = summary["costs"]
     assert costs["full/joint"]["examples"] == costs["full/ties"]["examples"] == 3 * 8 * 4
-    assert costs["full/ties"]["selection_examples"] == 2 * (24 + 24)
+    assert costs["full/ties"]["selection_examples"] == 2 * 2 * (24 + 24)
     assert costs["full/joint"]["examples_by_source"] == {"bgc": 64, "cr4": 32}
     for task, entry in summary["tasks"].items():
         metric, arms = entry["primary_metric"], entry["arms"]
@@ -284,6 +284,66 @@ def test_miniature_study_resumes_reloads_and_reports_paired_contrasts(study, mon
         for method in ("task_arithmetic", "ties")
     }
     assert not any(value["final"] for value in summary["answer"].values())  # Not the test split.
+
+
+def test_interrupted_training_resumes_exactly(study, monkeypatch):
+    config, output = study
+    config["model"]["lora"]["dropout"] = 0.3  # Resuming must also restore the dropout draws.
+    spec = plan(config, "primary")["full/joint"]
+    monkeypatch.setattr(merge_study, "CHECKPOINT_SECONDS", 0)
+
+    def attempt(name, stop_at=None):
+        calls, original = [], torch.nn.utils.clip_grad_norm_
+
+        def clip(*args, **kwargs):
+            calls.append(1)
+            if len(calls) == stop_at:
+                raise KeyboardInterrupt
+            return original(*args, **kwargs)
+
+        with monkeypatch.context() as patch, merge_study._new_run(output / name) as partial:
+            patch.setattr(torch.nn.utils, "clip_grad_norm_", clip)
+            merge_study.train(config, "full/joint", spec, 17, "cpu", partial)
+        return len(calls)
+
+    assert attempt("whole") == spec["updates"]
+    for _ in range(2):  # Stopped twice, both times in the middle of an update.
+        with pytest.raises(KeyboardInterrupt):
+            attempt("stopped", stop_at=6)
+    assert attempt("stopped") == spec["updates"] - 2 * 5
+
+    whole, stopped = (torch.load(output / name / "adapter.pt") for name in ("whole", "stopped"))
+    assert whole.keys() == stopped.keys()
+    assert all(torch.equal(whole[name], stopped[name]) for name in whole)
+    runs = [json.loads((output / name / "run.json").read_text()) for name in ("whole", "stopped")]
+    assert runs[0]["curve"] == runs[1]["curve"]
+    assert [run["resumed"] for run in runs] == [0, 2]
+    assert not list(output.rglob("checkpoint*"))
+
+
+@pytest.mark.parametrize("change", ["seed", "source", "damage"])
+def test_a_checkpoint_that_does_not_match_is_ignored(study, monkeypatch, change):
+    config, output = study
+    spec = plan(config, "primary")["full/genre"]
+    with merge_study._new_run(output / "expected") as partial:
+        merge_study.train(config, "full/genre", spec, 17, "cpu", partial)
+    partial = output / "genre.partial"
+    partial.mkdir()
+    with monkeypatch.context() as patch, pytest.raises(OSError):
+        patch.setattr(merge_study, "_write_run", lambda *_: (_ for _ in ()).throw(OSError))
+        if change == "source":
+            patch.setattr(merge_study, "SOURCE_SHA256", "other code")
+        seed = 29 if change == "seed" else 17
+        merge_study.train(config, "full/genre", spec, seed, "cpu", partial)
+    assert (partial / "checkpoint.pt").exists()
+    if change == "damage":
+        content = (partial / "checkpoint.pt").read_bytes()
+        (partial / "checkpoint.pt").write_bytes(content[: len(content) // 2])
+    with merge_study._new_run(output / "genre") as path:
+        merge_study.train(config, "full/genre", spec, 17, "cpu", path)
+    first, second = (torch.load(output / name / "adapter.pt") for name in ("expected", "genre"))
+    assert all(torch.equal(first[name], second[name]) for name in first)
+    assert json.loads((output / "genre/run.json").read_text())["resumed"] == 0
 
 
 def test_batched_predictions_return_in_row_order(study):

@@ -16,7 +16,8 @@ The test split stays sealed until ``test_sealed`` is set to false in the protoco
     python scripts/research.py merge-study report outputs/merge-study/v2 --output report.json
     python scripts/research.py merge-study evaluate outputs/merge-study/v2 --device cuda
 
-``run`` skips finished runs, so an interrupted sweep continues with the same command.
+``run`` skips finished runs and resumes a training run from its last checkpoint, so an
+interrupted sweep continues with the same command.
 """
 
 from __future__ import annotations
@@ -26,6 +27,7 @@ import csv
 import gzip
 import hashlib
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -35,6 +37,7 @@ from collections import Counter
 from collections.abc import Iterator
 from contextlib import contextmanager
 from pathlib import Path
+from typing import Any
 
 import numpy as np
 
@@ -48,10 +51,19 @@ from .io import file_hash, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 CONFIG = ROOT / "configs/research/merge_study.json"
+CHECKPOINT, CHECKPOINT_SECONDS = "checkpoint.pt", 120
+# The code as it was when this process started; edits and pulls during a long sweep come later.
+SOURCE_SHA256 = hashlib.sha256(
+    "".join(
+        f"{path.relative_to(ROOT)} {file_hash(path)}\n"
+        for path in sorted((ROOT / "src").rglob("*.py"))
+    ).encode()
+).hexdigest()
 SPLITS = ("train", "dev_select", "dev_report", "test")
 MERGES = ("task_arithmetic", "ties")
 PROTOCOL = ("tasks", "model", "training", "budget", "merge")
 EVAL_BATCH = 64
+LEXICAL_JOBS = 4  # All cores slowed tests sixfold and training by a third on shared machines.
 
 
 # --------------------------------------------------------------------- data
@@ -388,6 +400,7 @@ def _provenance(config: dict, kind: str, root: Path) -> dict:
     return {
         "study_id": config["study_id"],
         "protocol_sha256": protocol_digest(config, kind, root),
+        "source_sha256": SOURCE_SHA256,
         "commit": git("rev-parse", "HEAD"),
         "uncommitted_code": bool(git("status", "--porcelain", "--", "src", "configs", "scripts")),
     }
@@ -402,13 +415,18 @@ def _read_run(config: dict, path: Path, root: Path) -> dict:
 
 @contextmanager
 def _new_run(path: Path) -> Iterator[Path]:
-    """A directory that takes its final name only once the run has finished."""
+    """A directory that takes its final name only once the run has finished.
+
+    An interrupted run leaves its training checkpoint behind for the next attempt.
+    """
     partial = path.with_name(path.name + ".partial")
-    if partial.exists():
-        shutil.rmtree(partial)
-    partial.mkdir(parents=True)
+    partial.mkdir(parents=True, exist_ok=True)
+    for left in partial.iterdir():
+        if left.name != CHECKPOINT:
+            shutil.rmtree(left) if left.is_dir() else left.unlink()
     yield partial
     partial.rename(path)
+    (path / CHECKPOINT).unlink(missing_ok=True)
 
 
 def _save_split(path: Path, split: str, probabilities: dict) -> None:
@@ -449,12 +467,12 @@ def _features(config: dict, source: str, splits: tuple[str, ...], root: Path):
     return rows, features
 
 
-def _fit_lexical(spec: dict, c: float, features, truth: np.ndarray):
+def _fit_lexical(spec: dict, c: float, features, truth: np.ndarray, jobs: int):
     from sklearn.linear_model import LogisticRegression
     from sklearn.multiclass import OneVsRestClassifier
 
     if spec["type"] == "multi_label":
-        model = OneVsRestClassifier(LogisticRegression(C=c, solver="liblinear"), n_jobs=-1)
+        model = OneVsRestClassifier(LogisticRegression(C=c, solver="liblinear"), n_jobs=jobs)
         return model.fit(features, truth)
     # Annotator counts become sample weights: a soft-label cross-entropy.
     row, label = np.nonzero(truth)
@@ -463,7 +481,7 @@ def _fit_lexical(spec: dict, c: float, features, truth: np.ndarray):
     )
 
 
-def lexical(config: dict, output: Path, root: Path = ROOT) -> dict:
+def lexical(config: dict, output: Path, root: Path = ROOT, jobs: int = LEXICAL_JOBS) -> dict:
     """TF-IDF logistic regression per task; C is chosen on dev_select."""
     evaluation = config["evaluation"]
     splits = (evaluation["selection_split"], evaluation["report_split"])
@@ -482,7 +500,7 @@ def lexical(config: dict, output: Path, root: Path = ROOT) -> dict:
                 ones = np.ones((1, len(select)))
                 best = None
                 for c in config["lexical"]["C_grid"]:
-                    model = _fit_lexical(spec, c, features["train"], train)
+                    model = _fit_lexical(spec, c, features["train"], train, jobs)
                     probs = model.predict_proba(features[splits[0]])
                     if spec["type"] == "multi_label":
                         support = evaluation["min_label_support"]
@@ -502,7 +520,9 @@ def lexical(config: dict, output: Path, root: Path = ROOT) -> dict:
     return result
 
 
-def _predict_lexical(config: dict, run: dict, split: str, root: Path) -> dict[str, np.ndarray]:
+def _predict_lexical(
+    config: dict, run: dict, split: str, root: Path, jobs: int
+) -> dict[str, np.ndarray]:
     """Refit each task at its chosen C and predict one more split."""
     vocab = vocabulary(config, root)
     result = {}
@@ -512,7 +532,7 @@ def _predict_lexical(config: dict, run: dict, split: str, root: Path) -> dict[st
             spec = config["tasks"][task]
             if spec["source"] == source:
                 truth = targets(rows["train"], task, vocab[task])
-                model = _fit_lexical(spec, run["C"][task], features["train"], truth)
+                model = _fit_lexical(spec, run["C"][task], features["train"], truth, jobs)
                 result[task] = model.predict_proba(features[split]).astype(np.float32)
     return result
 
@@ -634,11 +654,17 @@ def predict(config, model, ids, tasks, pad, device, batch_size) -> dict[str, np.
     return {task: np.concatenate(values)[inverse] for task, values in outputs.items()}
 
 
-def _predict_split(config, model, tokenizer, tasks, split, device, batch_size, root) -> dict:
+def _predict_split(
+    config, model, tokenizer, tasks, split, device, batch_size, root, encoded: dict | None = None
+) -> dict:
+    """Predict one split; pass the same ``encoded`` dict again to reuse its token ids."""
     result: dict[str, np.ndarray] = {}
+    encoded = {} if encoded is None else encoded
     for source in sorted({config["tasks"][task]["source"] for task in tasks}):
-        rows = load(config, source, split, root)
-        ids = _encode(tokenizer, rows, config["model"]["max_length"])
+        if (source, split) not in encoded:
+            rows = load(config, source, split, root)
+            encoded[source, split] = _encode(tokenizer, rows, config["model"]["max_length"])
+        ids = encoded[source, split]
         source_tasks = [task for task in tasks if config["tasks"][task]["source"] == source]
         result |= predict(
             config, model, ids, source_tasks, tokenizer.pad_token_id, device, batch_size
@@ -691,6 +717,52 @@ def task_loss(kind: str, logits, truth):
         return losses.sum(dim=1).mean()
     target = truth / truth.sum(dim=1, keepdim=True)
     return -(target * F.log_softmax(logits, dim=-1)).sum(dim=1).mean()
+
+
+def _random_state(device) -> dict:
+    """The generators that dropout draws from."""
+    import torch
+
+    state = {"cpu": torch.get_rng_state()}
+    if device.type in ("cuda", "mps"):
+        state[device.type] = getattr(torch, device.type).get_rng_state()
+    return state
+
+
+def _set_random_state(state: dict) -> None:
+    import torch
+
+    torch.set_rng_state(state["cpu"])
+    for name in state.keys() - {"cpu"}:
+        getattr(torch, name).set_rng_state(state[name])
+
+
+def _save_checkpoint(path: Path, state: dict) -> None:
+    import torch
+
+    # An interruption, or a power cut, never leaves half a file under the final name.
+    with path.with_suffix(".tmp").open("wb") as stream:
+        torch.save(state, stream)
+        stream.flush()
+        os.fsync(stream.fileno())
+    os.replace(path.with_suffix(".tmp"), path)
+
+
+def _load_checkpoint(path: Path, identity: dict) -> dict | None:
+    """The saved state of the same run, or None to start over."""
+    import torch
+
+    if not path.exists():
+        return None
+    try:
+        state: dict = torch.load(path, map_location="cpu", weights_only=True)
+        same = state["identity"] == identity
+    except Exception as error:  # A damaged file must not block every later attempt.
+        print(f"  ignoring an unreadable checkpoint: {error!r}", flush=True)
+        return None
+    if not same:
+        print("  ignoring a checkpoint from another run or version of the code", flush=True)
+    return state if same else None
 
 
 def train(
@@ -760,17 +832,39 @@ def train(
 
     torch.manual_seed(seed)  # Dropout draws; LoRA and head initialisation are seeded above.
     model.train()
-    synchronize()
-    started = time.perf_counter()
     running: dict[str, list[float]] = {task: [] for task in tasks}
-    for step, source in enumerate(batches):
-        stream = streams[source]
+    identity = {
+        "protocol_sha256": protocol_digest(config, "neural", root),
+        "run": [arm, seed, updates, microbatch, torch_device.type, *pattern],
+        "source_sha256": SOURCE_SHA256,  # A run never mixes two versions of the code.
+        "runtime_sha256": hashlib.sha256(str(cfg).encode()).hexdigest(),
+    }
+    first, seconds, resumed = 0, 0.0, 0
+    trained = {name: p for name, p in model.named_parameters() if p.requires_grad}
+    state = _load_checkpoint(output / CHECKPOINT, identity)
+    if state is not None:
+        with torch.no_grad():
+            for name, parameter in trained.items():
+                parameter.copy_(state["parameters"][name])
+        optimizer.load_state_dict(state["optimizer"])
+        schedule.load_state_dict(state["schedule"])
+        generator.set_state(state["generator"])
+        for source, order in state["orders"].items():
+            streams[source]["order"] = order
+        first, seconds, resumed = state["step"], state["seconds"], state["resumed"] + 1
+        curve, running = state["curve"], state["running"]
+        _set_random_state(state["random"])
+        print(f"  resuming after update {first}/{updates}", flush=True)
+    synchronize()
+    started = saved = time.perf_counter()
+    for step in range(first, updates):
+        stream = streams[batches[step]]
         if len(stream["order"]) < batch_size:
             stream["order"].extend(torch.randperm(len(stream["ids"]), generator=generator).tolist())
         indices, stream["order"] = stream["order"][:batch_size], stream["order"][batch_size:]
         # Chunks of similar length need little padding and leave the batch gradient unchanged.
         indices.sort(key=lambda i: len(stream["ids"][i]))
-        seen = dict.fromkeys(stream["truth"], 0.0)
+        seen: dict[str, list] = {task: [] for task in stream["truth"]}
         for begin in range(0, batch_size, microbatch):
             chunk = indices[begin : begin + microbatch]
             tokens, mask = _batch(stream["ids"], chunk, tokenizer.pad_token_id, torch_device)
@@ -791,8 +885,11 @@ def train(
                 }
             torch.stack(list(losses.values())).sum().backward()
             for task, loss in losses.items():
-                seen[task] += loss.item()
-        for task, value in seen.items():
+                seen[task].append(loss.detach())
+        # One transfer per update: reading every chunk's loss made the GPU finish it first.
+        chunks = torch.stack([torch.stack(values) for values in seen.values()]).tolist()
+        for task, values in zip(seen, chunks, strict=True):
+            value = sum(values)
             if not math.isfinite(value):
                 raise FloatingPointError(f"Nonfinite {task} loss at update {step}")
             running[task].append(value)
@@ -806,8 +903,26 @@ def train(
             running = {task: [] for task in tasks}
             shown = "  ".join(f"{task} {value:.4f}" for task, value in means.items())
             print(f"  update {step + 1}/{updates}  {shown}", flush=True)
+        if time.perf_counter() - saved >= CHECKPOINT_SECONDS or step + 1 == updates:
+            synchronize()
+            state = {
+                "identity": identity,
+                "step": step + 1,
+                "seconds": seconds + time.perf_counter() - started,
+                "resumed": resumed,
+                "parameters": {name: p.detach().cpu() for name, p in trained.items()},
+                "optimizer": optimizer.state_dict(),
+                "schedule": schedule.state_dict(),
+                "generator": generator.get_state(),
+                "orders": {source: stream["order"] for source, stream in streams.items()},
+                "curve": curve,
+                "running": running,
+                "random": _random_state(torch_device),
+            }
+            _save_checkpoint(output / CHECKPOINT, state)
+            saved = time.perf_counter()
     synchronize()
-    seconds = time.perf_counter() - started
+    seconds += time.perf_counter() - started
     evaluation = config["evaluation"]
     probabilities = {
         split: _predict_split(
@@ -827,6 +942,7 @@ def train(
         },
         "microbatch": microbatch,
         "train_seconds": seconds,
+        "resumed": resumed,
         "device": torch.cuda.get_device_name(torch_device)
         if torch_device.type == "cuda"
         else torch_device.type,
@@ -878,7 +994,7 @@ def merge(
     root: Path = ROOT,
 ) -> dict:
     """Merge one seed's specialists; density and scale are chosen on dev_select."""
-    from dataclasses import replace
+    import torch
 
     from src.models.adapters import materialize_merge, merge_deltas
 
@@ -901,26 +1017,32 @@ def merge(
         for source in {spec["source"] for spec in config["tasks"].values()}
     }
 
-    def predictions(merged, split):
-        model = materialize_merge(base, merged, private_tasks=tasks).to(torch_device)
+    settings, best, searched = config["merge"][method], None, []
+    model: Any = None
+    encoded: dict = {}
+
+    def predictions(shared, scale, split):
+        # Candidates differ only in the shared weights, so one checked model serves them all.
+        with torch.no_grad():
+            for name, value in shared.items():
+                model.get_parameter(name).copy_(base.get_parameter(name) + value * scale)
         return _predict_split(
-            config, model, tokenizer, tasks, split, torch_device, EVAL_BATCH, root
+            config, model, tokenizer, tasks, split, torch_device, EVAL_BATCH, root, encoded
         )
 
-    settings, best, searched = config["merge"][method], None, []
     for density in settings["densities"]:
         unit = merge_deltas(deltas, method=method, density=density)
+        if model is None:
+            model = materialize_merge(base, unit, private_tasks=tasks).to(torch_device)
         for scale in settings["scales"]:
-            shared = {name: value * scale for name, value in unit.shared.items()}
-            merged = replace(unit, shared=shared, scale=scale)
-            selected = predictions(merged, select_split)
+            selected = predictions(unit.shared, scale, select_split)
             score = primary_score(config, selected, rows, vocab)
             searched.append({"density": density, "scale": scale, "score": score})
             print(f"  {method} density {density} scale {scale}: {score:.4f}", flush=True)
             if best is None or score > best[0]:
-                best = (score, merged, selected)
+                best = (score, density, scale, unit.shared, selected)
     assert best is not None
-    _, merged, selected = best
+    _, density, scale, shared, selected = best
     sources = sum((Counter(run["examples_by_source"]) for run in specialists), Counter())
     result = {
         "kind": "merged",
@@ -928,9 +1050,9 @@ def merge(
         "tasks": tasks,
         "seed": seed,
         "method": method,
-        "density": merged.density,
-        "scale": merged.scale,
-        "scale_at_grid_edge": merged.scale in (min(settings["scales"]), max(settings["scales"])),
+        "density": density,
+        "scale": scale,
+        "scale_at_grid_edge": scale in (min(settings["scales"]), max(settings["scales"])),
         "updates": sum(run["updates"] for run in specialists),
         "examples": sum(run["examples"] for run in specialists),
         "examples_by_source": dict(sources),
@@ -940,7 +1062,9 @@ def merge(
         **_provenance(config, "merged", root),
     }
     _write_run(
-        output, result, {select_split: selected, report_split: predictions(merged, report_split)}
+        output,
+        result,
+        {select_split: selected, report_split: predictions(shared, scale, report_split)},
     )
     return result
 
@@ -972,18 +1096,26 @@ def sweep(
                     train(config, arm, spec, seed, device, partial, root, microbatch)
 
 
-def evaluate(config: dict, output: Path, split: str, device: str, root: Path = ROOT) -> None:
+def evaluate(
+    config: dict,
+    output: Path,
+    split: str,
+    device: str,
+    root: Path = ROOT,
+    jobs: int = LEXICAL_JOBS,
+) -> None:
     """Predict one more split with every finished run, without any retraining."""
     from src.models.adapters import materialize_merge, merge_deltas
 
     runtime = None
+    encoded: dict = {}
     for path in _run_paths(output):
         run = _read_run(config, path, root)
         if (path / f"{split}.npz").exists():
             continue
         print(f"{path}: {split}", flush=True)
         if run["kind"] == "lexical":
-            probabilities = _predict_lexical(config, run, split, root)
+            probabilities = _predict_lexical(config, run, split, root, jobs)
         else:
             runtime = runtime or _runtime(config, device, root)
             cfg, torch_device, snapshot, tokenizer = runtime
@@ -1008,6 +1140,7 @@ def evaluate(config: dict, output: Path, split: str, device: str, root: Path = R
                 torch_device,
                 EVAL_BATCH,
                 root,
+                encoded,
             )
         _save_split(path, split, probabilities)
 
@@ -1186,6 +1319,13 @@ def configure_parser(parser: argparse.ArgumentParser) -> None:
         command.add_argument(
             "study", type=Path, help="Study directory, e.g. outputs/merge-study/v2"
         )
+    for command in (lexical_parser, evaluate_parser):
+        command.add_argument(
+            "--jobs",
+            type=int,
+            default=LEXICAL_JOBS,
+            help="CPU processes for the TF-IDF fits; -1 takes every core (default: %(default)s)",
+        )
     run_parser.add_argument("--stage", choices=["primary", "secondary"], default="primary")
     run_parser.add_argument("--seeds", type=int, nargs="+", help="Default: the five study seeds")
     run_parser.add_argument("--device", choices=["cuda", "mps"], required=True)
@@ -1220,12 +1360,12 @@ def run(args: argparse.Namespace, parser: argparse.ArgumentParser) -> int:
             for split, value in splits.items():
                 print(f"{source} {split}: {value['rows']} rows, sha256 {value['sha256']}")
     elif args.action == "lexical":
-        print(json.dumps(lexical(config, args.study)))
+        print(json.dumps(lexical(config, args.study, jobs=args.jobs)))
     elif args.action == "run":
         seeds = args.seeds or config["seeds"]
         sweep(config, args.study, seeds, args.stage, args.device, microbatch=args.microbatch)
     elif args.action == "evaluate":
-        evaluate(config, args.study, args.split, args.device)
+        evaluate(config, args.study, args.split, args.device, jobs=args.jobs)
     else:
         summary = report(config, args.study, args.split)
         args.output.parent.mkdir(parents=True, exist_ok=True)
