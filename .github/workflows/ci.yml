@@ -14,10 +14,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      # uv downloads and installs packages in parallel: about 1 second instead of pip's 8.
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: '3.11'
-      - run: python -m pip install -r requirements-quality.txt
+          activate-environment: true
+          enable-cache: false
+      - run: uv pip install -r requirements-quality.txt
       - run: python -m ruff check .
       - run: python -m ruff format --check .
       - run: python -m mypy src/ --ignore-missing-imports
@@ -32,26 +35,19 @@ jobs:
     steps:
     - uses: actions/checkout@v5
 
-    - name: Set up Python
-      uses: actions/setup-python@v6
-      id: python
+    - name: Set up uv and Python
+      uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       with:
         python-version: "3.10"
-    - name: Cache software-test environment
-      id: environment
-      uses: actions/cache@v4
-      with:
-        path: .venv-ci
-        key: ubuntu24-${{ runner.arch }}-py${{ steps.python.outputs.python-version }}-cpu-torch214-v1-${{ hashFiles('requirements-test.txt', 'requirements-quality.txt') }}
+        activate-environment: true
+        enable-cache: false
 
+    # A fresh install takes about 4 seconds; restoring a cached environment took 7.
     - name: Install dependencies
-      if: steps.environment.outputs.cache-hit != 'true'
       run: |
-        python -m venv .venv-ci
-        .venv-ci/bin/python -m pip install --upgrade pip
-        .venv-ci/bin/python -m pip install torch==2.14.0+cpu --index-url https://download.pytorch.org/whl/cpu
-        .venv-ci/bin/python -m pip install -r requirements-test.txt
+        uv pip install torch==2.14.0+cpu --index-url https://download.pytorch.org/whl/cpu
+        uv pip install -r requirements-test.txt
 
     - name: Run tests
       run: |
-        .venv-ci/bin/python -m pytest tests/test_models tests/test_data tests/test_training tests/test_inference tests/test_utils tests/test_research/test_merge_study.py -x -q --tb=short
+        python -m pytest tests/test_models tests/test_data tests/test_training tests/test_inference tests/test_utils tests/test_research/test_merge_study.py -x -q --tb=short

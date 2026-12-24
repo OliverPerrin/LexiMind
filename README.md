@@ -89,12 +89,12 @@ npm run build
 npx playwright install chromium && npm run test:e2e
 ```
 
-Python checks for the catalogue and research tooling:
+Python checks for the catalogue and research tooling, using [uv](https://docs.astral.sh/uv/):
 
 ```sh
-python3 -m venv .venv
+uv venv --python 3.11
 source .venv/bin/activate
-python -m pip install -r requirements-quality.txt
+uv pip install -r requirements-quality.txt
 python -m pytest tests/test_catalog tests/test_research -q
 ```
 
