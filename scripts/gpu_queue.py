@@ -6,8 +6,10 @@
 The command starts once the card has been idle for ``--idle-minutes``. It is stopped within
 seconds when another process opens the GPU or takes one of the ``--lock`` files, and starts
 again after the next idle spell, until it exits by itself. The locks are only ever read, so
-jobs that queue on them never wait for this one. GPU use by Windows programs shows up only as
-memory and utilisation, which delay a start but do not stop a running command.
+jobs that queue on them never wait for this one. Stopping the queue stops the command too.
+
+Windows programs and other users' processes show up only as memory and utilisation. Those
+delay a start but do not stop a running command.
 
 Exit status: the command's own, or 75 if the deadline passed first.
 """
@@ -15,6 +17,7 @@ Exit status: the command's own, or 75 if the deadline passed first.
 from __future__ import annotations
 
 import argparse
+import ctypes
 import os
 import signal
 import subprocess
@@ -29,12 +32,23 @@ GPU_DEVICES = ("/dev/dxg", "/dev/nvidia0")
 SMI = ("nvidia-smi", "/usr/lib/wsl/lib/nvidia-smi")
 
 
-def lock_held(path: Path, table: Path = Path("/proc/locks")) -> bool:
+def lock_held(path: Path, proc: Path = Path("/proc")) -> bool:
     """Whether any process holds a lock on the file, without touching the lock."""
-    if not path.exists():
+    try:
+        inode = f":{path.stat().st_ino} "
+    except OSError:
         return False
-    inode = f":{path.stat().st_ino} "
-    return any(inode in line for line in table.read_text().splitlines())
+    if inode in (proc / "locks").read_text():
+        return True
+    # The table omits locks whose taker has exited, as in `exec 9>lock; flock 9`. The process
+    # that still has the file open lists them.
+    for info in proc.glob("[0-9]*/fdinfo/*"):
+        try:
+            if any(inode in line for line in info.read_text().splitlines() if "lock:" in line):
+                return True
+        except OSError:
+            continue
+    return False
 
 
 def gpu_user(own_session: int, proc: Path = Path("/proc")) -> str | None:
@@ -45,11 +59,17 @@ def gpu_user(own_session: int, proc: Path = Path("/proc")) -> str | None:
             name, _, fields = (process / "stat").read_text().rpartition(")")
             if int(fields.split()[3]) == own_session or name.endswith("(nvidia-smi"):
                 continue  # Looking at the card is not using it.
-            if any(os.readlink(fd) in GPU_DEVICES for fd in (process / "fd").iterdir()):
-                command = (process / "cmdline").read_text().replace("\0", " ").strip()
-                return f"process {process.name}: {command[:120]}"
+            files = list((process / "fd").iterdir())
         except (OSError, IndexError, ValueError):
             continue  # The process ended or belongs to another user.
+        for file in files:
+            try:
+                if os.readlink(file) not in GPU_DEVICES:
+                    continue
+                command = (process / "cmdline").read_text(errors="replace")
+            except OSError:
+                continue  # This file was closed during the scan.
+            return f"process {process.name}: {command.replace(chr(0), ' ').strip()[:120]}"
     return None
 
 
@@ -71,39 +91,66 @@ def card_load() -> str | None:
     return "nvidia-smi gave no reading"
 
 
+def _stop_group(child: subprocess.Popen, grace: float = 5) -> None:
+    """End the command and everything it started, including workers that ignore SIGTERM."""
+    for number in (signal.SIGTERM, signal.SIGKILL):
+        try:
+            os.killpg(child.pid, number)
+        except (ProcessLookupError, PermissionError):  # Nothing is left to stop.
+            break
+        if number == signal.SIGTERM and child.poll() is None:
+            try:
+                child.wait(grace)
+            except subprocess.TimeoutExpired:
+                pass
+    child.wait()
+
+
+def _die_with_queue() -> None:
+    """Linux ends the command even if the queue itself is killed outright."""
+    ctypes.CDLL(None).prctl(1, signal.SIGKILL)  # PR_SET_PDEATHSIG
+
+
 def run_until_needed(
-    command: list[str], needed: Callable[[int], str | None], say: Callable[[str], None]
+    command: list[str],
+    needed: Callable[[int], str | None],
+    say: Callable[[str], None],
+    poll: float = 2,
 ) -> int | None:
     """Run the command; None means it was stopped because someone else needs the card."""
     child = subprocess.Popen(
         command,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
-        text=True,
+        encoding="utf-8",
+        errors="replace",
         start_new_session=True,
+        preexec_fn=_die_with_queue if sys.platform == "linux" else None,
     )
     assert child.stdout is not None
     output = child.stdout
-    reader = threading.Thread(target=lambda: [say(line.rstrip()) for line in output], daemon=True)
+
+    def copy_output() -> None:
+        for line in output:
+            try:
+                say(line.rstrip())
+            except OSError:
+                pass  # Keep reading: a full pipe would block the command on the GPU.
+
+    reader = threading.Thread(target=copy_output, daemon=True)
     reader.start()
     reason = None
     try:
         while child.poll() is None and reason is None:
-            time.sleep(2)
+            time.sleep(poll)
             reason = needed(child.pid)
+        finished = child.poll()
     finally:
-        if child.poll() is None:
-            os.killpg(child.pid, signal.SIGTERM)
-            try:
-                child.wait(5)
-            except subprocess.TimeoutExpired:
-                os.killpg(child.pid, signal.SIGKILL)
-                child.wait()
+        _stop_group(child)
     reader.join(5)
-    if reason is not None:
+    if finished is None:
         say(f"STOPPED for {reason}")
-        return None
-    return child.returncode
+    return finished
 
 
 def queue(
@@ -128,12 +175,14 @@ def queue(
         elif clock() - quiet_since >= idle:
             say("STARTED")
             status = launch()
-            if status is not None:
+            if status == 0 or (status is not None and busy() is None):
                 say(f"FINISHED with status {status}")
                 return status
+            if status is not None:  # For example, another job took the memory first.
+                say(f"FAILED with status {status} while the card was in use; will try again")
             quiet_since, was_busy = None, None
             continue
-        sleep(15)
+        sleep(min(15, max(idle, 0.1)))
     say("GAVE UP at the deadline")
     return GAVE_UP
 
@@ -147,6 +196,9 @@ def main() -> int:
     parser.add_argument("command", nargs="+", help="Put -- before the command")
     args = parser.parse_args()
     locks = [path.expanduser() for path in args.lock]
+    for number in (signal.SIGTERM, signal.SIGHUP):
+        if signal.getsignal(number) != signal.SIG_IGN:  # nohup ignores SIGHUP on purpose.
+            signal.signal(number, lambda received, _: sys.exit(128 + received))
 
     def needed(session: int) -> str | None:
         held = next((path for path in locks if lock_held(path)), None)
@@ -159,7 +211,7 @@ def main() -> int:
             log.write(f"{time.strftime('%m-%d %H:%M:%S')} {text}\n")
 
         return queue(
-            busy=lambda: needed(os.getsid(0)) or card_load(),
+            busy=lambda: needed(-1) or card_load(),
             launch=lambda: run_until_needed(args.command, needed, say),
             say=say,
             idle=args.idle_minutes * 60,
