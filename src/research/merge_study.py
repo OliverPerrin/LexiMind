@@ -16,7 +16,8 @@ The test split stays sealed until ``test_sealed`` is set to false in the protoco
     python scripts/research.py merge-study report outputs/merge-study/v2 --output report.json
     python scripts/research.py merge-study evaluate outputs/merge-study/v2 --device cuda
 
-``run`` skips finished runs, so an interrupted sweep continues with the same command.
+``run`` skips finished runs and resumes a training run from its last checkpoint, so an
+interrupted sweep continues with the same command.
 """
 
 from __future__ import annotations
@@ -26,6 +27,7 @@ import csv
 import gzip
 import hashlib
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -49,6 +51,14 @@ from .io import file_hash, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 CONFIG = ROOT / "configs/research/merge_study.json"
+CHECKPOINT, CHECKPOINT_SECONDS = "checkpoint.pt", 120
+# The code as it was when this process started; edits and pulls during a long sweep come later.
+SOURCE_SHA256 = hashlib.sha256(
+    "".join(
+        f"{path.relative_to(ROOT)} {file_hash(path)}\n"
+        for path in sorted((ROOT / "src").rglob("*.py"))
+    ).encode()
+).hexdigest()
 SPLITS = ("train", "dev_select", "dev_report", "test")
 MERGES = ("task_arithmetic", "ties")
 PROTOCOL = ("tasks", "model", "training", "budget", "merge")
@@ -390,6 +400,7 @@ def _provenance(config: dict, kind: str, root: Path) -> dict:
     return {
         "study_id": config["study_id"],
         "protocol_sha256": protocol_digest(config, kind, root),
+        "source_sha256": SOURCE_SHA256,
         "commit": git("rev-parse", "HEAD"),
         "uncommitted_code": bool(git("status", "--porcelain", "--", "src", "configs", "scripts")),
     }
@@ -404,13 +415,18 @@ def _read_run(config: dict, path: Path, root: Path) -> dict:
 
 @contextmanager
 def _new_run(path: Path) -> Iterator[Path]:
-    """A directory that takes its final name only once the run has finished."""
+    """A directory that takes its final name only once the run has finished.
+
+    An interrupted run leaves its training checkpoint behind for the next attempt.
+    """
     partial = path.with_name(path.name + ".partial")
-    if partial.exists():
-        shutil.rmtree(partial)
-    partial.mkdir(parents=True)
+    partial.mkdir(parents=True, exist_ok=True)
+    for left in partial.iterdir():
+        if left.name != CHECKPOINT:
+            shutil.rmtree(left) if left.is_dir() else left.unlink()
     yield partial
     partial.rename(path)
+    (path / CHECKPOINT).unlink(missing_ok=True)
 
 
 def _save_split(path: Path, split: str, probabilities: dict) -> None:
@@ -703,6 +719,52 @@ def task_loss(kind: str, logits, truth):
     return -(target * F.log_softmax(logits, dim=-1)).sum(dim=1).mean()
 
 
+def _random_state(device) -> dict:
+    """The generators that dropout draws from."""
+    import torch
+
+    state = {"cpu": torch.get_rng_state()}
+    if device.type in ("cuda", "mps"):
+        state[device.type] = getattr(torch, device.type).get_rng_state()
+    return state
+
+
+def _set_random_state(state: dict) -> None:
+    import torch
+
+    torch.set_rng_state(state["cpu"])
+    for name in state.keys() - {"cpu"}:
+        getattr(torch, name).set_rng_state(state[name])
+
+
+def _save_checkpoint(path: Path, state: dict) -> None:
+    import torch
+
+    # An interruption, or a power cut, never leaves half a file under the final name.
+    with path.with_suffix(".tmp").open("wb") as stream:
+        torch.save(state, stream)
+        stream.flush()
+        os.fsync(stream.fileno())
+    os.replace(path.with_suffix(".tmp"), path)
+
+
+def _load_checkpoint(path: Path, identity: dict) -> dict | None:
+    """The saved state of the same run, or None to start over."""
+    import torch
+
+    if not path.exists():
+        return None
+    try:
+        state: dict = torch.load(path, map_location="cpu", weights_only=True)
+        same = state["identity"] == identity
+    except Exception as error:  # A damaged file must not block every later attempt.
+        print(f"  ignoring an unreadable checkpoint: {error!r}", flush=True)
+        return None
+    if not same:
+        print("  ignoring a checkpoint from another run or version of the code", flush=True)
+    return state if same else None
+
+
 def train(
     config: dict,
     arm: str,
@@ -770,11 +832,33 @@ def train(
 
     torch.manual_seed(seed)  # Dropout draws; LoRA and head initialisation are seeded above.
     model.train()
-    synchronize()
-    started = time.perf_counter()
     running: dict[str, list[float]] = {task: [] for task in tasks}
-    for step, source in enumerate(batches):
-        stream = streams[source]
+    identity = {
+        "protocol_sha256": protocol_digest(config, "neural", root),
+        "run": [arm, seed, updates, microbatch, torch_device.type, *pattern],
+        "source_sha256": SOURCE_SHA256,  # A run never mixes two versions of the code.
+        "runtime_sha256": hashlib.sha256(str(cfg).encode()).hexdigest(),
+    }
+    first, seconds, resumed = 0, 0.0, 0
+    trained = {name: p for name, p in model.named_parameters() if p.requires_grad}
+    state = _load_checkpoint(output / CHECKPOINT, identity)
+    if state is not None:
+        with torch.no_grad():
+            for name, parameter in trained.items():
+                parameter.copy_(state["parameters"][name])
+        optimizer.load_state_dict(state["optimizer"])
+        schedule.load_state_dict(state["schedule"])
+        generator.set_state(state["generator"])
+        for source, order in state["orders"].items():
+            streams[source]["order"] = order
+        first, seconds, resumed = state["step"], state["seconds"], state["resumed"] + 1
+        curve, running = state["curve"], state["running"]
+        _set_random_state(state["random"])
+        print(f"  resuming after update {first}/{updates}", flush=True)
+    synchronize()
+    started = saved = time.perf_counter()
+    for step in range(first, updates):
+        stream = streams[batches[step]]
         if len(stream["order"]) < batch_size:
             stream["order"].extend(torch.randperm(len(stream["ids"]), generator=generator).tolist())
         indices, stream["order"] = stream["order"][:batch_size], stream["order"][batch_size:]
@@ -819,8 +903,26 @@ def train(
             running = {task: [] for task in tasks}
             shown = "  ".join(f"{task} {value:.4f}" for task, value in means.items())
             print(f"  update {step + 1}/{updates}  {shown}", flush=True)
+        if time.perf_counter() - saved >= CHECKPOINT_SECONDS or step + 1 == updates:
+            synchronize()
+            state = {
+                "identity": identity,
+                "step": step + 1,
+                "seconds": seconds + time.perf_counter() - started,
+                "resumed": resumed,
+                "parameters": {name: p.detach().cpu() for name, p in trained.items()},
+                "optimizer": optimizer.state_dict(),
+                "schedule": schedule.state_dict(),
+                "generator": generator.get_state(),
+                "orders": {source: stream["order"] for source, stream in streams.items()},
+                "curve": curve,
+                "running": running,
+                "random": _random_state(torch_device),
+            }
+            _save_checkpoint(output / CHECKPOINT, state)
+            saved = time.perf_counter()
     synchronize()
-    seconds = time.perf_counter() - started
+    seconds += time.perf_counter() - started
     evaluation = config["evaluation"]
     probabilities = {
         split: _predict_split(
@@ -840,6 +942,7 @@ def train(
         },
         "microbatch": microbatch,
         "train_seconds": seconds,
+        "resumed": resumed,
         "device": torch.cuda.get_device_name(torch_device)
         if torch_device.type == "cuda"
         else torch_device.type,
