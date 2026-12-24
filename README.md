@@ -98,7 +98,7 @@ uv pip install -r requirements-quality.txt
 python -m pytest tests/test_catalog tests/test_research -q
 ```
 
-Model tests need a PyTorch build for your machine plus `requirements-test.txt`. They use synthetic inputs and check the software, not model quality. Deployment is covered in [docs/deployment.md](docs/deployment.md); only `web/` is deployed to Vercel.
+Model tests need a PyTorch build for your machine plus `requirements-test.txt`. With both installed, `python scripts/check.py` runs lint, types and every test in parallel. The model tests use synthetic inputs and check the software, not model quality. Deployment is covered in [docs/deployment.md](docs/deployment.md); only `web/` is deployed to Vercel.
 
 ### Layout
 
