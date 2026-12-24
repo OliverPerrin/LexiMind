@@ -389,7 +389,6 @@ def _compatible(specialists: Sequence[EffectiveDelta]) -> tuple[EffectiveDelta, 
     return values
 
 
-@torch.no_grad()
 def _keep_largest(vector: torch.Tensor, keep: int) -> torch.Tensor:
     """Zero all but the ``keep`` largest magnitudes; at the cutoff, earlier entries win.
 
@@ -402,6 +401,7 @@ def _keep_largest(vector: torch.Tensor, keep: int) -> torch.Tensor:
     return torch.where(kept, vector, 0.0)
 
 
+@torch.no_grad()
 def merge_deltas(
     specialists: Sequence[EffectiveDelta],
     *,

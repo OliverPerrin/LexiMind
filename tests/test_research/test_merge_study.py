@@ -204,7 +204,7 @@ def study(tmp_path, monkeypatch):
     config["model"]["lora"]["rank"] = 2
     config["training"] |= {"batch_size": 4, "microbatch": 2, "lr": 0.02}
     config["budget"]["specialist_updates"] = {"full": 8, "quarter": 2}
-    config["merge"]["ties"] = {"densities": [0.5], "scales": [0.5, 1.0]}
+    config["merge"]["ties"] = {"densities": [0.2, 0.5], "scales": [0.5, 1.0]}
     config["merge"]["task_arithmetic"]["scales"] = [0.5, 1.0]
     config["seeds"] = [17, 29]
     config["lexical"] |= {"C_grid": [1, 4], "min_df": 1}
@@ -266,7 +266,7 @@ def test_miniature_study_resumes_reloads_and_reports_paired_contrasts(study, mon
     assert summary["seeds"] == [17, 29] and not summary["pilot"]
     costs = summary["costs"]
     assert costs["full/joint"]["examples"] == costs["full/ties"]["examples"] == 3 * 8 * 4
-    assert costs["full/ties"]["selection_examples"] == 2 * (24 + 24)
+    assert costs["full/ties"]["selection_examples"] == 2 * 2 * (24 + 24)
     assert costs["full/joint"]["examples_by_source"] == {"bgc": 64, "cr4": 32}
     for task, entry in summary["tasks"].items():
         metric, arms = entry["primary_metric"], entry["arms"]
