@@ -44,6 +44,7 @@ flag does not prove actual reading or the truth of a label.
 
 CR4-NarrEmote character labels and EmoBank reader sentence scores may help transfer;
 neither substitutes for this target. ACRec-style review-derived requests are useful
-weak/design evidence, not independent prospective test queries. Schemas and explicit
-fixture rules live in `src/research/annotations.py`; production and synthetic data
-must remain distinguishable.
+weak/design evidence, not independent prospective test queries.
+
+No study using this guide is planned. The code that validated annotations was removed in
+December 2026; Git history keeps it.

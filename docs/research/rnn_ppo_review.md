@@ -40,7 +40,7 @@ There is no missing stream of past observations in this short infilling task:
 the visible context is already provided. Adding hidden-state memory alone will
 not supply missing lexical knowledge, trustworthy labels or successful samples.
 The current experiment also supplies no reader-session reward. Keep its outcomes
-separate from [book-field evaluation](book_discovery_review.md) and recommendation
+separate from book-field evaluation and recommendation
 quality.
 
 ## Four different choices
@@ -109,7 +109,7 @@ and book features, plus a simulator that updates user state and returns feedback
 Keep source text acquisition and neural book encoding outside the simulator's
 inner loop. A masked fixed candidate pool is practical for a pilot, but its
 ranking claim is conditional on that pool and cannot replace the full eligible
-catalogue evaluation required by [book admission](book_admission_contract.md).
+catalogue evaluation required by book admission.
 
 Before learning, verify action-mask consistency between sampling and scoring,
 reward/terminal buffer clearing, deterministic reset/replay, and hidden-state
@@ -187,7 +187,7 @@ cannot manufacture correct sampled completions from an uninformative reward.
 Do not claim an RNN/PPO improvement, successful PufferLib installation, current
 MPS support for PufferLib, whole-book comprehension, matched-compute superiority
 or recommendation quality from this review. The accepted
-[MTL/merging study](study_decisions.md) remains separate. Changing to a recurrent
+[MTL/merging study](README.md) remains separate. Changing to a recurrent
 backbone would require fresh adapter/head/merge compatibility controls, not a
 silent substitution into the T5 experiment.
 
