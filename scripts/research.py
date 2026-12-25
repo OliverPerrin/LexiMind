@@ -14,8 +14,6 @@ if str(ROOT) not in sys.path:
 # A command module exposes configure_parser(parser) and run(args, parser).
 # Keep imports lazy: even top-level help must work without the model stack.
 COMMANDS = {
-    "status": ("status", "Inspect preparation evidence and remaining admission gates"),
-    "snapshot": ("snapshot", "Snapshot reviewed preparation files and code hashes"),
     "bgc-source": ("bgc_source", "Audit the pinned BGC source archive"),
     "bgc-groups": ("bgc_groups", "Prepare conservative BGC identity groups"),
     "book-fields": ("book_fields", "Prepare partial book-field label references"),
@@ -34,8 +32,6 @@ COMMANDS = {
     "field-review": ("field_review", "Prepare or validate authored field reviews"),
     "review": ("src.research.review_app", "Build or import the local human-review worksheet"),
     "book-partitions": ("book_partitions", "Prepare the candidate work-group partition overlay"),
-    "annotation": ("annotation", "Plan, create or validate a book annotation packet"),
-    "ledger": ("ledger", "Validate a proposed or observed compute ledger"),
     "data-audit": ("data_audit", "Audit retained legacy processed data"),
     "ag-news": ("ag_news", "Reproduce the optional AG News source control"),
     "goemotions": ("goemotions", "Reproduce the optional GoEmotions source control"),

@@ -82,6 +82,6 @@ committed package lock establish the web dependencies.
    research is paused; implementation tests do not determine recommendation quality.
 5. Once research is resumed, compare a pretrained embedding retrieval baseline with
    MTL-derived features. Keep judgement/evaluation data out of training and model
-   selection. See `docs/eval_protocol.md` for the draft research protocol.
+   selection.
 
 There is no paid compute or training requirement for browsing this release.

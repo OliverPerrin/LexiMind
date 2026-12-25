@@ -15,11 +15,9 @@ Original processed data, source files and model inputs were not rewritten.
 
 Candidate preparers use verified local caches; `--fetch` explicitly enables source
 acquisition. The auditor separately reads `data/processed`. Raw candidate text stays
-in ignored `data/research_candidates/` and never enters
-the preparation manifest. arXiv re-indexing is substantial disk/decompression work.
+in ignored `data/research_candidates/`. arXiv re-indexing is substantial disk/decompression work.
 
 ```sh
-python scripts/research.py status --check-archive
 python scripts/research.py goemotions
 python scripts/research.py ag-news
 python scripts/research.py arxiv
@@ -29,7 +27,7 @@ python scripts/research.py data-audit
 Preparers pin provider files, shared helper/script hashes and stable source
 identities. Source/data/index files are created once or byte-verified. Some manifests,
 audit reports and partition reports are deliberately regenerated; review their diffs
-before refreshing preparation hashes. The manifests carry file sizes, hashes, terms,
+before committing them. The manifests carry file sizes, hashes, terms,
 normalization rules, overlap counts and commands' input boundaries.
 
 ## Candidate role assignments

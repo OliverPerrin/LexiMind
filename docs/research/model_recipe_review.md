@@ -1,6 +1,6 @@
 # Model recipes: reference findings
 
-The working experiment is in [study_decisions.md](study_decisions.md); current
+The working experiment is in [the research index](README.md); current
 training-data choices belong in [dataset_decisions.md](dataset_decisions.md).
 [model_literature.json](../../research/preparation/model_literature.json) preserves
 nine primary sources, versions, reading scope, claim locators and available hashes.
@@ -49,8 +49,7 @@ all experts for this study. Detailed source-specific qualifications remain in th
 
 ## RL extension: reviewed through 2 October 2026
 
-The [18-source register](../../research/preparation/rl_methods.json) records exact
-versions, reading scope and implementation limits. RL is a separate, disabled
+The register of the 18 sources read for this section is in Git history. RL is a separate, disabled
 extension; the four supervised/merge controls remain the first comparison.
 
 | Direction | Decision |

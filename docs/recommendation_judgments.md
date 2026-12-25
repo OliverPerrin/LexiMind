@@ -43,8 +43,7 @@ to create a positive grade. Freeze rubric/pooling decisions before comparison.
 Use nDCG@10 with gains `[0,1,3,7]`, log2 discount and all eligible works. A separately
 frozen pool-conditional analysis may be secondary; unjudged pairs are not negatives
 and cannot establish full-catalogue recall. Report evidence/label coverage and hard
-violations. The [protocol](eval_protocol.md) fixes the comparison boundary.
+violations.
 
-The empty preparation packet remains separate from future collection, partition,
-eligibility and review receipts. Exact fields and synthetic fixtures live in
-`src/research/annotations.py`, `src/research/book_admission.py` and their tests.
+No study using this rubric is planned. The code that validated judgments was removed in
+December 2026; Git history keeps it.

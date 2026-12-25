@@ -14,6 +14,16 @@ def test_retained_historical_reports_match_their_original_hashes():
         assert check_file(ROOT, item) == []
 
 
+def test_protocols_of_published_experiments_are_unchanged():
+    results = [path.read_text() for path in (ROOT / "research/results").glob("*.json")]
+    protocols = set((ROOT / "configs/research").glob("*.json"))
+    protocols.remove(ROOT / "configs/research/merge_study.json")  # Its results are still to come.
+    assert protocols
+    for path in protocols:
+        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        assert any(digest in result for result in results), path.name
+
+
 def test_safe_path_rejects_parent_absolute_and_symlink_escape(tmp_path):
     (tmp_path / "escape").symlink_to(tmp_path.parent, target_is_directory=True)
     for name in ("../outside.json", "/tmp/outside.json", "escape/outside.json"):
