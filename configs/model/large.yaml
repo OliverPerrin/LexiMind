@@ -9,3 +9,5 @@ dropout: 0.1
 activation: gated-gelu  # T5/FLAN-T5 uses gated-gelu (GELU with gating)
 use_pretrained: true
 pretrained_model_name: google/flan-t5-large
+use_relative_position_bias: true  # As in T5; inference needs the same value as training
+gradient_checkpointing: false

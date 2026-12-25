@@ -355,6 +355,7 @@ def test_entrypoints_reject_unset_data_before_tokenizers_or_gpu(tmp_path, monkey
             "device": "cuda",
             "data": {"processed": {"topic": None}},
             "training": {"trainer": {"tasks": ["topic"]}},
+            "checkpoint_out": "checkpoints/best.pt",
         }
     )
     for entrypoint in (train, profile_training):
@@ -537,13 +538,17 @@ def test_resume_rejects_missing_or_different_label_order_before_gpu_or_tokenizer
 
     write_rows(tmp_path / "train.jsonl", [{"text": "training", "topic": "B"}])
     (tmp_path / "labels.json").write_text('["B", "A"]')
+    checkpoint = tmp_path / "run" / "synthetic.pt"
+    checkpoint.parent.mkdir()
+    checkpoint.write_bytes(b"never loaded")
     cfg = OmegaConf.create(
         {
             "seed": 17,
             "device": "cuda",
             "data": {"processed": {"topic": str(tmp_path)}},
             "training": {"trainer": {"tasks": ["topic"]}},
-            "resume_from": "synthetic.pt",
+            "checkpoint_out": str(tmp_path / "new" / "best.pt"),
+            "resume_from": str(checkpoint),
             "resume_labels": None,
         }
     )

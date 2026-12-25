@@ -111,7 +111,7 @@ def rouge_like(predictions: Sequence[str], references: Sequence[str]) -> float:
             scores.append(0.0)
             continue
         overlap = len(set(pred_tokens) & set(ref_tokens))
-        scores.append(overlap / len(ref_tokens))
+        scores.append(overlap / len(set(ref_tokens)))
     return sum(scores) / len(scores)
 
 
@@ -156,11 +156,8 @@ def calculate_bertscore(
     if not predictions or not references:
         return {"precision": 0.0, "recall": 0.0, "f1": 0.0}
 
-    try:
-        from bert_score import score as bert_score  # type: ignore[import-not-found]
-    except ImportError:
-        print("Warning: bert-score not installed. Run: pip install bert-score")
-        return {"precision": 0.0, "recall": 0.0, "f1": 0.0}
+    # Let a missing package stop the run: a score of 0.0 would look measured.
+    from bert_score import score as bert_score  # type: ignore[import-not-found]
 
     # Auto-detect device
     if device is None:
@@ -200,11 +197,7 @@ def calculate_rouge(
     if not predictions or not references:
         return {"rouge1": 0.0, "rouge2": 0.0, "rougeL": 0.0}
 
-    try:
-        from rouge_score import rouge_scorer
-    except ImportError:
-        print("Warning: rouge-score not installed. Run: pip install rouge-score")
-        return {"rouge1": 0.0, "rouge2": 0.0, "rougeL": 0.0}
+    from rouge_score import rouge_scorer  # As above: a missing package must stop the run.
 
     scorer = rouge_scorer.RougeScorer(["rouge1", "rouge2", "rougeL"], use_stemmer=True)
 
@@ -398,7 +391,7 @@ def tune_per_class_thresholds(
     Args:
         logits: Raw model logits (batch, num_classes)
         targets: Binary target labels (batch, num_classes)
-        thresholds: Candidate thresholds to try (default: 0.1 to 0.9 by 0.05)
+        thresholds: Candidate thresholds to try (default: 0.1 to 0.85 by 0.05)
 
     Returns:
         Tuple of (best_thresholds_per_class, resulting_macro_f1)
