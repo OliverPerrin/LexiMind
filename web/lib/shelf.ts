@@ -1,6 +1,6 @@
 /** Portable, local-only reading preferences. Unknown catalogue IDs are retained. */
 export const SHELF_STORAGE_KEY = "leximind.reading-shelf.v1";
-export const SHELF_FORMAT = "leximind.reading-shelf";
+const SHELF_FORMAT = "leximind.reading-shelf";
 export const MAX_SHELF_BYTES = 256_000;
 export const MAX_SHELF_ENTRIES = 2_000;
 export const SHELF_KEYS = ["saved", "favorites", "dismissed"] as const;
@@ -18,16 +18,9 @@ const isRecord = (value: unknown): value is Record<string, unknown> =>
 const byteLength = (value: string) =>
   new TextEncoder().encode(value).byteLength;
 
-export class ShelfDataError extends Error {
-  constructor(message: string) {
-    super(message);
-    this.name = "ShelfDataError";
-  }
-}
-
 export function validateShelf(value: unknown): ShelfPreferences {
   if (!isRecord(value))
-    throw new ShelfDataError(
+    throw new Error(
       "The shelf must contain reading list, favourite, and hidden book lists.",
     );
   const result = emptyShelf();
@@ -38,7 +31,7 @@ export function validateShelf(value: unknown): ShelfPreferences {
       entries.length > MAX_SHELF_ENTRIES ||
       !entries.every(validId)
     ) {
-      throw new ShelfDataError(
+      throw new Error(
         `The ${key} list must contain no more than ${MAX_SHELF_ENTRIES.toLocaleString("en-GB")} valid Open Library work IDs.`,
       );
     }
@@ -50,13 +43,13 @@ export function validateShelf(value: unknown): ShelfPreferences {
 function parseJson(text: string): unknown {
   // Check length before parsing; callers also check File.size before reading an upload.
   if (text.length > MAX_SHELF_BYTES || byteLength(text) > MAX_SHELF_BYTES)
-    throw new ShelfDataError(
+    throw new Error(
       "This shelf file is too large. The maximum size is 256 KB.",
     );
   try {
     return JSON.parse(text);
   } catch {
-    throw new ShelfDataError(
+    throw new Error(
       "This file is not valid JSON. Choose a LexiMind shelf export.",
     );
   }
@@ -65,9 +58,9 @@ function parseJson(text: string): unknown {
 export function parseShelfImport(text: string): ShelfPreferences {
   const value = parseJson(text);
   if (!isRecord(value) || value.format !== SHELF_FORMAT)
-    throw new ShelfDataError("This is not a LexiMind shelf export.");
+    throw new Error("This is not a LexiMind shelf export.");
   if (value.version !== 1)
-    throw new ShelfDataError(
+    throw new Error(
       "This shelf export uses an unsupported version. Your current shelf has not changed.",
     );
   if (
@@ -75,7 +68,7 @@ export function parseShelfImport(text: string): ShelfPreferences {
     value.exportedAt.length > 40 ||
     !Number.isFinite(Date.parse(value.exportedAt))
   )
-    throw new ShelfDataError("The shelf export has an invalid export date.");
+    throw new Error("The shelf export has an invalid export date.");
   return validateShelf(value.preferences);
 }
 
@@ -83,7 +76,7 @@ export function exportShelf(
   preferences: ShelfPreferences,
   now = new Date(),
 ): string {
-  const result = JSON.stringify(
+  return JSON.stringify(
     {
       format: SHELF_FORMAT,
       version: 1,
@@ -93,9 +86,6 @@ export function exportShelf(
     null,
     2,
   );
-  if (byteLength(result) > MAX_SHELF_BYTES)
-    throw new ShelfDataError("This shelf is too large to export as one file.");
-  return result;
 }
 
 export function shelfIds(preferences: ShelfPreferences): string[] {
@@ -139,7 +129,7 @@ export function setShelfPreference(
   enabled: boolean,
 ): ShelfPreferences {
   if (!validId(id))
-    throw new ShelfDataError("This book has an invalid catalogue identity.");
+    throw new Error("This book has an invalid catalogue identity.");
   const hasId = current[key].includes(id);
   const entries =
     hasId === enabled
@@ -148,7 +138,7 @@ export function setShelfPreference(
         ? [...current[key], id]
         : current[key].filter((value) => value !== id);
   if (entries.length > MAX_SHELF_ENTRIES)
-    throw new ShelfDataError(
+    throw new Error(
       "This shelf is full. Export it before removing a few entries.",
     );
   const dismissed =
@@ -161,7 +151,7 @@ export function setShelfPreference(
 }
 
 type StorageReader = Pick<Storage, "getItem">;
-export type StoredShelf = {
+type StoredShelf = {
   preferences: ShelfPreferences;
   status: "ok" | "empty" | "invalid" | "unavailable";
 };
@@ -181,7 +171,7 @@ export function readStoredShelf(storage: StorageReader | null): StoredShelf {
   }
 }
 
-export type ShelfSnapshot = {
+type ShelfSnapshot = {
   preferences: ShelfPreferences;
   ready: boolean;
   error: "invalid" | "unavailable" | "write" | null;

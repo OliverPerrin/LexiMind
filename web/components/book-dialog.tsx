@@ -112,24 +112,18 @@ export function BookDialog({
               <h3>Follow a thread</h3>
               <div className="subject-tags">
                 {book.subjects.slice(0, 12).map((subject) => (
-                  <a
+                  <Link
                     key={subject}
                     href={`/?subject=${encodeURIComponent(subject)}`}
-                    onClick={(event) => {
-                      if (
-                        !event.metaKey &&
-                        !event.ctrlKey &&
-                        !event.shiftKey &&
-                        !event.altKey
-                      ) {
-                        event.preventDefault();
-                        onSubject(subject);
-                      }
+                    prefetch={false}
+                    onNavigate={(event) => {
+                      event.preventDefault();
+                      onSubject(subject);
                     }}
                     aria-label={`Browse books about ${subject}`}
                   >
                     {subject}
-                  </a>
+                  </Link>
                 ))}
               </div>
             </div>
@@ -176,23 +170,6 @@ export function BookDialog({
                   </a>
                   .
                 </>
-              )}
-              {book.descriptionSource &&
-              book.descriptionSource !== book.source.url &&
-              /^https:\/\//.test(book.descriptionSource) ? (
-                <>
-                  {" "}
-                  <a
-                    href={book.descriptionSource}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Description source
-                  </a>
-                  .
-                </>
-              ) : (
-                ""
               )}
             </p>
           </div>

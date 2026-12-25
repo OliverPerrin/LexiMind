@@ -14,24 +14,12 @@ function strings(value: unknown): value is string[] {
   return Array.isArray(value) && value.every(text) && new Set(value).size === value.length;
 }
 
+// The importer checks both strictly; these stop only unsafe links and unreadable dates.
 function httpsUrl(value: unknown): value is string {
-  if (typeof value !== "string" || /[\s\\]/.test(value) ||
-    !/^https:\/\/[^/?#%@]+(?:[/?#]|$)/i.test(value)) return false;
-  try {
-    const url = new URL(value);
-    return url.protocol === "https:" && Boolean(url.hostname) && !url.username && !url.password;
-  } catch { return false; }
+  return typeof value === "string" && value.startsWith("https://");
 }
-
 function timestamp(value: unknown): value is string {
-  if (typeof value !== "string") return false;
-  const match = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})(?:\.\d{1,6})?(Z|[+-]\d{2}:\d{2})$/.exec(value);
-  if (!match) return false;
-  const [year, month, day, hour, minute, second] = match.slice(1, 7).map(Number);
-  const leap = year % 4 === 0 && (year % 100 !== 0 || year % 400 === 0);
-  const monthDays = [31, leap ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
-  return year >= 1 && month >= 1 && month <= 12 && day >= 1 && day <= monthDays[month - 1] &&
-    hour <= 23 && minute <= 59 && second <= 59 && Number.isFinite(Date.parse(value));
+  return typeof value === "string" && Number.isFinite(Date.parse(value));
 }
 
 /** Reject unsupported identities/provenance; expose only fields used by the website. */
@@ -79,7 +67,7 @@ export function validateCatalog(input: unknown): Book[] {
     // Unknown source fields/hashes stay in the archive, reducing the browser payload.
     return {
       id: entry.id, title: entry.title, authors: [...entry.authors],
-      description: entry.description, descriptionSource: entry.description ? source.url as string : null,
+      description: entry.description,
       coverUrl: entry.coverUrl as string | null, genres: [...entry.genres],
       subjects: [...entry.subjects], moods: [], firstPublished: entry.firstPublished as number | null,
       ...(object(publicationSource) ? { firstPublishedSource: {
@@ -87,7 +75,6 @@ export function validateCatalog(input: unknown): Book[] {
       } } : {}),
       ...(typeof readers === "number" ? { readers } : {}),
       source: { name: "Open Library", url: source.url as string, retrievedAt: source.retrievedAt },
-      identifiers: { openLibraryWork: identifiers.openLibraryWork, isbns: [...identifiers.isbns] },
     };
   });
 }

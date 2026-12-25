@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef, useState, type ChangeEvent } from "react";
+import { useRef, useState, type ChangeEvent } from "react";
 import {
   exportShelf,
   MAX_SHELF_BYTES,
@@ -26,34 +26,23 @@ export function ShelfTransfer({
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
-  const unavailable = useMemo(
-    () => shelfIds(preferences).filter((id) => !knownIds.has(id)),
-    [preferences, knownIds],
-  );
+  const unavailable = shelfIds(preferences).filter((id) => !knownIds.has(id));
 
   function download() {
     setError("");
-    try {
-      const url = URL.createObjectURL(
-        new Blob([exportShelf(preferences)], { type: "application/json" }),
-      );
-      const anchor = document.createElement("a");
-      anchor.href = url;
-      anchor.download = `leximind-shelf-${new Date().toISOString().slice(0, 10)}.json`;
-      document.body.appendChild(anchor);
-      anchor.click();
-      anchor.remove();
-      window.setTimeout(() => URL.revokeObjectURL(url), 10_000);
-      setMessage(
-        "Your shelf export is ready to download. Keep the file to restore it in another browser.",
-      );
-    } catch (cause) {
-      setError(
-        cause instanceof Error
-          ? cause.message
-          : "The shelf could not be exported. Your saved books have not changed.",
-      );
-    }
+    const url = URL.createObjectURL(
+      new Blob([exportShelf(preferences)], { type: "application/json" }),
+    );
+    const anchor = document.createElement("a");
+    anchor.href = url;
+    anchor.download = `leximind-shelf-${new Date().toISOString().slice(0, 10)}.json`;
+    document.body.appendChild(anchor);
+    anchor.click();
+    anchor.remove();
+    window.setTimeout(() => URL.revokeObjectURL(url), 10_000);
+    setMessage(
+      "Your shelf export is ready to download. Keep the file to restore it in another browser.",
+    );
   }
 
   async function upload(event: ChangeEvent<HTMLInputElement>) {

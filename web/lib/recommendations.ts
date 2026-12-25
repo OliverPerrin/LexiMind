@@ -20,7 +20,7 @@ const canonical = (word: string): string => {
   return singular.length > 5 ? singular.replace(/e$/, "") : singular;
 };
 
-export function tokenize(text: string): string[] {
+function tokenize(text: string): string[] {
   return (normalize(text).match(/[\p{L}\p{N}]+/gu) ?? [])
     .filter(term => term.length > 1 && !STOP_WORDS.has(term)).map(canonical);
 }
@@ -285,9 +285,4 @@ export function searchBooks(books: Book[], options: RecommendationOptions = {}):
     items: ranking.selected.slice(0, limit).map(item => ({ ...item, reasons: [...item.reasons] })),
     total: ranking.candidates.length,
   };
-}
-
-/** Compatibility helper for existing callers that need only the ranked items. */
-export function recommendBooks(books: Book[], options: RecommendationOptions = {}): Recommendation[] {
-  return searchBooks(books, options).items;
 }

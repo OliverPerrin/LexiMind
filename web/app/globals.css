@@ -22,7 +22,6 @@
   --shadow-cover: 0 1px 2px #00000066, 0 10px 22px #00000073;
   --shadow-lift: 0 2px 4px #00000066, 0 22px 44px #000000a6;
   --shadow-panel: 0 30px 90px #000000a6;
-  --logo-edge: transparent;
 
   --text-2: color-mix(in srgb, var(--text) 78%, var(--bg));
   --text-3: color-mix(in srgb, var(--text) 62%, var(--bg));
@@ -123,9 +122,6 @@ summary:focus-visible,
   outline-offset: 3px;
   border-radius: 6px;
 }
-button:focus:not(:focus-visible) {
-  outline: none;
-}
 ::selection {
   background: var(--tint-strong);
 }
@@ -182,7 +178,6 @@ button:focus:not(:focus-visible) {
 }
 .logo-mark {
   flex-shrink: 0;
-  display: block;
 }
 .brand-word {
   font-size: 20px;
@@ -226,7 +221,6 @@ button:focus:not(:focus-visible) {
   line-height: 20px;
   font-weight: 650;
   min-width: 20px;
-  text-align: center;
   font-variant-numeric: tabular-nums;
 }
 .search-form {
@@ -321,7 +315,6 @@ button:focus:not(:focus-visible) {
 }
 .button-secondary {
   background: var(--tint-strong);
-  color: var(--text);
 }
 .button-secondary:hover {
   background: color-mix(in srgb, var(--text) 24%, transparent);
@@ -480,7 +473,6 @@ button:focus:not(:focus-visible) {
 
 /* ── Covers ─────────────────────────────────────────────────── */
 .book-cover {
-  width: 100%;
   aspect-ratio: 2/3;
   position: relative;
   display: flex;
@@ -492,7 +484,6 @@ button:focus:not(:focus-visible) {
   background: var(--raised);
 }
 .book-cover img {
-  display: block;
   object-fit: cover;
   width: 100%;
   height: 100%;
@@ -669,7 +660,6 @@ button:focus:not(:focus-visible) {
   padding: 0;
   display: grid;
   place-items: center;
-  color: var(--text);
   background: linear-gradient(
     90deg,
     transparent,
@@ -751,13 +741,11 @@ button:focus:not(:focus-visible) {
   min-height: 28px;
 }
 .filter-title h3,
-.mood-filter h3,
 .subject-filter label,
 .dialog-subjects h3,
 .full-book .dialog-subjects h2 {
   font-size: 14px;
   font-weight: 650;
-  color: var(--text);
   display: block;
 }
 .genre-options {
@@ -796,35 +784,9 @@ button:focus:not(:focus-visible) {
   color: var(--text);
   font-weight: 650;
 }
-.mood-filter,
 .subject-filter {
   margin-top: 26px;
 }
-.mood-filter h3 {
-  margin-bottom: 10px;
-}
-.mood-options {
-  display: flex;
-  gap: 7px;
-  flex-wrap: wrap;
-}
-.filter-chip {
-  border: 1px solid var(--line-strong);
-  border-radius: 999px;
-  padding: 6px 12px;
-  background: none;
-  font-size: 14px;
-  color: var(--text-2);
-}
-.filter-chip:hover {
-  color: var(--text);
-}
-.filter-chip.selected {
-  background: var(--tint-strong);
-  color: var(--text);
-  border-color: var(--text-3);
-}
-/* Source facets remain explicit rather than inferred emotion labels. */
 .subject-filter label {
   margin-bottom: 8px;
 }
@@ -841,7 +803,6 @@ button:focus:not(:focus-visible) {
 .subject-filter p,
 .sidebar-note p {
   font-size: 13px;
-  line-height: 1.55;
   color: var(--text-3);
   margin-top: 8px;
 }
@@ -849,9 +810,6 @@ button:focus:not(:focus-visible) {
   margin-top: 26px;
   padding-top: 20px;
   border-top: 1px solid var(--line);
-}
-.sidebar-note svg {
-  display: none;
 }
 .sidebar-note h4 {
   font-size: 14px;
@@ -1078,8 +1036,6 @@ button:focus:not(:focus-visible) {
   line-height: 1.15;
 }
 .empty-state p {
-  font-size: 16px;
-  line-height: 1.55;
   color: var(--text-2);
   max-width: 420px;
   margin: 10px 0 24px;
@@ -1102,7 +1058,6 @@ button:focus:not(:focus-visible) {
   letter-spacing: -0.02em;
 }
 .bottom-note p {
-  font-size: 16px;
   line-height: 1.5;
   color: var(--text-2);
   margin-top: 4px;
@@ -1291,7 +1246,6 @@ button:focus:not(:focus-visible) {
 .toast button {
   background: none;
   padding: 4px;
-  color: inherit;
   line-height: 0;
   border-radius: 50%;
   opacity: 0.7;
@@ -1417,7 +1371,6 @@ body:has(dialog[open]) {
   border-radius: 999px;
 }
 .dialog-description {
-  font-size: 16px;
   line-height: 1.65;
   white-space: pre-line;
   overflow-wrap: anywhere;
@@ -1542,7 +1495,6 @@ body:has(dialog[open]) {
   color: var(--text-3);
   padding: 12px 0 28px;
   line-height: 1.5;
-  min-width: 0;
 }
 .book-breadcrumb a {
   flex-shrink: 0;
@@ -1588,7 +1540,6 @@ body:has(dialog[open]) {
 }
 .full-book .dialog-description {
   font-size: 18px;
-  line-height: 1.65;
 }
 .full-book .book-tags {
   margin: 20px 0;
@@ -1823,7 +1774,6 @@ body:has(dialog[open]) {
     white-space: nowrap;
     flex-shrink: 0;
   }
-  .mood-filter,
   .subject-filter {
     margin-top: 16px;
   }
@@ -1875,7 +1825,6 @@ body:has(dialog[open]) {
   }
   .site-footer > a {
     width: 100%;
-    margin-left: 0;
   }
   .shelf-collection {
     padding-top: 24px;
@@ -1919,7 +1868,6 @@ body:has(dialog[open]) {
   }
   .dialog-inner > .cover-glow {
     left: 50%;
-    top: -60px;
     width: 340px;
     height: 400px;
     margin-left: -170px;
@@ -1990,9 +1938,6 @@ body:has(dialog[open]) {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
   *,
   *::before,
   *::after {

@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
+  createShelfStore,
   emptyShelf,
   exportShelf,
   MAX_SHELF_BYTES,
@@ -122,7 +123,6 @@ test("storage distinguishes missing, blocked and corrupt values without mutating
 });
 
 test("rapid queued updates preserve both actions and read another tab's latest changes", async () => {
-  const { createShelfStore } = await import("./shelf");
   let raw: string | null = null;
   const storage = {
     getItem: () => raw,
@@ -150,7 +150,6 @@ test("rapid queued updates preserve both actions and read another tab's latest c
   assert.deepEqual(first.getSnapshot().preferences, emptyShelf());
 });
 test("failed writes remain available and replay on latest remote data when storage recovers", async () => {
-  const { createShelfStore } = await import("./shelf");
   let raw = JSON.stringify({ ...emptyShelf(), saved: ["OL1W"] });
   let blocked = true;
   const store = createShelfStore({
@@ -183,7 +182,6 @@ test("failed writes remain available and replay on latest remote data when stora
   assert.equal(store.getSnapshot().error, null);
 });
 test("corrupt storage is retained while current-visit actions remain exportable", async () => {
-  const { createShelfStore } = await import("./shelf");
   let raw = "corrupt original";
   const store = createShelfStore({
     storage: () => ({
@@ -204,7 +202,6 @@ test("corrupt storage is retained while current-visit actions remain exportable"
   );
 });
 test("rejected operations do not poison the queue or partially mutate stored preferences", async () => {
-  const { createShelfStore } = await import("./shelf");
   let raw: string | null = null;
   const store = createShelfStore({
     storage: () => ({
@@ -227,7 +224,6 @@ test("rejected operations do not poison the queue or partially mutate stored pre
 });
 
 test("unchanged storage notifications and unrelated shelf actions keep snapshot identities stable", async () => {
-  const { createShelfStore } = await import("./shelf");
   let raw: string | null = null;
   const store = createShelfStore({
     storage: () => ({

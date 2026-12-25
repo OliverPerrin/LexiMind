@@ -13,27 +13,23 @@ export const BookCover = memo(function BookCover({
   book: Book;
   eager?: boolean;
 }) {
-  const [failedUrl, setFailedUrl] = useState<string | null>(null);
   // Open Library is occasionally slow under bursts; retry before falling back.
-  const [retry, setRetry] = useState<{ url: string; attempt: number } | null>(
-    null,
-  );
+  const [attempt, setAttempt] = useState(0);
   const timer = useRef<number | undefined>(undefined);
   const image = useRef<HTMLImageElement>(null);
   useEffect(() => () => window.clearTimeout(timer.current), []);
-  const attempt = retry?.url === book.coverUrl ? retry.attempt : 0;
   useEffect(() => {
     // A cover can fail before React attaches onError; send that event again.
     const element = image.current;
     if (element?.complete && !element.naturalWidth)
       element.dispatchEvent(new Event("error"));
-  }, [attempt, book.coverUrl]);
+  }, [attempt]);
   const tone =
     Array.from(book.id).reduce((sum, letter) => sum + letter.charCodeAt(0), 0) %
     5;
   return (
     <div className={`book-cover cover-tone-${tone}`}>
-      {book.coverUrl && failedUrl !== book.coverUrl ? (
+      {book.coverUrl && attempt <= MAX_RETRIES ? (
         // Source covers are cached independently of Next's image service; fallback remains usable offline.
         // eslint-disable-next-line @next/next/no-img-element
         <img
@@ -44,16 +40,10 @@ export const BookCover = memo(function BookCover({
           loading={eager ? "eager" : "lazy"}
           decoding="async"
           onError={() => {
-            const url = book.coverUrl;
-            if (!url) return;
-            if (attempt >= MAX_RETRIES) {
-              setFailedUrl(url);
-              return;
-            }
             window.clearTimeout(timer.current);
             timer.current = window.setTimeout(
-              () => setRetry({ url, attempt: attempt + 1 }),
-              1500 * (attempt + 1),
+              () => setAttempt(attempt + 1),
+              attempt < MAX_RETRIES ? 1500 * (attempt + 1) : 0,
             );
           }}
         />
