@@ -19,8 +19,15 @@ export const BookCover = memo(function BookCover({
     null,
   );
   const timer = useRef<number | undefined>(undefined);
+  const image = useRef<HTMLImageElement>(null);
   useEffect(() => () => window.clearTimeout(timer.current), []);
   const attempt = retry?.url === book.coverUrl ? retry.attempt : 0;
+  useEffect(() => {
+    // A cover can fail before React attaches onError; send that event again.
+    const element = image.current;
+    if (element?.complete && !element.naturalWidth)
+      element.dispatchEvent(new Event("error"));
+  }, [attempt, book.coverUrl]);
   const tone =
     Array.from(book.id).reduce((sum, letter) => sum + letter.charCodeAt(0), 0) %
     5;
@@ -31,6 +38,7 @@ export const BookCover = memo(function BookCover({
         // eslint-disable-next-line @next/next/no-img-element
         <img
           key={attempt}
+          ref={image}
           src={book.coverUrl}
           alt=""
           loading={eager ? "eager" : "lazy"}

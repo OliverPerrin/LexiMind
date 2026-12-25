@@ -65,6 +65,39 @@ test("compound science-fiction vocabulary works in queries and exclusions", () =
   assert.ok(excluded.every((result) => !result.book.genres.includes("Science fiction")));
 });
 
+test("singular and plural searches find the same books", () => {
+  const ids = (query: string) => recommendBooks(catalogue, { query }).map((result) => result.book.id).sort();
+  for (const [one, many] of [["detective", "detectives"], ["romance", "romances"], ["planet", "planets"], ["mystery", "mysteries"], ["explores", "exploring"]]) {
+    assert.ok(ids(one).length > 0, one);
+    assert.deepEqual(ids(many), ids(one), many);
+  }
+});
+
+test("nonfiction can be written with a hyphen or a space", () => {
+  const books = [...catalogue, book(6, "How Bridges Stand", "Nonfiction", "Engineers explain load, wind and steel.")];
+  for (const query of ["nonfiction", "non-fiction", "non fiction"]) {
+    assert.deepEqual(recommendBooks(books, { query }).map((result) => result.book.id), ["OL6W"], query);
+  }
+});
+
+test("exclusions accept plurals, curly apostrophes, and lists of genres", () => {
+  const books = [...catalogue, book(6, "The Red Kite", "Children's", "A child flies a kite."),
+    book(7, "The Last Train", "Thriller", "A courier is hunted across Europe.")];
+  const genres = (query: string) => new Set(recommendBooks(books, { query }).flatMap((result) => result.book.genres));
+  const without = (...excluded: string[]) =>
+    new Set(books.flatMap((item) => item.genres).filter((genre) => !excluded.includes(genre)));
+  assert.deepEqual(genres("something without thrillers"), without("Thriller"));
+  assert.deepEqual(genres("no mysteries"), without("Mystery"));
+  assert.deepEqual(genres("without children\u2019s books"), without("Children's"));
+  assert.deepEqual(genres("without romance or thrillers"), without("Romance", "Thriller"));
+  assert.deepEqual(genres("no mystery, romance, or any science fiction"), without("Mystery", "Romance", "Science fiction"));
+});
+
+test("a catalogue without genres can still be searched", () => {
+  const books = catalogue.map((item) => ({ ...item, genres: [] }));
+  assert.equal(recommendBooks(books, { query: "detective without romance" }).length, 2);
+});
+
 test("more like this excludes its seed and prefers related content", () => {
   const results = recommendBooks(catalogue, { seedIds: ["OL1W"] });
   assert.equal(results[0].book.id, "OL2W");

@@ -1,6 +1,6 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { useEffect, useSyncExternalStore } from "react";
 import { Icon } from "./icons";
 
 export const THEME_KEY = "leximind.theme";
@@ -12,10 +12,15 @@ function subscribe(onChange: () => void) {
     attributes: true,
     attributeFilter: ["data-theme"],
   });
-  window.addEventListener("storage", onChange);
+  const followOtherTabs = (event: StorageEvent) => {
+    if (event.key === THEME_KEY)
+      document.documentElement.dataset.theme =
+        event.newValue === "light" ? "light" : "dark";
+  };
+  window.addEventListener("storage", followOtherTabs);
   return () => {
     observer.disconnect();
-    window.removeEventListener("storage", onChange);
+    window.removeEventListener("storage", followOtherTabs);
   };
 }
 function currentTheme(): Theme {
@@ -30,6 +35,15 @@ export function ThemeToggle() {
     () => "dark",
   );
   const next: Theme = theme === "dark" ? "light" : "dark";
+  useEffect(() => {
+    // Browsers that colour their toolbar from the page should match the theme.
+    document
+      .querySelector('meta[name="theme-color"]')
+      ?.setAttribute(
+        "content",
+        getComputedStyle(document.documentElement).getPropertyValue("--bg"),
+      );
+  }, [theme]);
   return (
     <button
       className="theme-toggle"

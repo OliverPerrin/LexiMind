@@ -32,6 +32,7 @@ export function BookDialog({
   onSubject: (subject: string) => void;
 }) {
   const dialogRef = useRef<HTMLDialogElement>(null);
+  const pressedBackdrop = useRef(false);
   useEffect(() => {
     const dialog = dialogRef.current;
     const opener =
@@ -55,8 +56,13 @@ export function BookDialog({
         // Strict Mode may reopen after effect cleanup before its queued close event.
         if (dialogRef.current && !dialogRef.current.open) onClose();
       }}
+      onPointerDown={(event) => {
+        pressedBackdrop.current = event.target === event.currentTarget;
+      }}
       onClick={(event) => {
-        if (event.target === event.currentTarget) onClose();
+        // Selecting text and letting go outside the dialog must not close it.
+        if (pressedBackdrop.current && event.target === event.currentTarget)
+          onClose();
       }}
     >
       <div className="dialog-inner">
