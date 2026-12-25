@@ -123,32 +123,38 @@ targeted search in December 2026, not a systematic review.
 | --- | --- |
 | 1. Duplicate-aware data and closed-world labels | Done |
 | 2. Tuned TF-IDF baseline | Done |
-| 3. The four arms, secondary runs and report | Implemented; the revised code passes a miniature end-to-end study in the tests |
-| 4. Pilot on seed 7 | Waiting for the RTX 4070 |
-| 5. Five primary seeds, then the secondary runs | After the pilot |
+| 3. The four arms, secondary runs and report | Done |
+| 4. Pilot on seed 7 | Done, 22 December 2026 |
+| 5. Five primary seeds, then the secondary runs | Not started |
 | 6. Final test-split run and write-up | Last |
 
-**No neural run has finished yet**, so nothing here shows whether LoRA beats TF-IDF
-or whether merging works. The pilot uses a seed outside the study. It measures time
-and memory on the 4070 and checks that each specialist beats TF-IDF on `dev_select`.
-The training recipe may change after the pilot, but not once the five seeds start.
+The pilot uses a seed outside the study. It measured time and memory on the 4070
+and checked the specialists against TF-IDF. The training recipe may change after the
+pilot, but not once the five seeds start.
 
 ## Results so far (`dev_report`)
 
-| Task | System | Micro-F1 | Macro-F1 | Macro-AP |
-| --- | --- | --- | --- | --- |
-| Genre (7,369 books) | Tuned TF-IDF | 0.685 [0.671, 0.696] | 0.634 [0.610, 0.652] | 0.688 [0.667, 0.709] |
-| Topic (7,369 books) | Tuned TF-IDF | 0.709 [0.698, 0.722] | 0.688 [0.667, 0.706] | 0.749 [0.733, 0.769] |
+**These come from one pilot seed and are provisional.** They will not be part of the
+study averages.
 
-| Task | System | Accuracy | Macro-F1 | Annotator agreement |
-| --- | --- | --- | --- | --- |
-| Emotion (2,904 passages) | Tuned TF-IDF | 0.533 [0.514, 0.554] | 0.484 [0.461, 0.507] | 0.467 [0.452, 0.483] |
+| System, full budget | Genre macro-AP | Topic macro-AP | Emotion macro-F1 |
+| --- | --- | --- | --- |
+| Tuned TF-IDF | 0.687 [0.667, 0.710] | 0.749 [0.733, 0.769] | 0.488 [0.466, 0.511] |
+| Specialist adapter | 0.648 [0.628, 0.670] | 0.747 [0.730, 0.768] | 0.592 [0.569, 0.613] |
+| Joint adapter | 0.667 [0.646, 0.690] | 0.777 [0.760, 0.797] | 0.582 [0.561, 0.603] |
+| Merged, task arithmetic | 0.162 [0.154, 0.172] | 0.543 [0.527, 0.567] | 0.231 [0.211, 0.251] |
+| Merged, TIES | 0.181 [0.173, 0.192] | 0.518 [0.505, 0.540] | 0.308 [0.289, 0.328] |
 
-Brackets are 95% group bootstrap intervals. Erotica has 2 `dev_report`
-positives and is excluded from genre averages. For emotion, always predicting the
-most common majority label would score about 0.26 accuracy. Lexical C peaks
-inside its grid: 256 for genre and topic, 4 for emotion. The December revision
-changed neither the rows nor this baseline.
+- **Both merges fall far below the joint adapter on all three tasks.** They also do at
+  a quarter of the budget.
+- **LoRA beats TF-IDF clearly on emotion only.** On topic the joint adapter is ahead
+  and the specialist is level. On genre both are behind.
+
+Genre and topic cover 7,369 books, emotion 2,904 passages. Brackets are 95% group
+bootstrap intervals and leave out the variation between seeds. Erotica has 2
+`dev_report` positives and is excluded from genre averages. TF-IDF chose C = 4,096
+for genre, 1,024 for topic and 4 for emotion. The genre value is the largest in its
+grid, so a stronger genre baseline may exist.
 
 ## Commands
 
@@ -173,9 +179,17 @@ For the final step, set `test_sealed` to `false` in the protocol and commit that
 change. Then run `merge-study evaluate outputs/merge-study/v2 --device cuda` and
 `merge-study report` with `--split test`.
 
-`prepare` needs the BGC archive and partition overlay, which come from
-`python scripts/research.py bgc-groups` and `book-partitions`, and the CR4 file from
-the URL in the protocol, which also pins its MD5.
+`prepare` needs the CR4 file from the URL in the protocol, which also pins its MD5,
+and the BGC archive with its partition overlay. The overlay was made with the
+website's September catalogue, so put that copy in place while you build it:
+
+```sh
+git show 45c9ba6:web/data/books.json > web/data/books.json
+for step in bgc-source bgc-groups book-fields book-groups-review book-partitions; do
+  python scripts/research.py $step || break
+done
+git restore web/data/books.json
+```
 
 ## Earlier pilots, September–October 2026
 

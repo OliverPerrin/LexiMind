@@ -318,6 +318,9 @@ def test_miniature_study_resumes_reloads_and_reports_paired_contrasts(study, mon
     assert len(runs) == 1 + 3 * 6 + 2 * 7 and not list(output.rglob("*.partial"))
 
     # A repeated sweep trains nothing, and only the missing run is redone after an interruption.
+    with monkeypatch.context() as patch:
+        patch.setattr(merge_study, "_fit_lexical", lambda *_: pytest.fail("refitted"))
+        lexical(config, output)
     trained = []
     original = merge_study.train
     monkeypatch.setattr(
@@ -460,7 +463,7 @@ def test_batched_predictions_return_in_row_order(study):
         assert len(np.unique(values[:, 0].round(6))) == len(ids)  # Rows are distinguishable.
 
 
-def test_sealed_test_split_and_changed_protocols_are_refused(study):
+def test_sealed_test_split_and_changed_protocols_are_refused(study, monkeypatch):
     config, output = study
     with pytest.raises(ValueError, match="sealed"):
         load(config, "bgc", "test")
@@ -469,9 +472,19 @@ def test_sealed_test_split_and_changed_protocols_are_refused(study):
     changed["lexical"]["C_grid"] = [2]
     with pytest.raises(ValueError, match="different protocol"):
         report(changed, output)
+    with pytest.raises(ValueError, match="different protocol"):
+        lexical(changed, output)
     with pytest.raises(ValueError, match="Seeds"):
         sweep(config, output, [3], "primary", "cpu")
     # Unsealing is a protocol edit, and existing runs then predict the split without retraining.
     config["evaluation"]["test_sealed"] = False
+
+    def stopped(stream, **arrays):
+        stream.write(b"half a file")
+        raise KeyboardInterrupt
+
+    with monkeypatch.context() as patch, pytest.raises(KeyboardInterrupt):
+        patch.setattr(merge_study.np, "savez_compressed", stopped)
+        evaluate(config, output, "test", "cpu")
     evaluate(config, output, "test", "cpu")
-    assert (output / "lexical/test.npz").exists()
+    assert np.load(output / "lexical/test.npz").files

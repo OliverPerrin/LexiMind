@@ -128,8 +128,9 @@ def prepare_denoising_data(root: Path, manifest_path: Path, tokenizer_path: Path
             raise ValueError("Denoising source implementation changed")
     # Verify shared provenance without reading the held-out books' source files,
     # acquisition receipts, or prepared narrative artifacts.
+    # The website catalogue, used only to group works, has changed since.
     for name, reference in manifest["inputs"].items():
-        if not name.startswith(("source:", "receipt:")):
+        if name != "catalogue" and not name.startswith(("source:", "receipt:")):
             _checked(root, reference)
             references[name] = reference
     registry = read_json(safe_path(root, references["registry"]["path"]))
