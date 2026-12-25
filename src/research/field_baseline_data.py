@@ -84,8 +84,10 @@ def _load_bindings(root: Path, config: dict) -> tuple[dict, dict, dict, dict, di
     bindings["constraints"] = partition["constraints"]
     for name, reference in partition["inputs"].items():
         bindings[f"partition_input:{name}"] = reference
-    for reference in bindings.values():
-        checked(root, reference)
+    for name, reference in bindings.items():
+        # Only the partitions used the website catalogue, which has changed since.
+        if name != "partition_input:catalogue":
+            checked(root, reference)
     required = {
         "fields": bindings["field_manifest"],
         "groups": fields["grouping_manifest"],

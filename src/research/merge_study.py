@@ -42,6 +42,7 @@ from typing import Any
 
 import numpy as np
 
+from src.utils.atomic import atomic_write
 from src.utils.labels import format_book_input
 
 from .book_fields import map_source_labels
@@ -60,6 +61,16 @@ SOURCE_SHA256 = hashlib.sha256(
         for path in sorted((ROOT / "src").rglob("*.py"))
     ).encode()
 ).hexdigest()
+
+
+def _git(*command: str) -> str | None:
+    """Git's answer, or None if Git cannot say, for example in a copy without history."""
+    done = subprocess.run(["git", *command], cwd=ROOT, capture_output=True, text=True)
+    return None if done.returncode else done.stdout.strip()
+
+
+COMMIT = _git("rev-parse", "HEAD")
+CHANGES = _git("status", "--porcelain", "--", "src", "configs", "scripts")
 SPLITS = ("train", "dev_select", "dev_report", "test")
 MERGES = ("task_arithmetic", "ties")
 PROTOCOL = ("tasks", "model", "training", "budget", "merge")
@@ -429,16 +440,12 @@ def protocol_digest(config: dict, kind: str, root: Path = ROOT) -> str:
 
 
 def _provenance(config: dict, kind: str, root: Path) -> dict:
-    def git(*command: str) -> str:
-        done = subprocess.run(["git", *command], cwd=ROOT, capture_output=True, text=True)
-        return done.stdout.strip()
-
     return {
         "study_id": config["study_id"],
         "protocol_sha256": protocol_digest(config, kind, root),
         "source_sha256": SOURCE_SHA256,
-        "commit": git("rev-parse", "HEAD"),
-        "uncommitted_code": bool(git("status", "--porcelain", "--", "src", "configs", "scripts")),
+        "commit": COMMIT,
+        "uncommitted_code": None if CHANGES is None else bool(CHANGES),
     }
 
 
@@ -466,7 +473,8 @@ def _new_run(path: Path) -> Iterator[Path]:
 
 
 def _save_split(path: Path, split: str, probabilities: dict) -> None:
-    np.savez_compressed(path / f"{split}.npz", **probabilities)
+    # evaluate adds files to finished runs and skips those it finds, so none may be cut short.
+    atomic_write(path / f"{split}.npz", lambda stream: np.savez_compressed(stream, **probabilities))
 
 
 def _write_run(path: Path, result: dict, probabilities: dict[str, dict]) -> None:
@@ -518,7 +526,9 @@ def _fit_lexical(spec: dict, c: float, features, truth: np.ndarray, jobs: int):
 
 
 def lexical(config: dict, output: Path, root: Path = ROOT, jobs: int = LEXICAL_JOBS) -> dict:
-    """TF-IDF logistic regression per task; C is chosen on dev_select."""
+    """TF-IDF logistic regression per task; C is chosen on dev_select. A finished run is kept."""
+    if (output / "lexical" / "run.json").exists():
+        return _read_run(config, output / "lexical", root)
     evaluation = config["evaluation"]
     splits = (evaluation["selection_split"], evaluation["report_split"])
     vocab = vocabulary(config, root)
