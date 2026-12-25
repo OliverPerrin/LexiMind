@@ -54,8 +54,6 @@ class PCGrad:
         if reduction not in {"sum", "mean"}:
             raise ValueError("PCGrad reduction must be sum or mean")
         self.reduction = reduction
-        self._conflict_count = 0
-        self._total_pairs = 0
 
     def backward(
         self,
@@ -172,8 +170,7 @@ class PCGrad:
                 key = "_".join(sorted([first, second]))
                 stats[f"cos_sim_{key}"] = cosine
                 stats[f"conflict_{key}"] = float(cosine < 0)
-                self._total_pairs += 1
-                self._conflict_count += int(cosine < 0)
+            stats["conflict_rate"] = sum(cosine < 0 for cosine in cosines) / len(cosines)
 
         for name in task_names:
             projected = originals[name].clone()
@@ -194,11 +191,4 @@ class PCGrad:
                 size = grad.numel()
                 task_grads[name][i] = projected[offset : offset + size].reshape(grad.shape)
                 offset += size
-        if self._total_pairs:
-            stats["conflict_rate"] = self._conflict_count / self._total_pairs
         return stats
-
-    def reset_stats(self) -> None:
-        """Reset running conflict statistics (call at epoch boundaries)."""
-        self._conflict_count = 0
-        self._total_pairs = 0

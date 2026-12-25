@@ -106,9 +106,7 @@ def prepare_training_runtime(cfg):
     )
     if any(cfg.model.get(key) != value for key, value in expected.items()):
         raise ValueError("book_lora requires the faithful native FLAN-T5-base architecture")
-    if not cfg.training.get(
-        "use_relative_position_bias", cfg.model.get("use_relative_position_bias")
-    ):
+    if not cfg.model.get("use_relative_position_bias"):
         raise ValueError("book_lora requires relative position bias")
     if (
         cfg.training.get("compile_encoder")
@@ -152,13 +150,7 @@ def build_native_model(
     """The native transformer and requested heads, before adapters, freezing or device moves."""
     from src.models.factory import ModelConfig, build_multitask_model
 
-    training, settings = cfg.training, cfg.model
-    checkpointing = training.get(
-        "gradient_checkpointing", settings.get("gradient_checkpointing", False)
-    )
-    relative = training.get(
-        "use_relative_position_bias", settings.get("use_relative_position_bias", False)
-    )
+    settings = cfg.model
     model_config = ModelConfig(
         d_model=settings.d_model,
         vocab_size=settings.get("vocab_size"),
@@ -170,8 +162,9 @@ def build_native_model(
         use_pretrained=settings.use_pretrained,
         pretrained_model_name=str(snapshot) if snapshot else settings.pretrained_model_name,
         activation=settings.get("activation", "gelu"),
-        use_relative_position_bias=relative,
-        gradient_checkpointing=checkpointing,
+        use_relative_position_bias=settings.get("use_relative_position_bias", False),
+        gradient_checkpointing=settings.get("gradient_checkpointing", False),
+        quantization=settings.get("quantization"),
         use_learned_pos_enc=False if snapshot else settings.get("use_learned_pos_enc", True),
     )
     model = build_multitask_model(
@@ -270,10 +263,7 @@ def compile_training_model(model, cfg):
     training = cfg.training
     if training.trainer.get("use_pcgrad", False):
         torch._functorch.config.donated_buffer = False
-    checkpointing = training.get(
-        "gradient_checkpointing", cfg.model.get("gradient_checkpointing", False)
-    )
-    mode = "default" if checkpointing else "reduce-overhead"
+    mode = "default" if cfg.model.get("gradient_checkpointing", False) else "reduce-overhead"
     for name in ("encoder", "decoder"):
         if training.get(f"compile_{name}", True):
             setattr(

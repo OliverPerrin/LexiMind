@@ -12,4 +12,3 @@ topic_problem_type: single_label
 tokenizer:
   pretrained_model_name: google/flan-t5-base
   max_length: 512
-  lower: false

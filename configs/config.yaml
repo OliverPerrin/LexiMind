@@ -11,8 +11,8 @@ hydra:
   sweep:
     dir: outputs/multirun/${now:%Y-%m-%d}/${now:%H-%M-%S}
 
-checkpoint_out: "checkpoints/best.pt"
-labels_out: "artifacts/labels.json"
+checkpoint_out: "checkpoints/best.pt"  # Always named best.pt; give each run its own folder
+labels_out: null  # Extra copy of the labels, which are always saved beside the checkpoint
 history_out: "outputs/training_history.json"
 resume_from: null
 resume_labels: null  # Required ordered label metadata for weights-only continuation
