@@ -167,6 +167,15 @@ def _format_card(item: dict) -> str:
     return ""
 
 
+def _format_section(title: str, items: list[dict], format_card) -> str:
+    """A heading and the first cards; the heading says so when there are more."""
+    if not items:
+        return ""
+    shown = items[:ITEMS_PER_PAGE]
+    count = len(items) if len(shown) == len(items) else f"first {len(shown)} of {len(items)}"
+    return f"## {title} ({count})\n\n" + "".join(map(format_card, shown))
+
+
 # --------------- Browse Functions ---------------
 
 
@@ -188,24 +197,16 @@ def browse_by_topic(topic: str, source_filter: str) -> str:
     books = [i for i in items if i.get("source_type") == "literary"]
     papers = [i for i in items if i.get("source_type") == "academic"]
 
-    result = f"Showing **{len(items)}** results"
+    result = f"Found **{len(items)}** results"
     if topic != "All Topics":
         result += f" in **{topic}**"
     result += f" -- {len(books)} books, {len(papers)} papers\n\n---\n\n"
 
-    if source_filter != "Papers Only" and books:
-        if source_filter == "All":
-            result += f"## Books ({len(books)})\n\n"
-        for item in books[:ITEMS_PER_PAGE]:
-            result += _format_book_card(item)
-
-    if source_filter != "Books Only" and papers:
-        if source_filter == "All":
-            result += f"## Research Papers ({len(papers)})\n\n"
-        for item in papers[:ITEMS_PER_PAGE]:
-            result += _format_paper_card(item)
-
-    return result
+    return (
+        result
+        + _format_section("Books", books, _format_book_card)
+        + _format_section("Research Papers", papers, _format_paper_card)
+    )
 
 
 def browse_by_emotion(emotion: str, source_filter: str) -> str:
@@ -233,29 +234,23 @@ def browse_by_emotion(emotion: str, source_filter: str) -> str:
     papers = [i for i in items if i.get("source_type") == "academic"]
 
     header = emotion if emotion not in ("All Emotions", "All Tones") else "any detected tone"
-    result = f"Showing **{len(items)}** results with **{header}**\n\n---\n\n"
+    result = f"Found **{len(items)}** results with **{header}**\n\n---\n\n"
 
-    if source_filter != "Papers Only" and books:
-        if source_filter == "All":
-            result += f"## Books ({len(books)})\n\n"
-        for item in books[:ITEMS_PER_PAGE]:
-            result += _format_book_card(item)
-
-    if source_filter != "Books Only" and papers:
-        if source_filter == "All":
-            result += f"## Research Papers ({len(papers)})\n\n"
-        for item in papers[:ITEMS_PER_PAGE]:
-            result += _format_paper_card(item)
-
-    return result
+    return (
+        result
+        + _format_section("Books", books, _format_book_card)
+        + _format_section("Research Papers", papers, _format_paper_card)
+    )
 
 
 def search_items(query: str) -> str:
     """Search items by text content using word-boundary matching."""
-    if not query or len(query) < 2:
+    query = (query or "").strip()
+    if len(query) < 2:
         return "Enter at least 2 characters to search."
 
-    pattern = re.compile(r"\b" + re.escape(query) + r"\b", re.IGNORECASE)
+    # Unlike \b, this also finds whole words that end in punctuation, such as "C++".
+    pattern = re.compile(r"(?<!\w)" + re.escape(query) + r"(?!\w)", re.IGNORECASE)
     matches = [
         item
         for item in ALL_ITEMS
@@ -273,17 +268,11 @@ def search_items(query: str) -> str:
 
     result = f'Found **{len(matches)}** results for **"{query}"**\n\n---\n\n'
 
-    if books:
-        result += f"## Books ({len(books)})\n\n"
-        for item in books[:ITEMS_PER_PAGE]:
-            result += _format_book_card(item)
-
-    if papers:
-        result += f"## Research Papers ({len(papers)})\n\n"
-        for item in papers[:ITEMS_PER_PAGE]:
-            result += _format_paper_card(item)
-
-    return result
+    return (
+        result
+        + _format_section("Books", books, _format_book_card)
+        + _format_section("Research Papers", papers, _format_paper_card)
+    )
 
 
 # --------------- Gradio Interface ---------------
@@ -504,12 +493,11 @@ with gr.Blocks(
                 "#### Historical research\n\n"
                 "The undergraduate project used a custom FLAN-T5-initialized "
                 "encoder-decoder with summarization, topic, and emotion heads. "
-                "Its stored runs and original paper drafts are archived; they are "
-                "not evidence that the new book recommendations have been evaluated.\n\n"
+                "Its stored runs are not evidence that the new book recommendations "
+                "have been evaluated.\n\n"
                 "[GitHub](https://github.com/OliverPerrin/LexiMind) | "
                 "[Historical model](https://huggingface.co/OliverPerrin/LexiMind-Model) | "
-                "[Historical dataset](https://huggingface.co/datasets/OliverPerrin/LexiMind-Discovery) | "
-                "[Research archive](https://github.com/OliverPerrin/LexiMind/tree/main/docs/archive)"
+                "[Historical dataset](https://huggingface.co/datasets/OliverPerrin/LexiMind-Discovery)"
                 "\n\n*Oliver Perrin -- Appalachian State University -- 2025-2026*"
             )
 

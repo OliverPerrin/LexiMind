@@ -150,6 +150,11 @@ def _load_pretrained_weights(
     # Load encoder weights
     print("Transferring encoder weights...")
     t5_encoder = t5.encoder
+    if len(encoder.layers) > len(t5_encoder.block) or len(decoder.layers) > len(t5.decoder.block):
+        raise ValueError(
+            f"{model_name} has {len(t5_encoder.block)} encoder and {len(t5.decoder.block)} decoder "
+            "layers; a larger model would keep random weights in the rest"
+        )
 
     for custom_layer_untyped, t5_layer in zip(encoder.layers, t5_encoder.block, strict=False):
         custom_layer = cast(TransformerEncoderLayer, custom_layer_untyped)
@@ -343,34 +348,30 @@ def _load_llama_weights(
     (RMSNorm, SwiGLU, RoPE) to our custom implementation.
     """
     print(f"Loading pretrained weights from {model_name}...")
-    try:
-        from transformers import AutoModelForCausalLM, BitsAndBytesConfig
+    from transformers import AutoModelForCausalLM, BitsAndBytesConfig
 
-        quantization_config = None
-        if quantization == "4bit":
-            quantization_config = BitsAndBytesConfig(
-                load_in_4bit=True,
-                bnb_4bit_compute_dtype=torch.bfloat16,
-                bnb_4bit_use_double_quant=True,
-                bnb_4bit_quant_type="nf4",
-            )
-        elif quantization == "8bit":
-            quantization_config = BitsAndBytesConfig(
-                load_in_8bit=True,
-            )
-
-        # Use device_map='cpu' to avoid OOM during loading, unless quantized (needs GPU)
-        device_map = "auto" if quantization else "cpu"
-
-        llama = AutoModelForCausalLM.from_pretrained(
-            model_name,
-            torch_dtype=torch.float16 if not quantization else None,
-            quantization_config=quantization_config,
-            device_map=device_map,
+    quantization_config = None
+    if quantization == "4bit":
+        quantization_config = BitsAndBytesConfig(
+            load_in_4bit=True,
+            bnb_4bit_compute_dtype=torch.bfloat16,
+            bnb_4bit_use_double_quant=True,
+            bnb_4bit_quant_type="nf4",
         )
-    except Exception as e:
-        print(f"Could not load Llama model: {e}")
-        return
+    elif quantization == "8bit":
+        quantization_config = BitsAndBytesConfig(
+            load_in_8bit=True,
+        )
+
+    # Use device_map='cpu' to avoid OOM during loading, unless quantized (needs GPU)
+    device_map = "auto" if quantization else "cpu"
+
+    llama = AutoModelForCausalLM.from_pretrained(
+        model_name,
+        torch_dtype=torch.float16 if not quantization else None,
+        quantization_config=quantization_config,
+        device_map=device_map,
+    )
 
     # Llama is decoder-only, so we primarily map to our decoder.
     # However, we can also initialize our encoder with the same weights

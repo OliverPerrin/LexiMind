@@ -20,6 +20,7 @@ from src.inference.pipeline import (
     InferenceConfig,
     InferencePipeline,
     TopicPrediction,
+    _format_summary,
 )
 from src.utils.labels import LabelMetadata
 
@@ -137,3 +138,29 @@ def test_pipeline_predictions_across_tasks() -> None:
     combined_topics = cast(list[TopicPrediction], combined["topic"])
     assert combined_emotions[0].labels == emotion.labels
     assert combined_topics[0].label == topic.label
+
+
+@pytest.mark.parametrize(
+    ("raw", "formatted"),
+    [
+        (" . the story ends .  It was good", "The story ends. It was good."),
+        (
+            "the story ends.Then it starts again. the end",
+            "The story ends. Then it starts again. The end.",
+        ),
+        ("Élan vital is a novel.", "Élan vital is a novel."),
+        ("它是一本书", "它是一本书."),
+        ('"Quoted" start', '"Quoted" start.'),
+        ("He said “stop.”", "He said “stop.”"),
+        (
+            "The U.S. economy, by J.K. Rowling, etc. and more",
+            "The U.S. economy, by J.K. Rowling, etc. and more.",
+        ),
+        (
+            "Read node.js docs at example.com, e.g. today",
+            "Read node.js docs at example.com, e.g. today.",
+        ),
+    ],
+)
+def test_summary_formatting_repairs_spacing_without_damaging_text(raw, formatted):
+    assert _format_summary(raw) == formatted

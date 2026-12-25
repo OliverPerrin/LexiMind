@@ -7,6 +7,7 @@ import json
 import re
 import time
 from datetime import datetime, timezone
+from http.client import HTTPException
 from pathlib import Path
 from typing import Any, TypeGuard, cast
 from urllib.error import HTTPError, URLError
@@ -208,7 +209,7 @@ class OpenLibraryClient:
                     if not isinstance(data, dict):
                         raise CatalogueIntegrityError(f"Source response must be an object: {url}")
                 break
-            except (HTTPError, URLError, TimeoutError) as error:
+            except (HTTPError, URLError, TimeoutError, ConnectionError, HTTPException) as error:
                 if isinstance(error, HTTPError) and error.code not in (429, 500, 502, 503, 504):
                     raise
                 if attempt == 2:
@@ -488,6 +489,10 @@ def validate_book(book: Any) -> None:
         raise SourceRecordError("Book requires a source content hash")
     if book["moods"]:
         raise SourceRecordError("This importer has no validated source for book mood labels")
+    try:
+        matched_work_id(book)
+    except ValueError as error:  # For example an anonymous author, or a title of "?".
+        raise SourceRecordError(f"{book['id']}: {error}") from error
 
 
 def validate_catalogue(catalogue: Any, manifest: Any | None = None) -> None:

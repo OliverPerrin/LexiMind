@@ -19,6 +19,8 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
+from .quantization import linear_layer
+
 
 class T5RelativePositionBias(nn.Module):
     """
@@ -337,24 +339,7 @@ class MultiHeadAttention(nn.Module):
         self.num_heads = num_heads
         self.d_k = d_model // num_heads
 
-        # Select Linear layer type based on quantization
-        Linear = nn.Linear
-        kwargs = {}
-        if quantization == "4bit":
-            try:
-                import bitsandbytes as bnb
-
-                Linear = bnb.nn.Linear4bit  # type: ignore
-                kwargs = {"compute_dtype": torch.bfloat16, "quant_type": "nf4"}
-            except (ImportError, AttributeError):
-                print("bitsandbytes not installed or incompatible, falling back to nn.Linear")
-        elif quantization == "8bit":
-            try:
-                import bitsandbytes as bnb
-
-                Linear = bnb.nn.Linear8bitLt  # type: ignore
-            except (ImportError, AttributeError):
-                print("bitsandbytes not installed or incompatible, falling back to nn.Linear")
+        Linear, kwargs = linear_layer(quantization)
 
         # Create 4 linear layers (W_Q, W_K, W_V, W_O)
         # All should be nn.Linear(d_model, d_model)
