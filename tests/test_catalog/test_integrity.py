@@ -1,6 +1,8 @@
 import copy
 import hashlib
+import io
 import json
+from http.client import IncompleteRead, RemoteDisconnected
 
 import pytest
 
@@ -29,6 +31,8 @@ def book():
     [
         ("authors", "Jane Smith"),
         ("authors", ["Jane Smith", None]),
+        ("authors", ["Anonymous"]),
+        ("title", "?"),
         ("title", 123),
         ("subjects", "Science"),
         ("genres", [""]),
@@ -86,6 +90,25 @@ def test_client_rejects_paths_before_any_network_request(tmp_path, path, monkeyp
     monkeypatch.setattr("src.catalog.openlibrary.urlopen", unexpected)
     with pytest.raises(SourceRecordError):
         OpenLibraryClient(tmp_path).get(path)
+
+
+def test_client_retries_a_dropped_connection(tmp_path, monkeypatch):
+    url = "https://openlibrary.org/works/OL1W.json"
+    answers = [RemoteDisconnected("no answer"), IncompleteRead(b"{"), b'{"title": "A book"}']
+
+    def answer(request, timeout):
+        content = answers.pop(0)
+        if isinstance(content, Exception):
+            raise content
+        response = io.BytesIO(content)
+        response.geturl = lambda: url
+        return response
+
+    monkeypatch.setattr("src.catalog.openlibrary.urlopen", answer)
+    monkeypatch.setattr("src.catalog.openlibrary.time.sleep", lambda seconds: None)
+    client = OpenLibraryClient(tmp_path)
+    assert client.get("/works/OL1W.json")["data"] == {"title": "A book"}
+    assert client.requests == 3
 
 
 def test_corrupt_cache_never_falls_back_to_a_live_fetch(tmp_path, monkeypatch):

@@ -1,5 +1,6 @@
 """Tiny synthetic factory compatibility checks; pretrained loading is disabled."""
 
+from dataclasses import replace
 from types import SimpleNamespace
 
 import pytest
@@ -165,23 +166,19 @@ def test_explicit_flan_activation_matches_tiny_upstream_logits_without_download(
         factory.T5ForConditionalGeneration, "from_pretrained", lambda *args, **kwargs: upstream
     )
     tokenizer = SimpleNamespace(vocab_size=23, pad_token_id=0, config=SimpleNamespace(max_length=8))
-    native = build_multitask_model(
-        tokenizer,
-        num_emotions=0,
-        num_topics=0,
-        config=ModelConfig(
-            d_model=16,
-            num_encoder_layers=2,
-            num_decoder_layers=2,
-            num_attention_heads=4,
-            ffn_dim=32,
-            dropout=0.0,
-            activation="gated-gelu-tanh",
-            use_relative_position_bias=True,
-            use_pretrained=True,
-            pretrained_model_name="synthetic-flan-t5",
-        ),
-    ).eval()
+    config = ModelConfig(
+        d_model=16,
+        num_encoder_layers=2,
+        num_decoder_layers=2,
+        num_attention_heads=4,
+        ffn_dim=32,
+        dropout=0.0,
+        activation="gated-gelu-tanh",
+        use_relative_position_bias=True,
+        use_pretrained=True,
+        pretrained_model_name="synthetic-flan-t5",
+    )
+    native = build_multitask_model(tokenizer, num_emotions=0, num_topics=0, config=config).eval()
     source = torch.tensor([[2, 3, 4, 0], [5, 6, 0, 0]])
     source_mask = source != 0
     target = torch.tensor([[0, 7, 8], [0, 9, 10]])
@@ -195,3 +192,7 @@ def test_explicit_flan_activation_matches_tiny_upstream_logits_without_download(
         memory = native.encoder(source, mask=source_mask[:, None, None, :])
         actual = native.decoder(target, memory, memory_mask=source_mask, skip_padding_mask=True)
     torch.testing.assert_close(actual, expected, atol=2e-5, rtol=2e-5)
+    with pytest.raises(ValueError, match="random weights"):
+        build_multitask_model(
+            tokenizer, num_emotions=0, num_topics=0, config=replace(config, num_encoder_layers=3)
+        )

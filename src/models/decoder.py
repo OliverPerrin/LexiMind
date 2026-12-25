@@ -467,7 +467,8 @@ class TransformerDecoder(nn.Module):
         Incremental greedy decoding with cached self/memory projections.
 
         Args:
-            length_penalty: Values > 1.0 encourage shorter sequences by boosting EOS probability
+            length_penalty: Values > 1.0 encourage shorter sequences by boosting EOS probability;
+                1.0 turns the boost off, and values below 1.0 still shorten, not lengthen
                            as sequence length increases. Default 1.0 (no penalty).
         """
         if type(max_len) is not int or max_len < 1:

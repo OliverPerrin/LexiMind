@@ -43,24 +43,27 @@ def _format_summary(text: str) -> str:
     # Strip and normalize whitespace
     text = " ".join(text.split())
 
-    # Remove leading punctuation/special chars
-    text = re.sub(r"^[^A-Za-z0-9]+", "", text)
+    # Remove leftover punctuation at the start, but keep opening quotes and brackets
+    text = text.lstrip(" .,;:!?-–—*•")
 
-    # Fix spacing around punctuation
-    text = re.sub(r"\s+([.!?,;:])", r"\1", text)  # Remove space before punctuation
-    text = re.sub(
-        r"([.!?])([A-Za-z])", r"\1 \2", text
-    )  # Add space after sentence-ending punctuation
+    # Fix spacing around punctuation. Two lowercase letters before the mark show the end of a
+    # sentence and not "U.S." or "e.g."; the capital after it rules out "example.com".
+    text = re.sub(r"\s+([.!?,;:])", r"\1", text)
+    text = re.sub(r"(?<=[a-z]{2})([.!?])(?=[A-Z][a-z])", r"\1 ", text)
 
     # Capitalize first letter
     if text:
         text = text[0].upper() + text[1:]
 
     # Capitalize after sentence-ending punctuation
-    text = re.sub(r"([.!?])\s+([a-z])", lambda m: m.group(1) + " " + m.group(2).upper(), text)
+    text = re.sub(
+        r"(?<=[a-z0-9]{2})(?<!\betc)(?<!\bvs)([.!?]) ([a-z])",
+        lambda m: m.group(1) + " " + m.group(2).upper(),
+        text,
+    )
 
-    # Ensure ends with punctuation
-    if text and text[-1] not in ".!?":
+    # Ensure ends with punctuation, which a closing quote or bracket may follow
+    if text and not re.search(r"[.!?…。！？][\"'”’)\]]*$", text):
         text += "."
 
     return text
