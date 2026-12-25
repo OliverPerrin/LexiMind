@@ -154,7 +154,8 @@ Genre and topic cover 7,369 books, emotion 2,904 passages. Brackets are 95% grou
 bootstrap intervals and leave out the variation between seeds. Erotica has 2
 `dev_report` positives and is excluded from genre averages. TF-IDF chose C = 4,096
 for genre, 1,024 for topic and 4 for emotion. The genre value is the largest in its
-grid, so a stronger genre baseline may exist.
+grid, but a larger one does not help: on `dev_select`, macro-AP is 0.704 to 0.705 at
+every C tried from 256 to 65,536.
 
 ## Commands
 
