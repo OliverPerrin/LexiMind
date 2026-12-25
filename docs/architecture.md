@@ -97,8 +97,8 @@ Book checkpoints use `predict_book_fields` with explicit thresholds and independ
 sigmoid scores; legacy topic/batch APIs reject that mode. The opt-in
 `training=book_lora` recipe supports the partial-label topic path on MPS and CUDA.
 Thresholds still need calibration; synthetic engineering checks do not establish
-book model quality. [Current commands and measured boundaries](research/README.md#current-runtime-readiness)
-describe verified M5/RTX 4070 engineering evidence and the remaining reviewed-data gates.
+book model quality. [Current commands and status](research/README.md#status)
+are in the research index.
 
 `src/models/adapters.py` attaches LoRA only to named native attention projections,
 freezes base weights, and keeps private decoder/head state separate. Task arithmetic

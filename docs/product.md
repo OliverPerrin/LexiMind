@@ -1,8 +1,7 @@
 # LexiMind: book discovery
 
-Status: continuation reviewed, 26 September 2026. Research training and experiments
-are paused at the owner's request. Software tests and catalogue verification remain
-part of development.
+Status: continuation reviewed, 26 September 2026. The [research
+index](research/README.md#status) has the current state of the experiments.
 
 Live website: https://leximind-five.vercel.app. The current catalogue contains 501 works
 and 486 sourced descriptions; the original 89-work snapshot is preserved. See
@@ -78,9 +77,10 @@ committed package lock establish the web dependencies.
    enabling mood filtering. A genre, a character's expressed emotion, and a reader's
    experience are different targets. No gold labels have been collected.
 4. Review `docs/recommendation_judgments.md` before preparing query-family/seed-work
-   partitions and human relevance judgments over the fixed catalogue. Its collection remains empty while
-   research is paused; implementation tests do not determine recommendation quality.
-5. Once research is resumed, compare a pretrained embedding retrieval baseline with
+   partitions and human relevance judgments over the fixed catalogue. Its collection is
+   empty and no rating study is planned; implementation tests do not determine
+   recommendation quality.
+5. Compare a pretrained embedding retrieval baseline with
    MTL-derived features. Keep judgement/evaluation data out of training and model
    selection.
 

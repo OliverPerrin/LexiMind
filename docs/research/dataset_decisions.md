@@ -91,8 +91,7 @@ A [bounded weak source-label diagnostic](../../research/results/book_field_basel
 now fits training-only TF-IDF prototypes on 4,096 singleton groups and evaluates
 1,024 development groups. Known-label recall@3 exceeds frequency ranking for
 genre/topic, but unknown labels supply no precision or false-positive evidence.
-The [research index](README.md#book-field-source-recovery) records all controls,
-rare-label limits and the separate 32-record training-only review worksheet.
+The [research index](README.md#earlier-pilots-septemberoctober-2026) summarises it.
 The old purposive review packet contains effective test records and is not used
 as a training seed. No human labels or formal field-study admission were created.
 
