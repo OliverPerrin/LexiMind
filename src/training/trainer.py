@@ -193,6 +193,9 @@ class Trainer:
         history: Dict[str, Dict[str, float]] = {}
         total_start = time.perf_counter()
 
+        if self.config.generation_metrics and "summarization" in (val_loaders or {}):
+            calculate_rouge(["a"], ["a"])  # Fail now, not after an epoch, if ROUGE is missing.
+
         # Setup scheduler
         self._setup_scheduler(train_loaders, start_epoch)
 
@@ -209,10 +212,6 @@ class Trainer:
             for epoch in pbar:
                 epoch_start = time.perf_counter()
                 stop_training = False
-
-                # Reset PCGrad stats per epoch
-                if self.pcgrad is not None:
-                    self.pcgrad.reset_stats()
 
                 # Train
                 train_metrics = self._run_epoch(train_loaders, train=True, epoch=epoch)
@@ -349,7 +348,7 @@ class Trainer:
         # the paper while preserving the per-step gradient-accumulation
         # accounting of round-robin training.
         task_names = list(loaders.keys())
-        if self.config.task_sampling == "temperature" and len(task_names) > 1:
+        if train and self.config.task_sampling == "temperature" and len(task_names) > 1:
             sizes = np.array([len(loaders[t].dataset) for t in task_names], dtype=np.float64)  # type: ignore[arg-type]
             alpha = self.config.task_sampling_alpha
             probs = sizes**alpha
@@ -378,7 +377,7 @@ class Trainer:
                 step_loss = 0.0
 
                 # Select tasks for this step
-                if probs is not None and train:
+                if probs is not None:
                     # Temperature sampling: sample tasks based on dataset size
                     selected_tasks = list(
                         np.random.choice(task_names, size=len(task_names), replace=True, p=probs)

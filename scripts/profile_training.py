@@ -111,12 +111,6 @@ def main(cfg: DictConfig) -> None:
         raise ValueError("PROFILE_STEPS must be at least 7 for warmup and an active trace")
 
     data_cfg = cfg.data
-    if data_cfg.get("topic_problem_type", "single_label") != "single_label" and not cfg.get(
-        "training", {}
-    ).get("book_lora", {}).get("enabled", False):
-        raise ValueError(
-            "The legacy profiler does not support partial book labels; no profile was started"
-        )
     if cfg.get("resume_from"):
         raise ValueError("Profiler starts from the configured base; resume_from is unsupported")
     trainer_cfg = cfg.training.get("trainer", {})
@@ -334,11 +328,7 @@ def main(cfg: DictConfig) -> None:
         "classification_max_length": min(256, max_len),
         "compile_encoder": bool(cfg.training.get("compile_encoder", True)),
         "compile_decoder": bool(cfg.training.get("compile_decoder", True)),
-        "gradient_checkpointing": bool(
-            cfg.training.get(
-                "gradient_checkpointing", cfg.model.get("gradient_checkpointing", False)
-            )
-        ),
+        "gradient_checkpointing": bool(cfg.model.get("gradient_checkpointing", False)),
         "batch_size": int(dl_cfg.get("batch_size", 8)),
         "gradient_accumulation_steps": trainer.config.gradient_accumulation_steps,
         "nominal_effective_batch_size": int(dl_cfg.get("batch_size", 8))
