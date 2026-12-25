@@ -20,6 +20,7 @@ Date: January 2026
 from __future__ import annotations
 
 import argparse
+import importlib.util
 import json
 import sys
 import time
@@ -56,6 +57,13 @@ from src.training.metrics import (
 )
 
 
+def _require_known_emotions(data, known: list[str]) -> None:
+    """Dropping a correct label the checkpoint cannot predict would raise the score."""
+    unknown = {label for example in data for label in example.emotions} - set(known)
+    if unknown:
+        raise ValueError(f"The data has emotions this checkpoint does not know: {sorted(unknown)}")
+
+
 def _tune_thresholds_on_val(
     pipeline,
     val_path: Path,
@@ -71,16 +79,16 @@ def _tune_thresholds_on_val(
     to the held-out test set for unbiased evaluation, so no samples that
     drove checkpoint selection are reused for threshold tuning.
     """
-    full = load_emotion_jsonl(val_path, lazy=True)
-    _, data = split_emotion_val(full)
+    selection, data = split_emotion_val(load_emotion_jsonl(val_path, lazy=True))
     if max_samples:
         data = data[:max_samples]
     print(
         f"  Tuning on {len(data)} calibration samples "
-        f"({len(full) - len(data)} held back for model selection)..."
+        f"({len(selection)} held back for model selection)..."
     )
 
     all_emotions = list(pipeline.emotion_labels)
+    _require_known_emotions(data, all_emotions)
     all_logits_list = []
     all_refs = []
 
@@ -194,22 +202,19 @@ def evaluate_summarization(
 
     # Bootstrap confidence intervals
     if compute_bootstrap:
-        try:
-            from rouge_score import rouge_scorer
+        from rouge_score import rouge_scorer
 
-            scorer = rouge_scorer.RougeScorer(["rouge1", "rougeL"], use_stemmer=True)
-            per_sample_r1 = []
-            per_sample_rL = []
-            for pred, ref in zip(predictions, references, strict=True):
-                scores = scorer.score(ref, pred)
-                per_sample_r1.append(scores["rouge1"].fmeasure)
-                per_sample_rL.append(scores["rougeL"].fmeasure)
-            r1_mean, r1_lo, r1_hi = bootstrap_confidence_interval(per_sample_r1)
-            rL_mean, rL_lo, rL_hi = bootstrap_confidence_interval(per_sample_rL)
-            metrics["rouge1_ci"] = {"mean": r1_mean, "lower": r1_lo, "upper": r1_hi}
-            metrics["rougeL_ci"] = {"mean": rL_mean, "lower": rL_lo, "upper": rL_hi}
-        except ImportError:
-            pass
+        scorer = rouge_scorer.RougeScorer(["rouge1", "rougeL"], use_stemmer=True)
+        per_sample_r1 = []
+        per_sample_rL = []
+        for pred, ref in zip(predictions, references, strict=True):
+            scores = scorer.score(ref, pred)
+            per_sample_r1.append(scores["rouge1"].fmeasure)
+            per_sample_rL.append(scores["rougeL"].fmeasure)
+        r1_mean, r1_lo, r1_hi = bootstrap_confidence_interval(per_sample_r1)
+        rL_mean, rL_lo, rL_hi = bootstrap_confidence_interval(per_sample_rL)
+        metrics["rouge1_ci"] = {"mean": r1_mean, "lower": r1_lo, "upper": r1_hi}
+        metrics["rougeL_ci"] = {"mean": rL_mean, "lower": rL_lo, "upper": rL_hi}
 
     # Print results
     print("\n" + "-" * 40)
@@ -272,6 +277,8 @@ def evaluate_emotion(
 
     # Load data (returns EmotionExample dataclass objects)
     data = load_emotion_jsonl(data_path, limit=max_samples, lazy=True)
+    all_emotions = list(pipeline.emotion_labels)
+    _require_known_emotions(data, all_emotions)
     print(f"Evaluating on {len(data)} samples...")
 
     # Get predictions - collect raw logits for threshold tuning or frozen threshold application
@@ -303,8 +310,6 @@ def evaluate_emotion(
                 all_logits_list.append(logits.cpu())
 
     # Calculate metrics
-    all_emotions = list(pipeline.emotion_labels)
-
     def to_binary(emotion_sets, labels):
         return [[1 if e in es else 0 for e in labels] for es in emotion_sets]
 
@@ -499,7 +504,12 @@ def evaluate_topic(
 def main():
     parser = argparse.ArgumentParser(description="Evaluate LexiMind model")
     parser.add_argument("--checkpoint", type=Path, default=Path("checkpoints/best.pt"))
-    parser.add_argument("--labels", type=Path, default=Path("artifacts/labels.json"))
+    parser.add_argument(
+        "--labels",
+        type=Path,
+        default=None,
+        help="Default: labels.json beside the checkpoint, else artifacts/labels.json",
+    )
     parser.add_argument(
         "--data-dir",
         type=Path,
@@ -555,12 +565,22 @@ def main():
     def resolve_path(task: str, split: str) -> Path | None:
         return resolve_split_path(directories[task], split)
 
+    # Stop before the slow part if a scoring package is missing.
+    if "summarization" in tasks:
+        for package in ["rouge_score"] + ["bert_score"] * args.include_bertscore:
+            if importlib.util.find_spec(package) is None:
+                parser.error(f"Install {package.replace('_', '-')} to score summaries")
+
     # Load model
     print(f"\nLoading model from {args.checkpoint}...")
+    paired_labels = args.checkpoint.parent / "labels.json"
+    labels_path = args.labels or (
+        paired_labels if paired_labels.exists() else Path("artifacts/labels.json")
+    )
     device = "cuda" if torch.cuda.is_available() else "cpu"
     pipeline, labels = create_inference_pipeline(
         args.checkpoint,
-        args.labels,
+        labels_path,
         device=device,
     )
     print(f"  Device: {device}")
@@ -630,7 +650,7 @@ def main():
 
     # Append split name to output path for clarity
     output_path = args.output
-    if args.split == "test" and str(output_path).endswith("evaluation_report.json"):
+    if args.split == "test" and output_path.name == "evaluation_report.json":
         output_path = output_path.parent / "evaluation_report_test.json"
 
     output_path.parent.mkdir(parents=True, exist_ok=True)

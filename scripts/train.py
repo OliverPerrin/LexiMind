@@ -78,6 +78,19 @@ def resume_start_epoch(checkpoint: Path) -> int:
     return int(match.group(1)) + 1 if match else 1
 
 
+def previous_best_loss(checkpoint_dir: Path) -> float:
+    """The validation loss a resumed run must beat before it may replace best.pt."""
+    if not (checkpoint_dir / "best.pt").exists():
+        return float("inf")
+    record = checkpoint_dir / "best_epoch.json"
+    if not record.exists():
+        raise ValueError(
+            f"{checkpoint_dir / 'best.pt'} has no recorded validation loss (best_epoch.json), so "
+            "a resumed run could replace it with worse weights; set checkpoint_out to a new folder"
+        )
+    return float(json.loads(record.read_text())["val_loss"])
+
+
 def validate_resume_labels(
     cfg: DictConfig,
     *,
@@ -112,11 +125,11 @@ def validate_resume_labels(
 
 
 def prepare_checkpoint_labels(
-    metadata: LabelMetadata, labels_path: Path, checkpoint_dir: Path
+    metadata: LabelMetadata, labels_path: Path | None, checkpoint_dir: Path
 ) -> None:
     """Publish the label contract before weights; never replace a different contract."""
     paired = checkpoint_dir / "labels.json"
-    targets = {labels_path.resolve(), paired.resolve()}
+    targets = {path.resolve() for path in (labels_path, paired) if path}
     for path in targets:
         if path.exists() and load_label_metadata(path) != metadata:
             raise ValueError(
@@ -144,6 +157,25 @@ def main(cfg: DictConfig) -> None:
     print("LexiMind Training")
     print("=" * 60)
     print(OmegaConf.to_yaml(cfg))
+
+    # Settle what this run may write before the slow loading starts.
+    if Path(cfg.checkpoint_out).name != "best.pt":
+        raise ValueError("checkpoint_out must end in best.pt; use a separate folder for each run")
+    ckpt_dir = Path(cfg.checkpoint_out).parent
+    max_epochs = int(cfg.training.get("trainer", {}).get("max_epochs", 10))
+    start_epoch = 1
+    best_val_loss = float("inf")
+    resume_path = cfg.get("resume_from")
+    if resume_path:
+        if not Path(resume_path).is_file():
+            raise FileNotFoundError(f"Requested resume checkpoint not found: {resume_path}")
+        start_epoch = resume_start_epoch(Path(str(resume_path).replace(".adapter.pt", ".pt")))
+        if start_epoch > max_epochs:
+            raise ValueError(
+                f"Nothing to train: {resume_path} continues at epoch {start_epoch}, but "
+                f"training.trainer.max_epochs is {max_epochs}"
+            )
+        best_val_loss = previous_best_loss(ckpt_dir)
 
     set_seed(cfg.seed)
     device, snapshot = prepare_training_runtime(cfg)
@@ -177,8 +209,7 @@ def main(cfg: DictConfig) -> None:
     }
     validate_resume_labels(cfg, emotion=emotion_classes, topic=topic_classes, **topic_contract)
     label_metadata = LabelMetadata(emotion=emotion_classes, topic=topic_classes, **topic_contract)
-    labels_path = Path(cfg.labels_out)
-    ckpt_dir = Path(cfg.checkpoint_out).parent
+    labels_path = Path(cfg.labels_out) if cfg.get("labels_out") else None
     prepare_checkpoint_labels(label_metadata, labels_path, ckpt_dir)
 
     # GPU optimizations for Ampere+
@@ -238,21 +269,13 @@ def main(cfg: DictConfig) -> None:
         compile_modules=False,
     )
 
-    # Resume from checkpoint?
-    start_epoch = 1
-    resume_path = cfg.get("resume_from")
     if resume_path:
-        if not Path(resume_path).is_file():
-            raise FileNotFoundError(f"Requested resume checkpoint not found: {resume_path}")
         print(f"  Loading weights from: {resume_path}")
         print("  Weights-only continuation: optimizer, scheduler and RNG state are not restored.")
         if adapter_binding is not None:
             load_training_adapter(model, resume_path, adapter_binding, label_metadata)
-            epoch_path = Path(str(resume_path).replace(".adapter.pt", ".pt"))
         else:
             load_state(model, str(resume_path))
-            epoch_path = Path(resume_path)
-        start_epoch = resume_start_epoch(epoch_path)
 
     compile_training_model(model, cfg)
 
@@ -264,7 +287,7 @@ def main(cfg: DictConfig) -> None:
         model=model,
         optimizer=optimizer,
         config=TrainerConfig(
-            max_epochs=int(trainer_cfg.get("max_epochs", 10)),
+            max_epochs=max_epochs,
             gradient_clip_norm=float(trainer_cfg.get("gradient_clip_norm", 1.0)),
             task_weights=trainer_cfg.get("task_weights"),
             label_smoothing=float(trainer_cfg.get("label_smoothing", 0.1)),
@@ -284,9 +307,6 @@ def main(cfg: DictConfig) -> None:
         tokenizer=tokenizer,
     )
 
-    # Checkpoint callback
-    best_val_loss = float("inf")
-
     def save_checkpoint(epoch: int, model: torch.nn.Module, history: Dict) -> None:
         nonlocal best_val_loss
         ckpt_dir.mkdir(parents=True, exist_ok=True)
@@ -304,6 +324,8 @@ def main(cfg: DictConfig) -> None:
                 save_training_checkpoint(
                     model, ckpt_dir / "best.pt", adapter_binding, label_metadata
                 )
+                with (ckpt_dir / "best_epoch.json").open("w") as f:
+                    json.dump({"epoch": epoch, "val_loss": val_loss}, f)
                 print(f"  New best model saved (val_loss={val_loss:.4f})")
 
     history = trainer.fit(
@@ -319,11 +341,16 @@ def main(cfg: DictConfig) -> None:
 
     # Labels
     prepare_checkpoint_labels(label_metadata, labels_path, ckpt_dir)
-    print(f"  Labels: {labels_path}")
+    print(f"  Labels: {labels_path or ckpt_dir / 'labels.json'}")
 
     # History
     history_path = Path(cfg.history_out)
     history_path.parent.mkdir(parents=True, exist_ok=True)
+    if resume_path and history_path.exists():
+        earlier = json.loads(history_path.read_text())
+        history = {
+            key: value for key, value in earlier.items() if int(key.rsplit("_", 1)[1]) < start_epoch
+        } | history
     with history_path.open("w") as f:
         json.dump(history, f, indent=2)
     print(f"  History: {history_path}")

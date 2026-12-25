@@ -35,7 +35,4 @@ trainer:
 
 compile_encoder: false
 compile_decoder: false
-tokenizer_max_length: 512
-gradient_checkpointing: false
-use_relative_position_bias: true
 freeze_encoder_layers: 0

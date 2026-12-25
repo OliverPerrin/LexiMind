@@ -1,3 +1,4 @@
+import sys
 import unittest
 
 import numpy as np
@@ -6,7 +7,9 @@ import torch
 
 from src.training.metrics import (
     accuracy,
+    calculate_bertscore,
     calculate_bleu,
+    calculate_rouge,
     classification_report_dict,
     get_confusion_matrix,
     multilabel_f1,
@@ -14,6 +17,7 @@ from src.training.metrics import (
     rouge_like,
     tune_per_class_thresholds,
 )
+from src.training.pcgrad import PCGrad
 
 
 class TestMetrics(unittest.TestCase):
@@ -34,6 +38,8 @@ class TestMetrics(unittest.TestCase):
         refs = ["hello there", "foo bar baz"]
         score = rouge_like(preds, refs)
         self.assertAlmostEqual(score, 0.583333, places=5)
+        repeated = ["the cat and the dog"]
+        self.assertEqual(rouge_like(repeated, repeated), 1.0)
 
     def test_calculate_bleu(self):
         preds = ["this is a test"]
@@ -103,3 +109,22 @@ def test_threshold_tuning_zero_true_positives_keeps_a_candidate_threshold():
     )
     assert thresholds == [0.1, 0.1]
     assert f1 == 0
+
+
+@pytest.mark.parametrize(
+    ("package", "score"),
+    [("rouge_score", calculate_rouge), ("bert_score", calculate_bertscore)],
+)
+def test_a_missing_scoring_package_is_an_error_not_a_score_of_zero(monkeypatch, package, score):
+    monkeypatch.setitem(sys.modules, package, None)
+    with pytest.raises(ImportError):
+        score(["same text"], ["same text"])
+
+
+def test_pcgrad_conflict_rate_describes_one_step():
+    weight = torch.nn.Parameter(torch.ones(2))
+    pcgrad = PCGrad()
+    opposed = {"a": weight.sum(), "b": -weight.sum()}
+    aligned = {"a": weight.sum(), "b": 2 * weight.sum()}
+    assert pcgrad.backward(opposed, [weight])["conflict_rate"] == 1
+    assert pcgrad.backward(aligned, [weight])["conflict_rate"] == 0
