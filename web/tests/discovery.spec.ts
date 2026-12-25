@@ -283,3 +283,67 @@ test("dark is the default theme and a choice of light persists", async ({
   await page.getByRole("button", { name: "Switch to dark mode" }).click();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
 });
+
+test("theme changes reach other tabs and the browser's toolbar colour", async ({
+  page,
+  context,
+}) => {
+  await page.goto("/");
+  const other = await context.newPage();
+  await other.goto("/");
+  await other.getByRole("button", { name: "Switch to light mode" }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+  await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute(
+    "content",
+    "#f5f1e8",
+  );
+});
+
+test("a hidden book leaves the billboard", async ({ page }) => {
+  await page.goto("/");
+  const billboard = page.getByRole("region", { name: "Featured book" });
+  const picks = billboard.getByRole("button", { name: /^Feature / });
+  await expect(picks).toHaveCount(5);
+  const label = (await picks.first().getAttribute("aria-label"))!;
+  await billboard.getByRole("button", { name: "About this book" }).click();
+  const dialog = page.getByRole("dialog");
+  await expect(dialog.getByRole("heading").first()).toHaveText(
+    label.replace("Feature ", ""),
+  );
+  await dialog
+    .getByRole("button", { name: "Hide this book from discovery" })
+    .click();
+  await page.keyboard.press("Escape");
+  await expect(
+    billboard.getByRole("button", { name: label, exact: true }),
+  ).toHaveCount(0);
+  await expect(picks).toHaveCount(5);
+});
+
+test("covers that fail before the page is interactive show the fallback", async ({
+  page,
+}) => {
+  await page.goto("/");
+  // Two retries, 1.5 s and 3 s apart, come before the fallback.
+  await expect(
+    page.locator(".billboard .stage-book").first().locator(".cover-fallback"),
+  ).toBeVisible({ timeout: 10_000 });
+});
+
+test("selecting text and letting go outside the dialog keeps it open", async ({
+  page,
+  isMobile,
+}) => {
+  test.skip(isMobile, "There is no backdrop to release on at this size.");
+  await page.goto("/");
+  await page.locator(".book-card .cover-button").first().click();
+  const dialog = page.getByRole("dialog");
+  const box = (await dialog.getByRole("heading").first().boundingBox())!;
+  await page.mouse.move(box.x + 5, box.y + 5);
+  await page.mouse.down();
+  await page.mouse.move(5, 5);
+  await page.mouse.up();
+  await expect(dialog).toBeVisible();
+  await page.mouse.click(5, 5);
+  await expect(dialog).toHaveCount(0);
+});

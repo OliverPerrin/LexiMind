@@ -76,8 +76,7 @@ export function BookExplorer({ books }: { books: Book[] }) {
     // Apply source-linked discovery entry points after hydration.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     if (linkedBook) setSelectedBook(linkedBook);
-    const linkedSubjects = entry
-      .getAll("subject")
+    const linkedSubjects = [...new Set(entry.getAll("subject"))]
       .filter((value) => value.trim() && value.length <= 300)
       .slice(0, 8);
     if (linkedSubjects.length) setSubjects(linkedSubjects);
@@ -132,7 +131,10 @@ export function BookExplorer({ books }: { books: Book[] }) {
     [shelfIndex, catalogueIndex],
   );
   // Popular recent books take turns on the billboard.
-  const featured = useMemo(() => featuredBooks(books), [books]);
+  const featured = useMemo(
+    () => featuredBooks(books.filter((book) => !shelfIndex.dismissed.has(book.id))),
+    [books, shelfIndex],
+  );
   const feature = featured[Math.min(featuredIndex, featured.length - 1)];
   const savedBooks = useMemo(
     () =>
@@ -446,7 +448,10 @@ export function BookExplorer({ books }: { books: Book[] }) {
                 title="Your reading list"
                 books={savedBooks}
                 onOpen={setSelectedBook}
-                onBrowseAll={openShelf}
+                onBrowseAll={() => {
+                  setShelfTab("saved");
+                  openShelf();
+                }}
               />
             )}
             {popular.length > 0 && (

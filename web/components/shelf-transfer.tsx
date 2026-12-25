@@ -74,7 +74,7 @@ export function ShelfTransfer({
         (id) => !knownIds.has(id),
       ).length;
       setMessage(
-        `Merged ${report.added.saved} reading-list, ${report.added.favorites} favourite, and ${report.added.dismissed} hidden entries. Your existing shelf was kept.${report.keptVisible ? ` ${report.keptVisible} existing books were kept visible.` : ""}${unknownCount ? ` ${unknownCount} book ${unknownCount === 1 ? "ID is" : "IDs are"} not in this catalogue yet; they are kept in your shelf and exports.` : ""}`,
+        `Merged ${report.added.saved} reading-list, ${report.added.favorites} favourite, and ${report.added.dismissed} hidden entries. Your existing shelf was kept.${report.keptVisible ? ` ${report.keptVisible} existing ${report.keptVisible === 1 ? "book was" : "books were"} kept visible.` : ""}${unknownCount ? ` ${unknownCount} book ${unknownCount === 1 ? "ID is" : "IDs are"} not in this catalogue yet; they are kept in your shelf and exports.` : ""}`,
       );
     } catch (cause) {
       setError(

@@ -6,14 +6,18 @@ const STOP_WORDS = new Set(
 
 const normalize = (value: string) => value.normalize("NFKD")
   .replace(/[\u0300-\u036f]/g, "").toLowerCase()
-  .replace(/\bsci[\s-]+fi\b/g, "science fiction");
+  .replace(/[‘’]/g, "'") // Phone keyboards type curly apostrophes.
+  .replace(/\bsci[\s-]*fi\b/g, "science fiction")
+  .replace(/\bnon[\s-]+fiction\b/g, "nonfiction");
+/** One spelling for a word's singular, plural and verb forms: vampire(s), explore(s), exploring. */
 const canonical = (word: string): string => {
   if (word.endsWith("ies") && word.length > 4) return `${word.slice(0, -3)}y`;
+  if (word.endsWith("ie") && word.length > 4) return `${word.slice(0, -2)}y`; // zombie, zombies
   if (word.endsWith("ing") && word.length > 6) return word.slice(0, -3);
   if (word.endsWith("ed") && word.length > 5) return word.slice(0, -2);
-  if (word.endsWith("es") && word.length > 5 && !word.endsWith("ses")) return word.slice(0, -2);
-  if (word.endsWith("s") && !word.endsWith("ss") && word.length > 4) return word.slice(0, -1);
-  return word;
+  if (/(ss|x|zz|ch|sh|o)es$/.test(word) && word.length > 5) return word.slice(0, -2);
+  const singular = word.length > 4 && /[^sui]s$/.test(word) ? word.slice(0, -1) : word;
+  return singular.length > 5 ? singular.replace(/e$/, "") : singular;
 };
 
 export function tokenize(text: string): string[] {
@@ -22,13 +26,12 @@ export function tokenize(text: string): string[] {
 }
 
 // Vocabulary aliases only; never inferred judgments about a book's mood.
-const ALIASES: Record<string, string[]> = {
-  scifi: ["science", "fiction"], nonfiction: ["nonfiction"],
+const ALIASES = new Map(Object.entries({
   detective: ["mystery", "detective"], whodunit: ["mystery", "detective"],
   funny: ["humor", "humorous", "comedy"], humour: ["humor", "humorous", "comedy"],
   humorous: ["humor", "humorous", "comedy"], memoir: ["memoir", "autobiography"],
   space: ["space", "science"],
-};
+}).map(([word, terms]) => [canonical(word), terms.map(canonical)]));
 
 type Vector = Map<string, number>;
 interface Metadata {
@@ -49,10 +52,15 @@ interface Ranking {
   genres: Map<string, number>;
   diversifyGenres: boolean;
 }
+interface Exclusions {
+  genres: Map<string, string>; // each way to write a genre -> the genre
+  phrase: RegExp; // "without horror, fantasies or any romance"
+  name: RegExp;
+}
 interface Index {
   byId: Map<string, number>;
   metadata: Metadata[];
-  exclusions: { genre: string; pattern: RegExp }[];
+  exclusions: Exclusions;
   text?: Vectors;
   queries: Map<string, Ranking>;
 }
@@ -67,11 +75,30 @@ const intersects = (left: Set<string>, right: Set<string>) => {
   return false;
 };
 
+function genreExclusions(books: Book[]): Exclusions {
+  const genres = new Map<string, string>();
+  const names = [...new Set(books.flatMap(book => book.genres).map(normalize))];
+  for (const genre of names) genres.set(genre, genre);
+  for (const genre of names) {
+    const plural = /(s|x|z|ch|sh)$/.test(genre) ? `${genre}es` : genre.replace(/([^aeiou])y$/, "$1ie") + "s";
+    const singular = genre.replace(/ies$/, "y").replace(/([^s])s$/, "$1");
+    for (const form of [plural, singular]) if (!genres.has(form)) genres.set(form, genre);
+  }
+  // Longest first: "without science fiction" must not become "without science" + "fiction".
+  const name = [...genres.keys()].sort((a, b) => b.length - a.length || a.localeCompare(b))
+    .map(form => form.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") || "(?!)";
+  const item = `(?:any\\s+)?(?:${name})\\b`;
+  const next = "(?:\\s*,\\s*(?:(?:and|or|nor)\\s+)?|\\s+(?:and|or|nor)\\s+)";
+  return {
+    genres,
+    phrase: new RegExp(`\\b(?:without|no|not|exclude|excluding)\\s+${item}(?:${next}${item})*`, "g"),
+    name: new RegExp(`\\b(?:${name})\\b`, "g"),
+  };
+}
+
 function getIndex(books: Book[]): Index {
   const cached = indexes.get(books);
   if (cached) return cached;
-  const allGenres = [...new Set(books.flatMap(book => book.genres).map(normalize))]
-    .sort((a, b) => b.length - a.length || a.localeCompare(b));
   const index: Index = {
     byId: new Map(books.map((book, i) => [book.id, i])),
     metadata: books.map(book => ({
@@ -80,11 +107,7 @@ function getIndex(books: Book[]): Index {
       genreTerms: book.genres.map(genre => new Set(tokenize(genre))),
       subjects: normalizedSet(book.subjects), moods: normalizedSet(book.moods),
     })),
-    // Longest first: "without science fiction" must not become "without science" + "fiction".
-    exclusions: allGenres.map(genre => ({
-      genre,
-      pattern: new RegExp(`\\b(?:without|no|not|exclude|excluding)\\s+(?:any\\s+)?${genre.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "g"),
-    })),
+    exclusions: genreExclusions(books),
     queries: new Map(),
   };
   indexes.set(books, index);
@@ -131,8 +154,7 @@ function cosine(a: Vector, b: Vector): number {
 
 function queryVector(terms: string[], idf: Map<string, number>): Vector {
   const vector: Vector = new Map();
-  for (const token of terms) for (const term of Object.hasOwn(ALIASES, token) ? ALIASES[token] : [token]) {
-    const word = canonical(term);
+  for (const token of terms) for (const word of ALIASES.get(token) ?? [token]) {
     const weight = idf.get(word);
     if (weight !== undefined) vector.set(word, (vector.get(word) ?? 0) + weight);
   }
@@ -140,12 +162,12 @@ function queryVector(terms: string[], idf: Map<string, number>): Vector {
 }
 
 function scoreCandidates(books: Book[], index: Index, options: RecommendationOptions): Ranking {
-  let query = normalize(options.query?.trim() ?? "");
   const excludedGenres = new Set<string>();
-  for (const { genre, pattern } of index.exclusions) {
-    pattern.lastIndex = 0;
-    if (pattern.test(query)) { excludedGenres.add(genre); query = query.replace(pattern, " "); }
-  }
+  const { genres: genreNames, phrase, name } = index.exclusions;
+  const query = normalize(options.query?.trim() ?? "").replace(phrase, excluded => {
+    for (const form of excluded.match(name) ?? []) excludedGenres.add(genreNames.get(form)!);
+    return " ";
+  });
   const terms = tokenize(query);
   const hasQuery = terms.length > 0;
   const normalizedQuery = query.trim();
