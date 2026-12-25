@@ -34,10 +34,11 @@ export const BookRail = memo(function BookRail({
   useEffect(() => {
     const element = track.current;
     if (!element) return;
+    // Observing measures at once, so a longer or shorter list updates the arrows too.
     const observer = new ResizeObserver(measure);
     observer.observe(element);
     return () => observer.disconnect();
-  }, [measure]);
+  }, [measure, books]);
   function nudge(direction: 1 | -1) {
     const element = track.current;
     if (!element) return;
