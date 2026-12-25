@@ -1,4 +1,5 @@
 import copy
+import sys
 
 import pytest
 import torch
@@ -27,6 +28,12 @@ def test_flan_tanh_gelu_matches_upstream_outputs_and_gradients(dtype):
         torch.testing.assert_close(
             native_parameter.grad, reference_parameter.grad, atol=tolerance, rtol=tolerance
         )
+
+
+def test_quantization_without_bitsandbytes_is_an_error(monkeypatch):
+    monkeypatch.setitem(sys.modules, "bitsandbytes", None)
+    with pytest.raises(ImportError):
+        FeedForward(8, 16, quantization="4bit")
 
 
 def test_legacy_gated_gelu_preserves_exact_activation_and_state_layout():

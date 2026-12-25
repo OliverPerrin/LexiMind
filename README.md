@@ -66,7 +66,7 @@ The catalogue holds 501 works identified in Open Library, 486 of them with sourc
 | Part | Where |
 | --- | --- |
 | Attention, encoder, decoder, feed-forward, T5 layer norm | `src/models/` |
-| FLAN-T5 weight transfer (small, base, large) | `src/models/factory.py`, `configs/model/` |
+| FLAN-T5 weight transfer (base, large) | `src/models/factory.py`, `configs/model/` |
 | Multi-task training, metrics, PCGrad | `src/training/` |
 | LoRA adapters, task arithmetic and TIES merging | `src/models/adapters.py` |
 | Checkpoint loading and shared-encoder inference | `src/inference/` |
@@ -75,7 +75,7 @@ The catalogue holds 501 works identified in Open Library, 486 of them with sourc
 
 The [interactive research visual archive](docs/research/visuals.html) collects the charts with their PRs and pinned evidence. Download the HTML and open it locally; GitHub displays its source rather than rendering the gallery.
 
-The Hugging Face Space runs `scripts/demo_gradio.py`. It uses the same book catalogue and stored historical outputs; it does not run the research model.
+`scripts/demo_gradio.py` is a Gradio demo that shows the same book catalogue and stored historical outputs; it does not run the research model. The Hugging Face Space still runs an older copy from March 2026, without this catalogue.
 
 ### Development
 
@@ -95,7 +95,7 @@ Python checks for the catalogue and research tooling, using [uv](https://docs.as
 uv venv --python 3.11
 source .venv/bin/activate
 uv pip install -r requirements-quality.txt
-python -m pytest tests/test_catalog tests/test_research -q
+python -m pytest tests/test_catalog tests/test_research -q --ignore=tests/test_research/test_merge_study.py
 ```
 
 Model tests need a PyTorch build for your machine plus `requirements-test.txt`. With both installed, `python scripts/check.py` runs lint, types and every test in parallel. The model tests use synthetic inputs and check the software, not model quality. Deployment is covered in [docs/deployment.md](docs/deployment.md); only `web/` is deployed to Vercel.

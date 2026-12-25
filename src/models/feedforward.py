@@ -14,6 +14,8 @@ import torch
 import torch.nn as nn
 import torch.nn.init as init
 
+from .quantization import linear_layer
+
 ActivationType = Literal["gelu", "relu", "swiglu", "gated-gelu", "gated-gelu-tanh"]
 
 
@@ -38,24 +40,7 @@ class FeedForward(nn.Module):
         super().__init__()
         self.activation_type = activation
 
-        # Select Linear layer type based on quantization
-        Linear = nn.Linear
-        kwargs = {}
-        if quantization == "4bit":
-            try:
-                import bitsandbytes as bnb
-
-                Linear = bnb.nn.Linear4bit  # type: ignore
-                kwargs = {"compute_dtype": torch.bfloat16, "quant_type": "nf4"}
-            except (ImportError, AttributeError):
-                print("bitsandbytes not installed or incompatible, falling back to nn.Linear")
-        elif quantization == "8bit":
-            try:
-                import bitsandbytes as bnb
-
-                Linear = bnb.nn.Linear8bitLt  # type: ignore
-            except (ImportError, AttributeError):
-                print("bitsandbytes not installed or incompatible, falling back to nn.Linear")
+        Linear, kwargs = linear_layer(quantization)
 
         if activation in ("swiglu", "gated-gelu", "gated-gelu-tanh"):
             # Gated FFN requires 3 linear layers: Gate, Up, Down
