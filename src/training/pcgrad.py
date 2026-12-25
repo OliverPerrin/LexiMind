@@ -10,22 +10,6 @@ negative transfer between tasks.
 
 Key equation: if ⟨g_i, g_j⟩ < 0, replace g_i with g_i − (⟨g_i, g_j⟩ / ‖g_j‖²) g_j
 
-Implementation notes:
-- Per-task gradients are computed in a single ``torch.autograd.grad`` call
-  over both shared (encoder) and head/decoder parameters, avoiding a
-  second full backward pass through the graph.
-- Projection is applied only to the selected shared-parameter portion;
-  remaining gradients are summed without projection, including a decoder
-  shared by multiple generative objectives.
-
-Usage:
-    pcgrad = PCGrad()
-    task_losses = {"summ": loss1, "emotion": loss2, "topic": loss3}
-    stats = pcgrad.backward(
-        task_losses, shared_params, head_params,
-        task_weights=weights, gradient_accumulation_steps=accum,
-    )
-
 Author: Oliver Perrin
 Date: April 2026
 """
@@ -40,20 +24,7 @@ import torch.nn.functional as F
 
 
 class PCGrad:
-    """PCGrad optimizer wrapper for multi-task gradient conflict resolution.
-
-    Computes per-task gradients independently, detects conflicts via cosine
-    similarity, and projects conflicting gradients onto compatible directions.
-    """
-
-    def __init__(self, reduction: str = "sum"):
-        """
-        Args:
-            reduction: How to combine projected gradients ("sum" or "mean")
-        """
-        if reduction not in {"sum", "mean"}:
-            raise ValueError("PCGrad reduction must be sum or mean")
-        self.reduction = reduction
+    """PCGrad optimizer wrapper for multi-task gradient conflict resolution."""
 
     def backward(
         self,
@@ -84,19 +55,10 @@ class PCGrad:
         Returns:
             Dict with per-pair cosine similarity and conflict statistics.
         """
-        if not task_losses:
-            return {}
-
-        if gradient_accumulation_steps < 1:
-            raise ValueError("gradient_accumulation_steps must be positive")
         task_weights = task_weights or {}
         shared = [p for p in shared_params if p.requires_grad]
         heads = [p for p in (head_params or []) if p.requires_grad]
         all_params = shared + heads
-        if not all_params:
-            return {}
-        if len({id(p) for p in all_params}) != len(all_params):
-            raise ValueError("Shared and private parameter lists must be disjoint and unique")
         n_shared = len(shared)
         # Keep original shared gradients for projection, and sum private grads
         # directly. An unused private head needs neither a dense zero allocation
@@ -123,7 +85,6 @@ class PCGrad:
                     )
 
         stats = self._project_conflicting_gradients(task_grads, list(task_losses)) if shared else {}
-        divisor = len(task_losses) if self.reduction == "mean" else 1
         gradient_lists = list(task_grads.values())
         combined: List[torch.Tensor | None] = [
             sum((grads[i] for grads in gradient_lists[1:]), gradient_lists[0][i])
@@ -134,8 +95,6 @@ class PCGrad:
         for param, grad in zip(all_params, combined, strict=True):
             if grad is None:
                 continue
-            if divisor != 1:
-                grad = grad / divisor
             if param.grad is None:
                 param.grad = grad
             else:

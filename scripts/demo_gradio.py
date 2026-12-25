@@ -26,15 +26,9 @@ from src.catalog.demo import format_book_card, has_validated_tone, load_demo_ite
 
 # --------------- Load Dataset ---------------
 
-_DATA_PATHS = [
-    Path(__file__).parent.parent / "data" / "discovery_dataset.jsonl",
-    Path("data") / "discovery_dataset.jsonl",
-]
-
-
 ALL_ITEMS, CATALOGUE_NOTICES = load_demo_items(
     Path(__file__).parent.parent / "web/data/books.json",
-    _DATA_PATHS,
+    Path(__file__).parent.parent / "data/discovery_dataset.jsonl",
     Path(__file__).parent.parent / "web/data/catalog-manifest.json",
 )
 print(f"Loaded {len(ALL_ITEMS)} source-aware discovery items")
@@ -95,9 +89,6 @@ def _clean_paper_title(raw_title: str) -> str:
     )
     # Remove trailing ellipsis or period
     t = t.rstrip(".").rstrip()
-    if t.endswith("..."):
-        t = t[:-3].rstrip()
-    # Capitalize first letter
     if t and t[0].islower():
         t = t[0].upper() + t[1:]
     # Truncate to a reasonable length at a word boundary
@@ -111,9 +102,6 @@ def _clean_paper_title(raw_title: str) -> str:
 # --------------- Card Formatting ---------------
 
 ITEMS_PER_PAGE = 25
-
-
-_format_book_card = format_book_card
 
 
 def _format_paper_card(item: dict) -> str:
@@ -132,7 +120,6 @@ def _format_paper_card(item: dict) -> str:
 
     display_title = _clean_paper_title(title)
 
-    # Build metadata line
     parts = ["Paper"]
     if topic:
         parts.append(f"Topic: {topic}")
@@ -155,16 +142,6 @@ def _format_paper_card(item: dict) -> str:
 
     card += "---\n\n"
     return card
-
-
-def _format_card(item: dict) -> str:
-    """Route to the appropriate card formatter."""
-    source_type = item.get("source_type", "")
-    if source_type == "literary":
-        return _format_book_card(item)
-    elif source_type == "academic":
-        return _format_paper_card(item)
-    return ""
 
 
 def _format_section(title: str, items: list[dict], format_card) -> str:
@@ -204,7 +181,7 @@ def browse_by_topic(topic: str, source_filter: str) -> str:
 
     return (
         result
-        + _format_section("Books", books, _format_book_card)
+        + _format_section("Books", books, format_book_card)
         + _format_section("Research Papers", papers, _format_paper_card)
     )
 
@@ -238,7 +215,7 @@ def browse_by_emotion(emotion: str, source_filter: str) -> str:
 
     return (
         result
-        + _format_section("Books", books, _format_book_card)
+        + _format_section("Books", books, format_book_card)
         + _format_section("Research Papers", papers, _format_paper_card)
     )
 
@@ -270,7 +247,7 @@ def search_items(query: str) -> str:
 
     return (
         result
-        + _format_section("Books", books, _format_book_card)
+        + _format_section("Books", books, format_book_card)
         + _format_section("Research Papers", papers, _format_paper_card)
     )
 
@@ -307,7 +284,6 @@ with gr.Blocks(
         gr.Markdown(notice)
 
     with gr.Tabs():
-        # -- Browse by Topic --
         with gr.Tab("By Topic"):
             gr.Markdown("Select a topic to explore related books and papers.")
             with gr.Row():
@@ -377,7 +353,6 @@ with gr.Blocks(
                 outputs=[emotion_results],
             )
 
-        # -- Search --
         with gr.Tab("Search"):
             gr.Markdown("Search across all books and papers by keyword.")
 
@@ -398,7 +373,6 @@ with gr.Blocks(
                 outputs=[search_results],
             )
 
-        # -- Metrics --
         with gr.Tab("Metrics"):
             gr.Markdown(
                 "### Historical Model Evaluation\n\nStored results from the earlier research project. These do not measure recommendation quality or validate book moods. No new evaluation has been run."
@@ -416,10 +390,10 @@ with gr.Blocks(
                     "| ROUGE-L | {rougeL:.4f} |\n"
                     "| BLEU-4 | {bleu4:.4f} |\n"
                 ).format(
-                    rouge1=summ.get("rouge_rouge1", summ.get("rouge1", 0)),
-                    rouge2=summ.get("rouge_rouge2", summ.get("rouge2", 0)),
-                    rougeL=summ.get("rouge_rougeL", summ.get("rougeL", 0)),
-                    bleu4=summ.get("bleu4", 0),
+                    rouge1=summ["rouge1"],
+                    rouge2=summ["rouge2"],
+                    rougeL=summ["rougeL"],
+                    bleu4=summ["bleu4"],
                 )
                 gr.Markdown(summ_md)
             else:
@@ -435,8 +409,8 @@ with gr.Blocks(
                     "| Accuracy | {accuracy:.2%} |\n"
                     "| Macro F1 | {f1:.4f} |\n"
                 ).format(
-                    accuracy=topic_m.get("accuracy", 0),
-                    f1=topic_m.get("f1", topic_m.get("macro_f1", 0)),
+                    accuracy=topic_m["accuracy"],
+                    f1=topic_m["macro_f1"],
                 )
                 gr.Markdown(topic_md)
             else:
@@ -454,11 +428,9 @@ with gr.Blocks(
                     "| Micro F1 | {micro_f1:.4f} |\n\n"
                     "28-label multi-label classification trained on GoEmotions."
                 ).format(
-                    sample_f1=emotion_m.get(
-                        "sample_avg_f1", emotion_m.get("f1", emotion_m.get("multilabel_f1", 0))
-                    ),
-                    macro_f1=emotion_m.get("macro_f1", 0),
-                    micro_f1=emotion_m.get("micro_f1", 0),
+                    sample_f1=emotion_m["sample_avg_f1"],
+                    macro_f1=emotion_m["macro_f1"],
+                    micro_f1=emotion_m["micro_f1"],
                 )
                 gr.Markdown(emotion_md)
             else:
@@ -476,7 +448,6 @@ with gr.Blocks(
                 f"| Unique Tones | {len(EMOTIONS)} |"
             )
 
-        # -- About --
         with gr.Tab("About"):
             gr.Markdown(
                 "### About LexiMind\n\n"

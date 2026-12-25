@@ -31,7 +31,7 @@ def has_validated_tone(item: dict[str, Any]) -> bool:
 
 
 def load_demo_items(
-    catalogue_path: Path, legacy_paths: list[Path], receipt_path: Path | None = None
+    catalogue_path: Path, papers_path: Path, receipt_path: Path | None = None
 ) -> tuple[list[dict[str, Any]], list[str]]:
     """Canonical books plus historical papers; never reuse old literary joins."""
     items: list[dict[str, Any]] = []
@@ -45,15 +45,11 @@ def load_demo_items(
                     "title": book["title"],
                     "authors": book["authors"],
                     "source_type": "literary",
-                    "dataset": "openlibrary",
-                    "topic": book["genres"][0] if book["genres"] else "",
                     "topics": book["genres"],
                     "genres": book["genres"],
                     "text": " ".join([book["description"], *book["subjects"], *book["authors"]]),
                     "reference_summary": book["description"],
-                    "generated_summary": "",
                     "source_url": book["source"]["url"],
-                    "description_source": book["descriptionSource"],
                     "emotion": "Unknown",
                     "emotion_status": "unvalidated_domain_abstention",
                 }
@@ -62,13 +58,9 @@ def load_demo_items(
         notices.append(
             "The verified book catalogue is unavailable. Historical book descriptions are withheld because their identity was not verified."
         )
-    for path in legacy_paths:
-        if not path.exists():
-            continue
-        with path.open(encoding="utf-8") as stream:
-            papers = _read_papers(stream)
-        items.extend(papers)
-        break
+    if papers_path.exists():
+        with papers_path.open(encoding="utf-8") as stream:
+            items.extend(_read_papers(stream))
     return items, notices
 
 
@@ -96,17 +88,14 @@ def _plain_markdown(value: str) -> str:
 
 
 def format_book_card(item: dict[str, Any]) -> str:
-    title = _plain_markdown(item.get("title", "Untitled"))
-    authors = ", ".join(item.get("authors", []))
-    parts = ["Book"]
-    if authors:
-        parts.append(_plain_markdown(authors))
-    if item.get("genres"):
+    title = _plain_markdown(item["title"])
+    parts = ["Book", _plain_markdown(", ".join(item["authors"]))]
+    if item["genres"]:
         parts.append("Genres: " + _plain_markdown(", ".join(item["genres"])))
     if has_validated_tone(item):
         parts.append("Tone: " + _plain_markdown(item["emotion"].title()))
     card = f"### {title}\n\n*{' | '.join(parts)}*\n\n"
-    description = item.get("reference_summary", "").strip()
+    description = item["reference_summary"].strip()
     card += (
         _plain_markdown(description)
         if description

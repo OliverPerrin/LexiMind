@@ -1,8 +1,4 @@
-"""T5-style Layer Normalization (RMSNorm without mean centering).
-
-T5 uses a variant of RMSNorm that does NOT subtract the mean.
-This is critical for matching T5's behavior.
-"""
+"""T5-style Layer Normalization (RMSNorm without mean centering)."""
 
 import torch
 import torch.nn as nn
@@ -33,7 +29,6 @@ class T5LayerNorm(nn.Module):
         Returns:
             Normalized tensor of same shape
         """
-        # T5 uses variance = mean(x^2), does NOT subtract mean
         variance = hidden_states.pow(2).mean(-1, keepdim=True)
         hidden_states = hidden_states * torch.rsqrt(variance + self.variance_epsilon)
 

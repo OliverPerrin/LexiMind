@@ -50,16 +50,6 @@ def test_legacy_gated_gelu_preserves_exact_activation_and_state_layout():
 
 
 class TestFeedForward:
-    def test_output_shape(self):
-        d_model, d_ff = 512, 2048
-        batch_size, seq_len = 2, 10
-
-        ffn = FeedForward(d_model=d_model, d_ff=d_ff, dropout=0.0)
-        x = torch.randn(batch_size, seq_len, d_model)
-        out = ffn(x)
-
-        assert out.shape == (batch_size, seq_len, d_model)
-
     def test_dropout_changes_output(self):
         torch.manual_seed(0)
         d_model, d_ff = 128, 512
@@ -81,11 +71,6 @@ class TestFeedForward:
     def test_parameter_count_and_grads(self):
         d_model, d_ff = 64, 256
         ffn = FeedForward(d_model=d_model, d_ff=d_ff, dropout=0.0)
-
-        # Parameter existence
-        param_names = [name for name, _ in ffn.named_parameters()]
-        assert any("linear1" in name for name in param_names)
-        assert any("linear2" in name for name in param_names)
 
         # Parameter shapes
         shapes = {name: p.shape for name, p in ffn.named_parameters()}

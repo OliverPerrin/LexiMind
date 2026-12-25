@@ -17,7 +17,7 @@ Open Library records. Work IDs, author agreement, source hashes and explicit
 review decisions control admission. Descriptions stay attached to their identified
 works. Publication stages catalogue/manifest/receipt files under a writer lock;
 loaders reject mismatched generations. See the
-[catalogue contract](../data/catalog/README.md) and [product scope](product.md).
+[catalogue contract](../data/catalog/README.md).
 
 ## The custom transformer
 

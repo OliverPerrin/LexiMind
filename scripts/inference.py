@@ -14,20 +14,18 @@ import argparse
 import json
 import sys
 from pathlib import Path
-from typing import List, cast
+from typing import List
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from src.inference import EmotionPrediction, TopicPrediction, create_inference_pipeline
+from src.inference import create_inference_pipeline
 
 
 def _load_texts(positional: List[str], file_path: Path | None) -> List[str]:
     texts = [text for text in positional if text]
     if file_path is not None:
-        if not file_path.exists():
-            raise FileNotFoundError(file_path)
         with file_path.open("r", encoding="utf-8") as handle:
             texts.extend([line.strip() for line in handle if line.strip()])
     if not texts:
@@ -117,18 +115,14 @@ def main() -> None:
         raise ValueError("--title and --threshold require a multi-label book checkpoint")
 
     results = pipeline.batch_predict(texts)
-    summaries = cast(List[str], results["summaries"])
-    emotion_preds = cast(List[EmotionPrediction], results["emotion"])
-    topic_preds = cast(List[TopicPrediction], results["topic"])
-
     packaged = []
     for idx, text in enumerate(texts):
-        emotion = emotion_preds[idx]
-        topic = topic_preds[idx]
+        emotion = results["emotion"][idx]
+        topic = results["topic"][idx]
         packaged.append(
             {
                 "text": text,
-                "summary": summaries[idx],
+                "summary": results["summaries"][idx],
                 "emotion": {
                     "labels": emotion.labels,
                     "scores": emotion.scores,

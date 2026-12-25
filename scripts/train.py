@@ -1,11 +1,9 @@
 """
 Training script for LexiMind.
 
-Train the retained custom transformer on explicitly supplied, reviewed task
-splits. No dataset is selected by default. Research execution remains a separate
-authorization step; this entry point does not perform study admission.
+Train the custom transformer on the task splits you name; none is selected by default.
 
-Usage (after separate authorization):
+Usage:
     python scripts/train.py training=default 'training.trainer.tasks=[topic]' data.processed.topic=/path/to/splits
 
 Author: Oliver Perrin
@@ -25,13 +23,11 @@ import hydra
 import torch
 from omegaconf import DictConfig, OmegaConf
 
-# Setup path
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from src.data.dataloader import build_task_dataloaders
-from src.data.dataset import load_splits as load_splits
 from src.data.dataset import load_training_datasets
 from src.data.tokenization import Tokenizer, TokenizerConfig
 from src.training.trainer import Trainer, TrainerConfig
@@ -43,7 +39,6 @@ from src.training.utils import (
     prepare_training_runtime,
     save_training_checkpoint,
 )
-from src.training.utils import freeze_encoder_layers as freeze_encoder_layers
 from src.utils.io import load_state
 from src.utils.labels import LabelMetadata, load_label_metadata, save_label_metadata
 
@@ -150,7 +145,6 @@ def prepare_checkpoint_labels(
 
 @hydra.main(version_base=None, config_path="../configs", config_name="config")
 def main(cfg: DictConfig) -> None:
-    """Main training entry point."""
     start_time = time.perf_counter()
 
     print("=" * 60)
@@ -179,8 +173,6 @@ def main(cfg: DictConfig) -> None:
 
     set_seed(cfg.seed)
     device, snapshot = prepare_training_runtime(cfg)
-
-    # --------------- Load Data ---------------
 
     print("\nLoading datasets...")
     data_cfg = cfg.data
@@ -225,8 +217,6 @@ def main(cfg: DictConfig) -> None:
         else:
             print("  cudnn.benchmark enabled")
 
-    # --------------- Tokenizer ---------------
-
     tok_cfg = data_cfg.get("tokenizer", {})
     max_len = int(cfg.training.get("tokenizer_max_length") or tok_cfg.get("max_length", 512))
 
@@ -240,8 +230,6 @@ def main(cfg: DictConfig) -> None:
     )
     print(f"  Tokenizer: {tokenizer.vocab_size:,} vocab, max_len={max_len}")
 
-    # --------------- DataLoaders ---------------
-
     dl_cfg = cfg.training.get("dataloader", {})
     loader_options = dict(
         batch_size=int(dl_cfg.get("batch_size", 8)),
@@ -254,8 +242,6 @@ def main(cfg: DictConfig) -> None:
         train_datasets, tokenizer, shuffle=True, **loader_options
     )
     val_loaders = build_task_dataloaders(val_datasets, tokenizer, shuffle=False, **loader_options)
-
-    # --------------- Model ---------------
 
     print("\nBuilding model...")
 
@@ -335,15 +321,12 @@ def main(cfg: DictConfig) -> None:
         start_epoch=start_epoch,
     )
 
-    # --------------- Save Outputs ---------------
-
     print("\nSaving outputs...")
 
     # Labels
     prepare_checkpoint_labels(label_metadata, labels_path, ckpt_dir)
     print(f"  Labels: {labels_path or ckpt_dir / 'labels.json'}")
 
-    # History
     history_path = Path(cfg.history_out)
     history_path.parent.mkdir(parents=True, exist_ok=True)
     if resume_path and history_path.exists():

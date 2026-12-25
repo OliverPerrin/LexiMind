@@ -11,7 +11,6 @@ from src.research.candidate_io import create_or_verify
 def test_source_row_identity_is_stable_and_is_not_an_article_id():
     raw = {"text": "  Exact fixture text\n", "label": 3}
     row = prep.convert_record(raw, "train", 7, "a" * 64)
-    assert row == prep.convert_record(raw, "train", 7, "a" * 64)
     assert row["text"] == raw["text"]
     assert row["topic"] == "Sci/Tech" and row["label_id"] == 3
     assert row["source_row"] == 7 and row["provider_split"] == "train"

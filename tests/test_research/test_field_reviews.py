@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import copy
+import hashlib
 from pathlib import Path
 
 import pytest
@@ -67,7 +68,6 @@ def test_agent_decisions_never_become_human_training_evidence(mapping):
     assert label_state(states, "audience", "children", mapping) == "unknown"
     assert label_state(states, "genre", "fantasy", mapping) == "unknown"
     assert all(not labels for facet in states.values() for labels in facet.values())
-    assert review["human_review"] is None
 
 
 def test_only_explicit_human_decisions_are_extracted_without_source_or_agent_defaults(mapping):
@@ -183,7 +183,7 @@ def test_unicode_character_offsets_are_not_byte_offsets(mapping):
     decision["state"] = "unknown"
     decision["evidence"] = [evidence_span(payload, "title", position, position + 1)]
     validate_review_record(review, candidate, payload, mapping)
-    assert decision["evidence"][0]["end"] - decision["evidence"][0]["start"] == 1
+    assert decision["evidence"][0]["sha256"] == hashlib.sha256("é".encode()).hexdigest()
 
 
 def test_selection_is_bounded_deterministic_and_retains_empty_human_slots():

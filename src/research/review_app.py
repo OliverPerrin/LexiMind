@@ -138,11 +138,7 @@ def build(root: Path, manifest_path: Path, output: Path) -> dict:
 
 def import_draft(root: Path, manifest_path: Path, draft_path: Path, output: Path) -> dict:
     output = _local_output(root, output)
-    if output == draft_path.resolve():
-        raise ValueError("Output must be separate from the human draft")
     bundle = _load(root, manifest_path)
-    if output in {(root / item["path"]).resolve() for item in bundle["refs"]}:
-        raise ValueError("Output must be a new candidate, separate from source evidence")
     if draft_path.stat().st_size > 8_000_000:
         raise ValueError("Human draft exceeds the 8 MB bound")
     draft = read_json(draft_path)

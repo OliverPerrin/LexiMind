@@ -1,8 +1,4 @@
-# tests/test_models/test_positional_encoding.py
-
-"""
-Tests for positional encoding.
-"""
+import math
 
 import torch
 
@@ -11,26 +7,6 @@ from src.models.positional_encoding import PositionalEncoding
 
 class TestPositionalEncoding:
     """Test suite for PositionalEncoding."""
-
-    def test_output_shape(self):
-        """Test that output shape matches input shape."""
-        d_model, max_len = 512, 5000
-        batch_size, seq_len = 2, 100
-
-        pos_enc = PositionalEncoding(d_model, max_len, dropout=0.0)
-        x = torch.randn(batch_size, seq_len, d_model)
-
-        output = pos_enc(x)
-        assert output.shape == (batch_size, seq_len, d_model)
-
-    def test_different_sequence_lengths(self):
-        """Test with various sequence lengths."""
-        pos_enc = PositionalEncoding(d_model=256, max_len=1000, dropout=0.0)
-
-        for seq_len in [10, 50, 100, 500]:
-            x = torch.randn(1, seq_len, 256)
-            output = pos_enc(x)
-            assert output.shape == (1, seq_len, 256)
 
     def test_dropout_changes_output(self):
         """Test that dropout is applied during training."""
@@ -59,12 +35,8 @@ class TestPositionalEncoding:
         # Get the raw encoding (without dropout)
         pe = pos_enc.pe[0]  # Remove batch dimension
 
-        # Each row should have values in [-1, 1] (sin/cos range)
-        assert (pe >= -1).all() and (pe <= 1).all()
-
-        # Different positions should have different encodings
-        assert not torch.allclose(pe[0], pe[1])
-        assert not torch.allclose(pe[0], pe[50])
+        expected = [math.sin(1), math.cos(1), math.sin(10000 ** (-2 / 128))]
+        torch.testing.assert_close(pe[1, :3], torch.tensor(expected))
 
 
 def test_sinusoidal_encoding_supports_odd_hidden_dimensions():

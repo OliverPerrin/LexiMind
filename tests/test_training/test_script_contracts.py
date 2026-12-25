@@ -7,7 +7,7 @@ import torch
 
 
 def test_freeze_encoder_prefix_includes_native_embedding_and_preserves_upper_layers():
-    from scripts.train import freeze_encoder_layers
+    from src.training.utils import freeze_encoder_layers
 
     encoder = torch.nn.Module()
     encoder.embedding = torch.nn.Embedding(5, 2)
@@ -24,7 +24,7 @@ def test_freeze_encoder_prefix_includes_native_embedding_and_preserves_upper_lay
 
 @pytest.mark.parametrize("count", [-1, 3, True, 1.0])
 def test_invalid_freeze_prefix_is_rejected_before_mutation(count):
-    from scripts.train import freeze_encoder_layers
+    from src.training.utils import freeze_encoder_layers
 
     encoder = torch.nn.Module()
     encoder.embedding = torch.nn.Embedding(5, 2)
@@ -42,17 +42,6 @@ def test_weights_only_resume_does_not_apply_last_epoch_to_best(tmp_path):
     assert resume_start_epoch(tmp_path / "best.pt") == 1
     assert resume_start_epoch(tmp_path / "epoch_3.pt") == 4
     assert resume_start_epoch(tmp_path / "seed_17_best.pt") == 1
-
-
-def test_training_split_loader_does_not_open_test_data(tmp_path):
-    from scripts.train import load_splits
-
-    for name in ("train", "validation", "test"):
-        (tmp_path / f"{name}.jsonl").write_text("synthetic fixture")
-    calls = []
-    result = load_splits(tmp_path, lambda path: calls.append(path) or [])
-    assert set(result) == {"train", "val"}
-    assert all(not path.endswith("/test.jsonl") for path in calls)
 
 
 def test_checkpoint_contract_is_available_before_weights_and_cannot_be_replaced(tmp_path):

@@ -44,13 +44,9 @@ from .metrics import (
 from .pcgrad import PCGrad
 from .policy import PolicyBatchMetrics, PolicyTask
 
-# --------------- Configuration ---------------
-
 
 @dataclass
 class TrainerConfig:
-    """Training hyperparameters."""
-
     max_epochs: int = 10
     gradient_clip_norm: float = 1.0
     task_weights: Dict[str, float] | None = None
@@ -94,9 +90,6 @@ class TrainerConfig:
             raise ValueError("task_sampling must be temperature or round_robin")
 
 
-# --------------- Early Stopping ---------------
-
-
 class EarlyStopping:
     """Stop training when validation loss stops improving."""
 
@@ -116,9 +109,6 @@ class EarlyStopping:
         return self.counter >= self.patience
 
 
-# --------------- Trainer ---------------
-
-
 class Trainer:
     """Multi-task trainer with AMP and gradient accumulation."""
 
@@ -129,7 +119,6 @@ class Trainer:
         config: TrainerConfig,
         device: torch.device,
         tokenizer: Tokenizer,
-        policy_objectives: Dict[str, PolicyTask] | None = None,
     ) -> None:
         self.model = model.to(device)
         self.optimizer = optimizer
@@ -137,15 +126,7 @@ class Trainer:
         self.device = device
         self.tokenizer = tokenizer
         self.global_step = 0
-        self.policy_objectives = dict(policy_objectives or {})
-        if any(
-            not isinstance(name, str)
-            or not name.strip()
-            or name in {"summarization", "emotion", "topic"}
-            or objective.model is not self.model
-            for name, objective in self.policy_objectives.items()
-        ):
-            raise ValueError("Policy objectives need distinct task names and this Trainer's model")
+        self.policy_objectives: Dict[str, PolicyTask] = {}
 
         # AMP: bfloat16 on Ampere+ GPUs
         self.use_amp = device.type == "cuda"
@@ -162,7 +143,6 @@ class Trainer:
                 "(including PCGrad) is unsupported. Use a BF16-capable GPU or CPU/MPS float32."
             )
 
-        # Early stopping
         self.early_stopping: EarlyStopping | None = None
         if config.early_stopping_patience:
             self.early_stopping = EarlyStopping(patience=config.early_stopping_patience)
@@ -171,10 +151,9 @@ class Trainer:
         mlflow.set_tracking_uri(config.tracking_uri)
         mlflow.set_experiment(config.experiment_name)
 
-        # PCGrad
         self.pcgrad: PCGrad | None = None
         if config.use_pcgrad:
-            self.pcgrad = PCGrad(reduction="sum")
+            self.pcgrad = PCGrad()
             print("  PCGrad: enabled (gradient surgery for conflicting task gradients)")
 
         # CUDA optimizations
@@ -189,14 +168,12 @@ class Trainer:
         checkpoint_callback: Callable | None = None,
         start_epoch: int = 1,
     ) -> Dict[str, Dict[str, float]]:
-        """Train model across all tasks."""
         history: Dict[str, Dict[str, float]] = {}
         total_start = time.perf_counter()
 
         if self.config.generation_metrics and "summarization" in (val_loaders or {}):
             calculate_rouge(["a"], ["a"])  # Fail now, not after an epoch, if ROUGE is missing.
 
-        # Setup scheduler
         self._setup_scheduler(train_loaders, start_epoch)
 
         with mlflow.start_run(run_name=self.config.run_name):
@@ -213,22 +190,18 @@ class Trainer:
                 epoch_start = time.perf_counter()
                 stop_training = False
 
-                # Train
                 train_metrics = self._run_epoch(train_loaders, train=True, epoch=epoch)
                 history[f"train_epoch_{epoch}"] = train_metrics
                 self._log_metrics(train_metrics, "train", epoch)
 
-                # Validate
                 if val_loaders:
                     val_metrics = self._run_epoch(val_loaders, train=False, epoch=epoch)
                     history[f"val_epoch_{epoch}"] = val_metrics
                     self._log_metrics(val_metrics, "val", epoch)
 
-                    # Sample generations
                     if "summarization" in val_loaders:
                         self._validate_generation(val_loaders["summarization"], epoch)
 
-                    # Early stopping
                     if self.early_stopping:
                         val_loss = val_metrics.get("total_loss", float("inf"))
                         if self.early_stopping(val_loss):
@@ -238,13 +211,11 @@ class Trainer:
 
                             stop_training = True
 
-                # Checkpoint
                 if checkpoint_callback:
                     checkpoint_callback(epoch, self.model, history)
                 if stop_training:
                     break
 
-                # Update progress
                 epoch_time = time.perf_counter() - epoch_start
                 loss = train_metrics.get("total_loss", 0)
                 pbar.set_postfix({"loss": f"{loss:.3f}", "time": f"{epoch_time:.0f}s"})
@@ -335,18 +306,8 @@ class Trainer:
             )
         pbar = tqdm(range(max_batches), desc=f"  {phase}", leave=False, file=sys.stderr)
 
-        # Temperature-based task sampling: p_i ∝ n_i^alpha.
-        #
-        # Each outer training step draws ``len(task_names)`` task labels
-        # *with replacement* from this distribution, so every step still
-        # runs ``len(task_names)`` forward/backward passes (like
-        # round-robin) but the identity of the tasks in each triple is
-        # stochastic. A task whose probability is p therefore receives
-        # ~p × len(tasks) forward passes per outer step in expectation
-        # (e.g. with p=0.45 over 3 tasks, ~1.35 forwards/step or ~45% of
-        # all task draws). This matches the 45/43/12% figures reported in
-        # the paper while preserving the per-step gradient-accumulation
-        # accounting of round-robin training.
+        # Temperature-based task sampling: p_i ∝ n_i^alpha. Tasks are drawn with replacement,
+        # so a step still runs len(task_names) passes and a task gets p times that on average.
         task_names = list(loaders.keys())
         if train and self.config.task_sampling == "temperature" and len(task_names) > 1:
             sizes = np.array([len(loaders[t].dataset) for t in task_names], dtype=np.float64)  # type: ignore[arg-type]
@@ -376,14 +337,12 @@ class Trainer:
             for step in pbar:
                 step_loss = 0.0
 
-                # Select tasks for this step
                 if probs is not None:
                     # Temperature sampling: sample tasks based on dataset size
                     selected_tasks = list(
                         np.random.choice(task_names, size=len(task_names), replace=True, p=probs)
                     )
                 else:
-                    # Round-robin: all tasks every step
                     selected_tasks = (
                         task_names
                         if train
@@ -406,7 +365,6 @@ class Trainer:
                     if train and self.config.gradient_conflict_frequency > 0:
                         diagnostic_batches[task] = batch
 
-                    # Forward with AMP
                     dtype = torch.bfloat16 if self.use_bfloat16 else torch.float16
                     with torch.autocast("cuda", dtype=dtype, enabled=self.use_amp):
                         loss, task_metrics = self._forward_task(
@@ -421,7 +379,6 @@ class Trainer:
                             f"Non-finite {task} loss at epoch {epoch}, step {step}"
                         )
 
-                    # Record metrics
                     batch_size = (
                         task_metrics.responses
                         if isinstance(task_metrics, PolicyBatchMetrics)
@@ -457,15 +414,12 @@ class Trainer:
                         for name, val in task_metrics.items():
                             record(f"{task}_{name}", val, 1 if train else batch_size)
 
-                    # Track step loss for both train and val
                     weight = (self.config.task_weights or {}).get(task, 1.0)
                     step_loss += loss_value * weight
 
-                    # Backward (train only)
                     if train and has_supervision and weight != 0:
                         window_has_supervision = True
                         if use_pcgrad:
-                            # Collect losses for PCGrad (backward later)
                             # Temperature sampling can select the same task more
                             # than once. All draws must contribute to its gradient.
                             pcgrad_losses[task] = pcgrad_losses.get(task, 0) + loss
@@ -475,7 +429,7 @@ class Trainer:
 
                 # PCGrad: single autograd.grad pass per task over shared+head
                 # params, projection applied only to the shared portion.
-                if use_pcgrad and pcgrad_losses and len(pcgrad_losses) > 1:
+                if use_pcgrad and pcgrad_losses:
                     pcgrad_stats = self.pcgrad.backward(  # type: ignore[union-attr]
                         pcgrad_losses,
                         shared_params=shared_params,
@@ -489,13 +443,6 @@ class Trainer:
                         if self.global_step % 100 == 0:
                             mlflow.log_metric(f"pcgrad_{k}", v, step=self.global_step)
 
-                elif use_pcgrad and pcgrad_losses and len(pcgrad_losses) == 1:
-                    # Single task sampled this step, no conflict to resolve.
-                    for task_name, loss_val in pcgrad_losses.items():
-                        w = (self.config.task_weights or {}).get(task_name, 1.0)
-                        scaled = (loss_val * w) / window_size
-                        scaled.backward()
-
                 # Gradient conflict diagnostics (non-PCGrad mode)
                 if (
                     train
@@ -508,7 +455,6 @@ class Trainer:
                         record(f"grad_{k}", v)
                         mlflow.log_metric(f"grad_{k}", v, step=self.global_step)
 
-                # Optimizer step
                 if train and ((step + 1) % accum == 0 or step + 1 == max_batches):
                     if window_has_supervision:
                         torch.nn.utils.clip_grad_norm_(
@@ -774,7 +720,6 @@ class Trainer:
                     ]
                 )
 
-        # Compute pairwise cosine similarity
         stats: Dict[str, float] = {}
         tasks = list(task_grads.keys())
         for i in range(len(tasks)):
@@ -788,7 +733,6 @@ class Trainer:
         return stats
 
     def _log_config(self) -> None:
-        """Log config to MLflow."""
         mlflow.log_params(
             {
                 "max_epochs": self.config.max_epochs,
@@ -802,7 +746,6 @@ class Trainer:
         )
 
     def _log_metrics(self, metrics: Dict[str, float], prefix: str, epoch: int) -> None:
-        """Log metrics to MLflow."""
         for k, v in metrics.items():
             if k != "epoch":
                 mlflow.log_metric(f"{prefix}_{k}", v, step=epoch)

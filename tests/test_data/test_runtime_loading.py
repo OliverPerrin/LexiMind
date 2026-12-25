@@ -408,15 +408,6 @@ def test_index_iteration_does_not_read_excluded_large_tail(tmp_path, monkeypatch
             self.line_sizes.append(len(raw))
             return raw
 
-        def __iter__(self):
-            return self
-
-        def __next__(self):
-            raw = self.readline()
-            if not raw:
-                raise StopIteration
-            return raw
-
     stream = CountedStream(first + tail)
     original_open = Path.open
     monkeypatch.setattr(

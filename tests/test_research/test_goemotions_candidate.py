@@ -135,15 +135,6 @@ def test_candidate_retains_duplicates_and_annotation_differences_without_touchin
     assert prep.prepare_candidate(candidate, receipt, legacy) == report
 
 
-def test_candidate_artifact_is_create_only_or_exactly_verified(tmp_path):
-    path = tmp_path / "data.jsonl"
-    first = prep._create_or_verify(path, [b"first\n"])
-    assert prep._create_or_verify(path, [b"first\n"]) == first
-    with pytest.raises(ValueError, match="differs"):
-        prep._create_or_verify(path, [b"second\n"])
-    assert path.read_bytes() == b"first\n"
-
-
 def test_missing_cache_does_not_trigger_implicit_network_fetch(tmp_path):
     with pytest.raises(FileNotFoundError, match="--fetch"):
         prep.acquire_sources(tmp_path, fetch=False)

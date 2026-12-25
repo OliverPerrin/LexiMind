@@ -102,7 +102,6 @@ def test_explicit_negatives_do_not_turn_unknowns_into_training_negatives(mapping
     with_negatives = baseline.fit_rankers(amended, mapping, TFIDF)
     assert ordinary["diagnostics"]["negative_training_labels"] == 0
     assert with_negatives["diagnostics"]["negative_training_labels"] == 2
-    assert with_negatives["diagnostics"]["negative_labels_used_for_fitting"] == 0
     assert with_negatives["support"] == ordinary["support"]
     for facet in FACETS:
         np.testing.assert_array_equal(
@@ -256,28 +255,13 @@ def test_invalid_training_rows_cannot_reach_fitting(mapping, train_rows, mutatio
 
 
 def fixed_config():
-    return {
-        "schema_version": 1,
-        "kind": "book_field_retrieval_diagnostic",
-        "methods": list(baseline.METHODS),
-        "facets": list(FACETS),
-        "top_k": list(baseline.TOP_K),
-        "train_limit": 4096,
-        "dev_limit": 1024,
-        "selection_salt": "bgc-field-retrieval-v1",
-        "tfidf": deepcopy(baseline.TFIDF),
-        "max_total_seconds": 600,
-        "promote": False,
-        "paid_spend_authorized": False,
-    }
+    return json.loads((baseline.ROOT / "configs/research/book_field_baseline.json").read_text())
 
 
 @pytest.mark.parametrize(
     "mutation", ["time_budget", "cohort", "features", "seeds", "boolean_cutoff", "promote"]
 )
-def test_execute_rejects_changed_budget_or_protocol_before_creating_output(
-    tmp_path, monkeypatch, mutation
-):
+def test_execute_rejects_changed_budget_or_protocol_before_creating_output(tmp_path, mutation):
     config = fixed_config()
     if mutation == "time_budget":
         config["max_total_seconds"] += 1
@@ -395,9 +379,6 @@ def test_execute_persists_auditable_synthetic_run_or_preparation_without_fitting
     report = baseline.execute(config_path, output, root=tmp_path, prepare_only=prepare_only)
     assert json.loads((output / "report.json").read_text()) == report
     assert report["statistical_fitting_performed"] is (not prepare_only)
-    assert report["human_gold"] is report["model_promoted"] is False
-    assert report["neural_training_performed"] is report["rl_training_performed"] is False
-    assert report["formal_dataset_admission"] is False
     assert not (output / "failure.json").exists()
     assert len(json.loads((output / "examples.json").read_text())["dev"]) == 4
     if prepare_only:

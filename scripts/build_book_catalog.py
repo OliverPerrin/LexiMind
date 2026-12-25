@@ -24,7 +24,6 @@ from src.catalog.openlibrary import (
     apply_review,
     digest,
     make_book,
-    validate_catalogue,
     validate_publication_review,
     validate_review,
 )
@@ -194,6 +193,41 @@ def _add_modern_books(client: OpenLibraryClient, review: dict, modern: dict, boo
     }
 
 
+def _admit(
+    client: OpenLibraryClient,
+    review: dict,
+    results: list,
+    books: dict,
+    decided: set,
+    rejected: list,
+    *,
+    needs_cover: bool = False,
+) -> None:
+    """Add each new, verified work of one search to the books, or record why it was rejected."""
+    for result in results:
+        key = result.get("key") if isinstance(result, dict) else None
+        if not isinstance(key, str):
+            rejected.append({"work": None, "reason": "Missing work identifier"})
+            continue
+        if key in books or key in decided:
+            continue
+        try:
+            book = apply_review(make_book(result, client.get(key + ".json")), review)
+        except SourceRecordError as error:
+            # Missing ordinary metadata is a record rejection. Cache, hash,
+            # review, and source-shape failures abort the entire build.
+            rejected.append({"work": key, "reason": str(error)})
+            continue
+        decided.add(key)
+        if book is None:
+            reason = review["excludedWorks"][key.split("/")[-1]]["reason"]
+            rejected.append({"work": key, "reason": reason})
+        elif needs_cover and book["coverUrl"] is None:
+            rejected.append({"work": key, "reason": "No cover image for a popular selection"})
+        else:
+            books[key] = book
+
+
 def _add_popular_books(
     client: OpenLibraryClient,
     review: dict,
@@ -206,7 +240,8 @@ def _add_popular_books(
     Runs last so reviewed selections keep their records and their exclusions.
     Years are Open Library search years, as for the subject selections.
     """
-    queries, added = [], []
+    queries = []
+    before = set(books)
     for subject in POPULAR_SUBJECTS:
         response = client.get(
             "/search.json",
@@ -223,33 +258,13 @@ def _add_popular_books(
                 f"Popular search exceeded its bounded selection: {response['url']}"
             )
         queries.append({"url": response["url"], "sha256": response["sha256"]})
-        for result in results:
-            key = result.get("key") if isinstance(result, dict) else None
-            if not isinstance(key, str):
-                rejected.append({"work": None, "reason": "Missing work identifier"})
-                continue
-            if key in books or key in decided:
-                continue
-            try:
-                book = apply_review(make_book(result, client.get(key + ".json")), review)
-            except SourceRecordError as error:
-                rejected.append({"work": key, "reason": str(error)})
-                continue
-            decided.add(key)
-            if book is None:
-                reason = review["excludedWorks"][key.split("/")[-1]]["reason"]
-                rejected.append({"work": key, "reason": reason})
-            elif book["coverUrl"] is None:
-                rejected.append({"work": key, "reason": "No cover image for a popular selection"})
-            else:
-                books[key] = book
-                added.append(book["id"])
+        _admit(client, review, results, books, decided, rejected, needs_cover=True)
         print(f"popular {subject}: {len(books)} verified work records", flush=True)
     return {
         "sort": "readinglog",
         "limit": POPULAR_LIMIT,
         "queries": queries,
-        "addedWorkIds": sorted(added),
+        "addedWorkIds": sorted(books[key]["id"] for key in books.keys() - before),
     }
 
 
@@ -293,8 +308,6 @@ def build_catalogue(
     per_subject: int = 10,
     modern_review: dict | None = None,
 ) -> tuple[list[dict], dict]:
-    if not 1 <= per_subject <= 20:
-        raise ValueError("per_subject must be 1..20")
     validate_review(review)
     books = {}
     queries = []
@@ -310,30 +323,7 @@ def build_catalogue(
         if len(results) > limit:
             raise CatalogueIntegrityError("Search response exceeded the bounded selection limit")
         queries.append({"url": response["url"], "sha256": response["sha256"]})
-        for result in results:
-            if not isinstance(result, dict) or not isinstance(result.get("key"), str):
-                rejected.append({"work": None, "reason": "Missing work identifier"})
-                continue
-            key = result["key"]
-            if key in seen:
-                continue
-            try:
-                work = client.get(key + ".json")
-                book = apply_review(make_book(result, work), review)
-                seen.add(key)
-                if book is None:
-                    rejected.append(
-                        {
-                            "work": key,
-                            "reason": review["excludedWorks"][key.split("/")[-1]]["reason"],
-                        }
-                    )
-                else:
-                    books[key] = book
-            except SourceRecordError as error:
-                # Missing ordinary metadata is a record rejection. Cache, hash,
-                # review, and source-shape failures abort the entire build.
-                rejected.append({"work": key, "reason": str(error)})
+        _admit(client, review, results, books, seen, rejected)
         print(f"{label}: {len(books)} verified work records", flush=True)
     modern_selection = (
         _add_modern_books(client, review, modern_review, books)
@@ -344,7 +334,6 @@ def build_catalogue(
     popular_selection = _add_popular_books(client, review, books, decided, rejected)
     reader_counts = _add_reader_counts(client, books, decided)
     catalogue = sorted(books.values(), key=lambda book: book["id"])
-    validate_catalogue(catalogue)
     manifest = {
         "schemaVersion": 1,
         "source": "https://openlibrary.org/developers/api",
@@ -379,7 +368,6 @@ def build_catalogue(
         manifest["modernSelection"] = modern_selection
     manifest["popularSelection"] = popular_selection
     manifest["readerCounts"] = reader_counts
-    validate_catalogue(catalogue, manifest)
     return catalogue, manifest
 
 

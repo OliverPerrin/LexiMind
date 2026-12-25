@@ -47,11 +47,6 @@ class PositionalEncoding(nn.Module):
     def __init__(self, d_model: int, max_len: int = 5000, dropout: float = 0.1):
         super().__init__()
         self.dropout = nn.Dropout(p=dropout)
-        # Create a tensor of positions: [0, 1, 2, ..., max_len-1]
-        # Create a tensor of dimension indices: [0, 1, 2, ..., d_model-1]
-        # Compute the division term: 10000^(2i/d_model)
-        # Apply sin to even indices, cos to odd indices
-        # Register as buffer (not a parameter, but part of state_dict)
         position = torch.arange(0, max_len, dtype=torch.float).unsqueeze(1)
         div_term = torch.exp(torch.arange(0, d_model, 2).float() * (-math.log(10000.0) / d_model))
         pe = torch.zeros(max_len, d_model)
@@ -70,14 +65,8 @@ class PositionalEncoding(nn.Module):
         Returns:
             x with positional encoding added (batch, seq_len, d_model)
         """
-        # Get sequence length from input
-        # Add the appropriate slice of positional encoding
-        # Apply dropout
-        # Return result
         pe: torch.Tensor = self.pe  # type: ignore[assignment]
         x = x + pe[:, : x.size(1)].requires_grad_(False)
-        # self.pe contains pre-computed encodings for all positions
-        # just need to add the first seq_len positions to x
         return self.dropout(x)
 
 
@@ -92,15 +81,10 @@ class LearnedPositionalEncoding(nn.Module):
         d_model: Dimension of the model embeddings
         max_len: Maximum sequence length
         dropout: Dropout probability
-        padding_idx: Index of padding token (used to mask out padding positions if needed)
     """
 
-    def __init__(
-        self, d_model: int, max_len: int = 1024, dropout: float = 0.1, padding_idx: int = 1
-    ):
+    def __init__(self, d_model: int, max_len: int = 1024, dropout: float = 0.1):
         super().__init__()
-        # Standard learned positional embeddings.
-        # Note: T5's relative position bias is NOT transferred - we train these from scratch.
         self.embeddings = nn.Embedding(max_len, d_model)
         self.dropout = nn.Dropout(p=dropout)
 

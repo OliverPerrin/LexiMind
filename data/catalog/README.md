@@ -57,7 +57,8 @@ timestamps, duplicate title/author identities, and malformed search responses
 also abort before publication; ordinary missing work metadata is recorded as an
 explicit rejection.
 
-Descriptions are preserved, not model-generated. Some Open Library records use
+Descriptions are preserved, not model-generated. They are never joined from
+Project Gutenberg or Goodreads by title alone. Some Open Library records use
 Markdown or contain short descriptions; absent descriptions remain empty.
 Genre filters are deterministic mappings from explicit Open Library subjects;
 the original subjects remain available. Two labels give way to more specific

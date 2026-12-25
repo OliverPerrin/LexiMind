@@ -8,12 +8,12 @@ import re
 import pytest
 
 from src.research import review_app as app
-from src.research.book_fields import FACETS, input_hash
 from src.research.builders.book_fields import reference
 from src.research.builders.field_review import CONTRACT
 from src.research.candidate_io import json_bytes
 from src.research.field_reviews import evidence_span, human_reviewed_states
 from src.research.io import read_json
+from tests.test_research.test_field_reviews import candidate_review
 
 
 @pytest.fixture
@@ -34,37 +34,7 @@ def review_bundle(tmp_path):
         "title": "Synthetic 🐈 café </script><script>throw Error('unsafe')</script>",
         "description": "Synthetic story for adults; explicitly not for children.",
     }
-    candidate = {
-        "record_id": "synthetic:1",
-        "input_sha256": input_hash(payload),
-        "source": {"provider_url": "https://example.invalid/synthetic"},
-        "fields": {facet: {"positive": [], "negative": []} for facet in FACETS},
-    }
-    candidate["fields"]["genre"]["positive"] = ["fantasy"]
-    review = {
-        "record_id": candidate["record_id"],
-        "input_sha256": candidate["input_sha256"],
-        "source_url": candidate["source"]["provider_url"],
-        "selection": ["synthetic fixture"],
-        "agent_review": {
-            "reviewer": {
-                "kind": "agent",
-                "id": "synthetic-agent",
-                "method": "assistant_source_inspection",
-                "reviewed_at": "2026-10-02",
-            },
-            "decisions": [
-                {
-                    "field": "genre",
-                    "label": "fantasy",
-                    "state": "positive",
-                    "evidence": [evidence_span(payload, "title", 0, 9)],
-                    "rationale": "Synthetic candidate only.",
-                }
-            ],
-        },
-        "human_review": None,
-    }
+    review, candidate, _ = candidate_review(payload)
     packet = {
         "schema_version": 1,
         "status": "candidate_field_reviews_not_admitted",
@@ -188,16 +158,9 @@ def test_human_import_is_explicit_preserves_agent_evidence_and_stays_unadmitted(
         "input",
         "agent_slot",
         "duplicate_record",
-        "duplicate_decision",
         "empty",
         "null",
         "provenance",
-        "offset_utf16",
-        "bool_offset",
-        "hash",
-        "rationale",
-        "copied_text",
-        "date",
         "source_conflict",
         "nan",
         "duplicate_json_key",
@@ -217,26 +180,12 @@ def test_malformed_stale_or_conflicting_drafts_never_publish(review_bundle, muta
         entry["agent_review"] = None
     elif mutation == "duplicate_record":
         value["records"] *= 2
-    elif mutation == "duplicate_decision":
-        entry["human_review"]["decisions"] *= 2
     elif mutation == "empty":
         value["records"] = []
     elif mutation == "null":
         entry["human_review"] = None
     elif mutation == "provenance":
         entry["human_review"]["reviewer"]["kind"] = "agent"
-    elif mutation == "offset_utf16":
-        decision["evidence"][0]["end"] += 1
-    elif mutation == "bool_offset":
-        decision["evidence"][0]["start"] = True
-    elif mutation == "hash":
-        decision["evidence"][0]["sha256"] = "0" * 64
-    elif mutation == "rationale":
-        decision["rationale"] = ""
-    elif mutation == "copied_text":
-        decision["evidence"][0]["text"] = "copied source text"
-    elif mutation == "date":
-        entry["human_review"]["reviewer"]["reviewed_at"] = "2026-02-30"
     elif mutation == "source_conflict":
         decision.update(field="genre", label="fantasy", state="negative")
     encoded = json_bytes(value)

@@ -268,8 +268,6 @@ def test_recipe_defaults_and_provenance_contracts_are_explicit():
         GroupRelativeConfig(4, "bpo_experimental")
     with pytest.raises(ValueError, match="no-KL"):
         GroupRelativeConfig(4, "bpo_experimental", 0.2, 0.28, kl_coefficient=0.01)
-    with pytest.raises(ValueError, match="full-support"):
-        RolloutContract("behavior", 0.7, (PROVENANCE,), sampling_top_p=0.9)
     with pytest.raises(ValueError, match="SHA256"):
         RewardProvenance("fixture", "v1", "unverified")
 

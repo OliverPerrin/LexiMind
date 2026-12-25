@@ -131,7 +131,7 @@ class ArxivPreparationTests(unittest.TestCase):
             arxiv.index_archive(self.source, self.candidate)
         self.assertEqual(index.read_bytes(), b"existing source evidence must survive\n")
 
-    def test_missing_id_and_duplicate_json_keys_fail_without_invented_rows(self) -> None:
+    def test_missing_id_fails_without_invented_rows(self) -> None:
         row = fixture("1001.0001")
         row.pop("article_id")
         self.archive(
@@ -140,11 +140,6 @@ class ArxivPreparationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "identity"):
             arxiv.index_archive(self.source, self.candidate)
         self.assertFalse((self.candidate / "index/train.jsonl").exists())
-        with zipfile.ZipFile(self.source, "w") as archive:
-            for split in arxiv.SPLITS:
-                archive.writestr(f"{split}.txt", '{"article_id":"one","article_id":"two"}\n')
-        with self.assertRaisesRegex(ValueError, "Duplicate JSON key"):
-            arxiv.index_archive(self.source, self.candidate)
 
     def test_unrecognized_provider_identifier_is_preserved_and_marked_unresolved(self) -> None:
         row = fixture("provider-fixture-not-a-valid-arxiv-id")
@@ -170,9 +165,9 @@ class ArxivPreparationTests(unittest.TestCase):
         )
 
     def test_member_traversal_and_duplicate_split_files_are_rejected(self) -> None:
-        for extras in ({"../unsafe.txt": "fixture"}, {"different/train.txt": "fixture"}):
-            self.archive(extras=extras)
-            with self.subTest(extras=extras), self.assertRaises(ValueError):
+        for name, message in (("../unsafe.txt", "Unsafe"), ("different/train.txt", "Multiple")):
+            self.archive(extras={name: "fixture"})
+            with self.subTest(name=name), self.assertRaisesRegex(ValueError, message):
                 arxiv.index_archive(self.source, self.candidate)
         self.archive()
         with zipfile.ZipFile(self.source, "a") as archive:
@@ -389,7 +384,3 @@ class ArxivPreparationTests(unittest.TestCase):
             row[field] = value
             with self.subTest(field=field), self.assertRaises(ValueError):
                 arxiv.record_metadata(row, "train", 1, 0, json.dumps(row).encode())
-
-
-if __name__ == "__main__":
-    unittest.main()

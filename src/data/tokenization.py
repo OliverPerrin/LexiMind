@@ -38,26 +38,10 @@ class Tokenizer:
         )
         self._pad_token_id = self._resolve_id(self._tokenizer.pad_token_id)
 
-        # T5 uses different special tokens than BART:
-        # T5: pad=0, eos=1, no explicit bos (uses pad or eos as decoder start)
-        # BART: bos=0, pad=1, eos=2
-        # T5 convention: use pad_token_id as the decoder start token.
         eos_id = self._tokenizer.eos_token_id
         bos_id = self._tokenizer.bos_token_id
-
-        # For T5, decoder_start_token_id is typically pad_token_id (0)
-        # But we'll use a sensible default based on what's available
-        if bos_id is not None:
-            self._bos_token_id = self._resolve_id(bos_id)
-        elif (
-            hasattr(self._tokenizer, "decoder_start_token_id")
-            and self._tokenizer.decoder_start_token_id is not None
-        ):
-            self._bos_token_id = self._resolve_id(self._tokenizer.decoder_start_token_id)
-        else:
-            # T5 convention: use pad_token_id as decoder start
-            self._bos_token_id = self._pad_token_id
-
+        # T5 has no bos token; its decoder starts from the pad token.
+        self._bos_token_id = self._pad_token_id if bos_id is None else self._resolve_id(bos_id)
         self._eos_token_id = self._resolve_id(
             eos_id if eos_id is not None else self._tokenizer.sep_token_id
         )
@@ -80,42 +64,13 @@ class Tokenizer:
 
     @property
     def vocab_size(self) -> int:
-        vocab = getattr(self._tokenizer, "vocab_size", None)
-        if vocab is None:
-            raise RuntimeError("Tokenizer must expose vocab_size")
-        return int(vocab)
+        return int(self._tokenizer.vocab_size)
 
     @staticmethod
     def _resolve_id(value) -> int:
         if value is None:
             raise ValueError("Tokenizer is missing required special token ids")
-        if isinstance(value, (list, tuple)):
-            value = value[0]
         return int(value)
-
-    def encode(self, text: str) -> List[int]:
-        content = text.lower() if self.config.lower else text
-        return cast(
-            List[int],
-            self._tokenizer.encode(
-                content,
-                max_length=self.config.max_length,
-                truncation=self.config.truncation,
-                padding=self.config.padding,
-            ),
-        )
-
-    def encode_batch(self, texts: Sequence[str]) -> List[List[int]]:
-        normalized = [text.lower() for text in texts] if self.config.lower else texts
-        encoded = self._tokenizer.batch_encode_plus(
-            normalized if isinstance(normalized, (list, tuple)) else list(normalized),
-            max_length=self.config.max_length,
-            padding=self.config.padding,
-            truncation=self.config.truncation,
-            return_attention_mask=False,
-            return_tensors=None,
-        )
-        return cast(List[List[int]], encoded["input_ids"])
 
     def batch_encode(
         self,
@@ -136,13 +91,9 @@ class Tokenizer:
         )
         input_ids = cast(torch.Tensor, encoded["input_ids"])
         attention_mask = cast(torch.Tensor, encoded["attention_mask"])
-        if input_ids.dtype != torch.long:
-            input_ids = input_ids.to(dtype=torch.long)
-        if attention_mask.dtype != torch.bool:
-            attention_mask = attention_mask.to(dtype=torch.bool)
         return {
             "input_ids": input_ids,
-            "attention_mask": attention_mask,
+            "attention_mask": attention_mask.to(dtype=torch.bool),
         }
 
     def decode(self, token_ids: Iterable[int]) -> str:

@@ -1,4 +1,3 @@
-import pytest
 import torch
 
 from src.models.encoder import TransformerEncoder
@@ -25,7 +24,7 @@ def test_encoder_token_ids_and_padding_mask_and_grad():
         num_layers=num_layers,
         num_heads=num_heads,
         d_ff=d_ff,
-        dropout=0.1,
+        dropout=0.0,
         max_len=seq_len,
         pad_token_id=pad_token_id,
     )
@@ -39,11 +38,11 @@ def test_encoder_token_ids_and_padding_mask_and_grad():
     out = encoder(input_ids)  # default collect_attn=False
     assert out.shape == (batch_size, seq_len, d_model)
 
-    # Check gradients flow
-    loss = out.sum()
-    loss.backward()
-    grads = [p.grad for p in encoder.parameters() if p.requires_grad]
-    assert any(g is not None for g in grads), "No gradients found on any parameter"
+    # The first sample must not see its padding.
+    torch.testing.assert_close(out[0, :-3], encoder(input_ids[:1, :-3])[0])
+
+    out.sum().backward()
+    assert all(p.grad is not None for p in encoder.parameters())
 
 
 def test_encoder_embeddings_input_and_collect_attn():
@@ -87,7 +86,7 @@ def test_encoder_embeddings_input_and_collect_attn():
 def test_mask_accepts_3d_and_4d_and_broadcasts():
     """
     Test that a provided 3D mask (batch, seq, seq) and an equivalent 4D mask
-    (batch, 1, seq, seq) produce outputs of the same shape and do not error.
+    (batch, 1, seq, seq) give the same result, which differs from the unmasked one.
     """
     torch.manual_seed(2)
     vocab_size = 40
@@ -122,11 +121,8 @@ def test_mask_accepts_3d_and_4d_and_broadcasts():
     out3 = encoder(embeddings, mask=mask3)
     out4 = encoder(embeddings, mask=mask4)
 
-    assert out3.shape == (batch_size, seq_len, d_model)
-    assert out4.shape == (batch_size, seq_len, d_model)
-    # Outputs should be finite and not NaN
-    assert torch.isfinite(out3).all()
-    assert torch.isfinite(out4).all()
+    torch.testing.assert_close(out3, out4)
+    assert not torch.allclose(out3, encoder(embeddings))
 
 
 def test_train_eval_determinism_and_dropout_effect():
@@ -170,7 +166,3 @@ def test_train_eval_determinism_and_dropout_effect():
     out3 = encoder(input_ids)
     out4 = encoder(input_ids)
     assert torch.allclose(out3, out4), "Outputs differ in eval mode"
-
-
-if __name__ == "__main__":
-    pytest.main([__file__, "-q"])

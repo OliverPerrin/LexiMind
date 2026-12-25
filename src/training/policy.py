@@ -17,7 +17,13 @@ import torch
 import torch.nn.functional as F
 
 from ..models.heads import LMHead
-from .rl import GroupRelativeConfig, RolloutContract, group_relative_loss, offline_preference_loss
+from .rl import (
+    GroupRelativeConfig,
+    RewardProvenance,
+    RolloutContract,
+    group_relative_loss,
+    offline_preference_loss,
+)
 
 
 @contextmanager
@@ -50,8 +56,7 @@ def _temperature(value):
 def _token_ids(model, start, end, pad):
     if any(type(value) is not int or value < 0 for value in (start, end, pad)):
         raise ValueError("Special token IDs must be nonnegative integers")
-    vocab = getattr(model.decoder, "vocab_size", None)
-    if vocab is not None and max(start, end, pad) >= vocab:
+    if max(start, end, pad) >= model.decoder.vocab_size:
         raise ValueError("Special token IDs must belong to the decoder vocabulary")
 
 
@@ -115,8 +120,6 @@ def _score(model, task, memory, source_mask, tokens, mask, *, start_token_id, te
     # must not reinterpret its value as padding; causal order protects active
     # positions from the right-padding that follows a completed response.
     logits = model.decoder(target_ids, memory, memory_mask=source_mask, skip_padding_mask=True)
-    if not model.decoder_outputs_logits:
-        logits = _head(model, task)(logits)
     if (
         logits.ndim != 3
         or logits.shape[:2] != tokens.shape
@@ -221,8 +224,6 @@ def sample_responses(
     _prompts(source_ids, source_mask)
     _temperature(temperature)
     _head(model, task)
-    if not model.decoder_outputs_logits:
-        raise ValueError("Native step sampling requires decoder vocabulary logits")
     if any(type(n) is not int or n < 1 for n in (group_size, max_response_tokens)):
         raise ValueError("Group size and response cap must be positive integers")
     _token_ids(model, start_token_id, end_token_id, pad_token_id)
@@ -503,8 +504,6 @@ class ContinuationTarget:
     split: str
 
     def __post_init__(self):
-        from .rl import RewardProvenance
-
         if not isinstance(self.observed_bytes, bytes) or not self.observed_bytes:
             raise ValueError("Continuation target requires nonempty observed source bytes")
         if (
@@ -545,27 +544,3 @@ def rpt_prefix_reward(prediction: bytes, target: ContinuationTarget) -> float:
         if boundary > len(prediction):
             break
     return 0.0
-
-
-def complete_field_reward(predictions, labels, known):
-    """Balanced accuracy on complete reviewed field rows, not weak BGC omissions.
-
-    This pure verifier cannot certify annotation provenance. A later admitted
-    reward dataset must supply the review/evidence receipt for every row.
-    """
-    from ..models.losses import observed_label_mask
-
-    if predictions.ndim != 2 or not all(predictions.shape) or predictions.dtype != torch.bool:
-        raise ValueError("Field predictions must be boolean")
-    if not isinstance(known, torch.Tensor) or known.dtype != torch.bool:
-        raise ValueError("Complete field reward requires an explicit boolean review mask")
-    mask = observed_label_mask(predictions.float(), labels, known)
-    if not bool(mask.all()):
-        raise ValueError("Field reward requires complete reviewed labels; unknown is not negative")
-    positive = labels == 1
-    positives, negatives = positive.sum(dim=1), (~positive).sum(dim=1)
-    if not bool(((positives > 0) & (negatives > 0)).all()):
-        raise ValueError("Field reward requires both positive and negative evidence per row")
-    sensitivity = (predictions & positive).sum(dim=1) / positives
-    specificity = (~predictions & ~positive).sum(dim=1) / negatives
-    return ((sensitivity + specificity) / 2).detach()

@@ -26,7 +26,6 @@ import sys
 import time
 from pathlib import Path
 
-# Setup path
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
@@ -64,6 +63,13 @@ def _require_known_emotions(data, known: list[str]) -> None:
         raise ValueError(f"The data has emotions this checkpoint does not know: {sorted(unknown)}")
 
 
+def _emotion_logits(pipeline, texts: list[str]) -> torch.Tensor:
+    encoded = pipeline.tokenizer.batch_encode(texts)
+    inputs = {name: value.to(pipeline.device) for name, value in encoded.items()}
+    with torch.inference_mode():
+        return pipeline.model.forward("emotion", inputs).cpu()
+
+
 def _tune_thresholds_on_val(
     pipeline,
     val_path: Path,
@@ -98,14 +104,7 @@ def _tune_thresholds_on_val(
         refs = [set(ex.emotions) for ex in batch]
         all_refs.extend(refs)
 
-        encoded = pipeline.tokenizer.batch_encode(texts)
-        input_ids = encoded["input_ids"].to(pipeline.device)
-        attention_mask = encoded["attention_mask"].to(pipeline.device)
-        with torch.inference_mode():
-            logits = pipeline.model.forward(
-                "emotion", {"input_ids": input_ids, "attention_mask": attention_mask}
-            )
-            all_logits_list.append(logits.cpu())
+        all_logits_list.append(_emotion_logits(pipeline, texts))
 
     all_logits = torch.cat(all_logits_list, dim=0)
     ref_binary = torch.tensor([[1 if e in es else 0 for e in all_emotions] for es in all_refs])
@@ -135,7 +134,6 @@ def evaluate_summarization(
     data = load_summarization_jsonl(data_path, limit=max_samples, lazy=True)
     print(f"Evaluating on {len(data)} samples...")
 
-    # Generate summaries
     predictions = []
     references = []
     domains = []  # Track domain for per-domain breakdown
@@ -151,7 +149,6 @@ def evaluate_summarization(
 
         domains.extend(ex.domain for ex in batch)
 
-    # Calculate overall metrics
     print("\nCalculating ROUGE scores...")
     rouge_scores = calculate_rouge(predictions, references)
 
@@ -173,7 +170,6 @@ def evaluate_summarization(
         metrics["bertscore_recall"] = bert_scores["recall"]
         metrics["bertscore_f1"] = bert_scores["f1"]
 
-    # Per-domain breakdown
     unique_domains = sorted(set(domains))
     if len(unique_domains) > 1:
         print("\nComputing per-domain breakdown...")
@@ -183,8 +179,6 @@ def evaluate_summarization(
                 continue
             d_preds = [p for p, d in zip(predictions, domains, strict=True) if d == domain]
             d_refs = [r for r, d in zip(references, domains, strict=True) if d == domain]
-            if not d_preds:
-                continue
             d_rouge = calculate_rouge(d_preds, d_refs)
             d_bleu = calculate_bleu(d_preds, d_refs)
             dm: dict = {
@@ -200,7 +194,6 @@ def evaluate_summarization(
             domain_metrics[domain] = dm
         metrics["per_domain"] = domain_metrics
 
-    # Bootstrap confidence intervals
     if compute_bootstrap:
         from rouge_score import rouge_scorer
 
@@ -216,7 +209,6 @@ def evaluate_summarization(
         metrics["rouge1_ci"] = {"mean": r1_mean, "lower": r1_lo, "upper": r1_hi}
         metrics["rougeL_ci"] = {"mean": rL_mean, "lower": rL_lo, "upper": rL_hi}
 
-    # Print results
     print("\n" + "-" * 40)
     print("SUMMARIZATION RESULTS:")
     print("-" * 40)
@@ -241,7 +233,6 @@ def evaluate_summarization(
         ci = metrics["rouge1_ci"]
         print(f"\n  ROUGE-1 95% CI: [{ci['lower']:.4f}, {ci['upper']:.4f}]")
 
-    # Show examples
     print("\n" + "-" * 40)
     print("SAMPLE OUTPUTS:")
     print("-" * 40)
@@ -275,7 +266,6 @@ def evaluate_emotion(
     print("EMOTION DETECTION EVALUATION")
     print("=" * 60)
 
-    # Load data (returns EmotionExample dataclass objects)
     data = load_emotion_jsonl(data_path, limit=max_samples, lazy=True)
     all_emotions = list(pipeline.emotion_labels)
     _require_known_emotions(data, all_emotions)
@@ -298,30 +288,19 @@ def evaluate_emotion(
         all_preds.extend(pred_sets)
         all_refs.extend(refs)
 
-        # Collect raw logits for threshold tuning or frozen threshold application
         if need_logits:
-            encoded = pipeline.tokenizer.batch_encode(texts)
-            input_ids = encoded["input_ids"].to(pipeline.device)
-            attention_mask = encoded["attention_mask"].to(pipeline.device)
-            with torch.inference_mode():
-                logits = pipeline.model.forward(
-                    "emotion", {"input_ids": input_ids, "attention_mask": attention_mask}
-                )
-                all_logits_list.append(logits.cpu())
+            all_logits_list.append(_emotion_logits(pipeline, texts))
 
-    # Calculate metrics
     def to_binary(emotion_sets, labels):
         return [[1 if e in es else 0 for e in labels] for es in emotion_sets]
 
     pred_binary = torch.tensor(to_binary(all_preds, all_emotions))
     ref_binary = torch.tensor(to_binary(all_refs, all_emotions))
 
-    # Core metrics: sample-avg F1, macro F1, micro F1
     sample_f1 = multilabel_f1(pred_binary, ref_binary)
     macro_f1 = multilabel_macro_f1(pred_binary, ref_binary)
     micro_f1 = multilabel_micro_f1(pred_binary, ref_binary)
 
-    # Per-class metrics
     per_class = multilabel_per_class_metrics(pred_binary, ref_binary, class_names=all_emotions)
 
     metrics: dict = {
@@ -343,11 +322,7 @@ def evaluate_emotion(
         }
         metrics["tuned_macro_f1"] = tuned_macro_f1
 
-        # Also compute tuned sample-avg F1
-        probs = torch.sigmoid(all_logits)
-        tuned_preds = torch.zeros_like(probs)
-        for c, t in enumerate(best_thresholds):
-            tuned_preds[:, c] = (probs[:, c] >= t).float()
+        tuned_preds = torch.sigmoid(all_logits) >= torch.tensor(best_thresholds)
         metrics["tuned_sample_avg_f1"] = multilabel_f1(tuned_preds, ref_binary)
         metrics["tuned_micro_f1"] = multilabel_micro_f1(tuned_preds, ref_binary)
 
@@ -355,10 +330,7 @@ def evaluate_emotion(
     if frozen_thresholds is not None and all_logits_list:
         print("\nApplying frozen val-tuned thresholds to this split...")
         all_logits = torch.cat(all_logits_list, dim=0)
-        probs = torch.sigmoid(all_logits)
-        frozen_preds = torch.zeros_like(probs)
-        for c, t in enumerate(frozen_thresholds):
-            frozen_preds[:, c] = (probs[:, c] >= t).float()
+        frozen_preds = torch.sigmoid(all_logits) >= torch.tensor(frozen_thresholds)
 
         frozen_macro_f1 = multilabel_macro_f1(frozen_preds, ref_binary)
         frozen_sample_f1 = multilabel_f1(frozen_preds, ref_binary)
@@ -371,32 +343,25 @@ def evaluate_emotion(
         metrics["frozen_tuned_sample_avg_f1"] = frozen_sample_f1
         metrics["frozen_tuned_micro_f1"] = frozen_micro_f1
 
-        # Per-class metrics with frozen thresholds
         frozen_per_class = multilabel_per_class_metrics(
             frozen_preds, ref_binary, class_names=all_emotions
         )
         metrics["frozen_tuned_per_class"] = frozen_per_class
 
-    # Bootstrap confidence intervals
     if compute_bootstrap:
-        # Compute per-sample F1 for bootstrapping
         per_sample_f1s = []
         for pred, ref in zip(all_preds, all_refs, strict=True):
-            if len(pred) == 0 and len(ref) == 0:
+            if not pred or not ref:
                 # Match multilabel_f1's zero-division convention so the
                 # bootstrap and reported point estimate describe one metric.
                 per_sample_f1s.append(0.0)
-            elif len(pred) == 0 or len(ref) == 0:
-                per_sample_f1s.append(0.0)
-            else:
-                intersection = len(pred & ref)
-                p = intersection / len(pred) if pred else 0
-                r = intersection / len(ref) if ref else 0
-                per_sample_f1s.append(2 * p * r / (p + r) if (p + r) > 0 else 0.0)
+                continue
+            intersection = len(pred & ref)
+            p, r = intersection / len(pred), intersection / len(ref)
+            per_sample_f1s.append(2 * p * r / (p + r) if intersection else 0.0)
         mean, lo, hi = bootstrap_confidence_interval(per_sample_f1s)
         metrics["sample_f1_ci"] = {"mean": mean, "lower": lo, "upper": hi}
 
-    # Print results
     print("\n" + "-" * 40)
     print("EMOTION DETECTION RESULTS:")
     print("-" * 40)
@@ -421,7 +386,6 @@ def evaluate_emotion(
         ci = metrics["sample_f1_ci"]
         print(f"\n  Sample F1 95% CI: [{ci['lower']:.4f}, {ci['upper']:.4f}]")
 
-    # Print top-10 per-class performance
     print("\n  Per-class F1 (top 10 by support):")
     sorted_classes = sorted(per_class.items(), key=lambda x: x[1]["support"], reverse=True)
     for name, m in sorted_classes[:10]:
@@ -444,11 +408,9 @@ def evaluate_topic(
     print("TOPIC CLASSIFICATION EVALUATION")
     print("=" * 60)
 
-    # Load data (returns TopicExample dataclass objects)
     data = load_topic_jsonl(data_path, limit=max_samples, lazy=True)
     print(f"Evaluating on {len(data)} samples...")
 
-    # Get predictions
     all_preds = []
     all_refs = []
 
@@ -463,7 +425,6 @@ def evaluate_topic(
         all_preds.extend(pred_labels)
         all_refs.extend(refs)
 
-    # Calculate metrics
     accuracy = accuracy_score(all_refs, all_preds)
     macro_f1 = f1_score(all_refs, all_preds, average="macro", zero_division=0)
 
@@ -473,7 +434,6 @@ def evaluate_topic(
         "num_samples": len(all_preds),
     }
 
-    # Bootstrap confidence intervals for accuracy
     if compute_bootstrap:
         per_sample_correct = [
             1.0 if p == r else 0.0 for p, r in zip(all_preds, all_refs, strict=True)
@@ -481,7 +441,6 @@ def evaluate_topic(
         mean, lo, hi = bootstrap_confidence_interval(per_sample_correct)
         metrics["accuracy_ci"] = {"mean": mean, "lower": lo, "upper": hi}
 
-    # Print results
     print("\n" + "-" * 40)
     print("TOPIC CLASSIFICATION RESULTS:")
     print("-" * 40)
@@ -492,7 +451,6 @@ def evaluate_topic(
         ci = metrics["accuracy_ci"]
         print(f"  Accuracy 95% CI: [{ci['lower']:.4f}, {ci['upper']:.4f}]")
 
-    # Classification report
     print("\n" + "-" * 40)
     print("PER-CLASS METRICS:")
     print("-" * 40)
@@ -562,8 +520,10 @@ def main():
     if "emotion" in tasks and args.tune_thresholds and args.split == "test":
         validate_task_directories(directories, ["emotion"], split="validation")
 
-    def resolve_path(task: str, split: str) -> Path | None:
-        return resolve_split_path(directories[task], split)
+    def resolve_path(task: str, split: str) -> Path:
+        path = resolve_split_path(directories[task], split)
+        assert path is not None  # validate_task_directories has checked this.
+        return path
 
     # Stop before the slow part if a scoring package is missing.
     if "summarization" in tasks:
@@ -571,7 +531,6 @@ def main():
             if importlib.util.find_spec(package) is None:
                 parser.error(f"Install {package.replace('_', '-')} to score summaries")
 
-    # Load model
     print(f"\nLoading model from {args.checkpoint}...")
     paired_labels = args.checkpoint.parent / "labels.json"
     labels_path = args.labels or (
@@ -589,61 +548,43 @@ def main():
 
     results = {}
 
-    # Evaluate summarization
-    if eval_all or args.summarization_only:
-        data_path = resolve_path("summarization", split_name)
-        if data_path:
-            results["summarization"] = evaluate_summarization(
-                pipeline,
-                data_path,
-                max_samples=args.max_samples,
-                include_bertscore=args.include_bertscore,
-                compute_bootstrap=args.bootstrap,
+    if "summarization" in tasks:
+        results["summarization"] = evaluate_summarization(
+            pipeline,
+            resolve_path("summarization", split_name),
+            max_samples=args.max_samples,
+            include_bertscore=args.include_bertscore,
+            compute_bootstrap=args.bootstrap,
+        )
+
+    if "emotion" in tasks:
+        # When evaluating on test split with threshold tuning, tune on val
+        # and apply frozen thresholds to test (proper three-way split)
+        val_tuned_thresholds = None
+        if args.tune_thresholds and args.split == "test":
+            print("\n>>> Tuning per-class thresholds on VALIDATION set...")
+            val_tuned_thresholds = _tune_thresholds_on_val(
+                pipeline, resolve_path("emotion", "validation"), args.max_samples
             )
-        else:
-            print(f"Warning: summarization {split_name} data not found, skipping")
+            print(">>> Will apply frozen val-tuned thresholds to TEST set.\n")
 
-    # Evaluate emotion
-    if eval_all or args.emotion_only:
-        data_path = resolve_path("emotion", split_name)
-        if data_path:
-            # When evaluating on test split with threshold tuning, tune on val
-            # and apply frozen thresholds to test (proper three-way split)
-            val_tuned_thresholds = None
-            if args.tune_thresholds and args.split == "test":
-                val_path = resolve_path("emotion", "validation")
-                if val_path:
-                    print("\n>>> Tuning per-class thresholds on VALIDATION set...")
-                    val_tuned_thresholds = _tune_thresholds_on_val(
-                        pipeline, val_path, args.max_samples
-                    )
-                    print(">>> Will apply frozen val-tuned thresholds to TEST set.\n")
+        results["emotion"] = evaluate_emotion(
+            pipeline,
+            resolve_path("emotion", split_name),
+            max_samples=args.max_samples,
+            tune_thresholds=args.tune_thresholds if args.split == "val" else False,
+            compute_bootstrap=args.bootstrap,
+            frozen_thresholds=val_tuned_thresholds,
+        )
 
-            results["emotion"] = evaluate_emotion(
-                pipeline,
-                data_path,
-                max_samples=args.max_samples,
-                tune_thresholds=args.tune_thresholds if args.split == "val" else False,
-                compute_bootstrap=args.bootstrap,
-                frozen_thresholds=val_tuned_thresholds,
-            )
-        else:
-            print(f"Warning: emotion {split_name} data not found, skipping")
+    if "topic" in tasks:
+        results["topic"] = evaluate_topic(
+            pipeline,
+            resolve_path("topic", split_name),
+            max_samples=args.max_samples,
+            compute_bootstrap=args.bootstrap,
+        )
 
-    # Evaluate topic
-    if eval_all or args.topic_only:
-        data_path = resolve_path("topic", split_name)
-        if data_path:
-            results["topic"] = evaluate_topic(
-                pipeline,
-                data_path,
-                max_samples=args.max_samples,
-                compute_bootstrap=args.bootstrap,
-            )
-        else:
-            print(f"Warning: topic {split_name} data not found, skipping")
-
-    # Save results
     print("\n" + "=" * 60)
     print("SAVING RESULTS")
     print("=" * 60)
@@ -659,7 +600,6 @@ def main():
         json.dump(results, f, indent=2)
     print(f"  Saved to: {output_path}")
 
-    # Final summary
     elapsed = time.perf_counter() - start_time
     print("\n" + "=" * 60)
     print("EVALUATION COMPLETE")

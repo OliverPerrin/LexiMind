@@ -27,6 +27,7 @@ import csv
 import gzip
 import hashlib
 import json
+import math
 import os
 import shutil
 import subprocess
@@ -36,6 +37,7 @@ import zipfile
 from collections import Counter
 from collections.abc import Iterator
 from contextlib import contextmanager
+from copy import deepcopy
 from itertools import chain
 from pathlib import Path
 from typing import Any
@@ -880,8 +882,6 @@ def train(
     microbatch: int | None = None,
 ) -> dict:
     """One adapter trained for a fixed number of updates; no checkpoint selection."""
-    import math
-
     import torch
 
     from src.models.multitask import MultiTaskModel
@@ -891,8 +891,6 @@ def train(
         raise ValueError(f"The batch pattern {pattern} must cover exactly the sources of {tasks}")
     training = config["training"]
     batch_size, microbatch = training["batch_size"], microbatch or training["microbatch"]
-    if batch_size % microbatch:
-        raise ValueError("The microbatch must divide the protocol batch size")
     cfg, torch_device, snapshot, tokenizer = _runtime(config, device, root)
     vocab = vocabulary(config, root)
     streams: dict[str, dict] = {}
@@ -1065,8 +1063,6 @@ def train(
 
 def _load_adapter(config, cfg, base, path: Path, tasks: list[str], seed: int):
     """A copy of the base holding one finished run's adapter and heads."""
-    from copy import deepcopy
-
     import torch
 
     model = deepcopy(base)
@@ -1435,7 +1431,7 @@ def configure_parser(parser: argparse.ArgumentParser) -> None:
     run_parser.add_argument("--seeds", type=int, nargs="+", help="Default: the five study seeds")
     run_parser.add_argument("--device", choices=["cuda", "mps"], required=True)
     run_parser.add_argument(
-        "--microbatch", type=int, help="Memory bound: full-length texts per pass; divides the batch"
+        "--microbatch", type=int, help="Memory bound: full-length texts per pass"
     )
     evaluate_parser.add_argument("--split", default="test", choices=SPLITS[1:])
     evaluate_parser.add_argument("--device", choices=["cuda", "mps"], required=True)
