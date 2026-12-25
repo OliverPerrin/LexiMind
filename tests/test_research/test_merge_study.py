@@ -70,14 +70,18 @@ def test_bootstrap_weights_duplicate_rows_like_a_resample(predictions):
         assert observed[name][0] == pytest.approx(expected[name][0])
 
 
-def test_threshold_selection_maximizes_micro_f1(predictions):
-    probs, truth = predictions
-    threshold = select_threshold(probs, truth, [0.3, 0.5, 0.7])
-    scores = {
-        t: metrics(probs, truth, t, np.ones((1, len(truth))))["micro_f1"][0]
-        for t in (0.3, 0.5, 0.7)
-    }
-    assert threshold == max(scores, key=scores.get)
+def test_threshold_selection_maximizes_micro_f1():
+    # Label 0 has eight positives and label 1 has two, so the two averages prefer different cuts.
+    probs, truth = np.full((12, 2), 0.1), np.zeros((12, 2), dtype=bool)
+    truth[:8, 0] = truth[8:10, 1] = True
+    probs[:8, 0], probs[10:, 0], probs[8:10, 1], probs[:6, 1] = 0.8, 0.35, 0.4, 0.35
+    ones = np.ones((1, 12))
+    micro, macro = (
+        [metrics(probs, truth, t, ones)[name][0] for t in (0.3, 0.5)]
+        for name in ("micro_f1", "macro_f1")
+    )
+    assert micro[0] < micro[1] and macro[0] > macro[1]
+    assert select_threshold(probs, truth, [0.3, 0.5]) == 0.5
 
 
 def test_intervals_include_seed_variance():
@@ -106,7 +110,7 @@ def test_verdicts_follow_the_margin():
     assert verdict([-0.05, 0.03], 0.02) == "inconclusive"
 
 
-def test_targets_and_dev_halves_are_deterministic():
+def test_targets_are_label_matrices_and_groups_fill_both_dev_halves():
     rows = [{"genre": ["romance"]}, {"genre": []}, {"genre": ["fantasy", "romance"]}]
     assert targets(rows, "genre", ["fantasy", "romance"]).tolist() == [
         [False, True],
@@ -115,14 +119,6 @@ def test_targets_and_dev_halves_are_deterministic():
     ]
     halves = {_dev_half(f"bgc-group:{i}") for i in range(20)}
     assert halves == {"dev_select", "dev_report"}
-    assert _dev_half("bgc-group:7") == _dev_half("bgc-group:7")
-
-
-def test_tied_scores_form_one_threshold_like_scikit_learn():
-    truth = np.array([[1], [0], [1], [0], [1], [0]], dtype=bool)
-    probs = np.array([[0.9], [0.9], [0.5], [0.5], [0.5], [0.1]])
-    observed = metrics(probs, truth, 0.5, np.ones((1, 6)))["macro_ap"][0]
-    assert observed == pytest.approx(average_precision_score(truth[:, 0], probs[:, 0]))
 
 
 def test_resampled_average_precision_matches_scikit_learn_with_ties_and_absent_labels():

@@ -12,7 +12,6 @@ build/
 # Virtual environments
 venv/
 .venv/
-.venv-ci/
 env/
 ENV/
 
@@ -23,54 +22,28 @@ ENV/
 *.swo
 
 # Data
-data/raw/
 data/processed/
 data/research_candidates/
-data/cache/
 *.csv
 *.txt
 !requirements*.txt
 
 # Models
-checkpoints/*.pt
-# !checkpoints/best.pt
 *.pth
 *.ckpt
-!artifacts/*.json
-!artifacts/hf_tokenizer/*.json
 
 # Logs
-logs/
 *.log
-runs/
 mlruns/
 outputs/
 !outputs/evaluation_report.json
 
-# Outputs
-results/
-!research/results/
-!research/results/**
-
 # Books website and local deployment state
-web/node_modules/
-web/.next/
-web/out/
-web/test-results/
-web/playwright-report/
-web/tsconfig.tsbuildinfo
 .vercel/
-web/.vercel/
-data/catalog/cache/
 
 # Jupyter
 .ipynb_checkpoints/
 *.ipynb
-
-# Docs/Paper
-# docs/paper.*
-docs/paper_old.*
-# docs/research_paper.*
 
 # OS - Windows specific
 .DS_Store
@@ -82,8 +55,6 @@ $RECYCLE.BIN/
 ehthumbs.db
 ehthumbs_vista.db
 
-# Config overrides
-configs/local/*.png
 *.pt
 
 # Environment variables

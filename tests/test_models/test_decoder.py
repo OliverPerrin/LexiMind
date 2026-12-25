@@ -1,4 +1,3 @@
-import pytest
 import torch
 
 from src.models.decoder import (
@@ -37,11 +36,8 @@ def test_decoder_layer_shapes_and_grad():
     assert attn["self"].shape == (batch_size, num_heads, tgt_len, tgt_len)
     assert attn["cross"].shape == (batch_size, num_heads, tgt_len, src_len)
 
-    # Backprop works
-    loss = out.sum()
-    loss.backward()
-    grads = [p.grad for p in layer.parameters() if p.requires_grad]
-    assert any(g is not None for g in grads)
+    out.sum().backward()
+    assert all(p.grad is not None for p in layer.parameters())
 
 
 def test_decoder_layer_causal_mask_blocks_future():
@@ -69,7 +65,7 @@ def test_decoder_layer_causal_mask_blocks_future():
             )
 
 
-def test_decoder_stack_and_greedy_decode_shapes():
+def test_decoder_stack_accepts_embeddings_and_collects_attention():
     torch.manual_seed(2)
     vocab_size = 30
     d_model = 32
@@ -94,13 +90,6 @@ def test_decoder_stack_and_greedy_decode_shapes():
     # Random memory from encoder
     memory = torch.randn(batch_size, src_len, d_model)
 
-    # Greedy decode: should produce (B, <= max_tgt)
-    generated = decoder.greedy_decode(memory, max_len=max_tgt, start_token_id=1, end_token_id=None)
-    assert generated.shape[0] == batch_size
-    assert generated.shape[1] <= max_tgt
-    assert (generated[:, 0] == 1).all()  # starts with start token
-
-    # Also test forward with embeddings and collect_attn
     embeddings = torch.randn(batch_size, max_tgt, d_model)
     logits, attn_list = decoder(embeddings, memory, collect_attn=True)
     assert logits.shape == (batch_size, max_tgt, vocab_size)
@@ -148,7 +137,3 @@ def test_decoder_train_eval_dropout_behavior():
     out3 = decoder(input_ids, memory)
     out4 = decoder(input_ids, memory)
     assert torch.allclose(out3, out4)
-
-
-if __name__ == "__main__":
-    pytest.main([__file__, "-q"])

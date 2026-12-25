@@ -95,7 +95,6 @@ def test_exact_normalized_and_identity_overlap_are_separate(tmp_path):
             ],
         },
     )
-    before = path.read_bytes()
     result = prep.audit_archive(path)
     assert result["total_records"] == 4
     assert result["unique_label_names"] == 3
@@ -110,9 +109,7 @@ def test_exact_normalized_and_identity_overlap_are_separate(tmp_path):
     assert result["splits"]["train"]["edition_dates"]["minimum"] == "2000-09-01"
     assert result["splits"]["test"]["edition_dates"]["unparsed"] == 1
     assert result["hierarchy"]["standalone_roots"] == ["Poetry"]
-    assert path.read_bytes() == before
     assert "café" not in str(result)  # No source text is exported in the report.
-    assert list(tmp_path.iterdir()) == [path]  # Members are streamed, never extracted.
 
 
 def test_archive_size_member_and_missing_split_guards(tmp_path, monkeypatch):

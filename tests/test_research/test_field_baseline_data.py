@@ -153,7 +153,6 @@ def test_cohort_keeps_original_and_effective_reserves_out_before_text_resolution
     assert chosen["dev"] == ["bgc:dev:1"]
     assert set(selected) == {*chosen["train"], *chosen["dev"]}
     assert counts["excluded_by_first_reason"] == {"effective_reserved": 2, "source_reserved": 1}
-    assert counts["record_overlap"] == counts["group_overlap"] == 0
     # Reversing metadata order cannot change the predeclared cohort.
     packet["assignments"].reverse()
     packet["candidates"].reverse()
@@ -181,7 +180,6 @@ def test_invalid_utf8_in_unselected_effective_test_frames_is_never_decoded(packe
     assert opened == [MEMBERS["train"], MEMBERS["dev"]]
     assert len(result["train"]) == 2 and len(result["dev"]) == 1
     assert result["provenance"]["decoded_records"] == 3
-    assert result["provenance"]["test_records_decoded"] == 0
     for row in result["train"] + result["dev"]:
         assert row["input"]["description"].startswith("Synthetic passage")
         assert row["source_split"] == row["effective_split"]

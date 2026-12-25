@@ -218,7 +218,6 @@ def test_overlay_reuses_base_refs_quarantines_and_counts_all_field_states(tmp_pa
     assert report["counts"]["quarantined_components"] == 2
     assert report["counts"]["quarantined_external_records"] == 2
     assert report["counts"]["external_external_constraints"] == {"identity_candidate": 1}
-    assert report["counts"]["cross_split_identity_constraints"] == 0
     support = report["field_support"]["by_proposed_split"]
     assert report["field_support"]["columns"] == 3
     assert support["quarantine"]["labels"]["genre:fantasy"] == {

@@ -2,10 +2,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { books, getBook } from "@/lib/catalog";
-import { recommendBooks } from "@/lib/recommendations";
+import { searchBooks } from "@/lib/recommendations";
 import { BookCover } from "@/components/book-cover";
 import { Icon } from "@/components/icons";
-import { LogoMark, Wordmark } from "@/components/logo";
+import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 
 type Props = { params: Promise<{ id: string }> };
@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function BookPage({ params }: Props) {
   const book = getBook((await params).id);
   if (!book) notFound();
-  const related = recommendBooks(books, { seedIds: [book.id], limit: 6 });
+  const related = searchBooks(books, { seedIds: [book.id], limit: 6 }).items;
   return (
     <>
       <a className="skip-link" href="#book-details">
@@ -142,23 +142,6 @@ export default async function BookPage({ params }: Props) {
                     .
                   </>
                 )}
-                {book.descriptionSource &&
-                book.descriptionSource !== book.source.url &&
-                /^https:\/\//.test(book.descriptionSource) ? (
-                  <>
-                    {" "}
-                    <a
-                      href={book.descriptionSource}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Description source
-                    </a>
-                    .
-                  </>
-                ) : (
-                  ""
-                )}
               </p>
             </div>
           </div>
@@ -191,17 +174,7 @@ export default async function BookPage({ params }: Props) {
           </section>
         )}
       </main>
-      <footer className="site-footer page-width">
-        <span className="footer-brand">
-          <LogoMark size={22} />
-          <Wordmark />
-        </span>
-        <p>An independent project for curious readers.</p>
-        <Link href="/about">
-          Sources &amp; the story behind it
-          <Icon name="arrow" width="15" height="15" />
-        </Link>
-      </footer>
+      <SiteFooter />
     </>
   );
 }

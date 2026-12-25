@@ -88,7 +88,7 @@ export const BookRail = memo(function BookRail({
         </ul>
         {!edges.end && (
           <button
-            className="rail-nudge rail-nudge-forward"
+            className="rail-nudge"
             onClick={() => nudge(1)}
             aria-label={`Scroll ${title} forward`}
           >

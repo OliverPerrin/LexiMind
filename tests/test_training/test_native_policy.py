@@ -13,7 +13,6 @@ from src.models.multitask import MultiTaskModel
 from src.training.policy import (
     ContinuationTarget,
     PolicyTask,
-    complete_field_reward,
     deterministic_policy,
     policy_precision,
     rpt_prefix_reward,
@@ -305,23 +304,6 @@ def test_rpt_reward_uses_byte_prefix_and_actual_token_boundaries_without_normali
     assert rpt_prefix_reward(b" cafe", target) == 0
     with pytest.raises(ValueError, match="reconstruct"):
         ContinuationTarget(b"ab", (b"a",), "a" * 64, "b" * 64, "work", "train")
-
-
-def test_field_reward_does_not_promote_unknown_or_positive_only_metadata():
-    labels = torch.tensor([[1.0, 0.0, 1.0, 0.0]])
-    known = torch.ones_like(labels, dtype=torch.bool)
-    assert complete_field_reward(labels.bool(), labels, known).item() == 1
-    assert complete_field_reward(torch.ones_like(known), labels, known).item() == 0.5
-    with pytest.raises(ValueError, match="unknown"):
-        complete_field_reward(labels.bool(), labels, torch.tensor([[True, False, True, False]]))
-    with pytest.raises(ValueError, match="both positive and negative"):
-        complete_field_reward(known, torch.ones_like(labels), known)
-
-
-@pytest.mark.parametrize("missing", [None, torch.ones(1, 2)])
-def test_field_reward_requires_an_explicit_boolean_review_mask(missing):
-    with pytest.raises(ValueError, match="explicit boolean"):
-        complete_field_reward(torch.tensor([[True, False]]), torch.tensor([[1.0, 0.0]]), missing)
 
 
 @pytest.mark.parametrize("start", [True, -1, 7])

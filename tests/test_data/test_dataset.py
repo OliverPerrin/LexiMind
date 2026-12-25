@@ -8,27 +8,14 @@ from sklearn.preprocessing import LabelEncoder, MultiLabelBinarizer
 from src.data.dataset import (
     EmotionDataset,
     EmotionExample,
-    SummarizationDataset,
-    SummarizationExample,
     TopicDataset,
     TopicExample,
     load_emotion_jsonl,
     load_summarization_jsonl,
-    load_topic_jsonl,
 )
 
 
 class TestDatasets(unittest.TestCase):
-    def test_summarization_dataset(self):
-        examples = [
-            SummarizationExample(source="Source 1", summary="Summary 1"),
-            SummarizationExample(source="Source 2", summary="Summary 2"),
-        ]
-        dataset = SummarizationDataset(examples)
-        self.assertEqual(len(dataset), 2)
-        self.assertEqual(dataset[0], examples[0])
-        self.assertEqual(dataset[1], examples[1])
-
     def test_emotion_dataset_auto_binarizer(self):
         examples = [
             EmotionExample(text="Text 1", emotions=["joy", "love"]),
@@ -79,20 +66,6 @@ class TestDataLoading(unittest.TestCase):
     def tearDown(self):
         self.temp_dir.cleanup()
 
-    def test_load_summarization_jsonl(self):
-        data = [
-            {"source": "S1", "summary": "Sum1"},
-            {"source": "S2", "summary": "Sum2"},
-        ]
-        with open(self.jsonl_path, "w") as f:
-            for item in data:
-                f.write(json.dumps(item) + "\n")
-
-        examples = load_summarization_jsonl(self.jsonl_path)
-        self.assertEqual(len(examples), 2)
-        self.assertEqual(examples[0].source, "S1")
-        self.assertEqual(examples[0].summary, "Sum1")
-
     def test_load_emotion_jsonl(self):
         data = [
             {"text": "T1", "emotions": ["e1"]},
@@ -107,20 +80,6 @@ class TestDataLoading(unittest.TestCase):
         self.assertEqual(examples[0].text, "T1")
         self.assertEqual(examples[0].emotions, ["e1"])
 
-    def test_load_topic_jsonl(self):
-        data = [
-            {"text": "T1", "topic": "top1"},
-            {"text": "T2", "topic": "top2"},
-        ]
-        with open(self.jsonl_path, "w") as f:
-            for item in data:
-                f.write(json.dumps(item) + "\n")
-
-        examples = load_topic_jsonl(self.jsonl_path)
-        self.assertEqual(len(examples), 2)
-        self.assertEqual(examples[0].text, "T1")
-        self.assertEqual(examples[0].topic, "top1")
-
     def test_load_json_array(self):
         data = [
             {"source": "S1", "summary": "Sum1"},
@@ -132,7 +91,3 @@ class TestDataLoading(unittest.TestCase):
         examples = load_summarization_jsonl(self.jsonl_path)
         self.assertEqual(len(examples), 2)
         self.assertEqual(examples[0].source, "S1")
-
-
-if __name__ == "__main__":
-    unittest.main()

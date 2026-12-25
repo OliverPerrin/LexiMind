@@ -11,12 +11,11 @@ Date: December 2025
 
 from __future__ import annotations
 
-from typing import Any, Dict, List, Sequence, cast
+from typing import Dict, List, Sequence, cast
 
 import numpy as np
 import torch
 from nltk.translate.bleu_score import SmoothingFunction, sentence_bleu
-from sklearn.metrics import accuracy_score, confusion_matrix, precision_recall_fscore_support
 
 from ..models.losses import observed_label_mask
 
@@ -86,10 +85,6 @@ class MultilabelBatchMetrics(dict[str, float]):
         self.counts = counts
 
 
-def accuracy(predictions: Sequence[int | str], targets: Sequence[int | str]) -> float:
-    return cast(float, accuracy_score(targets, predictions))
-
-
 def multilabel_f1(predictions: torch.Tensor, targets: torch.Tensor) -> float:
     preds = predictions.float()
     gold = targets.float()
@@ -142,28 +137,16 @@ def calculate_bertscore(
 
     BERTScore measures semantic similarity using contextual embeddings, making it
     more robust than n-gram based metrics like ROUGE for paraphrased content.
-
-    Args:
-        predictions: Generated summaries/descriptions
-        references: Reference summaries/descriptions
-        model_type: BERT model to use (default: roberta-large)
-        batch_size: Batch size for encoding
-        device: Device to use (auto-detected if None)
-
-    Returns:
-        Dict with 'precision', 'recall', 'f1' BERTScore averages
     """
     if not predictions or not references:
         return {"precision": 0.0, "recall": 0.0, "f1": 0.0}
 
     # Let a missing package stop the run: a score of 0.0 would look measured.
-    from bert_score import score as bert_score  # type: ignore[import-not-found]
+    from bert_score import score as bert_score
 
-    # Auto-detect device
     if device is None:
         device = "cuda" if torch.cuda.is_available() else "cpu"
 
-    # Calculate BERTScore
     P, R, F1 = bert_score(
         list(predictions),
         list(references),
@@ -174,9 +157,9 @@ def calculate_bertscore(
     )
 
     return {
-        "precision": float(P.mean().item()),  # type: ignore[union-attr]
-        "recall": float(R.mean().item()),  # type: ignore[union-attr]
-        "f1": float(F1.mean().item()),  # type: ignore[union-attr]
+        "precision": float(P.mean().item()),
+        "recall": float(R.mean().item()),
+        "f1": float(F1.mean().item()),
     }
 
 
@@ -186,10 +169,6 @@ def calculate_rouge(
 ) -> Dict[str, float]:
     """
     Calculate proper ROUGE scores (ROUGE-1, ROUGE-2, ROUGE-L).
-
-    Args:
-        predictions: Generated summaries
-        references: Reference summaries
 
     Returns:
         Dict with rouge1, rouge2, rougeL F1 scores
@@ -216,90 +195,6 @@ def calculate_rouge(
         "rouge2": sum(rouge2_scores) / len(rouge2_scores),
         "rougeL": sum(rougeL_scores) / len(rougeL_scores),
     }
-
-
-def calculate_all_summarization_metrics(
-    predictions: Sequence[str],
-    references: Sequence[str],
-    include_bertscore: bool = True,
-    bertscore_model: str = "microsoft/deberta-xlarge-mnli",
-) -> Dict[str, float]:
-    """
-    Calculate comprehensive summarization metrics for research paper reporting.
-
-    Includes:
-    - ROUGE-1, ROUGE-2, ROUGE-L (lexical overlap)
-    - BLEU-4 (n-gram precision)
-    - BERTScore (semantic similarity)
-
-    Args:
-        predictions: Generated summaries/descriptions
-        references: Reference summaries/descriptions
-        include_bertscore: Whether to compute BERTScore (slower but valuable)
-        bertscore_model: Model for BERTScore computation
-
-    Returns:
-        Dict with all metric scores
-    """
-    metrics: Dict[str, float] = {}
-
-    # ROUGE scores
-    rouge_scores = calculate_rouge(predictions, references)
-    metrics.update({f"rouge_{k}": v for k, v in rouge_scores.items()})
-
-    # BLEU score
-    metrics["bleu4"] = calculate_bleu(predictions, references)
-
-    # BERTScore (semantic similarity - important for back-cover style descriptions)
-    if include_bertscore:
-        bert_scores = calculate_bertscore(predictions, references, model_type=bertscore_model)
-        metrics.update({f"bertscore_{k}": v for k, v in bert_scores.items()})
-
-    return metrics
-
-
-def classification_report_dict(
-    predictions: Sequence[int | str], targets: Sequence[int | str], labels: List[str] | None = None
-) -> Dict[str, Any]:
-    """Generate a comprehensive classification report."""
-    precision, recall, f1, support = precision_recall_fscore_support(
-        targets, predictions, labels=labels, average=None, zero_division=0
-    )
-    # Type hint help for static analysis since average=None returns arrays
-    precision = cast(np.ndarray, precision)
-    recall = cast(np.ndarray, recall)
-    f1 = cast(np.ndarray, f1)
-    support = cast(np.ndarray, support)
-
-    report = {}
-    if labels:
-        for i, label in enumerate(labels):
-            report[label] = {
-                "precision": float(precision[i]),
-                "recall": float(recall[i]),
-                "f1-score": float(f1[i]),
-                "support": int(support[i]),
-            }
-
-    # Macro average
-    report["macro avg"] = {
-        "precision": float(np.mean(precision)),
-        "recall": float(np.mean(recall)),
-        "f1-score": float(np.mean(f1)),
-        "support": int(np.sum(support)),
-    }
-
-    return report
-
-
-def get_confusion_matrix(
-    predictions: Sequence[int | str], targets: Sequence[int | str], labels: List[str] | None = None
-) -> np.ndarray:
-    """Compute confusion matrix."""
-    return cast(np.ndarray, confusion_matrix(targets, predictions, labels=labels))
-
-
-# --------------- Multi-label Emotion Metrics ---------------
 
 
 def multilabel_macro_f1(predictions: torch.Tensor, targets: torch.Tensor) -> float:
@@ -400,7 +295,6 @@ def tune_per_class_thresholds(
         thresholds = [round(t, 2) for t in np.arange(0.1, 0.9, 0.05).tolist()]
 
     probs = torch.sigmoid(logits)
-    num_classes = probs.shape[1]
     gold = targets.float()
 
     # Reduce all classes together per threshold: O(T) tensor reductions and a
@@ -412,19 +306,13 @@ def tune_per_class_thresholds(
         predictions = probs >= threshold
         tp = (predictions * gold).sum(dim=0)
         scores.append(2 * tp / (predictions.sum(dim=0) + support).clamp(min=1))
-    if scores:
-        best_indices = torch.stack(scores).argmax(dim=0).tolist()
-        best_thresholds = [thresholds[index] for index in best_indices]
-    else:
-        best_thresholds = [0.5] * num_classes
+    best_indices = torch.stack(scores).argmax(dim=0).tolist()
+    best_thresholds = [thresholds[index] for index in best_indices]
 
     tuned_preds = probs >= probs.new_tensor(best_thresholds)
     macro_f1 = multilabel_macro_f1(tuned_preds, targets)
 
     return best_thresholds, macro_f1
-
-
-# --------------- Statistical Tests ---------------
 
 
 def bootstrap_confidence_interval(
@@ -434,12 +322,6 @@ def bootstrap_confidence_interval(
     seed: int = 42,
 ) -> tuple[float, float, float]:
     """Compute bootstrap confidence interval for a metric.
-
-    Args:
-        scores: Per-sample metric values
-        n_bootstrap: Number of bootstrap resamples
-        confidence: Confidence level (default 95%)
-        seed: Random seed for reproducibility
 
     Returns:
         Tuple of (mean, lower_bound, upper_bound)
@@ -463,39 +345,3 @@ def bootstrap_confidence_interval(
         bootstrap_means[lower_idx],
         bootstrap_means[min(upper_idx, n_bootstrap - 1)],
     )
-
-
-def paired_bootstrap_test(
-    scores_a: Sequence[float],
-    scores_b: Sequence[float],
-    n_bootstrap: int = 10000,
-    seed: int = 42,
-) -> float:
-    """Paired bootstrap significance test between two systems.
-
-    Tests if system B is significantly better than system A.
-
-    Args:
-        scores_a: Per-sample scores from system A
-        scores_b: Per-sample scores from system B
-        n_bootstrap: Number of bootstrap iterations
-        seed: Random seed
-
-    Returns:
-        p-value (probability that B is not better than A)
-    """
-    rng = np.random.default_rng(seed)
-    a = np.array(scores_a)
-    b = np.array(scores_b)
-    assert len(a) == len(b), "Both score lists must have the same length"
-
-    n = len(a)
-
-    count = 0
-    for _ in range(n_bootstrap):
-        idx = rng.choice(n, size=n, replace=True)
-        diff = float(np.mean(b[idx]) - np.mean(a[idx]))
-        if diff <= 0:
-            count += 1
-
-    return count / n_bootstrap

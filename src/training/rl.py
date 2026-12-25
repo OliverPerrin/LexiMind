@@ -51,8 +51,6 @@ class RolloutContract:
     behavior_policy_revision: str
     sampling_temperature: float
     reward_provenance: tuple[RewardProvenance, ...]
-    sampling_top_p: float = 1.0
-    sampling_top_k: int = 0
 
     def __post_init__(self) -> None:
         if (
@@ -61,15 +59,6 @@ class RolloutContract:
         ):
             raise ValueError("An explicit behavior policy revision is required")
         _positive(self.sampling_temperature, "sampling_temperature")
-        _positive(self.sampling_top_p, "sampling_top_p")
-        if (
-            self.sampling_top_p != 1.0
-            or type(self.sampling_top_k) is not int
-            or self.sampling_top_k != 0
-        ):
-            raise ValueError(
-                "Only full-support temperature sampling is supported (top_p=1, top_k=0)"
-            )
         if not isinstance(self.reward_provenance, tuple):
             raise ValueError("reward_provenance must be an immutable tuple")
 

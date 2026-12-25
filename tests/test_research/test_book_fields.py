@@ -12,7 +12,6 @@ from pathlib import Path
 import pytest
 
 from src.research.book_fields import (
-    FACETS,
     input_hash,
     input_payload,
     label_state,
@@ -47,7 +46,6 @@ def validate(mapping):
 def test_all_observed_labels_are_explicitly_mapped_or_declined(mapping):
     validate(mapping)
     assert len(mapping["mappings"]) == 146
-    assert set(mapping["facets"]) == set(FACETS)
     assert set(value["decision"] for value in mapping["mappings"].values()) == {
         "mapped",
         "ambiguous",

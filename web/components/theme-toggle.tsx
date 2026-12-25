@@ -3,7 +3,7 @@
 import { useEffect, useSyncExternalStore } from "react";
 import { Icon } from "./icons";
 
-export const THEME_KEY = "leximind.theme";
+const THEME_KEY = "leximind.theme";
 type Theme = "dark" | "light";
 
 function subscribe(onChange: () => void) {

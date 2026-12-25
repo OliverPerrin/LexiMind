@@ -2,17 +2,11 @@
 
 from __future__ import annotations
 
-import sys
-import warnings
 from pathlib import Path
 from typing import cast
 
 import pytest
 import torch
-
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
-if str(PROJECT_ROOT) not in sys.path:
-    sys.path.insert(0, str(PROJECT_ROOT))
 
 from src.data.tokenization import Tokenizer, TokenizerConfig
 from src.inference.pipeline import (
@@ -23,21 +17,6 @@ from src.inference.pipeline import (
     _format_summary,
 )
 from src.utils.labels import LabelMetadata
-
-# Silence noisy DeprecationWarnings from underlying tokenizer bindings used in tests
-warnings.filterwarnings("ignore", category=DeprecationWarning)
-warnings.filterwarnings(
-    "ignore",
-    message=r"builtin type SwigPy.*has no __module__ attribute",
-    category=DeprecationWarning,
-)
-warnings.filterwarnings(
-    "ignore",
-    category=DeprecationWarning,
-    module=r"importlib\\._bootstrap",
-)
-
-pytestmark = pytest.mark.filterwarnings("ignore::DeprecationWarning")
 
 
 def _local_tokenizer_config() -> TokenizerConfig:
@@ -122,15 +101,14 @@ def test_pipeline_predictions_across_tasks() -> None:
     emotions = pipeline.predict_emotions([text])
     assert len(emotions) == 1
     emotion = emotions[0]
-    assert isinstance(emotion, EmotionPrediction)
     assert emotion.labels == ["joy"], "Only the positive logit should pass the threshold"
 
     topics = pipeline.predict_topics([text])
     assert len(topics) == 1
     topic = topics[0]
-    assert isinstance(topic, TopicPrediction)
     assert topic.label == "sports"
-    assert topic.confidence > 0.0
+    logits = torch.tensor([0.25, 2.5, 0.1])
+    assert topic.confidence == pytest.approx(logits.softmax(dim=0)[1].item())
 
     combined = pipeline.batch_predict([text])
     assert combined["summaries"] == summaries

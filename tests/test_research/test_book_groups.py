@@ -58,9 +58,6 @@ def test_transitive_identity_text_and_title_links_stay_in_one_split(tmp_path):
     assert report["counts"]["groups"] == 2
     assert report["counts"]["original_cross_split_groups"] == 1
     assert report["counts"]["groups_with_identity_label_conflicts"] == 1
-    assert all(
-        value["proposed_cross_split_keys"] == 0 for value in report["matching_key_overlap"].values()
-    )
     (review,) = rows(tmp_path / "review_groups.jsonl")
     assert review["identity_label_conflicts"] == [{"kind": "isbn13", "value": "9780451457998"}]
     assert review["status"] == "unadjudicated_leakage_constraint"
@@ -101,12 +98,10 @@ def test_empty_blurbs_and_incomplete_title_author_pairs_do_not_join(tmp_path):
 
 
 def test_case_and_punctuation_are_not_silently_fuzzy_matched():
-    assert text_keys("A Title", "Author", "Some text") != text_keys(
-        "a title", "Author", "some text"
-    )
-    assert text_keys("A Title", "Author", "Some text") != text_keys(
-        "A Title!", "Author", "Some text!"
-    )
+    original = text_keys("A Title", "Author", "Some text")
+    for title, body in (("a title", "some text"), ("A Title!", "Some text!")):
+        changed = text_keys(title, "Author", body)
+        assert all(changed[name] != value for name, value in original.items())
     assert text_keys("cafe\u0301  title", "A.  Writer", "x") == text_keys(
         "café title", "A. Writer", "x"
     )

@@ -29,7 +29,7 @@ def test_demo_uses_canonical_books_and_abstains_on_historical_paper_tones(tmp_pa
             ]
         )
     )
-    items, notices = load_demo_items(ROOT / "web/data/books.json", [legacy])
+    items, notices = load_demo_items(ROOT / "web/data/books.json", legacy)
     assert not notices
     assert not any(item["id"] == "legacy-book" for item in items)
     paper = next(item for item in items if item["id"] == "paper")
@@ -46,7 +46,7 @@ def test_demo_uses_canonical_books_and_abstains_on_historical_paper_tones(tmp_pa
 def test_missing_catalogue_never_falls_back_to_legacy_literary_pairs(tmp_path):
     legacy = tmp_path / "legacy.jsonl"
     legacy.write_text(json.dumps({"source_type": "literary", "title": "Legacy book"}) + "\n")
-    items, notices = load_demo_items(tmp_path / "missing.json", [legacy])
+    items, notices = load_demo_items(tmp_path / "missing.json", legacy)
     assert items == []
     assert "unavailable" in notices[0]
     assert "identity was not verified" in notices[0]

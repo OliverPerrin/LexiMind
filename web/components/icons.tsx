@@ -8,10 +8,8 @@ type IconName =
   | "heart"
   | "close"
   | "external"
-  | "spark"
   | "check"
   | "eye"
-  | "filter"
   | "sun"
   | "moon"
   | "chevron"
@@ -45,11 +43,6 @@ const paths: Record<IconName, React.ReactNode> = {
       <path d="M10 3H4a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-6" />
     </>
   ),
-  spark: (
-    <>
-      <path d="m12 3 2.8 6.2L21 12l-6.2 2.8L12 21l-2.8-6.2L3 12l6.2-2.8Z" />
-    </>
-  ),
   check: <path d="m5 12 4 4L19 6" />,
   eye: (
     <>
@@ -66,13 +59,6 @@ const paths: Record<IconName, React.ReactNode> = {
   moon: <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z" />,
   chevron: <path d="m9 5 7 7-7 7" />,
   plus: <path d="M12 5v14M5 12h14" />,
-  filter: (
-    <>
-      <path d="M4 7h16M4 17h16" />
-      <circle cx="9" cy="7" r="2" fill="currentColor" />
-      <circle cx="15" cy="17" r="2" fill="currentColor" />
-    </>
-  ),
 };
 export function Icon({
   name,

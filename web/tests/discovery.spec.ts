@@ -104,16 +104,16 @@ test("invalid saved state is harmless and layout fits the viewport", async ({
   await expect(page.locator(".book-card")).toHaveCount(16);
   expect(
     await page.evaluate(
-      () => document.documentElement.scrollWidth <= window.innerWidth,
+      () => document.documentElement.scrollWidth <= document.documentElement.clientWidth,
     ),
   ).toBe(true);
   await page.getByRole("button", { name: /My shelf/ }).click();
   await expect(
     page.getByRole("heading", { name: "A shelf full of possibilities." }),
   ).toBeVisible();
-  await expect(
-    page.getByText("Your shelf stays in this browser.", { exact: false }),
-  ).toBeVisible();
+  await expect(page.locator(".storage-warning")).toContainText(
+    "original data was left untouched",
+  );
 });
 
 test("shareable book page has sources, related books and a real missing-page response", async ({
@@ -133,9 +133,6 @@ test("shareable book page has sources, related books and a real missing-page res
   await expect(
     page.getByRole("link", { name: "View on Open Library" }),
   ).toHaveAttribute("href", source!);
-  await expect(
-    page.getByRole("heading", { name: "A few more doors to open." }),
-  ).toBeVisible();
   expect(
     await page.locator(".related-books .book-card").count(),
   ).toBeGreaterThan(0);
@@ -216,6 +213,9 @@ test("source subjects link into exact topic discovery and can be cleared", async
   page,
 }) => {
   await page.goto("/");
+  const total = parseInt(
+    await page.getByText(/^\d+ books to get lost in$/).innerText(),
+  );
   await page.locator(".book-card .cover-button").first().click();
   const topic = page.getByRole("dialog").locator(".subject-tags a").first();
   const subject = await topic.innerText();
@@ -224,7 +224,10 @@ test("source subjects link into exact topic discovery and can be cleared", async
   await expect(
     page.getByRole("button", { name: `Remove topic ${subject}`, exact: true }),
   ).toBeVisible();
-  expect(await page.locator(".book-card").count()).toBeGreaterThan(0);
+  const found = page.getByText(/^\d+ books? found$/);
+  const count = parseInt(await found.innerText());
+  expect(count).toBeGreaterThan(0);
+  expect(count).toBeLessThan(total);
   await page
     .getByRole("button", { name: `Remove topic ${subject}`, exact: true })
     .click();
@@ -262,7 +265,7 @@ test("modern additions retain reviewed original-publication evidence on page and
   const sourceName = "Publication history: Penguin Random House";
   const sourceUrl = "https://penguinrandomhouselibrary.com/book/?isbn=9780307588364";
   await expect(page.getByRole("link", { name: sourceName })).toHaveAttribute("href", sourceUrl);
-  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
   await page.goto("/");
   const search = page.getByRole("searchbox");
   await search.fill("Gone Girl");

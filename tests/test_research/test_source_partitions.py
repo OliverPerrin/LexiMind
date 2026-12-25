@@ -4,7 +4,7 @@ import json
 import pytest
 
 from src.research.io import read_json
-from src.research.partitions import prepare_partitions, role_for, text_group
+from src.research.partitions import prepare_partitions, text_group
 
 
 def put_json(path, value):
@@ -84,9 +84,6 @@ def test_group_policy_retains_case_and_punctuation_but_normalizes_unicode_and_sp
     assert text_group("caf\u00e9\n book") == text_group("cafe\u0301   book")
     assert text_group("Book") != text_group("book")
     assert text_group("Book!") != text_group("Book")
-    assert role_for("fancyzhx/ag_news", "train", text_group("a  b")) == role_for(
-        "fancyzhx/ag_news", "train", text_group("a b")
-    )
 
 
 def test_corrupt_candidate_does_not_create_assignments(tmp_path):

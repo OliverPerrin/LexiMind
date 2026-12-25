@@ -249,11 +249,8 @@ def test_pcgrad_handles_no_shared_parameters_and_accumulation():
     assert private.grad.item() == 2
 
 
-@pytest.mark.parametrize("reduction", ["sum", "mean"])
 @pytest.mark.parametrize("tiny_reference", [False, True])
-def test_pcgrad_matches_sequential_reference_with_weights_and_accumulation(
-    reduction, tiny_reference
-):
+def test_pcgrad_matches_sequential_reference_with_weights_and_accumulation(tiny_reference):
     import random
 
     parameter = torch.nn.Parameter(torch.zeros(4, dtype=torch.float64))
@@ -277,10 +274,8 @@ def test_pcgrad_matches_sequential_reference_with_weights_and_accumulation(
             if dot < 0 and norm > 1e-12:
                 projected = projected - dot / norm * reference
         expected += projected
-    if reduction == "mean":
-        expected /= 3
     random.seed(17)
-    PCGrad(reduction).backward(
+    PCGrad().backward(
         {str(i): (parameter * grad).sum() for i, grad in enumerate(gradients)},
         [parameter],
         task_weights=weights,

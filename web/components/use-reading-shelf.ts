@@ -11,18 +11,10 @@ import {
   type ShelfPreferences,
 } from "@/lib/shelf";
 
-function browserStorage(): Storage | null {
-  try {
-    return window.localStorage;
-  } catch {
-    return null;
-  }
-}
-
 export function useReadingShelf() {
   const [store] = useState(() =>
     createShelfStore({
-      storage: browserStorage,
+      storage: () => window.localStorage,
       lock: async (work) =>
         navigator.locks
           ? navigator.locks.request(SHELF_STORAGE_KEY, work)
@@ -36,15 +28,8 @@ export function useReadingShelf() {
   );
   useEffect(() => {
     store.refresh();
-    const onStorage = (event: StorageEvent) => {
-      if (
-        (event.key === SHELF_STORAGE_KEY || event.key === null) &&
-        (!event.storageArea || event.storageArea === browserStorage())
-      )
-        store.refresh();
-    };
-    window.addEventListener("storage", onStorage);
-    return () => window.removeEventListener("storage", onStorage);
+    window.addEventListener("storage", store.refresh);
+    return () => window.removeEventListener("storage", store.refresh);
   }, [store]);
   const toggle = useCallback(
     async (key: ShelfKey, id: string) => {

@@ -19,7 +19,7 @@ import { BookDialog } from "./book-dialog";
 import { BookCard } from "./book-card";
 import { BookCover } from "./book-cover";
 import { BookRail } from "./book-rail";
-import { LogoMark, Wordmark } from "./logo";
+import { SiteFooter } from "./site-footer";
 import { SiteHeader } from "./site-header";
 import { Icon } from "./icons";
 
@@ -53,7 +53,6 @@ export function BookExplorer({ books }: { books: Book[] }) {
   const [draft, setDraft] = useState("");
   const [query, setQuery] = useState("");
   const [genres, setGenres] = useState<string[]>([]);
-  const [moods, setMoods] = useState<string[]>([]);
   const [subjects, setSubjects] = useState<string[]>([]);
   const [seedId, setSeedId] = useState<string | null>(null);
   const {
@@ -92,13 +91,11 @@ export function BookExplorer({ books }: { books: Book[] }) {
     const byId = new Map(books.map((book) => [book.id, book]));
     const genreCounts = new Map<string, number>();
     const subjectCounts = new Map<string, number>();
-    const moodSet = new Set<string>();
     for (const book of books) {
       for (const genre of new Set(book.genres))
         genreCounts.set(genre, (genreCounts.get(genre) ?? 0) + 1);
       for (const subject of new Set(book.subjects))
         subjectCounts.set(subject, (subjectCounts.get(subject) ?? 0) + 1);
-      for (const mood of book.moods) moodSet.add(mood);
     }
     return {
       byId,
@@ -107,10 +104,8 @@ export function BookExplorer({ books }: { books: Book[] }) {
       subjects: [...subjectCounts]
         .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
         .slice(0, 50),
-      moods: [...moodSet].sort(),
     };
   }, [books]);
-  const availableMoods = catalogueIndex.moods;
   const seed = seedId ? catalogueIndex.byId.get(seedId) : undefined;
   const shelfIndex = useMemo(
     () => ({
@@ -120,17 +115,12 @@ export function BookExplorer({ books }: { books: Book[] }) {
     }),
     [preferences],
   );
-  const shelfCounts = useMemo(
-    () =>
-      Object.fromEntries(
-        Object.entries(shelfIndex).map(([key, ids]) => [
-          key,
-          [...ids].filter((id) => catalogueIndex.byId.has(id)).length,
-        ]),
-      ) as Record<ShelfKey, number>,
-    [shelfIndex, catalogueIndex],
-  );
-  // Popular recent books take turns on the billboard.
+  const shelfCounts = Object.fromEntries(
+    Object.entries(shelfIndex).map(([key, ids]) => [
+      key,
+      [...ids].filter((id) => catalogueIndex.byId.has(id)).length,
+    ]),
+  ) as Record<ShelfKey, number>;
   const featured = useMemo(
     () => featuredBooks(books.filter((book) => !shelfIndex.dismissed.has(book.id))),
     [books, shelfIndex],
@@ -144,8 +134,6 @@ export function BookExplorer({ books }: { books: Book[] }) {
       }),
     [preferences.saved, catalogueIndex],
   );
-  // Shelves above the whole library: the most-read books overall, then the
-  // fullest genres, each led by the books readers reach for most.
   const { popular, rails } = useMemo(() => {
     const hidden = new Set(preferences.dismissed);
     const ranked = books.filter((book) => !hidden.has(book.id)).sort(byReaders);
@@ -177,7 +165,6 @@ export function BookExplorer({ books }: { books: Book[] }) {
         ? searchBooks(books, {
             query,
             genres,
-            moods,
             subjects,
             seedIds: seedId ? [seedId] : [],
             savedIds: preferences.favorites,
@@ -190,7 +177,6 @@ export function BookExplorer({ books }: { books: Book[] }) {
       books,
       query,
       genres,
-      moods,
       subjects,
       pageSize,
       seedId,
@@ -199,22 +185,19 @@ export function BookExplorer({ books }: { books: Book[] }) {
     ],
   );
   const currentShelf = preferences[shelfTab];
-  const shelfBooks = useMemo(
-    () =>
-      view === "shelf"
-        ? currentShelf.flatMap((id) => {
-            const book = catalogueIndex.byId.get(id);
-            return book ? [{ book, score: 0, reasons: [] as string[] }] : [];
-          })
-        : [],
-    [view, currentShelf, catalogueIndex],
-  );
+  const shelfBooks =
+    view === "shelf"
+      ? currentShelf.flatMap((id) => {
+          const book = catalogueIndex.byId.get(id);
+          return book ? [{ book, reasons: [] as string[] }] : [];
+        })
+      : [];
   const results =
     view === "explore" ? rankedBooks.items : shelfBooks.slice(0, pageSize);
   const totalResults =
     view === "explore" ? rankedBooks.total : shelfBooks.length;
   const activeFilters = Boolean(
-    query || genres.length || moods.length || subjects.length || seedId,
+    query || genres.length || subjects.length || seedId,
   );
   const shelfCount = shelfCounts.saved;
 
@@ -253,7 +236,6 @@ export function BookExplorer({ books }: { books: Book[] }) {
     setDraft("");
     setQuery("");
     setGenres([]);
-    setMoods([]);
     setSubjects([]);
     setSeedId(null);
     setPageSize(16);
@@ -264,18 +246,12 @@ export function BookExplorer({ books }: { books: Book[] }) {
   }
   const scrollToResults = useCallback(() => {
     requestAnimationFrame(() =>
-      resultsRef.current?.scrollIntoView({
-        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
-          ? "instant"
-          : "smooth",
-        block: "start",
-      }),
+      resultsRef.current?.scrollIntoView({ block: "start" }),
     );
   }, []);
-  function search(event?: FormEvent, value = draft) {
-    event?.preventDefault();
-    setDraft(value);
-    setQuery(value.trim());
+  function search(event: FormEvent) {
+    event.preventDefault();
+    setQuery(draft.trim());
     setView("explore");
     setPageSize(16);
     scrollToResults();
@@ -291,9 +267,8 @@ export function BookExplorer({ books }: { books: Book[] }) {
     },
     [resetFilters, scrollToResults],
   );
-  function toggleFilter(value: string, kind: "genre" | "mood" | "subject") {
-    const setter =
-      kind === "genre" ? setGenres : kind === "mood" ? setMoods : setSubjects;
+  function toggleFilter(value: string, kind: "genre" | "subject") {
+    const setter = kind === "genre" ? setGenres : setSubjects;
     setter((selected) =>
       selected.includes(value)
         ? selected.filter((item) => item !== value)
@@ -342,7 +317,7 @@ export function BookExplorer({ books }: { books: Book[] }) {
             Discover
           </button>
           <button
-            className={`nav-link shelf-link ${view === "shelf" ? "active" : ""}`}
+            className={`nav-link ${view === "shelf" ? "active" : ""}`}
             onClick={openShelf}
             aria-current={view === "shelf" ? "page" : undefined}
           >
@@ -483,20 +458,18 @@ export function BookExplorer({ books }: { books: Book[] }) {
             tabIndex={-1}
           >
             <div className="collection-heading">
-              <div>
-                <CollectionHeading
-                  id="collection-title"
-                  className="collection-title"
-                >
-                  {view === "shelf"
-                    ? "Your reading life."
-                    : seed
-                      ? "Turn to something similar."
-                      : activeFilters
-                        ? "A little closer to your next read."
-                        : "The whole library"}
-                </CollectionHeading>
-              </div>
+              <CollectionHeading
+                id="collection-title"
+                className="collection-title"
+              >
+                {view === "shelf"
+                  ? "Your reading life."
+                  : seed
+                    ? "Turn to something similar."
+                    : activeFilters
+                      ? "A little closer to your next read."
+                      : "The whole library"}
+              </CollectionHeading>
             </div>
 
             {view === "shelf" && (
@@ -546,9 +519,7 @@ export function BookExplorer({ books }: { books: Book[] }) {
             )}
 
             <div
-              className={
-                view === "explore" ? "collection-layout" : "shelf-layout"
-              }
+              className={view === "explore" ? "collection-layout" : undefined}
             >
               {view === "explore" && (
                 <aside className="filters" aria-label="Filter books">
@@ -583,23 +554,6 @@ export function BookExplorer({ books }: { books: Book[] }) {
                       </button>
                     ))}
                   </div>
-                  {availableMoods.length > 0 && (
-                    <div className="mood-filter">
-                      <h3>Find a feeling</h3>
-                      <div className="mood-options">
-                        {availableMoods.map((mood) => (
-                          <button
-                            key={mood}
-                            className={`filter-chip ${moods.includes(mood) ? "selected" : ""}`}
-                            onClick={() => toggleFilter(mood, "mood")}
-                            aria-pressed={moods.includes(mood)}
-                          >
-                            {mood}
-                          </button>
-                        ))}
-                      </div>
-                    </div>
-                  )}
                   <div className="subject-filter">
                     <label htmlFor="subject-filter">Follow a topic</label>
                     <select
@@ -627,7 +581,6 @@ export function BookExplorer({ books }: { books: Book[] }) {
                     </p>
                   </div>
                   <div className="sidebar-note">
-                    <Icon name="heart" width="20" height="20" />
                     <h4>Favourites steer the shelf.</h4>
                     <p>
                       Heart the books you love. Their topics and genres move
@@ -636,69 +589,53 @@ export function BookExplorer({ books }: { books: Book[] }) {
                   </div>
                 </aside>
               )}
-              <div className="results-area">
-                {(seed ||
-                  query ||
-                  genres.length > 0 ||
-                  moods.length > 0 ||
-                  subjects.length > 0) &&
-                  view === "explore" && (
-                    <div className="active-filters" aria-label="Active filters">
-                      {seed && (
-                        <button
-                          className="active-chip"
-                          onClick={() => setSeedId(null)}
-                        >
-                          More like {seed.title}
-                          <Icon name="close" width="14" height="14" />
-                        </button>
-                      )}
-                      {query && (
-                        <button
-                          className="active-chip"
-                          onClick={() => {
-                            setQuery("");
-                            setDraft("");
-                          }}
-                        >
-                          “{query}”<Icon name="close" width="14" height="14" />
-                        </button>
-                      )}
-                      {genres.map((genre) => (
-                        <button
-                          key={genre}
-                          className="active-chip"
-                          onClick={() => toggleFilter(genre, "genre")}
-                          aria-label={`Remove genre ${genre}`}
-                        >
-                          {genre}
-                          <Icon name="close" width="14" height="14" />
-                        </button>
-                      ))}
-                      {subjects.map((subject) => (
-                        <button
-                          key={subject}
-                          className="active-chip"
-                          onClick={() => toggleFilter(subject, "subject")}
-                          aria-label={`Remove topic ${subject}`}
-                        >
-                          Topic: {subject}
-                          <Icon name="close" width="14" height="14" />
-                        </button>
-                      ))}
-                      {moods.map((mood) => (
-                        <button
-                          key={mood}
-                          className="active-chip"
-                          onClick={() => toggleFilter(mood, "mood")}
-                          aria-label={`Remove mood ${mood}`}
-                        >
-                          {mood}
-                          <Icon name="close" width="14" height="14" />
-                        </button>
-                      ))}
-                    </div>
-                  )}
+              <div>
+                {activeFilters && view === "explore" && (
+                  <div className="active-filters" aria-label="Active filters">
+                    {seed && (
+                      <button
+                        className="active-chip"
+                        onClick={() => setSeedId(null)}
+                      >
+                        More like {seed.title}
+                        <Icon name="close" width="14" height="14" />
+                      </button>
+                    )}
+                    {query && (
+                      <button
+                        className="active-chip"
+                        onClick={() => {
+                          setQuery("");
+                          setDraft("");
+                        }}
+                      >
+                        “{query}”<Icon name="close" width="14" height="14" />
+                      </button>
+                    )}
+                    {genres.map((genre) => (
+                      <button
+                        key={genre}
+                        className="active-chip"
+                        onClick={() => toggleFilter(genre, "genre")}
+                        aria-label={`Remove genre ${genre}`}
+                      >
+                        {genre}
+                        <Icon name="close" width="14" height="14" />
+                      </button>
+                    ))}
+                    {subjects.map((subject) => (
+                      <button
+                        key={subject}
+                        className="active-chip"
+                        onClick={() => toggleFilter(subject, "subject")}
+                        aria-label={`Remove topic ${subject}`}
+                      >
+                        Topic: {subject}
+                        <Icon name="close" width="14" height="14" />
+                      </button>
+                    ))}
+                  </div>
+                )}
                 <div className="results-heading">
                   <p role="status">
                     {totalResults} {totalResults === 1 ? "book" : "books"}
@@ -808,17 +745,7 @@ export function BookExplorer({ books }: { books: Book[] }) {
           </section>
         </div>
       </main>
-      <footer className="site-footer page-width">
-        <span className="footer-brand">
-          <LogoMark size={22} />
-          <Wordmark />
-        </span>
-        <p>An independent project for curious readers.</p>
-        <Link href="/about">
-          Sources &amp; the story behind it
-          <Icon name="arrow" width="15" height="15" />
-        </Link>
-      </footer>
+      <SiteFooter />
       <div className="toast-region" aria-live="polite" aria-atomic="true">
         {notice && (
           <div className="toast">
